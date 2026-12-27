@@ -2,7 +2,7 @@
 // APP=app node scripts/test-cars.mjs [picture folder]   Works in a copy, about 20 seconds. The first car's 3D files are left out: only its lists are looked at.
 import fs from 'fs';import os from 'os';import path from 'path';import {execFileSync} from 'child_process';
 const A=path.resolve(process.env.APP),pics=process.argv[2],T=fs.mkdtempSync(path.join(os.tmpdir(),'cars-'));
-for(const d of ['index.html','app.css','js','data','cars','lib'])fs.cpSync(`${A}/${d}`,`${T}/${d}`,{recursive:true});fs.mkdirSync(T+'/scripts');fs.mkdirSync(T+'/model');fs.copyFileSync(A+'/model/paths.json',T+'/model/paths.json');for(const f of ['new-car.mjs','put-model.mjs'])fs.copyFileSync(`${A}/scripts/${f}`,`${T}/scripts/${f}`);
+for(const d of ['index.html','app.css','js','data','cars','lib'])fs.cpSync(`${A}/${d}`,`${T}/${d}`,{recursive:true});fs.mkdirSync(T+'/scripts');fs.mkdirSync(T+'/model');fs.copyFileSync(A+'/model/paths.json',T+'/model/paths.json');for(const f of ['new-car.mjs','put-model.mjs','check-layout.mjs'])fs.copyFileSync(`${A}/scripts/${f}`,`${T}/scripts/${f}`);
 const run=(...a)=>execFileSync('node',a,{cwd:T,encoding:'utf8'});run('scripts/new-car.mjs','test-car','2000 Test’s Car','--length','400','--width','170','--height','125','--wheelbase','233');
 // a part and a job, as a contributor would add them
 const put=(f,s)=>fs.writeFileSync(`${T}/cars/test-car/data/${f}.js`,s);
@@ -11,6 +11,9 @@ put('tools',fs.readFileSync(T+'/cars/test-car/data/tools.js','utf8').replace('us
 let bad=0;const ok=(what,yes,more='')=>{if(!yes)bad++;console.log(yes?'ok   ':'WRONG',what,yes?'':more)};
 let out='';try{out=execFileSync('node',[A+'/scripts/check-data.mjs',T+'/cars/test-car'],{encoding:'utf8'})}catch(e){out=e.stdout}
 ok('the only thing wrong with a new car is its gray box',out.split('\n').filter(l=>l.startsWith('WRONG')).length===1&&/placeholder is still/.test(out),out);
+// two new cars side by side pass the layout check, which asks git for the files
+run('scripts/new-car.mjs','second-car','2001 Second Car','--length','410','--width','172','--height','130','--wheelbase','240');execFileSync('git',['init','-q'],{cwd:T});execFileSync('git',['add','-A'],{cwd:T});
+let tidy;try{tidy=run('scripts/check-layout.mjs')}catch(e){tidy=e.stdout}ok('new cars pass the layout check',/^all right/.test(tidy),tidy);
 process.env.APP=T;const {start}=await import('./serve.mjs');const {g,end}=await start(1280,720,false,{car:'test-car'});await g.waitForFunction('garage.loaded()',{timeout:60000});
 const brand=()=>g.evaluate(()=>document.getElementById('brand').textContent),W=t=>new Promise(r=>setTimeout(r,t)),key=k=>g.evaluate(k=>localStorage[k]??null,k);
 ok('the new car opens',await brand()==='2000 Test’s Car',await brand());ok('with its model',await g.evaluate(()=>garage.hasNode('placeholder')));ok('without the wiring section',await g.evaluate(()=>document.querySelector('[data-section=wiring]').hidden));

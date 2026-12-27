@@ -484,8 +484,8 @@ def approve(number, read, reader):
             stop('GitHub is still checking. Run it again in a few minutes')
         print("waiting for GitHub's check", flush=True)
         time.sleep(20)
-    if tidy not in (None, 'success'):                              # None: pushed before that check was there
-        stop(f"GitHub's layout check of {head[:7]}: {tidy}. It has to pass first")
+    if tidy != 'success':
+        stop(f"GitHub's layout check of {head[:7]}: {tidy or 'there is none yet'}. It has to pass first")
     top = f'{ROOT}/.git/merging'
     for _ in range(3):
         git('fetch', '-q', 'origin', 'main', f'refs/pull/{number}/head')

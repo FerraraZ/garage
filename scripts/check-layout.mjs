@@ -11,6 +11,7 @@ const TOP = {
   'cars': 'every car but the first: data and 3D files', 'car-src': 'scripts that build their 3D files', 'data': 'the first car’s jobs and parts', 'model': 'the first car’s 3D files', 'model-src': 'the first car’s 3D sources',
   'docs': 'rules and guides, and the README’s pictures', 'scripts': 'checks and tools', 'checks': 'known notes of the checks', 'update.py': 'one command for check, merge and publish',
 };
+const SHARED = ['data/tools.js', 'data/circuits.js', 'data/groups.js'];   // of the first car's data, what others may use: new-car.mjs links to them
 const MOST = { code: 700, rules: 120 };                       // lines
 // Copies that were there before this check. Don't add to it: import the first file instead
 const OLD_COPIES = [
@@ -34,7 +35,7 @@ const staged = new Set();
 for (const l of git('ls-files', '-z', '-s')) { const [info, f] = l.split('\t'); staged.add(f); if (files.includes(f)) (same[info.split(' ')[1]] ??= []).push(f); }
 for (const f of files.filter(f => !staged.has(f))) (same[execFileSync('git', ['hash-object', '--', f], { cwd: ROOT, encoding: 'utf8' }).trim()] ??= []).push(f);
 for (const all of Object.values(same)) {
-  const L = all.filter(f => !OLD_COPIES.some(o => f.startsWith(o)));
+  const L = all.filter(f => !OLD_COPIES.some(o => f.startsWith(o)) && !/^cars\/[^/]+\/data\//.test(f)); // two cars may both have a file that new-car.mjs made and nobody filled in
   if (L.length > 1 && !(fs.statSync(path.join(ROOT, L[0])).size < 200 && !/^version https:\/\/git-lfs/.test(read(L[0])))) no(`${L.slice(1).join(', ')}: the same as ${L[0]}. Keep one and use it from there`);
 }
 
@@ -44,7 +45,7 @@ for (const f of files.filter(f => /^(js|data|cars)\/.*\.m?js$/.test(f))) for (co
   const goes = at(f, to), car = /^cars\/[^/]+\//.exec(f)?.[0];
   if (f.startsWith('js/')) { if (/^(data|cars)\//.test(goes) && f !== 'js/car.js') no(`${f} imports ${to}: the app gets a car's data from js/car.js only`); }
   else if (f.startsWith('data/')) { if (!goes.startsWith('data/')) no(`${f} imports ${to}: data files import data only. Code belongs in js/`); }
-  else if (!goes.startsWith(car || 'cars/') && goes !== 'data/tools.js') no(`${f} imports ${to}: a car imports its own files only, and the shared data/tools.js`);
+  else if (!goes.startsWith(car || 'cars/') && !SHARED.includes(goes)) no(`${f} imports ${to}: a car imports its own files only, and the shared ${SHARED.join(', ')}`);
 }
 
 // 4. The app's code knows no job and no car
