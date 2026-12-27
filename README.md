@@ -1,12 +1,12 @@
-# Garage
+# Garage: 3D car repair guides, starting with the Mazdaspeed Miata
 
-A 3D car in your browser that shows you how to fix the real one. Pick a job, and it walks you through every step: which bolt, which tool, how tight.
+A free, interactive 3D repair guide for the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and it walks you through every step on a 3D model of the car: which bolt, which tool, how tight.
 
-**[Open the app](https://claude.ai/artifact/7RxhpNPdJeXdHXUJUYG62h)**. It's free. Use a computer, it isn't made for phones.
+**[Open the app](https://claude.ai/artifact/7RxhpNPdJeXdHXUJUYG62h)**. Use a computer, it isn't made for phones.
 
 ![The car with its hood open in the app](docs/images/hood-open.webp)
 
-It started with a used Miata that needed work and an owner who didn't know how to do it. The first car is that one, a 2005 Mazdaspeed MX-5. The plan is a garage full of cars, each built by someone who owns one. [Yours could be next.](#add-your-car)
+It started with a used Miata that needed work and an owner who didn't know how to do it. The first car is that one, a 2005 Mazdaspeed MX-5. If you have a 2004 Mazdaspeed or another NB Miata (1999 to 2005), some of it will look familiar, but parts and torque specs can differ. The plan is a garage full of cars, each built by someone who owns one. [Yours could be next.](#add-your-car)
 
 ## What it does
 
@@ -27,6 +27,18 @@ It started with a used Miata that needed work and an owner who didn't know how t
 **Shows the wiring.** 29 circuits, drawn where they run in the car.
 
 ![The wiring in color inside a see-through car](docs/images/wiring.webp)
+
+### Jobs so far
+
+| Where | Jobs |
+|---|---|
+| Belts and cooling | Timing belt, water pump, alternator belt, power steering belt, coolant bypass hose |
+| Fluids | Engine oil and filter, transmission fluid, brake fluid |
+| Doors and mirrors | Slow or jerky power window, central locking that doesn't lock or unlock, jerky power mirror |
+| Interior | Sagging air vent, console lid that doesn't lock, silent Bose windbreaker speakers, clutch pedal adjustment, gauge cluster swap, center panel and airbag switch |
+| Soft top | Latch caps, latch adjustment |
+| Wheels, electrical, underside | Flat tire, battery replacement, jack points and stands, undertray |
+| Mods | Roll bar |
 
 You can also try on a few parts, such as a roll bar or a different gauge cluster. The jobs change to match.
 
