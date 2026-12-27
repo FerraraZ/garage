@@ -80,14 +80,19 @@ Coding agents are welcome, and most of this was written by them. Point yours at 
 
 ## Add your car
 
-The app holds one car today. Support for more is being built now, so this is the moment to say which one you'd bring.
+The garage has room for many cars, each with its own parts, torque specs and jobs. So far only the Miata is in it.
 
-1. Open an issue with the "Add a car" form: which car, what you can scan or measure, and the first job you want.
-2. Scan the car with a phone that has LiDAR, or measure it. The scan stays on your computer. It's there to measure from, and the parts are modeled to match it.
-3. Start small. A few parts and one job you need anyway are enough for a first version.
-4. Look up torques and other values for your car at [lemon-manuals.la](https://lemon-manuals.la/), and write the steps in your own words. Pages and drawings from a manual can't go in here.
+1. Open an issue with the ["Add a car" form](https://github.com/iprotsiuk/garage/issues/new/choose) and wait for the `accepted` label, so that two people don't build the same car.
+2. Scan your car with a phone. An iPhone or iPad with LiDAR works well. Measure a few distances with a tape measure too.
+3. Make a starting folder for your car. It already runs in the app, as a gray box in your car's size:
 
-More in [Adding your car](CONTRIBUTING.md#adding-your-car).
+       node next-tools/new-car.mjs honda-s2000-2006 "2006 Honda S2000" --length L --width W --height H --wheelbase B
+
+4. Model the parts to the scan, and write the steps from the manual for your car, in your own words. The outer body, the wheels and one job are enough for a first version. You can look up many cars at [lemon-manuals.la](https://lemon-manuals.la/).
+
+**Keep the scan and your photos on your computer.** They can show your plate, your street or the VIN. Only the model you build goes in.
+
+The whole way from a scan to a finished car is in [car-src/README.md](car-src/README.md), written so that you can hand it to a coding agent. Right-hand-drive cars don't work yet.
 
 ## How it's made
 
@@ -96,9 +101,9 @@ Plain JavaScript and [three.js](https://threejs.org), with no framework. Jobs, p
 | Folder | What |
 |---|---|
 | `index.html`, `app.css`, `js/`, `lib/` | The app |
-| `data/` | Jobs, parts, checks, wiring and safety notes |
-| `model/` | 3D files the app loads |
-| `model-src/` | Blender sources and build scripts |
+| `cars/` | The list of cars, and a folder for each added car with its jobs, parts and 3D files |
+| `car-src/` | Guide and tools for adding a car, and the scripts that build each car's 3D files |
+| `data/`, `model/`, `model-src/` | The same for the Miata, which was here first: jobs and parts, 3D files, Blender sources |
 | `next-tools/`, `update.py`, `checks/` | Tests and tools |
 | `incoming/` | Older notes and scripts |
 
