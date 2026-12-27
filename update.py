@@ -20,7 +20,7 @@ import argparse, base64, concurrent.futures as cf, datetime, hashlib, json, os, 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PAGE = {'slug': '341302d6-9b11-43c9-90df-47ff10bf3afe', 'artifact_title': 'Miata garage', 'shared_live': 'public'}
 APP = ['index.html', 'app.css', 'js', 'data', 'model', 'cars', 'lib']                # the first car is in data/ and model/, the others in cars/KEY/
-SYNCED = APP + ['model-src', 'next-tools']                                           # what the checks look at
+SYNCED = APP + ['model-src', 'scripts']                                              # what the checks look at
 REPO, OWNER = 'iprotsiuk/garage', 'iprotsiuk'
 KNOWN = os.path.join(ROOT, 'checks', 'known.json')
 SHARED = os.environ.get('GARAGE_SHARED', '/mnt/project-files/garage-app')             # a folder with the same files, to save downloads
@@ -168,7 +168,7 @@ def build(model):
     if FIRST not in cars_to_check() and not model:
         return tools()                                       # only cars in cars/ have changed: nothing here is about them
     models(['model'])
-    for d in ('model-src', 'next-tools'):
+    for d in ('model-src', 'scripts'):
         if not os.path.isdir(f'{ROOT}/{d}/node_modules'):
             run('npm', 'install', '--no-audit', '--no-fund', '--no-package-lock', cwd=f'{ROOT}/{d}')
     ms = f'{ROOT}/model-src'
@@ -252,8 +252,8 @@ def check_files():
 
 
 def tools():
-    if not os.path.isdir(f'{ROOT}/next-tools/node_modules'):
-        run('npm', 'install', '--no-audit', '--no-fund', '--no-package-lock', cwd=f'{ROOT}/next-tools')
+    if not os.path.isdir(f'{ROOT}/scripts/node_modules'):
+        run('npm', 'install', '--no-audit', '--no-fund', '--no-package-lock', cwd=f'{ROOT}/scripts')
 
 
 def page_parts():
@@ -348,13 +348,13 @@ def check_app():
 
 
 def check_data(car):
-    r = run('node', 'next-tools/check-data.mjs', f'{ROOT}/cars/{car}' if car else ROOT, ok=True)
+    r = run('node', 'scripts/check-data.mjs', f'{ROOT}/cars/{car}' if car else ROOT, ok=True)
     wrong = [l + (f' (cars/{car})' if car else '') for l in r.stdout.split('\n') if l.startswith('WRONG')]
     return wrong or ([] if r.returncode == 0 else [f'check-data {car}: ' + r.stdout[-300:]]), []
 
 
 def check_pages(k, of, car):
-    r = run('node', 'every-page.mjs', str(k), str(of), ok=True, cwd=f'{ROOT}/next-tools', env={**os.environ, 'APP': ROOT, 'CAR': car})
+    r = run('node', 'every-page.mjs', str(k), str(of), ok=True, cwd=f'{ROOT}/scripts', env={**os.environ, 'APP': ROOT, 'CAR': car})
     lines = r.stdout.strip().split('\n')
     n = next((i for i, l in enumerate(lines) if re.fullmatch(r'\d+ of \d+', l)), None)
     if r.returncode or n is None:

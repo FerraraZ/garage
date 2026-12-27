@@ -1,4 +1,4 @@
-// Real mouse and keyboard on the page: APP=app node mouse-keys.mjs OUT
+// Real mouse and keyboard on the page: APP=app node scripts/test-mouse-keys.mjs OUT
 import fs from 'fs';import {start} from './serve.mjs';
 const out=process.argv[2];fs.mkdirSync(out,{recursive:true});const {g,end}=await start(1440,820,false);
 const ok=(n,v,x='')=>console.log(v?'ok  ':'FAIL',n,x),st=()=>g.evaluate(()=>{const d=document,$=i=>d.getElementById(i),c=garage.debug.camera;return{part:d.body.dataset.part||null,mode:d.body.dataset.mode,det:!$('detail').hidden,tip:$('tip').hidden?null:$('tip').textContent,count:$('count').textContent,body:$('body').textContent,peel:!$('peel').hidden,reset:!$('reset').hidden,cam:c.position.toArray().map(v=>+v.toFixed(3)),keys:!$('keyList').hidden,tag:$('tag').textContent}});

@@ -86,7 +86,7 @@ The garage has room for many cars, each with its own parts, torque specs and job
 2. Scan your car with a phone. An iPhone or iPad with LiDAR works well. Measure a few distances with a tape measure too.
 3. Make a starting folder for your car. It already runs in the app, as a gray box in your car's size:
 
-       node next-tools/new-car.mjs honda-s2000-2006 "2006 Honda S2000" --length L --width W --height H --wheelbase B
+       node scripts/new-car.mjs honda-s2000-2006 "2006 Honda S2000" --length L --width W --height H --wheelbase B
 
 4. Model the parts to the scan, and write the steps from the manual for your car, in your own words. The outer body, the wheels and one job are enough for a first version. You can look up many cars at [lemon-manuals.la](https://lemon-manuals.la/).
 
@@ -104,7 +104,7 @@ Plain JavaScript and [three.js](https://threejs.org), with no framework. Jobs, p
 | `cars/` | The list of cars, and a folder for each added car with its jobs, parts and 3D files |
 | `car-src/` | Guide and tools for adding a car, and the scripts that build each car's 3D files |
 | `data/`, `model/`, `model-src/` | The same for the Miata, which was here first: jobs and parts, 3D files, Blender sources |
-| `next-tools/`, `update.py`, `checks/` | Tests and tools |
+| `scripts/`, `update.py`, `checks/` | Tests and tools |
 | `docs/` | Rules for jobs, checks and 3D parts |
 
 What changed in each version: [VERSIONS.md](VERSIONS.md).

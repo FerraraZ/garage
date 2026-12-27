@@ -1,0 +1,12 @@
+{
+  "name": "garage-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "acorn": "^8.15.0",
+    "acorn-walk": "^8.3.4",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.180.0"
+  }
+}

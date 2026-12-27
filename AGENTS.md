@@ -27,9 +27,9 @@ A clone holds small pointer files instead of 3D files. **All downloads by everyo
 
 ## Check your work
 
-    node next-tools/check-data.mjs .                 # seconds: ids, tools, torque units, dead ends
+    node scripts/check-data.mjs .                 # seconds: ids, tools, torque units, dead ends
     ./update.py check                                # about 2 minutes: the same, plus every page in Chrome
-    APP=$PWD node next-tools/steps-once.mjs JOB /tmp/pictures   # a picture of every step of one job (run check once before)
+    APP=$PWD node scripts/steps-once.mjs JOB /tmp/pictures   # a picture of every step of one job (run check once before)
 
 Run the first one while you work and the second before every push. Both need the app's 3D files. `check` has to end with `all right`. It stops on notes that are new: fix them. Only if a note is harmless, run `./update.py check --accept`, commit `checks/known.json` and say why in the pull request. GitHub runs the same checks.
 
@@ -49,7 +49,7 @@ Changed what a step shows? Look at its pictures. A passing check doesn't mean th
 | `js/`, `app.css`, `index.html` | The app |
 | `model/` | 3D files the app loads |
 | `model-src/` | Blender sources and model checks. Start with its README |
-| `next-tools/`, `update.py`, `checks/` | Tests and tools |
+| `scripts/`, `update.py`, `checks/` | Checks and tools, listed in `scripts/README.md` |
 | `docs/` | The rules for jobs, checks and 3D joints |
 
 Read the one that fits before you start:
@@ -85,7 +85,7 @@ Copy the pattern of a small one: `data/battery/` (steps) or `data/jacking/` (a c
 ## Don't touch
 
 - `data/joins.js` and `VERSIONS.md`: written by tools. If a check changed `joins.js`, leave it out of your commit.
-- `.github/`, `update.py`, `next-tools/` and `lib/`, unless that is what the pull request is about.
+- `.github/`, `update.py`, `scripts/` and `lib/`, unless that is what the pull request is about.
 - `.blend` and `.glb.txt` files without an agreed issue: git can't merge them, and every version uses up shared storage. If you change a source, bring the exported file along.
 
 ## Send it

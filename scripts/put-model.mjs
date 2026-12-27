@@ -1,4 +1,4 @@
-// Puts a finished model file on a car: node next-tools/put-model.mjs KEY NAME FILE.glb   -> cars/KEY/model/NAME.glb.txt
+// Puts a finished model file on a car: node scripts/put-model.mjs KEY NAME FILE.glb   -> cars/KEY/model/NAME.glb.txt
 // Prints the size of the model and the names of its objects, as the app will see them. A raw scan is refused.
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), stop = why => { console.error('STOPPED: ' + why); process.exit(1); };

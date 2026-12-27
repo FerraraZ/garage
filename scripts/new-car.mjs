@@ -1,5 +1,5 @@
 // Starts a new car: its folder in cars/, with every data file the app needs and a gray box in place of the 3D model, and its line in cars/index.js.
-// node next-tools/new-car.mjs KEY "2006 Make Model" --length 400 --width 170 --height 125 --wheelbase 233      (cm)
+// node scripts/new-car.mjs KEY "2006 Make Model" --length 400 --width 170 --height 125 --wheelbase 233      (cm)
 // The guide for what comes next: car-src/README.md
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), stop = why => { console.error('STOPPED: ' + why); process.exit(1); };

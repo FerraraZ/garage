@@ -63,10 +63,9 @@ A procedure is a block of steps with a `name`. It can have `safety` (keys of `sa
 
 **Torque.** Every step that tightens something has `['Torque', '28–38 ft-lb (38–51 N·m)']` or `['Torque', '23–30 in-lb (2.5–3.4 N·m)']`. No value in the manual: `'No value given. Snug, by hand'`. Never a guess.
 
-**Views follow their part.** Write `view`, `label`, `motion` and the like as coordinates, then run this once. It adds `was`, the place of the part, and the view moves along when the part does:
+**Views follow their part.** Write `view`, `label`, `motion` and the like as coordinates, then run this. It adds `was`, the place of the part, and the view moves along when the part does:
 
-    npm install --prefix next-tools acorn acorn-walk
-    node next-tools/follow.mjs .
+    node scripts/follow.mjs .
 
 After changing a view by hand, delete its `was` and run it again. After moving or reshaping a part, look at its steps again: something else may be in the way now. A new field with coordinates goes into `FIELDS` in `js/places.js` first.
 
@@ -93,8 +92,12 @@ Model the left part. The right one is the same mesh, mirrored, with `_r` after t
 
 **A mod has one folder**, `data/MOD/`, with everything it brings: parts, details, procedures, jobs, checks, safety, its place and its 3D file. Its `index.js` lists them and one line in `data/mods.js` adds it. Nothing else changes. Copy `data/undertray/`. `mods.js` exists only for the first car so far.
 
+- **Its own job** starts with the car as it was: parts in `takesOff` are still on, so name them in `removes`. Parts in `poses` are in the old place, so move them with a `pose`. A step's own `pose` wins over the place's.
+- **On the car today?** Then the mod is the `now` of its place and has `until: 'place/factory'`. The factory part is the option, with `spare: 'place/factory'`.
+- **A trim part that gets cut or drilled** is a new part that `replaces` the uncut one, with its own joints at the same points.
+
 ## Look at it
 
 `steps-once.mjs` takes a picture of every step, and this lists the steps whose part is hidden, too small or out of the picture:
 
-    APP=$PWD node next-tools/see.mjs --job JOB
+    APP=$PWD node scripts/see.mjs --job JOB

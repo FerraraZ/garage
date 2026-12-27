@@ -31,7 +31,7 @@ You don't need the first car's 3D files. Don't run `./update.py models`.
 
 ## 3. Start the car
 
-    node next-tools/new-car.mjs KEY "2006 Honda S2000" --length L --width W --height H --wheelbase B
+    node scripts/new-car.mjs KEY "2006 Honda S2000" --length L --width W --height H --wheelbase B
     python3 -m http.server 8000       # then http://localhost:8000/?car=KEY
 
 The sizes are your own, in cm. The app now shows a gray box of that size, and every data file is there with a note on what goes in. Only edit files of your own car.
@@ -58,7 +58,7 @@ It prints what to compare with the tape measure. For the engine bay, cabin and t
 - Left and right the same? Model the left one, and add the right one as a mirrored copy with `_r` at the end of its name.
 - Export only your parts, never the scan, as GLB with "+Y up", then:
 
-      node next-tools/put-model.mjs KEY base /tmp/base.glb
+      node scripts/put-model.mjs KEY base /tmp/base.glb
 
   It refuses raw scans, and prints the size of the model and the names of its objects. Compare the size with the car.
 - `base` is the file that always loads. Give other groups a file of their own, such as `body`, and list it in `data/areas.js`. Mark the outer body with `shell: true`.
@@ -99,7 +99,7 @@ Look up the job in the manual for your exact car, for example on https://lemon-m
 
 ## 8. Check and send
 
-    node next-tools/check-data.mjs cars/KEY       # seconds
+    node scripts/check-data.mjs cars/KEY       # seconds
     ./update.py check                             # your car's data and every page of it. Has to end with "all right"
 
 Then go through each job at `http://localhost:8000/?car=KEY` and look at every step: can the part be seen, and is it the right one?
