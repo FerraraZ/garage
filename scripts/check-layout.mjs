@@ -4,7 +4,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // Everything that may be at the top of the repo, and what it is for
 const TOP = {
-  '.github': 'forms, checks and owners on GitHub', '.gitattributes': 'what Git LFS stores', '.gitignore': 'what stays out', '.lfsconfig': 'no downloads on clone', '.editorconfig': 'indents and line ends',
+  '.github': 'forms, checks and owners on GitHub', '.gitattributes': 'which files go through Git LFS', '.gitignore': 'what stays out', '.lfsconfig': 'no downloads on clone', '.editorconfig': 'indents and line ends',
   'README.md': 'for people who find the repo', 'AGENTS.md': 'how the repo works', 'CLAUDE.md': 'points to AGENTS.md', 'CONTRIBUTING.md': 'how to send a change', 'MAINTAINING.md': 'how the owner’s threads work',
   'SECURITY.md': 'how to report a security problem', 'CODE_OF_CONDUCT.md': 'how people treat each other', 'LICENSE': 'MIT', 'THIRD-PARTY.md': 'licenses of what others made', 'VERSIONS.md': 'versions of the app, written by update.py',
   'index.html': 'the app’s page', 'app.css': 'the app’s look', 'js': 'the app’s code, the same for every car', 'lib': 'libraries by others',

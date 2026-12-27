@@ -16,14 +16,14 @@ No label means not yet: help your user open or join the issue instead of buildin
 
 ## Set up
 
-Needs Python 3.11 or newer, Node 22, git with Git LFS, and Chrome for the page checks (`CHROME=/path/to/chrome` if it isn't at `/usr/bin/google-chrome`).
+Needs Python 3.11 or newer, Node 22, curl, git with Git LFS, and Chrome for the page checks (`CHROME=/path/to/chrome` if it isn't at `/usr/bin/google-chrome`).
 
     git clone --filter=blob:none https://github.com/YOUR-NAME/garage && cd garage
     git switch -c fix/bleed-order
     ./update.py models                  # the app's 3D files, about 90 MB, once per clone
     python3 -m http.server 8000         # the app, on http://localhost:8000
 
-A clone holds small pointer files instead of 3D files. **All downloads by everyone, forks included, share 10 GB a month.** When that is used up, nobody gets 3D files until the next month. So keep one clone and reuse it, never run `git lfs pull`, leave `.lfsconfig` alone, and get sources only for the job you change: `./update.py models model-src/jobs/pedals`. Text-only changes need no 3D files, except to run the checks.
+A clone holds small pointer files instead of 3D files. `./update.py models` downloads the real ones from the repo's release, which is free. Never run `git lfs pull`, which uses up 10 GB a month that everyone shares, and leave `.lfsconfig` alone. Sources of the job you change: `./update.py models model-src/jobs/pedals`. All about 3D files, and how to send in a new or changed one: `docs/3d-files.md`. Text-only changes need no 3D files, except to run the checks.
 
 ## Check your work
 
@@ -57,6 +57,7 @@ Read the one that fits before you start:
 
 - Any job, part, view, tool or mod: `docs/jobs.md`
 - A job that finds the cause first, or has versions: `docs/checks.md`
+- Get, change or send in 3D files: `docs/3d-files.md`
 - 3D models and how parts join: `model-src/README.md` and `docs/joints.md`
 
 ## Add a car
@@ -98,7 +99,7 @@ Copy the pattern of a small one: `data/battery/` (steps) or `data/jacking/` (a c
 
 - `data/joins.js` and `VERSIONS.md`: written by tools. If a check changed `joins.js`, leave it out of your commit.
 - `.github/`, `update.py`, `scripts/` and `lib/`, unless that is what the pull request is about.
-- `.blend` and `.glb.txt` files without an agreed issue: git can't merge them, and every version uses up shared storage. If you change a source, bring the exported file along.
+- `.blend` and `.glb.txt` files without an agreed issue: git can't merge them, and every version is kept forever. If you change a source, bring the exported file along. From a fork they go beside the pull request: `docs/3d-files.md`.
 
 ## Send it
 
