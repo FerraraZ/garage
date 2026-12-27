@@ -1,0 +1,138 @@
+{
+ "console.side_screw_p": {
+  "a": "dash_console",
+  "b": "cup_bracket",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -12.1,
+   86.5,
+   -35.5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.4,
+  "src": "interface.json of center-trim: manual 4526, place estimate"
+ },
+ "cup_bracket.rest": {
+  "a": "dash_console",
+  "b": "cup_bracket",
+  "type": "rest",
+  "on": "console.side_screw_p",
+  "at": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.4,
+  "src": "estimate",
+  "pads": [
+   [
+    0.0,
+    0.0,
+    1.2
+   ],
+   [
+    0.0,
+    0.0,
+    2.5
+   ]
+  ]
+ },
+ "cup_bracket.boss": {
+  "a": "dash_console",
+  "b": "cup_bracket",
+  "type": "bore",
+  "on": "console.side_screw_p",
+  "at": [
+   0.2,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.7,
+  "src": "photo"
+ },
+ "cup_bracket.hook": {
+  "a": "dash_console",
+  "b": "cup_bracket",
+  "type": "rest",
+  "on": "console.side_screw_p",
+  "at": [
+   0.25,
+   0.0,
+   -2.83
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "pads": [
+   [
+    0.0,
+    -1.2,
+    -0.38
+   ],
+   [
+    0.0,
+    1.2,
+    0.38
+   ]
+  ]
+ },
+ "cup_bracket.screw": {
+  "a": "cup_bracket",
+  "b": "cup_screw",
+  "type": "thread",
+  "on": "console.side_screw_p",
+  "at": [
+   -0.3,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.4,
+  "src": "photo"
+ },
+ "cup_holder.slide": {
+  "a": "cup_bracket",
+  "b": "cup_holder",
+  "type": "face",
+  "on": "console.side_screw_p",
+  "at": [
+   -0.32,
+   0.0,
+   -1.38
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   2.84,
+   0.6
+  ],
+  "src": "photo",
+  "open": false
+ }
+}

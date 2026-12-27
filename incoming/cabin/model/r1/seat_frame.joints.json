@@ -1,0 +1,82 @@
+{
+ "seat.recliner_cover": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_cover",
+  "type": "face",
+  "at": [
+   62.0,
+   159.5,
+   -38.0
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 6,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": [
+   "seat_recliner_cover_screw"
+  ],
+  "note": "long lower cover, one screw and a hook at the top; mounting boss moved between the two lower arm bolts"
+ },
+ "seat.recliner_cover_screw": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_cover_screw",
+  "type": "thread",
+  "at": [
+   62.6,
+   159.5,
+   -38.0
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.45,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": "itself",
+  "note": "was 1 cm from bolt l1, inside its head"
+ },
+ "seat.recliner_knuckle": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_knuckle",
+  "type": "face",
+  "at": [
+   61.3,
+   171.25,
+   -25.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 5,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": [
+   "seat_recliner_knuckle_screw"
+  ],
+  "note": "upper cover on the back; mounting boss moved between the two upper arm bolts, 0.7 inboard to clear the door armrest"
+ },
+ "seat.recliner_knuckle_screw": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_knuckle_screw",
+  "type": "thread",
+  "at": [
+   61.6,
+   171.25,
+   -25.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.45,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": "itself",
+  "note": "was 1 cm from bolt u2, inside its head; 1.0 inboard, the armrest of the door stands at x 62.0"
+ }
+}

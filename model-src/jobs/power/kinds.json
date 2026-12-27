@@ -1,0 +1,22 @@
+{
+ "solid": [
+  "pwr_battery", "pwr_battery_mounts", "pwr_battery_tray", "pwr_pcm", "pwr_pcm_bracket", "pwr_starter", "pwr_starter_housing", "pwr_x04_bracket"
+ ],
+ "fastener": [
+  "pwr_alt_nut", "pwr_battery_clamp", "pwr_battery_clamp_bolt", "pwr_ground_battery_bolt", "pwr_pcm_fasteners", "pwr_starter_bolt_nut",
+  "pwr_starter_bolts", "pwr_starter_nut", "pwr_x04_bracket_bolt"
+ ],
+ "soft": [
+  "pwr_alt_control_e", "pwr_alt_control_em", "pwr_alt_control_f", "pwr_alt_plug", "pwr_alt_ring",
+  "pwr_battery_vent", "pwr_cable_battery", "pwr_cable_battery_end", "pwr_cable_fuse", "pwr_charge", "pwr_charge_lamp_em", "pwr_charge_lamp_f", "pwr_floor_grommet",
+  "pwr_ground_battery", "pwr_loom_battery", "pwr_loom_cabin", "pwr_loom_engine", "pwr_loom_rear", "pwr_pcm_plug", "pwr_quarter_grommet",
+  "pwr_start_cluster", "pwr_start_e", "pwr_start_f", "pwr_start_key", "pwr_start_sense", "pwr_starter_boot", "pwr_starter_plug", "pwr_x04_em",
+  "pwr_x04_f", "pwr_x08_e", "pwr_x08_f"
+ ],
+ "clamp": [
+  "pwr_loom_clips", "pwr_loom_rear_clips"
+ ],
+ "soft set": [
+  "pwr_battery_minus", "pwr_battery_plus"
+ ]
+}

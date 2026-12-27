@@ -1,0 +1,6939 @@
+{
+"bumper.beam.d": {
+"a": "bumper_beam",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+26.94,
+-55.85,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 2.07,
+"src": "manual 3058",
+"by": [
+"bumper_grille_bolts",
+"bumper_grille_clips"
+]
+},
+"bumper_grille_bolts.d": {
+"a": "bumper_beam",
+"b": "bumper_grille_bolts",
+"type": "thread",
+"at": [
+26.94,
+-55.85,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.62,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper.beam.p": {
+"a": "bumper_beam",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+-26.94,
+-55.85,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 2.07,
+"src": "manual 3058",
+"by": [
+"bumper_grille_bolts",
+"bumper_grille_clips"
+]
+},
+"bumper_grille_bolts.p": {
+"a": "bumper_beam",
+"b": "bumper_grille_bolts",
+"type": "thread",
+"at": [
+-26.94,
+-55.85,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.62,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_clips.1": {
+"a": "bumper_beam",
+"b": "bumper_grille_clips",
+"type": "plug",
+"at": [
+-13.47,
+-56.88,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.83,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_clips.2": {
+"a": "bumper_beam",
+"b": "bumper_grille_clips",
+"type": "plug",
+"at": [
+0.0,
+-56.88,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.83,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_clips.3": {
+"a": "bumper_beam",
+"b": "bumper_grille_clips",
+"type": "plug",
+"at": [
+13.47,
+-56.88,
+-37.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.83,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.1": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-37.04,
+-56.66,
+-54.93
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.1": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+-37.04,
+-56.66,
+-54.93
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.2": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-12.61,
+-62.29,
+-55.56
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.2": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+-12.61,
+-62.29,
+-55.56
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.3": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+0.0,
+-63.57,
+-55.65
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.3": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+0.0,
+-63.57,
+-55.65
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.4": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+12.61,
+-62.29,
+-55.56
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.4": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+12.61,
+-62.29,
+-55.56
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.5": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+37.04,
+-56.66,
+-54.93
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.5": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+37.04,
+-56.66,
+-54.93
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.d1": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+50.45,
+-52.39,
+-54.74
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.d1": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+50.45,
+-52.39,
+-54.74
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.d2": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+60.14,
+-44.09,
+-55.31
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.d2": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+60.14,
+-44.09,
+-55.31
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.d3": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+65.99,
+-29.81,
+-56.28
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.d3": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+65.99,
+-29.81,
+-56.28
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.p1": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-50.45,
+-52.39,
+-54.74
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.p1": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+-50.45,
+-52.39,
+-54.74
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.p2": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-60.14,
+-44.09,
+-55.31
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.p2": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+-60.14,
+-44.09,
+-55.31
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.p3": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-65.99,
+-29.81,
+-56.28
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.65,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.p3": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+-65.99,
+-29.81,
+-56.28
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"side_marker.d": {
+"a": "front_bumper_cover",
+"b": "side_marker",
+"type": "plug",
+"at": [
+72.61,
+-30.3,
+-31.77
+],
+"dir": [
+0.858,
+-0.507,
+0.082
+],
+"size": 3.1,
+"src": "photo",
+"by": "itself"
+},
+"front_emblem": {
+"a": "front_bumper_cover",
+"b": "front_emblem",
+"type": "plug",
+"at": [
+0.0,
+-57.1,
+-19.53
+],
+"dir": [
+0.0,
+-0.682,
+0.731
+],
+"size": 4.13,
+"src": "photo",
+"by": "itself"
+},
+"fog_lamp.d": {
+"a": "front_bumper_cover",
+"b": "fog_lamp",
+"type": "plug",
+"at": [
+56.47,
+-41.63,
+-45.5
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 9.71,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.d1": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+78.79,
+-7.8,
+-22.26
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.d2": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+77.62,
+-15.12,
+-32.13
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.d3": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+75.85,
+-18.3,
+-43.61
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.d1": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+70.64,
+-24.71,
+-19.34
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.d2": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+77.24,
+-6.07,
+-19.01
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.p1": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+-78.79,
+-7.8,
+-22.26
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.p2": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+-77.62,
+-15.12,
+-32.13
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.p3": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+-75.85,
+-18.3,
+-43.61
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.p1": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+-70.64,
+-24.71,
+-19.34
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.p2": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+-77.24,
+-6.07,
+-19.01
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.52,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_bolts.d.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_bolts",
+"type": "rest",
+"at": [
+26.94,
+-55.85,
+-37.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_bolts.p.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_bolts",
+"type": "rest",
+"at": [
+-26.94,
+-55.85,
+-37.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_clips.1.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_clips",
+"type": "rest",
+"at": [
+-13.47,
+-56.88,
+-37.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_clips.2.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_clips",
+"type": "rest",
+"at": [
+0.0,
+-56.88,
+-37.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_clips.3.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_clips",
+"type": "rest",
+"at": [
+13.47,
+-56.88,
+-37.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.1.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+-37.04,
+-56.66,
+-55.24
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.2.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+-12.61,
+-62.29,
+-55.87
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.3.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+0.0,
+-63.57,
+-55.96
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.4.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+12.61,
+-62.29,
+-55.87
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.5.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+37.04,
+-56.66,
+-55.24
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.d1.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+50.45,
+-52.39,
+-55.05
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.d2.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+60.14,
+-44.09,
+-55.62
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.d3.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+65.99,
+-29.81,
+-56.59
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.p1.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+-50.45,
+-52.39,
+-55.05
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.p2.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+-60.14,
+-44.09,
+-55.62
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.p3.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+-65.99,
+-29.81,
+-56.59
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.24,
+"src": "manual 3058",
+"by": "rests"
+},
+"grille_mesh": {
+"a": "front_bumper_cover",
+"b": "grille_mesh",
+"type": "plug",
+"at": [
+0,
+-60.6,
+-37.9
+],
+"dir": [
+0,
+-1,
+0
+],
+"size": 2,
+"src": "photo scan",
+"by": "itself"
+},
+"grille_mesh.lip": {
+"a": "front_lower_lip",
+"b": "grille_mesh",
+"type": "rest",
+"at": [
+0,
+-56.03,
+-52.51
+],
+"dir": [
+0,
+0,
+1
+],
+"size": 2,
+"src": "estimate",
+"by": "rests"
+},
+"hood.hinge.d": {
+"a": "hood_hinges",
+"b": "hood",
+"type": "face",
+"at": [
+58.0,
+62.9,
+5.446
+],
+"dir": [
+0.209,
+-0.039,
+0.977
+],
+"size": 5.5,
+"src": "manual 681201975",
+"by": [
+"hood_hinge_bolts"
+]
+},
+"hood.hinge.p": {
+"a": "hood_hinges",
+"b": "hood",
+"type": "face",
+"at": [
+-58.0,
+62.9,
+5.446
+],
+"dir": [
+-0.209,
+-0.039,
+0.977
+],
+"size": 5.5,
+"src": "manual 681201975",
+"by": [
+"hood_hinge_bolts"
+]
+},
+"hood_hinge_bolts.arm1.d": {
+"a": "hood",
+"b": "hood_hinge_bolts",
+"type": "thread",
+"at": [
+58.0,
+57.4,
+5.225
+],
+"dir": [
+-0.209,
+0.039,
+-0.977
+],
+"size": 0.84,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_hinge_bolts.arm1.p": {
+"a": "hood",
+"b": "hood_hinge_bolts",
+"type": "thread",
+"at": [
+-58.0,
+57.4,
+5.225
+],
+"dir": [
+0.209,
+0.039,
+-0.977
+],
+"size": 0.84,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_hinge_bolts.arm1.d.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+57.927,
+57.41,
+4.883
+],
+"dir": [
+-0.209,
+0.039,
+-0.977
+],
+"size": 1.6,
+"src": "manual 681201975",
+"by": "rests"
+},
+"hood_hinge_bolts.arm1.p.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+-57.927,
+57.41,
+4.883
+],
+"dir": [
+0.209,
+0.039,
+-0.977
+],
+"size": 1.6,
+"src": "manual 681201975",
+"by": "rests"
+},
+"hood_hinge_bolts.arm2.d": {
+"a": "hood",
+"b": "hood_hinge_bolts",
+"type": "thread",
+"at": [
+58.0,
+66.9,
+5.607
+],
+"dir": [
+-0.209,
+0.039,
+-0.977
+],
+"size": 0.84,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_hinge_bolts.arm2.p": {
+"a": "hood",
+"b": "hood_hinge_bolts",
+"type": "thread",
+"at": [
+-58.0,
+66.9,
+5.607
+],
+"dir": [
+0.209,
+0.039,
+-0.977
+],
+"size": 0.84,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_hinge_bolts.arm2.d.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+57.927,
+66.91,
+5.265
+],
+"dir": [
+-0.209,
+0.039,
+-0.977
+],
+"size": 1.6,
+"src": "manual 681201975",
+"by": "rests"
+},
+"hood_hinge_bolts.arm2.p.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+-57.927,
+66.91,
+5.265
+],
+"dir": [
+0.209,
+0.039,
+-0.977
+],
+"size": 1.6,
+"src": "manual 681201975",
+"by": "rests"
+},
+"hood_hinge_bolts.foot1.d.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+58.0,
+71.7,
+0.35
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 681126041",
+"by": "rests"
+},
+"hood_hinge_bolts.foot1.p.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+-58.0,
+71.7,
+0.35
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 681126041",
+"by": "rests"
+},
+"hood_hinge_bolts.foot2.d.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+58.0,
+77.7,
+0.35
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 681126041",
+"by": "rests"
+},
+"hood_hinge_bolts.foot2.p.seat": {
+"a": "hood_hinges",
+"b": "hood_hinge_bolts",
+"type": "rest",
+"at": [
+-58.0,
+77.7,
+0.35
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 681126041",
+"by": "rests"
+},
+"hood_striker": {
+"a": "hood",
+"b": "hood_striker",
+"type": "face",
+"at": [
+0.0,
+-44.6,
+-14.75
+],
+"dir": [
+0.0,
+0.388,
+-0.922
+],
+"size": 3.6,
+"src": "manual 680966875",
+"by": [
+"hood_striker_bolts"
+]
+},
+"hood_striker_bolts.d": {
+"a": "hood",
+"b": "hood_striker_bolts",
+"type": "thread",
+"at": [
+3.4,
+-44.6,
+-14.75
+],
+"dir": [
+0.0,
+0.388,
+-0.922
+],
+"size": 0.84,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_striker_bolts.p": {
+"a": "hood",
+"b": "hood_striker_bolts",
+"type": "thread",
+"at": [
+-3.4,
+-44.6,
+-14.75
+],
+"dir": [
+-0.0,
+0.388,
+-0.922
+],
+"size": 0.84,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_striker_bolts.d.seat": {
+"a": "hood_striker",
+"b": "hood_striker_bolts",
+"type": "rest",
+"at": [
+3.4,
+-44.48,
+-15.027
+],
+"dir": [
+0.0,
+0.388,
+-0.922
+],
+"size": 1.5,
+"src": "manual 681201975",
+"by": "rests"
+},
+"hood_striker_bolts.p.seat": {
+"a": "hood_striker",
+"b": "hood_striker_bolts",
+"type": "rest",
+"at": [
+-3.4,
+-44.48,
+-15.027
+],
+"dir": [
+-0.0,
+0.388,
+-0.922
+],
+"size": 1.5,
+"src": "manual 681201975",
+"by": "rests"
+},
+"hood_bumpers.d": {
+"a": "hood",
+"b": "hood_bumpers",
+"type": "plug",
+"at": [
+54.5,
+-20.8,
+-4.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_bumpers.p": {
+"a": "hood",
+"b": "hood_bumpers",
+"type": "plug",
+"at": [
+-54.5,
+-20.8,
+-4.75
+],
+"dir": [
+-0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 681201975",
+"by": "itself"
+},
+"hood_washer_nozzles.d": {
+"a": "hood",
+"b": "hood_washer_nozzles",
+"type": "plug",
+"at": [
+14.0,
+58.8,
+8.623
+],
+"dir": [
+0.026,
+0.016,
+1.0
+],
+"size": 1.6,
+"src": "photo p12",
+"by": "itself"
+},
+"hood_washer_nozzles.p": {
+"a": "hood",
+"b": "hood_washer_nozzles",
+"type": "plug",
+"at": [
+-14.0,
+58.8,
+8.623
+],
+"dir": [
+-0.026,
+0.016,
+1.0
+],
+"size": 1.6,
+"src": "photo p12",
+"by": "itself"
+},
+"front_fender_bolts.1.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+61.934,
+-21.82,
+-9.605
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.2.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+63.553,
+12.28,
+1.2
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.3.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+64.025,
+39.97,
+3.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.4.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+65.255,
+76.82,
+2.05
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.5.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+77.107,
+79.29,
+-3.985
+],
+"dir": [
+0.265,
+0.949,
+-0.171
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.6.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+69.686,
+-22.84,
+-20.012
+],
+"dir": [
+0.852,
+-0.524,
+-0.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.7.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+73.272,
+-13.16,
+-19.842
+],
+"dir": [
+0.909,
+-0.418,
+-0.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.8.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+72.036,
+63.9,
+-56.469
+],
+"dir": [
+-0.0,
+0.016,
+-1.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_bolts.9.seat": {
+"a": "front_fender",
+"b": "front_fender_bolts",
+"type": "rest",
+"at": [
+72.778,
+80.4,
+-56.271
+],
+"dir": [
+-0.0,
+0.014,
+-1.0
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_nut.1.seat": {
+"a": "front_fender",
+"b": "front_fender_nut",
+"type": "rest",
+"at": [
+80.781,
+77.12,
+-21.421
+],
+"dir": [
+-0.015,
+-0.999,
+-0.033
+],
+"size": 1.6,
+"src": "manual 684739605",
+"by": "rests"
+},
+"front_fender_clip.1": {
+"a": "front_fender",
+"b": "front_fender_clip",
+"type": "plug",
+"at": [
+80.785,
+77.37,
+-21.412
+],
+"dir": [
+0.015,
+0.999,
+0.033
+],
+"size": 0.88,
+"src": "manual 684739605",
+"by": "itself"
+},
+"front_fender.cover_side.1": {
+"a": "front_fender",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+70.641,
+-24.71,
+-19.0
+],
+"dir": [
+0.006,
+0.009,
+-1.0
+],
+"size": 1.3,
+"src": "manual 3058",
+"by": [
+"bumper_side_screws"
+]
+},
+"front_fender.cover_side.2": {
+"a": "front_fender",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+77.242,
+-6.06,
+-18.67
+],
+"dir": [
+0.009,
+0.025,
+-1.0
+],
+"size": 1.3,
+"src": "manual 3058",
+"by": [
+"bumper_side_screws"
+]
+},
+"rear_deck.left": {
+"a": "rear_fender",
+"b": "rear_deck",
+"type": "weld",
+"at": [
+50.66,
+248.89,
+14.73
+],
+"dir": [
+-0.9929,
+0.1191,
+0.0
+],
+"size": 5,
+"src": "estimate",
+"by": "weld"
+},
+"rear_deck.right": {
+"a": "rear_fender_r",
+"b": "rear_deck",
+"type": "weld",
+"at": [
+-50.66,
+248.89,
+14.73
+],
+"dir": [
+0.9929,
+0.1191,
+0.0
+],
+"size": 5,
+"src": "estimate",
+"by": "weld"
+},
+"fuel_lid.hinge": {
+"a": "rear_fender",
+"b": "fuel_lid",
+"type": "face",
+"at": [
+61.44,
+261.66,
+8.51
+],
+"dir": [
+-0.0346,
+0.9964,
+-0.0778
+],
+"size": 2.8,
+"src": "manual 680772769",
+"by": [
+"fuel_lid_bolts"
+]
+},
+"fuel_lid_bolts.1": {
+"a": "rear_fender",
+"b": "fuel_lid_bolts",
+"type": "thread",
+"at": [
+60.5,
+261.75,
+8.92
+],
+"dir": [
+0.1167,
+0.9827,
+-0.1438
+],
+"size": 0.5,
+"src": "manual 680772769",
+"by": "itself"
+},
+"fuel_lid_bolts.1.seat": {
+"a": "fuel_lid",
+"b": "fuel_lid_bolts",
+"type": "rest",
+"at": [
+60.53,
+262.0,
+8.88
+],
+"dir": [
+0.1167,
+0.9827,
+-0.1438
+],
+"size": 1.1,
+"src": "manual 680772769",
+"by": "rests"
+},
+"fuel_lid_bolts.2": {
+"a": "rear_fender",
+"b": "fuel_lid_bolts",
+"type": "thread",
+"at": [
+62.37,
+261.75,
+8.09
+],
+"dir": [
+-0.1849,
+0.9827,
+-0.0098
+],
+"size": 0.5,
+"src": "manual 680772769",
+"by": "itself"
+},
+"fuel_lid_bolts.2.seat": {
+"a": "fuel_lid",
+"b": "fuel_lid_bolts",
+"type": "rest",
+"at": [
+62.32,
+262.0,
+8.08
+],
+"dir": [
+-0.1849,
+0.9827,
+-0.0098
+],
+"size": 1.1,
+"src": "manual 680772769",
+"by": "rests"
+},
+"antenna": {
+"a": "rear_fender",
+"b": "antenna",
+"type": "bore",
+"at": [
+66.5,
+293.97,
+4.3
+],
+"dir": [
+0.6806,
+0.2101,
+0.7019
+],
+"size": 1.2,
+"src": "photo p7",
+"by": "itself"
+},
+"side_step_molding": {
+"a": "rear_fender",
+"b": "side_step_molding",
+"type": "face",
+"at": [
+75.04,
+141.9,
+-55.62
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 2.6,
+"src": "manual 667208711",
+"by": [
+"side_step_clips",
+"side_step_fasteners"
+]
+},
+"side_step_clips.top1": {
+"a": "front_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+70.87,
+58.9,
+-56.69
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top1.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+70.87,
+58.9,
+-56.99
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top2": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+72.54,
+91.9,
+-56.18
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top2.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+72.54,
+91.9,
+-56.48
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top3": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.7,
+113.9,
+-56.02
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top3.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.7,
+113.9,
+-56.32
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top4": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+75.04,
+125.9,
+-55.9
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top4.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+75.04,
+125.9,
+-56.2
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top5": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+75.05,
+139.9,
+-55.67
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top5.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+75.05,
+139.9,
+-55.97
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top6": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.88,
+161.9,
+-54.99
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top6.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.88,
+161.9,
+-55.29
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top7": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.64,
+173.9,
+-54.62
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top7.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.64,
+173.9,
+-54.92
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top8": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.37,
+184.9,
+-54.27
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top8.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.37,
+184.9,
+-54.57
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top9": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.38,
+193.9,
+-53.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top9.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.38,
+193.9,
+-54.25
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.top10": {
+"a": "rear_fender",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+73.89,
+203.9,
+-53.54
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.top10.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+73.89,
+203.9,
+-53.84
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.low1.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+71.44,
+71.9,
+-59.53
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.low2": {
+"a": "sill_left",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.39,
+108.9,
+-57.85
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.low2.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.39,
+108.9,
+-59.05
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.low3": {
+"a": "sill_left",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+75.04,
+141.9,
+-57.42
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.low3.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+75.04,
+141.9,
+-58.62
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.low4": {
+"a": "sill_left",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.67,
+172.9,
+-56.45
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.low4.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.67,
+172.9,
+-57.65
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_clips.low5": {
+"a": "sill_left",
+"b": "side_step_clips",
+"type": "plug",
+"at": [
+74.36,
+197.9,
+-55.6
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_clips.low5.seat": {
+"a": "side_step_molding",
+"b": "side_step_clips",
+"type": "rest",
+"at": [
+74.36,
+197.9,
+-56.8
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.7,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_fasteners.front.seat": {
+"a": "side_step_molding",
+"b": "side_step_fasteners",
+"type": "rest",
+"at": [
+70.68,
+56.4,
+-58.23
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 1.9,
+"src": "manual 667208711",
+"by": "rests"
+},
+"side_step_fasteners.rear": {
+"a": "sill_left",
+"b": "side_step_fasteners",
+"type": "plug",
+"at": [
+73.16,
+206.2,
+-54.88
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 667208711",
+"by": "itself"
+},
+"side_step_fasteners.rear.seat": {
+"a": "side_step_molding",
+"b": "side_step_fasteners",
+"type": "rest",
+"at": [
+73.16,
+207.4,
+-54.88
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.9,
+"src": "manual 667208711",
+"by": "rests"
+},
+"trunk_hinge.lid.d": {
+"a": "trunk_hinges",
+"b": "trunk_lid",
+"type": "face",
+"at": [
+42.84,
+265.94,
+13.52
+],
+"dir": [
+0.063,
+-0.019,
+0.998
+],
+"size": 3.4,
+"src": "manual 683481575 (principle)",
+"by": [
+"trunk_hinge_nuts"
+]
+},
+"trunk_hinge.body.d": {
+"a": "rear_bulkhead",
+"b": "trunk_hinges",
+"type": "face",
+"at": [
+44.3,
+249.9,
+1.1
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 4,
+"src": "estimate",
+"by": [
+"trunk_hinge_nuts"
+]
+},
+"trunk_hinge_nuts.lid1.d": {
+"a": "trunk_lid",
+"b": "trunk_hinge_nuts",
+"type": "thread",
+"at": [
+42.87,
+262.53,
+13.45
+],
+"dir": [
+-0.063,
+0.019,
+-0.998
+],
+"size": 0.6,
+"src": "manual 683481575 (principle)",
+"by": "itself"
+},
+"trunk_hinge_nuts.lid1.seat.d": {
+"a": "trunk_hinges",
+"b": "trunk_hinge_nuts",
+"type": "rest",
+"at": [
+42.85,
+262.54,
+13.06
+],
+"dir": [
+-0.063,
+0.019,
+-0.998
+],
+"size": 1.6,
+"src": "manual 683481575 (principle)",
+"by": "rests"
+},
+"trunk_hinge_nuts.lid2.d": {
+"a": "trunk_lid",
+"b": "trunk_hinge_nuts",
+"type": "thread",
+"at": [
+42.81,
+269.32,
+13.59
+],
+"dir": [
+-0.063,
+0.019,
+-0.998
+],
+"size": 0.6,
+"src": "manual 683481575 (principle)",
+"by": "itself"
+},
+"trunk_hinge_nuts.lid2.seat.d": {
+"a": "trunk_hinges",
+"b": "trunk_hinge_nuts",
+"type": "rest",
+"at": [
+42.79,
+269.33,
+13.2
+],
+"dir": [
+-0.063,
+0.019,
+-0.998
+],
+"size": 1.6,
+"src": "manual 683481575 (principle)",
+"by": "rests"
+},
+"trunk_hinge_nuts.body1.d": {
+"a": "rear_bulkhead",
+"b": "trunk_hinge_nuts",
+"type": "thread",
+"at": [
+44.3,
+247.1,
+1.1
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.6,
+"src": "estimate",
+"by": "itself"
+},
+"trunk_hinge_nuts.body1.seat.d": {
+"a": "trunk_hinges",
+"b": "trunk_hinge_nuts",
+"type": "rest",
+"at": [
+44.3,
+247.1,
+1.45
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": "rests"
+},
+"trunk_hinge_nuts.body2.d": {
+"a": "rear_bulkhead",
+"b": "trunk_hinge_nuts",
+"type": "thread",
+"at": [
+44.3,
+252.6,
+1.1
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.6,
+"src": "estimate",
+"by": "itself"
+},
+"trunk_hinge_nuts.body2.seat.d": {
+"a": "trunk_hinges",
+"b": "trunk_hinge_nuts",
+"type": "rest",
+"at": [
+44.3,
+252.6,
+1.45
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": "rests"
+},
+"spoiler_nuts.1": {
+"a": "rear_spoiler",
+"b": "spoiler_nuts",
+"type": "thread",
+"at": [
+15.0,
+313.69,
+11.96
+],
+"dir": [
+0.007,
+-0.358,
+-0.934
+],
+"size": 0.56,
+"src": "estimate",
+"by": "itself"
+},
+"spoiler_nuts.1.seat": {
+"a": "trunk_lid",
+"b": "spoiler_nuts",
+"type": "rest",
+"at": [
+15.0,
+313.57,
+11.66
+],
+"dir": [
+0.007,
+-0.358,
+-0.934
+],
+"size": 1.6,
+"src": "estimate",
+"by": "rests"
+},
+"rear_spoiler.lid1": {
+"a": "trunk_lid",
+"b": "rear_spoiler",
+"type": "face",
+"at": [
+15.0,
+313.67,
+11.91
+],
+"dir": [
+-0.007,
+0.358,
+0.934
+],
+"size": 4,
+"src": "estimate",
+"by": [
+"spoiler_nuts"
+]
+},
+"spoiler_nuts.2": {
+"a": "rear_spoiler",
+"b": "spoiler_nuts",
+"type": "thread",
+"at": [
+-15.0,
+313.69,
+11.96
+],
+"dir": [
+-0.007,
+-0.358,
+-0.934
+],
+"size": 0.56,
+"src": "estimate",
+"by": "itself"
+},
+"spoiler_nuts.2.seat": {
+"a": "trunk_lid",
+"b": "spoiler_nuts",
+"type": "rest",
+"at": [
+-15.0,
+313.57,
+11.66
+],
+"dir": [
+-0.007,
+-0.358,
+-0.934
+],
+"size": 1.6,
+"src": "estimate",
+"by": "rests"
+},
+"rear_spoiler.lid2": {
+"a": "trunk_lid",
+"b": "rear_spoiler",
+"type": "face",
+"at": [
+-15.0,
+313.67,
+11.91
+],
+"dir": [
+0.007,
+0.358,
+0.934
+],
+"size": 4,
+"src": "estimate",
+"by": [
+"spoiler_nuts"
+]
+},
+"spoiler_nuts.3": {
+"a": "rear_spoiler",
+"b": "spoiler_nuts",
+"type": "thread",
+"at": [
+41.01,
+310.28,
+12.04
+],
+"dir": [
+-0.154,
+-0.285,
+-0.946
+],
+"size": 0.56,
+"src": "estimate",
+"by": "itself"
+},
+"spoiler_nuts.3.seat": {
+"a": "trunk_lid",
+"b": "spoiler_nuts",
+"type": "rest",
+"at": [
+40.96,
+310.19,
+11.74
+],
+"dir": [
+-0.154,
+-0.285,
+-0.946
+],
+"size": 1.6,
+"src": "estimate",
+"by": "rests"
+},
+"rear_spoiler.lid3": {
+"a": "trunk_lid",
+"b": "rear_spoiler",
+"type": "face",
+"at": [
+41.0,
+310.27,
+11.99
+],
+"dir": [
+0.154,
+0.285,
+0.946
+],
+"size": 4,
+"src": "estimate",
+"by": [
+"spoiler_nuts"
+]
+},
+"spoiler_nuts.4": {
+"a": "rear_spoiler",
+"b": "spoiler_nuts",
+"type": "thread",
+"at": [
+-41.01,
+310.28,
+12.04
+],
+"dir": [
+0.154,
+-0.285,
+-0.946
+],
+"size": 0.56,
+"src": "estimate",
+"by": "itself"
+},
+"spoiler_nuts.4.seat": {
+"a": "trunk_lid",
+"b": "spoiler_nuts",
+"type": "rest",
+"at": [
+-40.96,
+310.19,
+11.74
+],
+"dir": [
+0.154,
+-0.285,
+-0.946
+],
+"size": 1.6,
+"src": "estimate",
+"by": "rests"
+},
+"rear_spoiler.lid4": {
+"a": "trunk_lid",
+"b": "rear_spoiler",
+"type": "face",
+"at": [
+-41.0,
+310.27,
+11.99
+],
+"dir": [
+-0.154,
+0.285,
+0.946
+],
+"size": 4,
+"src": "estimate",
+"by": [
+"spoiler_nuts"
+]
+},
+"high_brake_lamp.lid": {
+"a": "trunk_lid",
+"b": "high_brake_lamp",
+"type": "plug",
+"at": [
+0.0,
+323.54,
+6.5
+],
+"dir": [
+0.0,
+0.541,
+0.841
+],
+"size": 15,
+"src": "photo p7",
+"by": "itself"
+},
+"trunk_emblem.lid": {
+"a": "trunk_lid",
+"b": "trunk_emblem",
+"type": "face",
+"at": [
+0.0,
+325.95,
+3.15
+],
+"dir": [
+-0.0,
+0.994,
+0.113
+],
+"size": 5.4,
+"src": "photo p7",
+"by": "itself"
+},
+"badge_mx5.lid": {
+"a": "trunk_lid",
+"b": "badge_mx5",
+"type": "face",
+"at": [
+33.8,
+323.96,
+2.45
+],
+"dir": [
+0.202,
+0.978,
+0.051
+],
+"size": 13,
+"src": "photo p7",
+"by": "itself"
+},
+"badge_mazdaspeed.lid": {
+"a": "trunk_lid",
+"b": "badge_mazdaspeed",
+"type": "face",
+"at": [
+-32.4,
+324.24,
+2.4
+],
+"dir": [
+-0.185,
+0.981,
+0.063
+],
+"size": 16,
+"src": "photo p7",
+"by": "itself"
+},
+"rbumper.corner": {
+"a": "rear_fender",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+78.269,
+269.24,
+-13.511
+],
+"dir": [
+0.0,
+-0.0457,
+0.999
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_corner_clips"
+]
+},
+"rbumper_corner_clip": {
+"a": "rear_fender",
+"b": "rear_bumper_corner_clips",
+"type": "plug",
+"at": [
+78.269,
+269.24,
+-13.511
+],
+"dir": [
+0.0,
+-0.0457,
+0.999
+],
+"size": 0.6,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_corner_clip.seat": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_corner_clips",
+"type": "rest",
+"at": [
+78.269,
+269.24,
+-13.811
+],
+"dir": [
+0.0,
+-0.0457,
+0.999
+],
+"size": 1.6,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper.arch": {
+"a": "rear_corner_left",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+76.058,
+280.07,
+-45.483
+],
+"dir": [
+-0.0,
+-0.9977,
+-0.0681
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_arch_bolts"
+]
+},
+"rbumper.arch.passenger": {
+"a": "rear_corner_right",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+-76.058,
+280.07,
+-45.483
+],
+"dir": [
+0.0,
+-0.9977,
+-0.0681
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_arch_bolts"
+]
+},
+"rbumper_arch_bolt": {
+"a": "rear_corner_left",
+"b": "rear_bumper_arch_bolts",
+"type": "thread",
+"at": [
+76.058,
+280.07,
+-45.483
+],
+"dir": [
+-0.0,
+-0.9977,
+-0.0681
+],
+"size": 0.54,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_arch_bolt.passenger": {
+"a": "rear_corner_right",
+"b": "rear_bumper_arch_bolts",
+"type": "thread",
+"at": [
+-76.058,
+280.07,
+-45.483
+],
+"dir": [
+0.0,
+-0.9977,
+-0.0681
+],
+"size": 0.54,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_arch_bolt.seat": {
+"a": "rear_lip",
+"b": "rear_bumper_arch_bolts",
+"type": "rest",
+"at": [
+76.058,
+279.48,
+-45.525
+],
+"dir": [
+-0.0,
+-0.9974,
+-0.072
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper.low": {
+"a": "rear_corner_left",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+65.186,
+307.94,
+-47.515
+],
+"dir": [
+-0.0598,
+0.0565,
+-0.9966
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_lower_bolts"
+]
+},
+"rbumper.low.passenger": {
+"a": "rear_corner_right",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+-65.186,
+307.94,
+-47.515
+],
+"dir": [
+0.0598,
+0.0565,
+-0.9966
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_lower_bolts"
+]
+},
+"rbumper_low_bolt": {
+"a": "rear_corner_left",
+"b": "rear_bumper_lower_bolts",
+"type": "thread",
+"at": [
+65.186,
+307.94,
+-47.515
+],
+"dir": [
+-0.0598,
+0.0565,
+-0.9966
+],
+"size": 0.54,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_low_bolt.passenger": {
+"a": "rear_corner_right",
+"b": "rear_bumper_lower_bolts",
+"type": "thread",
+"at": [
+-65.186,
+307.94,
+-47.515
+],
+"dir": [
+0.0598,
+0.0565,
+-0.9966
+],
+"size": 0.54,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_low_bolt.seat": {
+"a": "rear_lip",
+"b": "rear_bumper_lower_bolts",
+"type": "rest",
+"at": [
+65.139,
+307.98,
+-48.189
+],
+"dir": [
+-0.0637,
+0.061,
+-0.9961
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper.plate": {
+"a": "rear_end_panel",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+8.9,
+321.93,
+-3.078
+],
+"dir": [
+-0.0,
+0.9654,
+0.2607
+],
+"size": 1.6,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_plate_screws"
+]
+},
+"rbumper.plate.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+-8.9,
+321.93,
+-3.078
+],
+"dir": [
+0.0,
+0.9654,
+0.2607
+],
+"size": 1.6,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_plate_screws"
+]
+},
+"rbumper_plate_screw": {
+"a": "rear_end_panel",
+"b": "rear_bumper_plate_screws",
+"type": "thread",
+"at": [
+8.9,
+321.93,
+-3.078
+],
+"dir": [
+-0.0,
+0.9654,
+0.2607
+],
+"size": 0.54,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_plate_screw.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_plate_screws",
+"type": "thread",
+"at": [
+-8.9,
+321.93,
+-3.078
+],
+"dir": [
+0.0,
+0.9654,
+0.2607
+],
+"size": 0.54,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_plate_screw.seat": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_plate_screws",
+"type": "rest",
+"at": [
+8.9,
+322.22,
+-3.0
+],
+"dir": [
+-0.0,
+0.9654,
+0.2607
+],
+"size": 1.6,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper.beam": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+12.586,
+330.9,
+-38.751
+],
+"dir": [
+0.0007,
+-0.0001,
+-1.0
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_beam_clips"
+]
+},
+"rbumper_beam_clip": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_beam_clips",
+"type": "plug",
+"at": [
+12.586,
+330.9,
+-38.751
+],
+"dir": [
+0.0007,
+-0.0001,
+-1.0
+],
+"size": 0.66,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_beam_clip.seat": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_beam_clips",
+"type": "rest",
+"at": [
+12.586,
+330.9,
+-39.051
+],
+"dir": [
+0.0007,
+-0.0001,
+-1.0
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper_snap": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_snaps",
+"type": "face",
+"at": [
+74.197,
+300.07,
+-18.97
+],
+"dir": [
+-0.8325,
+-0.3417,
+-0.4362
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_snap.body": {
+"a": "rear_corner_left",
+"b": "rear_bumper_snaps",
+"type": "plug",
+"at": [
+72.615,
+299.45,
+-19.799
+],
+"dir": [
+-0.8325,
+-0.3417,
+-0.4362
+],
+"size": 1.4,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_snap.body.passenger": {
+"a": "rear_corner_right",
+"b": "rear_bumper_snaps",
+"type": "plug",
+"at": [
+-72.615,
+299.45,
+-19.799
+],
+"dir": [
+0.8325,
+-0.3417,
+-0.4362
+],
+"size": 1.4,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam.1": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+29.0,
+319.52,
+-33.151
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam.1.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+-29.0,
+319.52,
+-33.151
+],
+"dir": [
+-0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam_nut.1": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+29.0,
+319.8,
+-33.151
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.1.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+-29.0,
+319.8,
+-33.151
+],
+"dir": [
+-0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.1.seat": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "rest",
+"at": [
+29.0,
+319.8,
+-33.151
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbeam.2": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+29.0,
+319.52,
+-25.951
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam.2.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+-29.0,
+319.52,
+-25.951
+],
+"dir": [
+-0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam_nut.2": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+29.0,
+319.8,
+-25.951
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.2.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+-29.0,
+319.8,
+-25.951
+],
+"dir": [
+-0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.2.seat": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "rest",
+"at": [
+29.0,
+319.8,
+-25.951
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbeam.3": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+38.5,
+319.52,
+-33.151
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam.3.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+-38.5,
+319.52,
+-33.151
+],
+"dir": [
+-0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam_nut.3": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+38.5,
+319.8,
+-33.151
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.3.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+-38.5,
+319.8,
+-33.151
+],
+"dir": [
+-0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.3.seat": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "rest",
+"at": [
+38.5,
+319.8,
+-33.151
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbeam.4": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+38.5,
+319.52,
+-25.951
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam.4.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement",
+"type": "face",
+"at": [
+-38.5,
+319.52,
+-25.951
+],
+"dir": [
+-0.0,
+-1.0,
+0.0
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_reinforcement_nuts"
+]
+},
+"rbeam_nut.4": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+38.5,
+319.8,
+-25.951
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.4.passenger": {
+"a": "rear_end_panel",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "thread",
+"at": [
+-38.5,
+319.8,
+-25.951
+],
+"dir": [
+-0.0,
+1.0,
+0.0
+],
+"size": 0.72,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.4.seat": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "rest",
+"at": [
+38.5,
+319.8,
+-25.951
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rlip.1": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+5.923,
+333.31,
+-39.051
+],
+"dir": [
+0.0006,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rvalance.1": {
+"a": "rear_lip",
+"b": "rear_valance",
+"type": "face",
+"at": [
+5.913,
+333.31,
+-39.401
+],
+"dir": [
+0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rlip_nut.1": {
+"a": "rear_bumper_cover",
+"b": "rear_lip_nuts",
+"type": "clamp",
+"at": [
+5.923,
+333.31,
+-38.751
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.1": {
+"a": "rear_lip_nuts",
+"b": "rear_lip_screws",
+"type": "thread",
+"at": [
+5.923,
+333.31,
+-38.751
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.43,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.1.seat": {
+"a": "rear_valance",
+"b": "rear_lip_screws",
+"type": "rest",
+"at": [
+5.908,
+333.31,
+-39.763
+],
+"dir": [
+-0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": "rests"
+},
+"rlip.2": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+20.755,
+332.74,
+-39.052
+],
+"dir": [
+0.0001,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rvalance.2": {
+"a": "rear_lip",
+"b": "rear_valance",
+"type": "face",
+"at": [
+20.749,
+332.74,
+-39.402
+],
+"dir": [
+-0.0005,
+0.0001,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rlip_nut.2": {
+"a": "rear_bumper_cover",
+"b": "rear_lip_nuts",
+"type": "clamp",
+"at": [
+20.755,
+332.74,
+-38.752
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.2": {
+"a": "rear_lip_nuts",
+"b": "rear_lip_screws",
+"type": "thread",
+"at": [
+20.755,
+332.74,
+-38.752
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.43,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.2.seat": {
+"a": "rear_valance",
+"b": "rear_lip_screws",
+"type": "rest",
+"at": [
+20.744,
+332.74,
+-39.766
+],
+"dir": [
+-0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": "rests"
+},
+"rlip.3": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+35.588,
+330.43,
+-39.103
+],
+"dir": [
+-0.0057,
+0.0019,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rvalance.3": {
+"a": "rear_lip",
+"b": "rear_valance",
+"type": "face",
+"at": [
+35.576,
+330.44,
+-39.453
+],
+"dir": [
+-0.0063,
+0.0022,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rlip_nut.3": {
+"a": "rear_bumper_cover",
+"b": "rear_lip_nuts",
+"type": "clamp",
+"at": [
+35.588,
+330.43,
+-38.803
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.3": {
+"a": "rear_lip_nuts",
+"b": "rear_lip_screws",
+"type": "thread",
+"at": [
+35.588,
+330.43,
+-38.803
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.43,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.3.seat": {
+"a": "rear_valance",
+"b": "rear_lip_screws",
+"type": "rest",
+"at": [
+35.576,
+330.44,
+-39.822
+],
+"dir": [
+-0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": "rests"
+},
+"rlip.arch": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+76.058,
+279.78,
+-45.504
+],
+"dir": [
+-0.0,
+-0.9977,
+-0.0681
+],
+"size": 1.9,
+"src": "estimate",
+"by": [
+"rear_bumper_arch_bolts"
+]
+},
+"rlip.low": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+65.168,
+307.96,
+-47.814
+],
+"dir": [
+-0.0598,
+0.0565,
+-0.9966
+],
+"size": 1.9,
+"src": "estimate",
+"by": [
+"rear_bumper_lower_bolts"
+]
+},
+"side_marker_rear": {
+"a": "rear_bumper_cover",
+"b": "side_marker_rear",
+"type": "face",
+"at": [
+76.768,
+293.54,
+-26.5
+],
+"dir": [
+0.9224,
+0.3316,
+-0.1979
+],
+"size": 15.0,
+"src": "photo p8",
+"by": [
+"side_marker_rear_screws"
+]
+},
+"side_marker_rear_screw.1": {
+"a": "side_marker_rear",
+"b": "side_marker_rear_screws",
+"type": "thread",
+"at": [
+77.63,
+287.18,
+-26.25
+],
+"dir": [
+0.9224,
+0.3316,
+-0.1979
+],
+"size": 0.28,
+"src": "estimate",
+"by": "itself"
+},
+"side_marker_rear_screw.1.seat": {
+"a": "side_marker_rear",
+"b": "side_marker_rear_screws",
+"type": "rest",
+"at": [
+78.834,
+287.61,
+-26.512
+],
+"dir": [
+0.9224,
+0.3316,
+-0.1979
+],
+"size": 0.62,
+"src": "estimate",
+"by": "rests"
+},
+"side_marker_rear_screw.2": {
+"a": "side_marker_rear",
+"b": "side_marker_rear_screws",
+"type": "thread",
+"at": [
+73.41,
+298.88,
+-26.27
+],
+"dir": [
+0.9224,
+0.3316,
+-0.1979
+],
+"size": 0.28,
+"src": "estimate",
+"by": "itself"
+},
+"side_marker_rear_screw.2.seat": {
+"a": "side_marker_rear",
+"b": "side_marker_rear_screws",
+"type": "rest",
+"at": [
+74.612,
+299.31,
+-26.525
+],
+"dir": [
+0.9224,
+0.3316,
+-0.1979
+],
+"size": 0.62,
+"src": "estimate",
+"by": "rests"
+},
+"tail_lamp.tab": {
+"a": "rear_end_panel",
+"b": "tail_lamp",
+"type": "face",
+"at": [
+45.6,
+312.61,
+3.28
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.4,
+"src": "manual 770840218",
+"by": [
+"tail_lamp_screw"
+]
+},
+"tail_lamp_screw.thread": {
+"a": "rear_end_panel",
+"b": "tail_lamp_screw",
+"type": "thread",
+"at": [
+45.6,
+312.61,
+3.28
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.6,
+"src": "manual 770840218",
+"by": "itself"
+},
+"tail_lamp_screw.seat": {
+"a": "tail_lamp",
+"b": "tail_lamp_screw",
+"type": "rest",
+"at": [
+45.6,
+312.61,
+3.58
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.2,
+"src": "manual 770840218",
+"by": "rests"
+},
+"tail_lamp.stud.1": {
+"a": "rear_end_panel",
+"b": "tail_lamp",
+"type": "face",
+"at": [
+41.896,
+304.54,
+-2.0
+],
+"dir": [
+-0.559,
+-0.829,
+-0.0
+],
+"size": 1.8,
+"src": "manual 770840218",
+"by": [
+"tail_lamp_nuts"
+]
+},
+"tail_lamp_nuts.1": {
+"a": "tail_lamp",
+"b": "tail_lamp_nuts",
+"type": "thread",
+"at": [
+41.588,
+304.11,
+-2.0
+],
+"dir": [
+-0.559,
+-0.829,
+-0.0
+],
+"size": 0.6,
+"src": "manual 770840218",
+"by": "itself"
+},
+"tail_lamp_nuts.1.seat": {
+"a": "rear_end_panel",
+"b": "tail_lamp_nuts",
+"type": "rest",
+"at": [
+41.756,
+304.35,
+-2.0
+],
+"dir": [
+-0.559,
+-0.829,
+-0.0
+],
+"size": 1.8,
+"src": "manual 770840218",
+"by": "rests"
+},
+"tail_lamp.stud.2": {
+"a": "rear_end_panel",
+"b": "tail_lamp",
+"type": "face",
+"at": [
+55.574,
+295.72,
+-3.4
+],
+"dir": [
+-0.559,
+-0.829,
+-0.0
+],
+"size": 1.8,
+"src": "manual 770840218",
+"by": [
+"tail_lamp_nuts"
+]
+},
+"tail_lamp_nuts.2": {
+"a": "tail_lamp",
+"b": "tail_lamp_nuts",
+"type": "thread",
+"at": [
+55.267,
+295.28,
+-3.4
+],
+"dir": [
+-0.559,
+-0.829,
+-0.0
+],
+"size": 0.6,
+"src": "manual 770840218",
+"by": "itself"
+},
+"tail_lamp_nuts.2.seat": {
+"a": "rear_end_panel",
+"b": "tail_lamp_nuts",
+"type": "rest",
+"at": [
+55.434,
+295.52,
+-3.4
+],
+"dir": [
+-0.559,
+-0.829,
+-0.0
+],
+"size": 1.8,
+"src": "manual 770840218",
+"by": "rests"
+},
+"windshield_glass.side.d": {
+"a": "windshield_frame",
+"b": "windshield_glass",
+"type": "face",
+"at": [
+59.05,
+106.03,
+17.99
+],
+"dir": [
+0.303,
+-0.499,
+0.812
+],
+"size": 0.8,
+"src": "manual 776092721",
+"by": "itself"
+},
+"windshield_glass.side.p": {
+"a": "windshield_frame",
+"b": "windshield_glass",
+"type": "face",
+"at": [
+-59.05,
+106.03,
+17.99
+],
+"dir": [
+-0.303,
+-0.499,
+0.812
+],
+"size": 0.8,
+"src": "manual 776092721",
+"by": "itself"
+},
+"windshield_glass.top": {
+"a": "windshield_frame",
+"b": "windshield_glass",
+"type": "face",
+"at": [
+0.0,
+126.07,
+40.49
+],
+"dir": [
+0.0,
+-0.49,
+0.872
+],
+"size": 0.8,
+"src": "manual 776092721",
+"by": "itself"
+},
+"windshield_molding.top": {
+"a": "windshield_frame",
+"b": "windshield_molding",
+"type": "plug",
+"at": [
+0.0,
+127.47,
+41.28
+],
+"dir": [
+0.0,
+-0.489,
+0.873
+],
+"size": 0.7,
+"src": "manual 776092721",
+"by": "itself"
+},
+"windshield_molding.lip": {
+"a": "windshield_glass",
+"b": "windshield_molding",
+"type": "rest",
+"at": [
+0.0,
+126.39,
+41.81
+],
+"dir": [
+0.0,
+-0.489,
+0.873
+],
+"size": 0.5,
+"src": "manual 776092721",
+"by": "rests"
+},
+"windshield_spacers.glass.d": {
+"a": "windshield_spacers",
+"b": "windshield_glass",
+"type": "rest",
+"at": [
+45.3,
+78.16,
+5.86
+],
+"dir": [
+0.0,
+0.849,
+0.529
+],
+"size": 2.0,
+"src": "manual 776090688",
+"by": "rests"
+},
+"windshield_spacers.glass.p": {
+"a": "windshield_spacers",
+"b": "windshield_glass",
+"type": "rest",
+"at": [
+-45.3,
+78.16,
+5.86
+],
+"dir": [
+0.0,
+0.849,
+0.529
+],
+"size": 2.0,
+"src": "manual 776090688",
+"by": "rests"
+},
+"cowl_grille_screws.1.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+-59.81,
+83.1,
+4.74
+],
+"dir": [
+-0.198,
+-0.159,
+0.967
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.1": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+-60.0,
+82.94,
+5.66
+],
+"dir": [
+-0.198,
+-0.159,
+0.967
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.2.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+-44.05,
+72.67,
+5.9
+],
+"dir": [
+0.051,
+0.159,
+0.986
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.2": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+-44.0,
+72.82,
+6.84
+],
+"dir": [
+0.051,
+0.159,
+0.986
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.3.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+-27.0,
+67.64,
+5.79
+],
+"dir": [
+0.005,
+0.0,
+1.0
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.3": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+-27.0,
+67.64,
+6.74
+],
+"dir": [
+0.005,
+0.0,
+1.0
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.4.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+-4.98,
+64.92,
+6.14
+],
+"dir": [
+-0.02,
+-0.082,
+0.996
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.4": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+-5.0,
+64.85,
+7.09
+],
+"dir": [
+-0.02,
+-0.082,
+0.996
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.5.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+16.97,
+65.95,
+5.87
+],
+"dir": [
+0.031,
+-0.078,
+0.996
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.5": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+17.0,
+65.87,
+6.82
+],
+"dir": [
+0.031,
+-0.078,
+0.996
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.6.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+35.04,
+69.61,
+5.87
+],
+"dir": [
+-0.039,
+0.091,
+0.995
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.6": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+35.0,
+69.7,
+6.81
+],
+"dir": [
+-0.039,
+0.091,
+0.995
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.7.seat": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+59.81,
+83.1,
+4.74
+],
+"dir": [
+0.198,
+-0.159,
+0.967
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.7": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+60.0,
+82.94,
+5.66
+],
+"dir": [
+0.198,
+-0.159,
+0.967
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"soft_top.header": {
+"a": "windshield_frame",
+"b": "soft_top",
+"type": "rest",
+"at": [
+0.0,
+134.9,
+43.2
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 3,
+"src": "photo p11",
+"by": "rests"
+},
+"rain_rail.top": {
+"a": "soft_top",
+"b": "rain_rail",
+"type": "face",
+"at": [
+-0.0,
+251.65,
+11.58
+],
+"dir": [
+-0.003,
+-1.0,
+-0.0
+],
+"size": 4,
+"src": "manual 723354207",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top_window.frame": {
+"a": "soft_top",
+"b": "soft_top_window",
+"type": "weld",
+"at": [
+-0.0,
+248.34,
+18.01
+],
+"dir": [
+0.014,
+0.626,
+0.78
+],
+"size": 2,
+"src": "photo p7",
+"by": "weld"
+},
+"rain_rail.plate": {
+"a": "rain_rail",
+"b": "rain_rail_plates",
+"type": "face",
+"at": [
+-0.0,
+251.37,
+11.08
+],
+"dir": [
+-0.003,
+-1.0,
+-0.0
+],
+"size": 2,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.0": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+-0.0,
+251.91,
+10.58
+],
+"dir": [
+-0.003,
+-1.0,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.0": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-0.0,
+251.91,
+10.58
+],
+"dir": [
+-0.003,
+-1.0,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.0": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-0.0,
+251.17,
+10.58
+],
+"dir": [
+-0.003,
+-1.0,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.13": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+12.74,
+251.76,
+10.49
+],
+"dir": [
+-0.023,
+-1.0,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.13.passenger": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+-12.74,
+251.76,
+10.49
+],
+"dir": [
+0.023,
+-1.0,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.13": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+12.74,
+251.76,
+10.49
+],
+"dir": [
+-0.023,
+-1.0,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.13.passenger": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-12.74,
+251.76,
+10.49
+],
+"dir": [
+0.023,
+-1.0,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.13": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+12.72,
+251.01,
+10.49
+],
+"dir": [
+-0.023,
+-1.0,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.26": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+25.44,
+251.19,
+10.66
+],
+"dir": [
+-0.075,
+-0.997,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.26.passenger": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+-25.44,
+251.19,
+10.66
+],
+"dir": [
+0.075,
+-0.997,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.26": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+25.44,
+251.19,
+10.66
+],
+"dir": [
+-0.075,
+-0.997,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.26.passenger": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-25.44,
+251.19,
+10.66
+],
+"dir": [
+0.075,
+-0.997,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.26": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+25.39,
+250.44,
+10.66
+],
+"dir": [
+-0.075,
+-0.997,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.38": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+38.02,
+249.61,
+11.03
+],
+"dir": [
+-0.204,
+-0.979,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.38.passenger": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+-38.02,
+249.61,
+11.03
+],
+"dir": [
+0.204,
+-0.979,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.38": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+38.02,
+249.61,
+11.03
+],
+"dir": [
+-0.204,
+-0.979,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.38.passenger": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-38.02,
+249.61,
+11.03
+],
+"dir": [
+0.204,
+-0.979,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.38": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+37.86,
+248.88,
+11.03
+],
+"dir": [
+-0.204,
+-0.979,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.51": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+49.85,
+245.49,
+10.74
+],
+"dir": [
+-0.498,
+-0.867,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.51.passenger": {
+"a": "rear_bulkhead",
+"b": "soft_top",
+"type": "face",
+"at": [
+-49.85,
+245.49,
+10.74
+],
+"dir": [
+0.498,
+-0.867,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.51": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+49.85,
+245.49,
+10.74
+],
+"dir": [
+-0.498,
+-0.867,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.51.passenger": {
+"a": "rear_bulkhead",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-49.85,
+245.49,
+10.74
+],
+"dir": [
+0.498,
+-0.867,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.51": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+49.48,
+244.84,
+10.74
+],
+"dir": [
+-0.498,
+-0.867,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.60": {
+"a": "top_well_side_left",
+"b": "soft_top",
+"type": "face",
+"at": [
+56.66,
+239.9,
+10.07
+],
+"dir": [
+-0.694,
+-0.72,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.60.passenger": {
+"a": "top_well_side_right",
+"b": "soft_top",
+"type": "face",
+"at": [
+-56.66,
+239.9,
+10.07
+],
+"dir": [
+0.694,
+-0.72,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.60": {
+"a": "top_well_side_left",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+56.66,
+239.9,
+10.07
+],
+"dir": [
+-0.694,
+-0.72,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.60.passenger": {
+"a": "top_well_side_right",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-56.66,
+239.9,
+10.07
+],
+"dir": [
+0.694,
+-0.72,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.60": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+56.14,
+239.36,
+10.07
+],
+"dir": [
+-0.694,
+-0.72,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.83": {
+"a": "top_well_side_left",
+"b": "soft_top",
+"type": "face",
+"at": [
+69.58,
+221.75,
+7.53
+],
+"dir": [
+-0.884,
+-0.468,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.83.passenger": {
+"a": "top_well_side_right",
+"b": "soft_top",
+"type": "face",
+"at": [
+-69.58,
+221.75,
+7.53
+],
+"dir": [
+0.884,
+-0.468,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.83": {
+"a": "top_well_side_left",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+69.58,
+221.75,
+7.53
+],
+"dir": [
+-0.884,
+-0.468,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.83.passenger": {
+"a": "top_well_side_right",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-69.58,
+221.75,
+7.53
+],
+"dir": [
+0.884,
+-0.468,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.83": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+68.93,
+221.4,
+7.53
+],
+"dir": [
+-0.884,
+-0.468,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"soft_top.body.106": {
+"a": "rear_quarter_inner_left",
+"b": "soft_top",
+"type": "face",
+"at": [
+74.26,
+200.71,
+3.75
+],
+"dir": [
+-1.0,
+-0.018,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"soft_top.body.106.passenger": {
+"a": "rear_quarter_inner_right",
+"b": "soft_top",
+"type": "face",
+"at": [
+-74.26,
+200.71,
+3.75
+],
+"dir": [
+1.0,
+-0.018,
+-0.0
+],
+"size": 1.6,
+"src": "manual 723339420",
+"by": [
+"rain_rail_nuts"
+]
+},
+"rain_rail_nuts.106": {
+"a": "rear_quarter_inner_left",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+74.26,
+200.71,
+3.75
+],
+"dir": [
+-1.0,
+-0.018,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.106.passenger": {
+"a": "rear_quarter_inner_right",
+"b": "rain_rail_nuts",
+"type": "thread",
+"at": [
+-74.26,
+200.71,
+3.75
+],
+"dir": [
+1.0,
+-0.018,
+-0.0
+],
+"size": 0.58,
+"src": "manual 723339420",
+"by": "itself"
+},
+"rain_rail_nuts.seat.106": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+73.52,
+200.7,
+3.75
+],
+"dir": [
+-1.0,
+-0.018,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"beltline_covers.d": {
+"a": "rear_quarter_inner_left",
+"b": "beltline_covers",
+"type": "face",
+"at": [
+59.9,
+192.5,
+4.1
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 2.6,
+"src": "manual 723339420",
+"by": [
+"beltline_cover_screws"
+]
+},
+"beltline_cover_screws.d": {
+"a": "rear_quarter_inner_left",
+"b": "beltline_cover_screws",
+"type": "thread",
+"at": [
+59.9,
+192.5,
+4.1
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.5,
+"src": "manual 723339420",
+"by": "itself"
+},
+"beltline_cover_screws.seat.d": {
+"a": "beltline_covers",
+"b": "beltline_cover_screws",
+"type": "rest",
+"at": [
+59.9,
+192.5,
+4.32
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.3,
+"src": "manual 723339420",
+"by": "rests"
+},
+"front_splash_shield.fender.1": {
+"a": "front_fender",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+79.43,
+40.698,
+-23.307
+],
+"dir": [
+0.0,
+-0.691,
+-0.723
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"front_splash_shield_fasteners"
+]
+},
+"front_splash_shield_fasteners.fender.1": {
+"a": "front_fender",
+"b": "front_splash_shield_fasteners",
+"type": "plug",
+"at": [
+79.43,
+40.491,
+-23.523
+],
+"dir": [
+0.0,
+-0.691,
+-0.723
+],
+"size": 0.7,
+"src": "estimate",
+"by": "itself"
+},
+"front_splash_shield.fender.2": {
+"a": "front_fender",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+79.81,
+49.027,
+-34.298
+],
+"dir": [
+-0.0,
+-0.888,
+-0.459
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"front_splash_shield_fasteners"
+]
+},
+"front_splash_shield_fasteners.fender.2": {
+"a": "front_fender",
+"b": "front_splash_shield_fasteners",
+"type": "plug",
+"at": [
+79.81,
+48.76,
+-34.436
+],
+"dir": [
+-0.0,
+-0.888,
+-0.459
+],
+"size": 0.7,
+"src": "estimate",
+"by": "itself"
+},
+"front_splash_shield.fender.3": {
+"a": "front_fender",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+79.99,
+51.308,
+-39.533
+],
+"dir": [
+-0.0,
+-0.938,
+-0.347
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"front_splash_shield_fasteners"
+]
+},
+"front_splash_shield_fasteners.fender.3": {
+"a": "front_fender",
+"b": "front_splash_shield_fasteners",
+"type": "plug",
+"at": [
+79.99,
+51.026,
+-39.637
+],
+"dir": [
+-0.0,
+-0.938,
+-0.347
+],
+"size": 0.7,
+"src": "estimate",
+"by": "itself"
+},
+"front_splash_shield.fender.4": {
+"a": "front_fender",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+78.41,
+53.865,
+-50.128
+],
+"dir": [
+-0.0,
+-0.993,
+-0.118
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"front_splash_shield_fasteners"
+]
+},
+"front_splash_shield_fasteners.fender.4": {
+"a": "front_fender",
+"b": "front_splash_shield_fasteners",
+"type": "plug",
+"at": [
+78.41,
+53.567,
+-50.163
+],
+"dir": [
+-0.0,
+-0.993,
+-0.118
+],
+"size": 0.7,
+"src": "estimate",
+"by": "itself"
+},
+"front_splash_shield.cover.1": {
+"a": "front_bumper_cover",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+78.79,
+-7.99,
+-22.089
+],
+"dir": [
+0.0,
+0.663,
+-0.748
+],
+"size": 1.6,
+"src": "manual 684730710",
+"by": [
+"bumper_arch_clips"
+]
+},
+"bumper_arch_clips.shield.1": {
+"a": "front_splash_shield",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+78.79,
+-7.99,
+-22.089
+],
+"dir": [
+0.0,
+0.663,
+-0.748
+],
+"size": 0.72,
+"src": "manual 684730710",
+"by": "itself"
+},
+"front_splash_shield.cover.2": {
+"a": "front_bumper_cover",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+77.62,
+-15.459,
+-31.994
+],
+"dir": [
+0.0,
+0.905,
+-0.426
+],
+"size": 1.6,
+"src": "manual 684730710",
+"by": [
+"bumper_arch_clips"
+]
+},
+"bumper_arch_clips.shield.2": {
+"a": "front_splash_shield",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+77.62,
+-15.459,
+-31.994
+],
+"dir": [
+0.0,
+0.905,
+-0.426
+],
+"size": 0.72,
+"src": "manual 684730710",
+"by": "itself"
+},
+"front_splash_shield.cover.3": {
+"a": "front_bumper_cover",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+75.85,
+-18.689,
+-43.592
+],
+"dir": [
+0.0,
+0.992,
+-0.126
+],
+"size": 1.6,
+"src": "manual 684730710",
+"by": [
+"bumper_arch_clips"
+]
+},
+"bumper_arch_clips.shield.3": {
+"a": "front_splash_shield",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+75.85,
+-18.689,
+-43.592
+],
+"dir": [
+0.0,
+0.992,
+-0.126
+],
+"size": 0.72,
+"src": "manual 684730710",
+"by": "itself"
+},
+"front_splash_shield.under.1": {
+"a": "front_bumper_cover",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+65.99,
+-29.811,
+-55.909
+],
+"dir": [
+-0.0,
+-0.049,
+-0.999
+],
+"size": 1.3,
+"src": "manual 684730710",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.shield.1": {
+"a": "front_splash_shield",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+65.99,
+-29.811,
+-55.909
+],
+"dir": [
+-0.0,
+-0.049,
+-0.999
+],
+"size": 0.5,
+"src": "manual 684730710",
+"by": "itself"
+},
+"front_splash_shield.under.2": {
+"a": "front_bumper_cover",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+60.14,
+-44.064,
+-54.938
+],
+"dir": [
+-0.0,
+-0.091,
+-0.996
+],
+"size": 1.3,
+"src": "manual 684730710",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.shield.2": {
+"a": "front_splash_shield",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+60.14,
+-44.064,
+-54.938
+],
+"dir": [
+-0.0,
+-0.091,
+-0.996
+],
+"size": 0.5,
+"src": "manual 684730710",
+"by": "itself"
+},
+"front_splash_shield_fasteners.inner.1.seat": {
+"a": "front_splash_shield",
+"b": "front_splash_shield_fasteners",
+"type": "rest",
+"at": [
+69.6,
+-13.7,
+-18.0
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.8,
+"src": "manual 684730710",
+"by": "rests"
+},
+"front_splash_shield.inner.4": {
+"a": "radiator_support",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+69.6,
+-14.0,
+-13.0
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.8,
+"src": "estimate",
+"by": [
+"front_splash_shield_fasteners"
+]
+},
+"front_splash_shield_fasteners.inner.4": {
+"a": "radiator_support",
+"b": "front_splash_shield_fasteners",
+"type": "plug",
+"at": [
+69.6,
+-14.0,
+-13.0
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.8,
+"src": "estimate",
+"by": "itself"
+},
+"front_splash_shield_fasteners.inner.4.seat": {
+"a": "front_splash_shield",
+"b": "front_splash_shield_fasteners",
+"type": "rest",
+"at": [
+69.6,
+-13.7,
+-13.0
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 1.8,
+"src": "manual 684730710",
+"by": "rests"
+},
+"front_splash_shield_fasteners.inner.2.seat": {
+"a": "front_splash_shield",
+"b": "front_splash_shield_fasteners",
+"type": "rest",
+"at": [
+46.7,
+-22.4,
+-34.5
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.8,
+"src": "manual 684730710",
+"by": "rests"
+},
+"front_splash_shield_fasteners.inner.3.seat": {
+"a": "front_splash_shield",
+"b": "front_splash_shield_fasteners",
+"type": "rest",
+"at": [
+46.7,
+-18.9,
+-34.5
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.8,
+"src": "manual 684730710",
+"by": "rests"
+},
+"front_splash_shield.inner.5": {
+"a": "frame_rail_left",
+"b": "front_splash_shield",
+"type": "face",
+"at": [
+46.4,
+-15.4,
+-34.5
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.8,
+"src": "estimate",
+"by": [
+"front_splash_shield_fasteners"
+]
+},
+"front_splash_shield_fasteners.inner.5": {
+"a": "frame_rail_left",
+"b": "front_splash_shield_fasteners",
+"type": "plug",
+"at": [
+46.4,
+-15.4,
+-34.5
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 0.8,
+"src": "estimate",
+"by": "itself"
+},
+"front_splash_shield_fasteners.inner.5.seat": {
+"a": "front_splash_shield",
+"b": "front_splash_shield_fasteners",
+"type": "rest",
+"at": [
+46.7,
+-15.4,
+-34.5
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.8,
+"src": "manual 684730710",
+"by": "rests"
+},
+"windshield_side_seal.low": {
+"a": "windshield_frame",
+"b": "windshield_side_seal",
+"type": "face",
+"at": [
+67.31,
+99.65,
+9.33
+],
+"dir": [
+0.747,
+0.543,
+-0.383
+],
+"size": 1.4,
+"src": "estimate",
+"by": "itself"
+},
+"windshield_side_seal.mid": {
+"a": "windshield_frame",
+"b": "windshield_side_seal",
+"type": "face",
+"at": [
+63.07,
+112.96,
+19.5
+],
+"dir": [
+0.769,
+0.531,
+-0.357
+],
+"size": 1.4,
+"src": "estimate",
+"by": "itself"
+},
+"windshield_side_seal.top": {
+"a": "windshield_frame",
+"b": "windshield_side_seal",
+"type": "face",
+"at": [
+58.67,
+129.53,
+31.6
+],
+"dir": [
+0.868,
+0.45,
+-0.207
+],
+"size": 1.4,
+"src": "estimate",
+"by": "itself"
+},
+"fuel_lid_bolts.1.seat.passenger": {
+"a": "fuel_lid",
+"b": "fuel_lid_bolts",
+"type": "rest",
+"at": [
+-60.53,
+262.0,
+8.88
+],
+"dir": [
+-0.1167,
+0.9827,
+-0.1438
+],
+"size": 1.1,
+"src": "manual 680772769",
+"by": "rests"
+},
+"fuel_lid_bolts.2.seat.passenger": {
+"a": "fuel_lid",
+"b": "fuel_lid_bolts",
+"type": "rest",
+"at": [
+-62.32,
+262.0,
+8.08
+],
+"dir": [
+0.1849,
+0.9827,
+-0.0098
+],
+"size": 1.1,
+"src": "manual 680772769",
+"by": "rests"
+},
+"badge_mx5.lid.passenger": {
+"a": "trunk_lid",
+"b": "badge_mx5",
+"type": "face",
+"at": [
+-33.8,
+323.96,
+2.45
+],
+"dir": [
+-0.202,
+0.978,
+0.051
+],
+"size": 13,
+"src": "photo p7",
+"by": "itself"
+},
+"rbumper_corner_clip.seat.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_corner_clips",
+"type": "rest",
+"at": [
+-78.269,
+269.24,
+-13.811
+],
+"dir": [
+-0.0,
+-0.0457,
+0.999
+],
+"size": 1.6,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper_arch_bolt.seat.passenger": {
+"a": "rear_lip",
+"b": "rear_bumper_arch_bolts",
+"type": "rest",
+"at": [
+-76.058,
+279.48,
+-45.525
+],
+"dir": [
+0.0,
+-0.9974,
+-0.072
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper_low_bolt.seat.passenger": {
+"a": "rear_lip",
+"b": "rear_bumper_lower_bolts",
+"type": "rest",
+"at": [
+-65.139,
+307.98,
+-48.189
+],
+"dir": [
+0.0637,
+0.061,
+-0.9961
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper_plate_screw.seat.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_plate_screws",
+"type": "rest",
+"at": [
+-8.9,
+322.22,
+-3.0
+],
+"dir": [
+0.0,
+0.9654,
+0.2607
+],
+"size": 1.6,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper.beam.passenger": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_cover",
+"type": "face",
+"at": [
+-12.586,
+330.9,
+-38.751
+],
+"dir": [
+-0.0007,
+-0.0001,
+-1.0
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": [
+"rear_bumper_beam_clips"
+]
+},
+"rbumper_beam_clip.passenger": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_beam_clips",
+"type": "plug",
+"at": [
+-12.586,
+330.9,
+-38.751
+],
+"dir": [
+-0.0007,
+-0.0001,
+-1.0
+],
+"size": 0.66,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbumper_beam_clip.seat.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_beam_clips",
+"type": "rest",
+"at": [
+-12.586,
+330.9,
+-39.051
+],
+"dir": [
+-0.0007,
+-0.0001,
+-1.0
+],
+"size": 1.9,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbumper_snap.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_bumper_snaps",
+"type": "face",
+"at": [
+-74.197,
+300.07,
+-18.97
+],
+"dir": [
+0.8325,
+-0.3417,
+-0.4362
+],
+"size": 2.0,
+"src": "manual 668602019",
+"by": "itself"
+},
+"rbeam_nut.1.seat.passenger": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "rest",
+"at": [
+-29.0,
+319.8,
+-33.151
+],
+"dir": [
+-0.0,
+1.0,
+0.0
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rbeam_nut.3.seat.passenger": {
+"a": "rear_bumper_reinforcement",
+"b": "rear_bumper_reinforcement_nuts",
+"type": "rest",
+"at": [
+-38.5,
+319.8,
+-33.151
+],
+"dir": [
+-0.0,
+1.0,
+0.0
+],
+"size": 1.7,
+"src": "manual 668602019",
+"by": "rests"
+},
+"rlip.1.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+-5.923,
+333.31,
+-39.051
+],
+"dir": [
+-0.0006,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rvalance.1.passenger": {
+"a": "rear_lip",
+"b": "rear_valance",
+"type": "face",
+"at": [
+-5.913,
+333.31,
+-39.401
+],
+"dir": [
+-0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rlip_nut.1.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip_nuts",
+"type": "clamp",
+"at": [
+-5.923,
+333.31,
+-38.751
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.1.passenger": {
+"a": "rear_lip_nuts",
+"b": "rear_lip_screws",
+"type": "thread",
+"at": [
+-5.923,
+333.31,
+-38.751
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 0.43,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.1.seat.passenger": {
+"a": "rear_valance",
+"b": "rear_lip_screws",
+"type": "rest",
+"at": [
+-5.908,
+333.31,
+-39.763
+],
+"dir": [
+0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": "rests"
+},
+"rlip.2.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+-20.755,
+332.74,
+-39.052
+],
+"dir": [
+-0.0001,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rvalance.2.passenger": {
+"a": "rear_lip",
+"b": "rear_valance",
+"type": "face",
+"at": [
+-20.749,
+332.74,
+-39.402
+],
+"dir": [
+0.0005,
+0.0001,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rlip_nut.2.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip_nuts",
+"type": "clamp",
+"at": [
+-20.755,
+332.74,
+-38.752
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.2.passenger": {
+"a": "rear_lip_nuts",
+"b": "rear_lip_screws",
+"type": "thread",
+"at": [
+-20.755,
+332.74,
+-38.752
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 0.43,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.2.seat.passenger": {
+"a": "rear_valance",
+"b": "rear_lip_screws",
+"type": "rest",
+"at": [
+-20.744,
+332.74,
+-39.766
+],
+"dir": [
+0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": "rests"
+},
+"rlip.3.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+-35.588,
+330.43,
+-39.103
+],
+"dir": [
+0.0057,
+0.0019,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rvalance.3.passenger": {
+"a": "rear_lip",
+"b": "rear_valance",
+"type": "face",
+"at": [
+-35.576,
+330.44,
+-39.453
+],
+"dir": [
+0.0063,
+0.0022,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": [
+"rear_lip_screws"
+]
+},
+"rlip_nut.3.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip_nuts",
+"type": "clamp",
+"at": [
+-35.588,
+330.43,
+-38.803
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.3.passenger": {
+"a": "rear_lip_nuts",
+"b": "rear_lip_screws",
+"type": "thread",
+"at": [
+-35.588,
+330.43,
+-38.803
+],
+"dir": [
+-0.0,
+0.0,
+1.0
+],
+"size": 0.43,
+"src": "estimate",
+"by": "itself"
+},
+"rlip_screw.3.seat.passenger": {
+"a": "rear_valance",
+"b": "rear_lip_screws",
+"type": "rest",
+"at": [
+-35.576,
+330.44,
+-39.822
+],
+"dir": [
+0.0,
+-0.0,
+-1.0
+],
+"size": 1.4,
+"src": "estimate",
+"by": "rests"
+},
+"rlip.arch.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+-76.058,
+279.78,
+-45.504
+],
+"dir": [
+0.0,
+-0.9977,
+-0.0681
+],
+"size": 1.9,
+"src": "estimate",
+"by": [
+"rear_bumper_arch_bolts"
+]
+},
+"rlip.low.passenger": {
+"a": "rear_bumper_cover",
+"b": "rear_lip",
+"type": "face",
+"at": [
+-65.168,
+307.96,
+-47.814
+],
+"dir": [
+0.0598,
+0.0565,
+-0.9966
+],
+"size": 1.9,
+"src": "estimate",
+"by": [
+"rear_bumper_lower_bolts"
+]
+},
+"cowl_grille_screws.5.seat.passenger": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+-16.97,
+65.95,
+5.87
+],
+"dir": [
+-0.031,
+-0.078,
+0.996
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.5.passenger": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+-17.0,
+65.87,
+6.82
+],
+"dir": [
+-0.031,
+-0.078,
+0.996
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"cowl_grille_screws.6.seat.passenger": {
+"a": "cowl_grille",
+"b": "cowl_grille_screws",
+"type": "rest",
+"at": [
+-35.04,
+69.61,
+5.87
+],
+"dir": [
+0.039,
+0.091,
+0.995
+],
+"size": 1.2,
+"src": "manual 671928588",
+"by": "rests"
+},
+"cowl_caps.6.passenger": {
+"a": "cowl_grille",
+"b": "cowl_caps",
+"type": "plug",
+"at": [
+-35.0,
+69.7,
+6.81
+],
+"dir": [
+0.039,
+0.091,
+0.995
+],
+"size": 1.6,
+"src": "manual 671928588",
+"by": "itself"
+},
+"rain_rail_nuts.seat.13.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-12.72,
+251.01,
+10.49
+],
+"dir": [
+0.023,
+-1.0,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"rain_rail_nuts.seat.26.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-25.39,
+250.44,
+10.66
+],
+"dir": [
+0.075,
+-0.997,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"rain_rail_nuts.seat.38.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-37.86,
+248.88,
+11.03
+],
+"dir": [
+0.204,
+-0.979,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"rain_rail_nuts.seat.51.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-49.48,
+244.84,
+10.74
+],
+"dir": [
+0.498,
+-0.867,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"rain_rail_nuts.seat.60.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-56.14,
+239.36,
+10.07
+],
+"dir": [
+0.694,
+-0.72,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"rain_rail_nuts.seat.83.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-68.93,
+221.4,
+7.53
+],
+"dir": [
+0.884,
+-0.468,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+},
+"rain_rail_nuts.seat.106.passenger": {
+"a": "rain_rail_plates",
+"b": "rain_rail_nuts",
+"type": "rest",
+"at": [
+-73.52,
+200.7,
+3.75
+],
+"dir": [
+1.0,
+-0.018,
+-0.0
+],
+"size": 1.56,
+"src": "manual 723339420",
+"by": "rests"
+}
+}

@@ -1,0 +1,42 @@
+# Data, files and every page of the app, on main and on open pull requests. The same checks as ./update.py.
+# Never downloads the .blend sources. The app's models come from the cache; only changed ones are downloaded.
+name: Checks
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'incoming/**']
+  pull_request:
+    paths-ignore: ['**.md', 'incoming/**']
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          lfs: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - id: models
+        run: echo "key=$(git ls-files -s model | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
+      - id: kept
+        uses: actions/cache/restore@v6
+        with:
+          path: .git/lfs/objects
+          key: models-${{ steps.models.outputs.key }}
+          restore-keys: models-
+      - run: ./update.py models
+      - if: steps.kept.outputs.cache-hit != 'true'       # right away, so that a failed or cancelled run doesn't download them again
+        uses: actions/cache/save@v6
+        with:
+          path: .git/lfs/objects
+          key: models-${{ steps.models.outputs.key }}
+      - run: ./update.py ci

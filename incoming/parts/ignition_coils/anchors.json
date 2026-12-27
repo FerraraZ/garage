@@ -1,0 +1,234 @@
+{
+ "valve_cover.ignition_coils.1": {
+  "a": "valve_cover",
+  "b": "ignition_coils",
+  "type": "rest",
+  "on": "",
+  "at": [
+   0.986,
+   8.0,
+   -3.398
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 3.1,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "valve_cover.ignition_coils.2": {
+  "a": "valve_cover",
+  "b": "ignition_coils",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.434,
+   16.981,
+   -3.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   3.2,
+   5.4
+  ],
+  "src": "estimate",
+  "by": [
+   "ignition_coils_bolts"
+  ],
+  "open": false
+ },
+ "valve_cover.ignition_coils.3": {
+  "a": "valve_cover",
+  "b": "ignition_coils",
+  "type": "rest",
+  "on": "",
+  "at": [
+   0.992,
+   26.999,
+   -3.399
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 3.1,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "valve_cover.ignition_coils.4": {
+  "a": "valve_cover",
+  "b": "ignition_coils",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.425,
+   36.0,
+   -3.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   3.2,
+   5.4
+  ],
+  "src": "estimate",
+  "by": [
+   "ignition_coils_bolts"
+  ],
+  "open": false
+ },
+ "valve_cover.ignition_coils_bolts.1": {
+  "a": "valve_cover",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   13.481,
+   -3.398
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "photo"
+ },
+ "ignition_coils.bolts.1": {
+  "a": "ignition_coils",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   13.481,
+   -2.978
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.5,
+  "src": "photo"
+ },
+ "valve_cover.ignition_coils_bolts.2": {
+  "a": "valve_cover",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   19.261,
+   -3.398
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "photo"
+ },
+ "ignition_coils.bolts.2": {
+  "a": "ignition_coils",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   19.261,
+   -2.978
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.5,
+  "src": "photo"
+ },
+ "valve_cover.ignition_coils_bolts.3": {
+  "a": "valve_cover",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   32.5,
+   -3.398
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "photo"
+ },
+ "ignition_coils.bolts.3": {
+  "a": "ignition_coils",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   32.5,
+   -2.978
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.5,
+  "src": "photo"
+ },
+ "valve_cover.ignition_coils_bolts.4": {
+  "a": "valve_cover",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   38.28,
+   -3.398
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "photo"
+ },
+ "ignition_coils.bolts.4": {
+  "a": "ignition_coils",
+  "b": "ignition_coils_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   1.47,
+   38.28,
+   -2.978
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.5,
+  "src": "photo"
+ }
+}

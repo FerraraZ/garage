@@ -1,0 +1,1833 @@
+{
+ "lines": [
+  {
+   "id": "turbo_oil_feed_pipe",
+   "name": "Oil pipe (oil in)",
+   "number": "BP8J-14-270A",
+   "carries": "pressurised engine oil to the turbo bearings",
+   "from": "top of the turbocharger centre housing (vertical banjo bolt)",
+   "to": "engine block, driver side (horizontal banjo bolt)",
+   "pages": [
+    2008,
+    2266
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.8,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     18.7,
+     31.5,
+     -26.6
+    ],
+    [
+     18.7,
+     31.4,
+     -22.4
+    ],
+    [
+     18.4,
+     30.9,
+     -20.6
+    ],
+    [
+     17.0,
+     29.6,
+     -19.6
+    ],
+    [
+     15.0,
+     28.0,
+     -19.6
+    ],
+    [
+     13.9,
+     27.4,
+     -20.6
+    ],
+    [
+     13.8,
+     27.3,
+     -22.6
+    ],
+    [
+     13.4,
+     27.3,
+     -23.9
+    ],
+    [
+     12.3,
+     27.3,
+     -24.4
+    ]
+   ],
+   "end_a": [
+    18.7,
+    31.5,
+    -26.6
+   ],
+   "end_b": [
+    12.3,
+    27.3,
+    -24.4
+   ],
+   "fittings": [
+    {
+     "on": "turbocharger, once moved",
+     "at": [
+      18.7,
+      31.5,
+      -26.6
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 1.6,
+     "exists": false
+    },
+    {
+     "on": "engine_block",
+     "at": [
+      12.3,
+      27.3,
+      -24.4
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 1.6,
+     "exists": false
+    }
+   ],
+   "visible": "nothing: under the exhaust manifold insulator and air pipes",
+   "confidence": "manual",
+   "unsure": "Shape (short arch, banjo bolt at both ends) is from the drawing, page 2008 item 7. Position is an estimate and assumes the turbo at the place given in air.json. The drawing shows the engine end to the right of the turbo (rearward); here it comes down just ahead of the turbine flange to clear the water bypass pipe. Part number from Atlas (vendor cross-reference), not in the manual."
+  },
+  {
+   "id": "turbo_oil_drain_pipe",
+   "name": "Oil pipe (oil out)",
+   "number": "BP8J-14-260",
+   "carries": "oil draining by gravity from the turbo",
+   "from": "underside of the turbocharger centre housing (two-bolt flange)",
+   "to": "engine block, driver side low (two-stud flange, item 8 nuts)",
+   "pages": [
+    2008,
+    2266
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.9,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     18.7,
+     31.5,
+     -33.4
+    ],
+    [
+     18.7,
+     31.4,
+     -35.6
+    ],
+    [
+     17.8,
+     30.4,
+     -38.2
+    ],
+    [
+     15.8,
+     28.6,
+     -40.6
+    ],
+    [
+     14.0,
+     27.4,
+     -42.0
+    ],
+    [
+     12.2,
+     26.8,
+     -42.8
+    ]
+   ],
+   "end_a": [
+    18.7,
+    31.5,
+    -33.4
+   ],
+   "end_b": [
+    12.2,
+    26.8,
+    -42.8
+   ],
+   "fittings": [
+    {
+     "on": "turbocharger, once moved",
+     "at": [
+      18.7,
+      31.5,
+      -33.4
+     ],
+     "dir": [
+      0,
+      0,
+      -1
+     ],
+     "d": 4.0,
+     "exists": false
+    },
+    {
+     "on": "engine_block",
+     "at": [
+      12.2,
+      26.8,
+      -42.8
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 4.0,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Shape is from the drawing: flange, about 5 bellows rings in the upper half, then plain pipe to a flange. No clamps. Must fall the whole way. Exact block position estimated."
+  },
+  {
+   "id": "dipstick_tube",
+   "name": "Oil dipstick pipe",
+   "number": null,
+   "carries": "guides the dipstick; no flow",
+   "from": "open top under the yellow dipstick handle",
+   "to": "oil pan rail / lower block, driver side rear (O-ring push fit)",
+   "pages": [
+    6301,
+    2266,
+    2008
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "dipstick (line 387, only the handle and 4 cm of stem exist)"
+   ],
+   "verdict": "new",
+   "od": 1.0,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     17.1,
+     35.0,
+     -2.0
+    ],
+    [
+     17.0,
+     36.6,
+     -6.0
+    ],
+    [
+     16.8,
+     39.2,
+     -11.0
+    ],
+    [
+     16.3,
+     41.0,
+     -15.0
+    ],
+    [
+     14.9,
+     41.8,
+     -19.4
+    ],
+    [
+     13.8,
+     42.2,
+     -25.0
+    ],
+    [
+     13.6,
+     42.0,
+     -32.0
+    ],
+    [
+     13.8,
+     40.4,
+     -39.0
+    ],
+    [
+     13.8,
+     37.6,
+     -43.5
+    ],
+    [
+     12.2,
+     35.8,
+     -45.2
+    ]
+   ],
+   "end_a": [
+    17.1,
+    35.0,
+    -2.0
+   ],
+   "end_b": [
+    12.2,
+    35.8,
+    -45.2
+   ],
+   "fittings": [
+    {
+     "on": "dipstick",
+     "at": [
+      17.1,
+      35.0,
+      -2.0
+     ],
+     "dir": [
+      0,
+      -0.2,
+      1
+     ],
+     "d": 1.0,
+     "exists": true
+    },
+    {
+     "on": "engine_block",
+     "at": [
+      12.2,
+      35.8,
+      -45.2
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 1.4,
+     "exists": false
+    }
+   ],
+   "visible": "only the yellow handle and stem, u 942-953 v 130-172; the strut bar hides the top of the pipe",
+   "confidence": "manual",
+   "unsure": "Pipe, one bracket with one nut about 40% down, and O-ring at the foot are from page 6301. The route behind the turbo is an estimate. The model heat shield reaches y 38 and the pipe goes through it: cut the shield back to about y 33."
+  },
+  {
+   "id": "ps_suction_hose",
+   "name": "Power steering return hose (reservoir to pump inlet)",
+   "number": null,
+   "carries": "power steering fluid (ATF), no pressure",
+   "from": "power steering reservoir, lower nipple",
+   "to": "power steering pump, inlet pipe on its driver side",
+   "pages": [
+    5108,
+    2791,
+    5111
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "misc_front line 468, first tube"
+   ],
+   "verdict": "reshape",
+   "od": 2.2,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      38.6,
+      -4.9,
+      -32.4
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      23.6,
+      3.5,
+      -29.8
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     39.6,
+     -6.2,
+     -31.6
+    ],
+    [
+     37.8,
+     -4.0,
+     -33.0
+    ],
+    [
+     35.4,
+     -2.0,
+     -33.6
+    ],
+    [
+     32.6,
+     0.0,
+     -33.2
+    ],
+    [
+     29.0,
+     2.2,
+     -31.6
+    ],
+    [
+     25.6,
+     3.6,
+     -30.2
+    ],
+    [
+     22.6,
+     3.4,
+     -29.6
+    ],
+    [
+     19.6,
+     2.4,
+     -29.4
+    ]
+   ],
+   "end_a": [
+    39.6,
+    -6.2,
+    -31.6
+   ],
+   "end_b": [
+    19.6,
+    2.4,
+    -29.4
+   ],
+   "fittings": [
+    {
+     "on": "power steering reservoir (in reservoirs_electrics)",
+     "at": [
+      39.6,
+      -6.2,
+      -31.6
+     ],
+     "dir": [
+      -0.4,
+      0.7,
+      -0.5
+     ],
+     "d": 1.6,
+     "exists": false
+    },
+    {
+     "on": "power_steering_pump",
+     "at": [
+      19.6,
+      2.4,
+      -29.4
+     ],
+     "dir": [
+      1,
+      0.3,
+      0
+     ],
+     "d": 1.6,
+     "exists": false
+    }
+   ],
+   "visible": "none of the hose; the reservoir is clear at u 1125-1232 v 640-740",
+   "confidence": "manual",
+   "unsure": "Page 5108 calls this hose \"Return hose\" though it feeds the pump. Give the pump a 4 cm steel inlet pipe with a bead, from (19.6,2.4,-29.4) to (23.8,3.5,-29.9), with the hose pushed over it. Route estimated."
+  },
+  {
+   "id": "ps_pressure_pipe",
+   "name": "Pressure pipe (pump end, steel)",
+   "number": null,
+   "carries": "power steering fluid, high pressure",
+   "from": "power steering pump, threaded outlet on top, driver side (ring end and flange nut)",
+   "to": "crimp of the pressure hose",
+   "pages": [
+    5108,
+    2791
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.0,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     21.3,
+     -0.4,
+     -25.2
+    ],
+    [
+     21.3,
+     0.9,
+     -24.6
+    ],
+    [
+     21.8,
+     3.2,
+     -24.2
+    ],
+    [
+     22.2,
+     5.2,
+     -24.4
+    ],
+    [
+     22.6,
+     6.4,
+     -25.6
+    ],
+    [
+     22.8,
+     6.8,
+     -27.6
+    ]
+   ],
+   "end_a": [
+    21.3,
+    -0.4,
+    -25.2
+   ],
+   "end_b": [
+    22.8,
+    6.8,
+    -27.6
+   ],
+   "fittings": [
+    {
+     "on": "power_steering_pump",
+     "at": [
+      21.3,
+      -0.4,
+      -25.2
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 2.2,
+     "exists": false
+    }
+   ],
+   "visible": "nothing: under air hose No. 2",
+   "confidence": "manual",
+   "unsure": "Held to the pump by one bracket and bolt, about at (21.9,3.6,-24.2). Bend shape simplified from page 5108."
+  },
+  {
+   "id": "ps_pressure_hose",
+   "name": "Pressure pipe (flexible part)",
+   "number": null,
+   "carries": "power steering fluid, high pressure",
+   "from": "crimp on the steel pressure pipe",
+   "to": "steering gear valve housing, driver side (banjo bolt, two washers)",
+   "pages": [
+    5099,
+    2791
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.9,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     22.8,
+     6.8,
+     -27.0
+    ],
+    [
+     23.1,
+     7.1,
+     -31.0
+    ],
+    [
+     23.4,
+     7.2,
+     -36.0
+    ],
+    [
+     23.8,
+     7.8,
+     -42.0
+    ],
+    [
+     24.6,
+     9.8,
+     -48.0
+    ],
+    [
+     25.4,
+     12.4,
+     -53.8
+    ]
+   ],
+   "end_a": [
+    22.8,
+    6.8,
+    -27.0
+   ],
+   "end_b": [
+    25.4,
+    12.4,
+    -53.8
+   ],
+   "fittings": [
+    {
+     "on": "steering gear valve housing (not in the model)",
+     "at": [
+      25.4,
+      12.4,
+      -53.8
+     ],
+     "dir": [
+      0,
+      -0.3,
+      1
+     ],
+     "d": 1.8,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "estimate",
+   "unsure": "Both ends are from the manual. The drop between them is an estimate. Give both ends a 2.5 cm steel crimp, od 2.1. Ends behind the subframe if the steering gear is not modelled."
+  },
+  {
+   "id": "ps_return_hose",
+   "name": "Return hose (steering gear to cooler pipe)",
+   "number": null,
+   "carries": "power steering fluid back from the steering gear",
+   "from": "steering gear valve housing, driver side",
+   "to": "cooler pipe, rear end on the driver side",
+   "pages": [
+    5099,
+    2791
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.7,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      30.1,
+      14,
+      -52.6
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      38.2,
+      -11.8,
+      -57.2
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     29.6,
+     14.6,
+     -55.4
+    ],
+    [
+     30.0,
+     14.2,
+     -52.8
+    ],
+    [
+     31.6,
+     12.0,
+     -51.1
+    ],
+    [
+     33.9,
+     7.0,
+     -51.0
+    ],
+    [
+     34.1,
+     0.0,
+     -51.1
+    ],
+    [
+     34.2,
+     -3.6,
+     -51.7
+    ],
+    [
+     34.8,
+     -6.6,
+     -53.8
+    ],
+    [
+     36.6,
+     -9.4,
+     -56.4
+    ],
+    [
+     39.4,
+     -13.0,
+     -57.6
+    ]
+   ],
+   "end_a": [
+    29.6,
+    14.6,
+    -55.4
+   ],
+   "end_b": [
+    39.4,
+    -13.0,
+    -57.6
+   ],
+   "fittings": [
+    {
+     "on": "steering gear valve housing (not in the model)",
+     "at": [
+      29.6,
+      14.6,
+      -55.4
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 1.2,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "estimate",
+   "unsure": "Ends from page 2791. In that drawing the hose first arches up from the valve; the arch is flattened here to clear the subframe and the other lines."
+  },
+  {
+   "id": "ps_cooler_pipe",
+   "name": "Power steering cooler pipe (hairpin loop)",
+   "number": null,
+   "carries": "power steering fluid, cooled on its way to the reservoir",
+   "from": "return hose clamp, driver side",
+   "to": "reservoir hose clamp, driver side",
+   "pages": [
+    2791
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.0,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     39.1,
+     -12.6,
+     -57.5
+    ],
+    [
+     40.8,
+     -16.6,
+     -57.2
+    ],
+    [
+     41.3,
+     -21.0,
+     -56.6
+    ],
+    [
+     41.3,
+     -28.0,
+     -56.6
+    ],
+    [
+     39.9,
+     -32.4,
+     -57.8
+    ],
+    [
+     36.0,
+     -34.5,
+     -59.6
+    ],
+    [
+     31.0,
+     -34.7,
+     -60.2
+    ],
+    [
+     10.0,
+     -34.7,
+     -60.2
+    ],
+    [
+     -10.0,
+     -34.7,
+     -60.2
+    ],
+    [
+     -29.0,
+     -34.7,
+     -60.2
+    ],
+    [
+     -30.0,
+     -34.7,
+     -60.2
+    ],
+    [
+     -31.0,
+     -34.7,
+     -59.8
+    ],
+    [
+     -31.4,
+     -34.7,
+     -58.8
+    ],
+    [
+     -31.0,
+     -34.7,
+     -57.8
+    ],
+    [
+     -30.0,
+     -34.7,
+     -57.4
+    ],
+    [
+     -29.0,
+     -34.7,
+     -57.4
+    ],
+    [
+     0.0,
+     -34.7,
+     -57.4
+    ],
+    [
+     31.0,
+     -34.7,
+     -57.4
+    ],
+    [
+     36.0,
+     -33.4,
+     -57.0
+    ],
+    [
+     38.4,
+     -30.0,
+     -56.4
+    ],
+    [
+     38.6,
+     -24.0,
+     -56.2
+    ],
+    [
+     38.2,
+     -18.0,
+     -56.0
+    ]
+   ],
+   "end_a": [
+    39.1,
+    -12.6,
+    -57.5
+   ],
+   "end_b": [
+    38.2,
+    -18.0,
+    -56.0
+   ],
+   "fittings": [],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Page 2791 shows one pipe run as two parallel legs with a U at the far end and three flat clips tying the legs. Exact place (low, just ahead of the radiator) and length are estimates. Clips suggested at x 28, 0, -26."
+  },
+  {
+   "id": "ps_reservoir_return_hose",
+   "name": "Return hose (cooler pipe to reservoir)",
+   "number": null,
+   "carries": "power steering fluid into the reservoir",
+   "from": "cooler pipe, front leg end",
+   "to": "power steering reservoir, second lower nipple",
+   "pages": [
+    2791
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.7,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      37.9,
+      -16.8,
+      -55.9
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      39.4,
+      -10.2,
+      -33.2
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     38.2,
+     -18.8,
+     -56
+    ],
+    [
+     37.7,
+     -15.6,
+     -55.9
+    ],
+    [
+     36.2,
+     -12.8,
+     -54.6
+    ],
+    [
+     34.7,
+     -11.3,
+     -52
+    ],
+    [
+     34.1,
+     -11.0,
+     -43.0
+    ],
+    [
+     34.5,
+     -11.0,
+     -38.8
+    ],
+    [
+     36.0,
+     -10.8,
+     -35.6
+    ],
+    [
+     38.4,
+     -10.4,
+     -34.0
+    ],
+    [
+     40.6,
+     -9.8,
+     -32.2
+    ]
+   ],
+   "end_a": [
+    38.2,
+    -18.8,
+    -56
+   ],
+   "end_b": [
+    40.6,
+    -9.8,
+    -32.2
+   ],
+   "fittings": [
+    {
+     "on": "power steering reservoir (in reservoirs_electrics)",
+     "at": [
+      40.6,
+      -9.8,
+      -32.2
+     ],
+     "dir": [
+      -0.6,
+      -0.1,
+      -0.7
+     ],
+     "d": 1.2,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "estimate",
+   "unsure": "Ends from page 2791, route estimated."
+  },
+  {
+   "id": "ac_flexible_hose_hi",
+   "name": "Flexible hose (HI)",
+   "number": null,
+   "carries": "hot high-pressure refrigerant gas, compressor to condenser",
+   "from": "A/C compressor, top port (block and one vertical bolt)",
+   "to": "condenser inlet block, driver side, low",
+   "pages": [
+    4895,
+    2840
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.6,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     19.4,
+     4,
+     -39.6
+    ],
+    [
+     19.4,
+     4,
+     -37.6
+    ],
+    [
+     20,
+     3.7,
+     -36
+    ],
+    [
+     21.6,
+     3,
+     -35.1
+    ],
+    [
+     23.4,
+     2.1,
+     -35.8
+    ],
+    [
+     24.5,
+     1.4,
+     -38
+    ],
+    [
+     24.9,
+     1.0,
+     -40.6
+    ],
+    [
+     25.5,
+     0.4,
+     -45.0
+    ],
+    [
+     27.2,
+     -1.4,
+     -48.6
+    ],
+    [
+     29.4,
+     -6.0,
+     -50.4
+    ],
+    [
+     30.2,
+     -11.0,
+     -50.6
+    ],
+    [
+     33.0,
+     -17.0,
+     -51.8
+    ],
+    [
+     35.2,
+     -22.0,
+     -52.3
+    ],
+    [
+     35.2,
+     -29.0,
+     -52.2
+    ],
+    [
+     34.6,
+     -34.0,
+     -51.4
+    ],
+    [
+     33.4,
+     -36.6,
+     -50.0
+    ]
+   ],
+   "end_a": [
+    19.4,
+    4,
+    -39.6
+   ],
+   "end_b": [
+    33.4,
+    -36.6,
+    -50.0
+   ],
+   "fittings": [
+    {
+     "on": "ac_compressor",
+     "at": [
+      19.4,
+      4,
+      -39.6
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 2.6,
+     "exists": false
+    },
+    {
+     "on": "condenser (not in the model)",
+     "at": [
+      33.4,
+      -36.6,
+      -50.0
+     ],
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "d": 2.2,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Ends and order are from pages 4895 and 2840. The first 8 cm loop and the last 6 cm are bare aluminium pipe, od 1.3, with crimps between. Route between is an estimate."
+  },
+  {
+   "id": "ac_high_side_charging_pipe",
+   "name": "High-pressure charging valve pipe (on the condenser)",
+   "number": null,
+   "carries": "high-pressure refrigerant, service port",
+   "from": "condenser inlet block, driver side",
+   "to": "high-pressure charging valve with grey cap marked H",
+   "pages": [
+    4895
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "bay_wiring line 477, castdk cap at (41,-27.5,-17.5)"
+   ],
+   "verdict": "new",
+   "od": 1.0,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     33.4,
+     -37.4,
+     -49.6
+    ],
+    [
+     33.6,
+     -37.6,
+     -44.0
+    ],
+    [
+     34.8,
+     -37.4,
+     -38.0
+    ],
+    [
+     37.0,
+     -35.8,
+     -34.6
+    ],
+    [
+     39.6,
+     -32.4,
+     -32.6
+    ],
+    [
+     41.0,
+     -28.9,
+     -30.8
+    ],
+    [
+     41.4,
+     -26.6,
+     -28.0
+    ]
+   ],
+   "end_a": [
+    33.4,
+    -37.4,
+    -49.6
+   ],
+   "end_b": [
+    41.4,
+    -26.6,
+    -28.0
+   ],
+   "fittings": [
+    {
+     "on": "condenser (not in the model)",
+     "at": [
+      33.4,
+      -37.4,
+      -49.6
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 1.6,
+     "exists": false
+    }
+   ],
+   "visible": "the cap, u 1180-1209 v 880-912, and the silver valve body under it",
+   "confidence": "seen",
+   "unsure": "The cap is seen. That it is the A/C high-side cap is a reading: H on the lid, about 2.1 cm wide, and page 4895 draws a riser with a capped valve at this corner. Replace the present 4.8 cm wide cap by one 2.1 cm wide, 2.2 tall, its foot at the pipe end, leaning to the driver side and front like the photo. The pipe below is an estimate."
+  },
+  {
+   "id": "ac_flexible_hose_lo",
+   "name": "Flexible hose (LO)",
+   "number": null,
+   "carries": "cold low-pressure refrigerant gas, evaporator back to compressor",
+   "from": "cooler pipe No. 2 joint, passenger fender under the coolant tank",
+   "to": "A/C compressor, driver-side port (block and one horizontal bolt)",
+   "pages": [
+    4895,
+    2840
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.9,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     -60.4,
+     0.6,
+     -23.8
+    ],
+    [
+     -59.6,
+     -1.8,
+     -24.9
+    ],
+    [
+     -55.23,
+     -7.47,
+     -25.6
+    ],
+    [
+     -52.44,
+     -11.32,
+     -25.8
+    ],
+    [
+     -49.24,
+     -15.58,
+     -26.6
+    ],
+    [
+     -47.6,
+     -19.4,
+     -28.6
+    ],
+    [
+     -46.44,
+     -22.78,
+     -30.4
+    ],
+    [
+     -40.6,
+     -30.4,
+     -31.6
+    ],
+    [
+     -38.6,
+     -33.0,
+     -32.6
+    ],
+    [
+     -35.6,
+     -33.9,
+     -33.6
+    ],
+    [
+     -29.0,
+     -34.1,
+     -36.2
+    ],
+    [
+     -10.0,
+     -34.1,
+     -43.6
+    ],
+    [
+     12.0,
+     -34.1,
+     -51.4
+    ],
+    [
+     22.0,
+     -34.1,
+     -54.0
+    ],
+    [
+     30.0,
+     -34.0,
+     -54.6
+    ],
+    [
+     34.8,
+     -32.4,
+     -54.4
+    ],
+    [
+     37.6,
+     -28.6,
+     -53.6
+    ],
+    [
+     37.6,
+     -21.0,
+     -53.4
+    ],
+    [
+     34.2,
+     -15.8,
+     -53.6
+    ],
+    [
+     31.2,
+     -10.0,
+     -52.8
+    ],
+    [
+     30.8,
+     -4.0,
+     -51.6
+    ],
+    [
+     28.6,
+     0.0,
+     -50.2
+    ],
+    [
+     24.0,
+     2.8,
+     -47.8
+    ],
+    [
+     20.0,
+     3.0,
+     -46.8
+    ]
+   ],
+   "end_a": [
+    -60.4,
+    0.6,
+    -23.8
+   ],
+   "end_b": [
+    20.0,
+    3.0,
+    -46.8
+   ],
+   "fittings": [
+    {
+     "on": "ac_cooler_pipe_2",
+     "at": [
+      -60.4,
+      0.6,
+      -23.8
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 2.6,
+     "exists": true
+    },
+    {
+     "on": "ac_compressor",
+     "at": [
+      20.0,
+      3.0,
+      -46.8
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 2.6,
+     "exists": false
+    }
+   ],
+   "visible": "not certain: a dark thicker tube shows beside the radiator at u 220-252 v 720-790, under the thin smooth tube",
+   "confidence": "estimate",
+   "unsure": "Both ends are from the manual. The run is an estimate: along the passenger fender, across between radiator and condenser, back under the radiator corner on the driver side. Low-pressure charging valve sits near the top crimp (page 4895). The first 6 cm and last 6 cm are aluminium pipe, od 1.6. The path sinks 0.8 cm into the invented floor rib (body, line 407, box at x -50): remove that rib."
+  },
+  {
+   "id": "ac_cooler_pipe_3",
+   "name": "Cooler pipe No. 3",
+   "number": null,
+   "carries": "high-pressure liquid refrigerant from the condenser",
+   "from": "condenser outlet by the built-in receiver, passenger side",
+   "to": "joint with cooler pipe No. 1 on the passenger fender bracket",
+   "pages": [
+    4895
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.95,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     -34.6,
+     -36.4,
+     -51.0
+    ],
+    [
+     -34.6,
+     -36.4,
+     -46.0
+    ],
+    [
+     -34.8,
+     -36.6,
+     -38.5
+    ],
+    [
+     -36.0,
+     -36.6,
+     -35.4
+    ],
+    [
+     -39.4,
+     -34.9,
+     -33.8
+    ],
+    [
+     -42.8,
+     -31.4,
+     -33.2
+    ],
+    [
+     -49.09,
+     -21.5,
+     -32.0
+    ],
+    [
+     -50.39,
+     -18.09,
+     -30.0
+    ],
+    [
+     -52.3,
+     -14.19,
+     -28.0
+    ],
+    [
+     -55.79,
+     -9.64,
+     -26.4
+    ],
+    [
+     -59.22,
+     -5.33,
+     -26.3
+    ],
+    [
+     -62.19,
+     -1.5,
+     -26.0
+    ],
+    [
+     -62.2,
+     0.2,
+     -24.4
+    ],
+    [
+     -62.0,
+     1.6,
+     -22.7
+    ]
+   ],
+   "end_a": [
+    -34.6,
+    -36.4,
+    -51.0
+   ],
+   "end_b": [
+    -62.0,
+    1.6,
+    -22.7
+   ],
+   "fittings": [
+    {
+     "on": "condenser (not in the model)",
+     "at": [
+      -34.6,
+      -36.4,
+      -51.0
+     ],
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "d": 1.8,
+     "exists": false
+    },
+    {
+     "on": "ac_cooler_pipe_1",
+     "at": [
+      -62.0,
+      1.6,
+      -22.7
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ],
+     "d": 2.0,
+     "exists": true
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "estimate",
+   "unsure": "Ends and shape order are from page 4895; the run is an estimate, kept under the harness so it stays hidden as in the photo. It touches the model floor edge (body line 407) at x -50: lower that floor by 1 cm."
+  },
+  {
+   "id": "ac_cooler_pipe_1",
+   "name": "Cooler pipe No. 1",
+   "number": null,
+   "carries": "high-pressure liquid refrigerant to the evaporator",
+   "from": "joint with cooler pipe No. 3 (block with nut; carries the refrigerant pressure switch)",
+   "to": "through the firewall, passenger side, to the evaporator (spring-lock coupling)",
+   "pages": [
+    4895,
+    4845,
+    4844
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.95,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     -62.0,
+     1.6,
+     -22.5
+    ],
+    [
+     -59.4,
+     4.8,
+     -22.5
+    ],
+    [
+     -52.0,
+     6.2,
+     -22.5
+    ],
+    [
+     -46.6,
+     7.6,
+     -24.0
+    ],
+    [
+     -42.4,
+     10.4,
+     -26.4
+    ],
+    [
+     -38.0,
+     14.6,
+     -27.4
+    ],
+    [
+     -33.8,
+     20.0,
+     -28.6
+    ],
+    [
+     -31.6,
+     25.0,
+     -29.8
+    ],
+    [
+     -31.0,
+     31.0,
+     -30.3
+    ],
+    [
+     -30.8,
+     37.0,
+     -30.3
+    ],
+    [
+     -30.6,
+     43.0,
+     -28.6
+    ],
+    [
+     -30.4,
+     49.0,
+     -26.4
+    ],
+    [
+     -30.4,
+     55.0,
+     -25.8
+    ]
+   ],
+   "end_a": [
+    -62.0,
+    1.6,
+    -22.5
+   ],
+   "end_b": [
+    -30.4,
+    55.0,
+    -25.8
+   ],
+   "fittings": [
+    {
+     "on": "ac_cooler_pipe_3",
+     "at": [
+      -62.0,
+      1.6,
+      -22.5
+     ],
+     "dir": [
+      0,
+      0,
+      -1
+     ],
+     "d": 2.0,
+     "exists": true
+    },
+    {
+     "on": "body (firewall)",
+     "at": [
+      -30.4,
+      55.0,
+      -25.8
+     ],
+     "dir": [
+      0,
+      -1,
+      0
+     ],
+     "d": 2.6,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "estimate",
+   "unsure": "Ends are from the manual. Route, along the inner side of the passenger strut tower, is an estimate. Refrigerant pressure switch: 1.9 cm plug standing up from the joint block at (-62,1.6,-21.5), hidden under the coolant tank."
+  },
+  {
+   "id": "ac_cooler_pipe_2",
+   "name": "Cooler pipe No. 2",
+   "number": null,
+   "carries": "low-pressure refrigerant gas from the evaporator",
+   "from": "through the firewall, passenger side, from the evaporator (spring-lock coupling)",
+   "to": "joint with the flexible hose (LO), passenger fender bracket",
+   "pages": [
+    4895
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.7,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     -27.6,
+     55.0,
+     -30.0
+    ],
+    [
+     -27.6,
+     48.0,
+     -30.6
+    ],
+    [
+     -27.6,
+     40.0,
+     -33.0
+    ],
+    [
+     -28.0,
+     33.0,
+     -33.6
+    ],
+    [
+     -29.4,
+     26.0,
+     -33.2
+    ],
+    [
+     -31.2,
+     20.0,
+     -32.0
+    ],
+    [
+     -33.4,
+     14.6,
+     -30.6
+    ],
+    [
+     -37.0,
+     9.0,
+     -29.8
+    ],
+    [
+     -41.4,
+     5.2,
+     -28.4
+    ],
+    [
+     -45.0,
+     3.8,
+     -25.6
+    ],
+    [
+     -48.2,
+     2.8,
+     -22.9
+    ],
+    [
+     -54.6,
+     2.9,
+     -22.5
+    ],
+    [
+     -58.6,
+     2.4,
+     -22.9
+    ],
+    [
+     -60.4,
+     0.6,
+     -23.8
+    ]
+   ],
+   "end_a": [
+    -27.6,
+    55.0,
+    -30.0
+   ],
+   "end_b": [
+    -60.4,
+    0.6,
+    -23.8
+   ],
+   "fittings": [
+    {
+     "on": "body (firewall)",
+     "at": [
+      -27.6,
+      55.0,
+      -30.0
+     ],
+     "dir": [
+      0,
+      -1,
+      0
+     ],
+     "d": 3.2,
+     "exists": false
+    },
+    {
+     "on": "ac_flexible_hose_lo",
+     "at": [
+      -60.4,
+      0.6,
+      -23.8
+     ],
+     "dir": [
+      0,
+      0,
+      -1
+     ],
+     "d": 2.6,
+     "exists": true
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "estimate",
+   "unsure": "Ends are from the manual, route is an estimate."
+  }
+ ],
+ "remove": [
+  {
+   "node": "misc_front line 468, first tube (18.5,3,-20.5 to 27,-10,-34)",
+   "why": "Made-up hose ending in mid-air. Replaced by ps_suction_hose and the pressure pipe."
+  },
+  {
+   "node": "bay_wiring line 477, castdk cap at (41,-27.5,-17.5)",
+   "why": "It is the high-side A/C charging cap and is drawn more than twice too big. Replaced by the cap on ac_high_side_charging_pipe. The loom on the same line is not in this system."
+  },
+  {
+   "node": "cowl_pipes, any use as an A/C line",
+   "why": "No A/C line crosses the cowl. See notes for what each tube is."
+  }
+ ],
+ "notes": [
+  "SIDES: the model is right. A/C compressor low on the driver side, power steering pump above it, exhaust and turbo also on the driver side; intake on the passenger side (pages 2840, 5108, 2008, photo 0223). The Atlas text that puts the power steering pump on the passenger side is wrong for this car.",
+  "Turbocharger position is wrong front to rear: now at y 0-8, real place is the rear third of the engine (page 2008, photo: air hose No. 3 goes down at y about 27). The two oil pipes here use the place given in air.json (centre housing y 29.5-34, shaft x 18.7 z -30). Move turbo, oil pipes and coolant pipes together.",
+  "CAPS, photo 0223 driver side. White tank with cap at u 1105 v 125: windshield washer tank (page 4082). Clear bottle with big black ribbed cap at u 1240 v 118: brake master cylinder reservoir. Smaller bottle with black cap at u 1372 v 118: clutch master cylinder reservoir. Black dome with winged cap at u 1200 v 680: power steering reservoir. Grey cap with H at u 1192 v 890: A/C high-side charging cap.",
+  "Power steering reservoir is lines 461 in reservoirs_electrics. It is a metal can with a dipstick in the plastic cap (Atlas; page 5111 shows the dipstick), number NC10-32-691 per Atlas. From the photo the dome is centred about (41.7,-9.3) with radius about 4.6, now (44.1,-9.3) and 5.6. It needs two nipples low on the inboard side at (39.6,-6.2,-31.6) and (40.6,-9.8,-32.2).",
+  "COWL (cowl_pipes lines 426-427). Gold pipe: brake booster vacuum pipe, from the hose at the intake side (u 575 v 60) to the clamp at u 1140 v 70; the thick rubber hose curling behind the brake reservoir is its booster hose. Thin black pipes: brake pipes from the ABS unit. Thin black cable from u 510 through the clip at u 850 to the firewall at u 1010 v 145: accelerator cable. None is an A/C line. Details belong to the brake and vacuum files.",
+  "The silver rippled strip along the cowl (u 400-1130, v 30-70) follows the edge of the sheet metal the whole way and has no fitting. It is not modelled as a pipe; I could not name it.",
+  "Thin smooth black tube at u 195-243 v 560-790: coolant.json takes it as the reserve tank hose, brake_clutch_wiring.json leaves it to A/C. It measures about 1.1-1.2 cm, the same as the hose at the radiator cap and too thin for the A/C low-pressure line, so I leave it to coolant. Not certain: at v 722 it enters a thicker sleeve, which could also be a hose crimp. If a new photo shows a metal crimp there, that tube is the A/C low-pressure line.",
+  "CONFLICT: fan_harness in brake_clutch_wiring.json starts at (-47.5,-17.9,-22.4); clearance to the A/C hose (LO) below it is now fine. Keep its first points at z -22.4 or higher.",
+  "Oil cooler: a coolant-cooled ring between the block and the oil filter, passenger side, under the intake manifold (page 6304). It has two hoses and both carry coolant (see coolant.json). There are no external oil cooler lines. The model has no filter or cooler; suggested axis pointing to the passenger side, cooler centre about (-15,13,-37), filter outboard of it.",
+  "No separate receiver/drier: on this car it is the upright can on the passenger end of the condenser (page 4895 drawing; Atlas says the same for 2001-05). The condenser is missing from the model: suggested x -33..33, y -38..-35, z -54..-18, receiver at x -34. The intercooler sits ahead of it.",
+  "Power steering pressure switch: single-wire plug on top of the pump, about (18.6,0.4,-21) (pages 5106, 5108). It is where the ribbed loom of small_hoses line 218 ends; see engine_harness_front.",
+  "Pump details from page 5108: outlet union stands up on the driver side just behind the pulley at (21.3,-0.4,-26); inlet pipe leaves the driver side lower down.",
+  "Compressor details from page 2840: HI port block on top at the rear (19.4,4,-39.6); LO port on the driver side at (20,3,-46.8).",
+  "The tube tails that build.py adds down to z -56 (lines 478-509) cross several of these paths (air_hose_1, overflow_hose, purge_canister). They are not real and must go. Clearances here were measured against the model without counting those tails.",
+  "Video clips and photos 0208, 0216, 0217, 0218, 0224 show no power steering, A/C or turbo oil line. Only the caps, the reservoir and the dipstick are seen, all in 0223, so no second view could be checked.",
+  "Where a hose joins a pipe the two paths overlap by 0.4-0.8 cm on purpose."
+ ]
+}

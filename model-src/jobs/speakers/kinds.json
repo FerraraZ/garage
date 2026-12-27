@@ -1,0 +1,13 @@
+{
+ "solid": [
+  "speaker_amp", "speaker_amp_cover", "speaker_amp_plug", "speaker_bracket_L", "speaker_bracket_R", "speaker_driver_L", "speaker_driver_R",
+  "speaker_end_cover_L", "speaker_end_cover_R", "speaker_grille_L", "speaker_grille_R", "speaker_housing", "speaker_lid", "speaker_net",
+  "speaker_net_strap", "speaker_plug_L", "speaker_plug_R"
+ ],
+ "fastener": [
+  "speaker_amp_screw", "speaker_body_bolts_L", "speaker_body_bolts_R", "speaker_bracket_bolts_L", "speaker_bracket_bolts_R"
+ ],
+ "soft": [
+  "speaker_car_connector", "speaker_car_harness", "speaker_connector", "speaker_harness"
+ ]
+}

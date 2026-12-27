@@ -1,0 +1,14 @@
+{
+ "solid": [
+  "belt_anchor_cover", "belt_bezel", "belt_buckle", "belt_guide", "belt_retractor", "belt_tongue", "belt_webbing", "seat_back", "seat_cushion",
+  "seat_frame", "seat_hinge_cover", "seat_recliner", "seat_recliner_cover", "seat_recliner_knuckle", "seat_recliner_lever", "seat_slide",
+  "trim_a_pillar", "trim_carpet", "trim_floor_mat", "trim_front_side", "trim_hbrake", "trim_hbrake_boot", "trim_header", "trim_map_light",
+  "trim_mirror", "trim_quarter", "trim_quarter_cover", "trim_rear_mat", "trim_scuff_plate", "trim_seaming_welt", "trim_seaming_welt_front",
+  "trim_visor", "trim_visor_label"
+ ],
+ "fastener": [
+  "belt_buckle_bolt", "belt_lower_bolt", "belt_retractor_bolt", "belt_retractor_screw", "belt_upper_bolt", "seat_bolts", "seat_frame_bolts",
+  "seat_hinge_bolt", "seat_recliner_bolts", "seat_recliner_cover_screw", "seat_recliner_knuckle_screw", "trim_carpet_fasteners",
+  "trim_front_side_fastener", "trim_hbrake_bolts", "trim_quarter_bolt", "trim_quarter_fastener", "trim_rear_mat_fasteners", "trim_visor_screws"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "floor_z": -54.75,
+ "seat_z": -48.75,
+ "shift": [
+  0,
+  0,
+  0
+ ],
+ "seat": {
+  "width": 48,
+  "x_mid": 37.5,
+  "cushion_front_y": 114,
+  "cushion_crown": [
+   121,
+   -29.25
+  ],
+  "cushion_rear_surface": [
+   164,
+   -37.25
+  ],
+  "turn_axis": [
+   167,
+   -34.75
+  ],
+  "back_angle_deg": 25,
+  "back_front_surface": [
+   [
+    166,
+    -35.75
+   ],
+   [
+    185,
+    6.25
+   ],
+   [
+    197,
+    32.25
+   ]
+  ],
+  "back_rear_limit": "y 203.5 below z 13 (windbreaker)",
+  "head_width": 27
+ },
+ "sill_top_z": -47.5,
+ "door_opening_y": [
+  75.6,
+  191.4
+ ]
+}

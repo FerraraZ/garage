@@ -1,0 +1,323 @@
+{
+ "trim.front_side": {
+  "a": "body",
+  "b": "trim_front_side",
+  "type": "face",
+  "at": [
+   69.3,
+   70,
+   -32
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   15,
+   25
+  ],
+  "src": "manual 4516; place from pedal_firewall",
+  "by": [
+   "trim_front_side_fastener"
+  ],
+  "note": "moved 14 forward and 2.3 out: at y 84 the closed door trim and speaker are in the way; now flat on the side of the footwell in front of the opening"
+ },
+ "trim.front_side_fastener": {
+  "a": "body",
+  "b": "trim_front_side_fastener",
+  "type": "plug",
+  "at": [
+   69.3,
+   64,
+   -21.4
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.7,
+  "src": "manual 4516",
+  "by": "itself",
+  "note": "moved with the panel: upper front corner"
+ },
+ "trim.front_side.clip_a": {
+  "a": "body",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   70.5,
+   -34
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4516 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip"
+ },
+ "trim.front_side.pin_b1": {
+  "a": "body",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   73.8,
+   -27.5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4516 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.front_side.pin_b2": {
+  "a": "body",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   71.5,
+   -37.5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4516 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.scuff": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "face",
+  "at": [
+   66,
+   131,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   9,
+   104
+  ],
+  "src": "manual 4520 (clips A, C, pin B)",
+  "by": "itself",
+  "note": "6 cm shorter at the rear: the carpet climbs over the sill there, under the foot of the quarter trim"
+ },
+ "trim.scuff.pin_b": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   64.6,
+   96,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4520 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.scuff.clip_c": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   64.6,
+   82,
+   -46.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520 (clip C), place estimate",
+  "by": "itself",
+  "note": "hook clip under the raised front end"
+ },
+ "trim.quarter": {
+  "a": "rear_wheelhouse_left",
+  "b": "trim_quarter",
+  "type": "face",
+  "at": [
+   66.5,
+   192,
+   -20
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   8,
+   35
+  ],
+  "src": "manual 4518",
+  "by": [
+   "trim_quarter_bolt",
+   "trim_quarter_fastener"
+  ],
+  "note": "moved 5 forward: behind y 197 the trim swings inboard round the belt retractor and cannot lie on x 66.5"
+ },
+ "trim.quarter.clip_a1": {
+  "a": "rear_wheelhouse_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.5,
+   192,
+   -17
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip"
+ },
+ "trim.quarter.clip_a2": {
+  "a": "rear_wheelhouse_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.5,
+   193,
+   -41.5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip"
+ },
+ "trim.quarter.pin_b1": {
+  "a": "sill_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.5,
+   177.5,
+   -43.6
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.quarter.pin_b2": {
+  "a": "rear_wheelhouse_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   64,
+   216,
+   -5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.quarter_cover": {
+  "a": "trim_quarter",
+  "b": "trim_quarter_cover",
+  "type": "face",
+  "at": [
+   64.9,
+   213.8,
+   1
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   2.4,
+   3.4
+  ],
+  "src": "manual 4518 (cover), place estimate",
+  "by": "itself",
+  "note": "small cap snapped into the shelf"
+ },
+ "trim.seaming_welt": {
+  "a": "rear_wheelhouse_left",
+  "b": "trim_seaming_welt",
+  "type": "face",
+  "at": [
+   69.6,
+   184,
+   -15
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 1,
+  "src": "manual 4518 step 3",
+  "by": "itself",
+  "note": "rubber edge pushed on the flange of the door opening; follows the rear edge from the scuff plate to the belt line"
+ },
+ "trim.seaming_welt.front": {
+  "a": "body",
+  "b": "trim_seaming_welt",
+  "type": "face",
+  "at": [
+   68.75,
+   76.9,
+   -26
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1,
+  "src": "photos 057 059 111",
+  "by": "itself",
+  "note": "the same rubber edge in front of the door, from the scuff plate up behind the dash"
+ }
+}

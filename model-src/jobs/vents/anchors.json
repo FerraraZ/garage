@@ -1,0 +1,1316 @@
+{
+ "vent_cl.dash": {
+  "a": "dash_upper",
+  "b": "vent_cl_ring",
+  "type": "face",
+  "on": "",
+  "at": [
+   6.5,
+   108.4,
+   5.4
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 7.6,
+  "open": false,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cl.dash_clip.1": {
+  "a": "dash_upper",
+  "b": "vent_cl_clips",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   -4.05,
+   -0.2781,
+   -0.1125
+  ],
+  "dir": [
+   0.0,
+   -0.927,
+   -0.375
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_cl.notch.1": {
+  "a": "vent_cl_housing",
+  "b": "vent_cl_clips",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   -3.41,
+   -1.1356,
+   -0.4594
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_cl.dash_clip.2": {
+  "a": "dash_upper",
+  "b": "vent_cl_clips",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   4.05,
+   -0.2781,
+   -0.1125
+  ],
+  "dir": [
+   0.0,
+   -0.927,
+   -0.375
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_cl.notch.2": {
+  "a": "vent_cl_housing",
+  "b": "vent_cl_clips",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   3.41,
+   -1.1356,
+   -0.4594
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_cl.ring": {
+  "a": "vent_cl_housing",
+  "b": "vent_cl_ring",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.8,
+  "pads": [
+   [
+    -2.2627,
+    -1.3584,
+    1.8914
+   ],
+   [
+    2.2627,
+    -1.3584,
+    1.8914
+   ],
+   [
+    2.2627,
+    0.3387,
+    -2.3039
+   ],
+   [
+    -2.2627,
+    0.3387,
+    -2.3039
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_cl.felt": {
+  "a": "vent_cl_housing",
+  "b": "vent_cl_felt",
+  "type": "face",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.7,
+  "open": false,
+  "pads": [
+   [
+    -2.0394,
+    -1.3821,
+    1.6409
+   ],
+   [
+    2.0394,
+    -1.3821,
+    1.6409
+   ],
+   [
+    2.0394,
+    0.1475,
+    -2.1403
+   ],
+   [
+    -2.0394,
+    0.1475,
+    -2.1403
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cl.ball": {
+  "a": "vent_cl_housing",
+  "b": "vent_cl_ball",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    0.1425,
+    -2.068
+   ],
+   [
+    -1.9705,
+    0.1425,
+    -2.068
+   ]
+  ],
+  "note": "turns in any direction round this point; rubs on the felt",
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_cl.ball.felt": {
+  "a": "vent_cl_felt",
+  "b": "vent_cl_ball",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    0.1425,
+    -2.068
+   ],
+   [
+    -1.9705,
+    0.1425,
+    -2.068
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_cl.ball.ring": {
+  "a": "vent_cl_ring",
+  "b": "vent_cl_ball",
+  "type": "rest",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.3,
+  "pads": [
+   [
+    -2.0073,
+    -0.4296,
+    1.9915
+   ],
+   [
+    2.0073,
+    -0.4296,
+    1.9915
+   ],
+   [
+    2.0073,
+    1.0758,
+    -1.7301
+   ],
+   [
+    -2.0073,
+    1.0758,
+    -1.7301
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cl.duct": {
+  "a": "vent_cl_housing",
+  "b": "vent_cl_duct",
+  "type": "bore",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -3.0592,
+   -1.2375
+  ],
+  "dir": [
+   0.0,
+   -0.927,
+   -0.375
+  ],
+  "size": 4.8,
+  "src": "estimate"
+ },
+ "vent_cl.pad_top": {
+  "a": "vent_cl_ball",
+  "b": "vent_cl_pad_top",
+  "type": "face",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -2.4271,
+   1.9775
+  ],
+  "dir": [
+   0.0,
+   -0.6217,
+   0.7832
+  ],
+  "size": [
+   1.5,
+   0.8
+  ],
+  "open": false,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cl.pad_bottom": {
+  "a": "vent_cl_ball",
+  "b": "vent_cl_pad_bottom",
+  "type": "face",
+  "on": "vent_cl.dash",
+  "at": [
+   0.0,
+   -0.3695,
+   -3.1088
+  ],
+  "dir": [
+   0.0,
+   0.0977,
+   -0.9952
+  ],
+  "size": [
+   1.5,
+   0.8
+  ],
+  "open": false,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cr.dash": {
+  "a": "dash_upper",
+  "b": "vent_cr_ring",
+  "type": "face",
+  "on": "",
+  "at": [
+   -6.5,
+   108.4,
+   5.4
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 7.6,
+  "open": false,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cr.dash_clip.1": {
+  "a": "dash_upper",
+  "b": "vent_cr_clips",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   -4.05,
+   -0.2781,
+   -0.1125
+  ],
+  "dir": [
+   0.0,
+   -0.927,
+   -0.375
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_cr.notch.1": {
+  "a": "vent_cr_housing",
+  "b": "vent_cr_clips",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   -3.41,
+   -1.1356,
+   -0.4594
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_cr.dash_clip.2": {
+  "a": "dash_upper",
+  "b": "vent_cr_clips",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   4.05,
+   -0.2781,
+   -0.1125
+  ],
+  "dir": [
+   0.0,
+   -0.927,
+   -0.375
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_cr.notch.2": {
+  "a": "vent_cr_housing",
+  "b": "vent_cr_clips",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   3.41,
+   -1.1356,
+   -0.4594
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_cr.ring": {
+  "a": "vent_cr_housing",
+  "b": "vent_cr_ring",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.8,
+  "pads": [
+   [
+    -2.2627,
+    -1.3584,
+    1.8914
+   ],
+   [
+    2.2627,
+    -1.3584,
+    1.8914
+   ],
+   [
+    2.2627,
+    0.3387,
+    -2.3039
+   ],
+   [
+    -2.2627,
+    0.3387,
+    -2.3039
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_cr.felt": {
+  "a": "vent_cr_housing",
+  "b": "vent_cr_felt",
+  "type": "face",
+  "on": "vent_cr.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.7,
+  "open": false,
+  "pads": [
+   [
+    -2.0394,
+    -1.3821,
+    1.6409
+   ],
+   [
+    2.0394,
+    -1.3821,
+    1.6409
+   ],
+   [
+    2.0394,
+    0.1475,
+    -2.1403
+   ],
+   [
+    -2.0394,
+    0.1475,
+    -2.1403
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cr.ball": {
+  "a": "vent_cr_housing",
+  "b": "vent_cr_ball",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    0.1425,
+    -2.068
+   ],
+   [
+    -1.9705,
+    0.1425,
+    -2.068
+   ]
+  ],
+  "note": "turns in any direction round this point; rubs on the felt",
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_cr.ball.felt": {
+  "a": "vent_cr_felt",
+  "b": "vent_cr_ball",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    -1.3354,
+    1.5854
+   ],
+   [
+    1.9705,
+    0.1425,
+    -2.068
+   ],
+   [
+    -1.9705,
+    0.1425,
+    -2.068
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_cr.ball.ring": {
+  "a": "vent_cr_ring",
+  "b": "vent_cr_ball",
+  "type": "rest",
+  "on": "vent_cr.dash",
+  "at": [
+   0.0,
+   -0.6489,
+   -0.2625
+  ],
+  "dir": [
+   0.0,
+   0.927,
+   0.375
+  ],
+  "size": 0.3,
+  "pads": [
+   [
+    -2.0073,
+    -0.4296,
+    1.9915
+   ],
+   [
+    2.0073,
+    -0.4296,
+    1.9915
+   ],
+   [
+    2.0073,
+    1.0758,
+    -1.7301
+   ],
+   [
+    -2.0073,
+    1.0758,
+    -1.7301
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_cr.duct": {
+  "a": "vent_cr_housing",
+  "b": "vent_cr_duct",
+  "type": "bore",
+  "on": "vent_cr.dash",
+  "at": [
+   0.0,
+   -3.0592,
+   -1.2375
+  ],
+  "dir": [
+   0.0,
+   -0.927,
+   -0.375
+  ],
+  "size": 4.8,
+  "src": "estimate"
+ },
+ "vent_l.dash": {
+  "a": "dash_upper",
+  "b": "vent_l_ring",
+  "type": "face",
+  "on": "",
+  "at": [
+   58.8,
+   105.3,
+   2.4
+  ],
+  "dir": [
+   -0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 7.6,
+  "open": false,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_l.dash_clip.1": {
+  "a": "dash_upper",
+  "b": "vent_l_clips",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   -3.9329,
+   -1.0078,
+   -0.0962
+  ],
+  "dir": [
+   0.1703,
+   -0.9318,
+   -0.3206
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_l.notch.1": {
+  "a": "vent_l_housing",
+  "b": "vent_l_clips",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   -3.1458,
+   -1.7546,
+   -0.3927
+  ],
+  "dir": [
+   -0.9837,
+   -0.1798,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_l.dash_clip.2": {
+  "a": "dash_upper",
+  "b": "vent_l_clips",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   4.0351,
+   0.4487,
+   -0.0962
+  ],
+  "dir": [
+   0.1703,
+   -0.9318,
+   -0.3206
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_l.notch.2": {
+  "a": "vent_l_housing",
+  "b": "vent_l_clips",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   3.5631,
+   -0.5282,
+   -0.3927
+  ],
+  "dir": [
+   0.9837,
+   0.1798,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_l.ring": {
+  "a": "vent_l_housing",
+  "b": "vent_l_ring",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   -0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.8,
+  "pads": [
+   [
+    -2.0017,
+    -1.633,
+    1.967
+   ],
+   [
+    2.45,
+    -0.8192,
+    1.967
+   ],
+   [
+    2.1891,
+    0.608,
+    -2.3196
+   ],
+   [
+    -2.2626,
+    -0.2057,
+    -2.3196
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_l.felt": {
+  "a": "vent_l_housing",
+  "b": "vent_l_felt",
+  "type": "face",
+  "on": "vent_l.dash",
+  "at": [
+   0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   -0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.7,
+  "open": false,
+  "pads": [
+   [
+    -1.7751,
+    -1.6304,
+    1.7182
+   ],
+   [
+    2.2372,
+    -0.8969,
+    1.7182
+   ],
+   [
+    2.002,
+    0.3894,
+    -2.1452
+   ],
+   [
+    -2.0103,
+    -0.344,
+    -2.1452
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_l.ball": {
+  "a": "vent_l_housing",
+  "b": "vent_l_ball",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   -0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -1.7152,
+    -1.5753,
+    1.6602
+   ],
+   [
+    2.1616,
+    -0.8666,
+    1.6602
+   ],
+   [
+    1.9344,
+    0.3763,
+    -2.0728
+   ],
+   [
+    -1.9424,
+    -0.3324,
+    -2.0728
+   ]
+  ],
+  "note": "turns in any direction round this point; rubs on the felt",
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_l.ball.felt": {
+  "a": "vent_l_felt",
+  "b": "vent_l_ball",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   -0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -1.7152,
+    -1.5753,
+    1.6602
+   ],
+   [
+    2.1616,
+    -0.8666,
+    1.6602
+   ],
+   [
+    1.9344,
+    0.3763,
+    -2.0728
+   ],
+   [
+    -1.9424,
+    -0.3324,
+    -2.0728
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_l.ball.ring": {
+  "a": "vent_l_ring",
+  "b": "vent_l_ball",
+  "type": "rest",
+  "on": "vent_l.dash",
+  "at": [
+   0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   -0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.3,
+  "pads": [
+   [
+    -1.9182,
+    -0.6693,
+    2.013
+   ],
+   [
+    2.0309,
+    0.0526,
+    2.013
+   ],
+   [
+    1.7995,
+    1.3187,
+    -1.7896
+   ],
+   [
+    -2.1496,
+    0.5968,
+    -1.7896
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_l.duct": {
+  "a": "vent_l_housing",
+  "b": "vent_l_duct",
+  "type": "bore",
+  "on": "vent_l.dash",
+  "at": [
+   0.5621,
+   -3.0748,
+   -1.058
+  ],
+  "dir": [
+   0.1703,
+   -0.9318,
+   -0.3206
+  ],
+  "size": 4.8,
+  "src": "estimate"
+ },
+ "vent_r.dash": {
+  "a": "dash_upper",
+  "b": "vent_r_ring",
+  "type": "face",
+  "on": "",
+  "at": [
+   -58.8,
+   105.3,
+   2.4
+  ],
+  "dir": [
+   0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 7.6,
+  "open": false,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_r.dash_clip.1": {
+  "a": "dash_upper",
+  "b": "vent_r_clips",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   -4.0351,
+   0.4487,
+   -0.0962
+  ],
+  "dir": [
+   -0.1703,
+   -0.9318,
+   -0.3206
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_r.notch.1": {
+  "a": "vent_r_housing",
+  "b": "vent_r_clips",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   -3.5631,
+   -0.5282,
+   -0.3927
+  ],
+  "dir": [
+   -0.9837,
+   0.1798,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_r.dash_clip.2": {
+  "a": "dash_upper",
+  "b": "vent_r_clips",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   3.9329,
+   -1.0078,
+   -0.0962
+  ],
+  "dir": [
+   -0.1703,
+   -0.9318,
+   -0.3206
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ },
+ "vent_r.notch.2": {
+  "a": "vent_r_housing",
+  "b": "vent_r_clips",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   3.1458,
+   -1.7546,
+   -0.3927
+  ],
+  "dir": [
+   0.9837,
+   -0.1798,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "vent_r.ring": {
+  "a": "vent_r_housing",
+  "b": "vent_r_ring",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "dir": [
+   0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.8,
+  "pads": [
+   [
+    -2.45,
+    -0.8192,
+    1.967
+   ],
+   [
+    2.0017,
+    -1.633,
+    1.967
+   ],
+   [
+    2.2626,
+    -0.2057,
+    -2.3196
+   ],
+   [
+    -2.1891,
+    0.608,
+    -2.3196
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_r.felt": {
+  "a": "vent_r_housing",
+  "b": "vent_r_felt",
+  "type": "face",
+  "on": "vent_r.dash",
+  "at": [
+   -0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.7,
+  "open": false,
+  "pads": [
+   [
+    -2.2372,
+    -0.8969,
+    1.7182
+   ],
+   [
+    1.7751,
+    -1.6304,
+    1.7182
+   ],
+   [
+    2.0103,
+    -0.344,
+    -2.1452
+   ],
+   [
+    -2.002,
+    0.3894,
+    -2.1452
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_r.ball": {
+  "a": "vent_r_housing",
+  "b": "vent_r_ball",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   -0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -2.1616,
+    -0.8666,
+    1.6602
+   ],
+   [
+    1.7152,
+    -1.5753,
+    1.6602
+   ],
+   [
+    1.9424,
+    -0.3324,
+    -2.0728
+   ],
+   [
+    -1.9344,
+    0.3763,
+    -2.0728
+   ]
+  ],
+  "note": "turns in any direction round this point; rubs on the felt",
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_r.ball.felt": {
+  "a": "vent_r_felt",
+  "b": "vent_r_ball",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   -0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.7,
+  "pads": [
+   [
+    -2.1616,
+    -0.8666,
+    1.6602
+   ],
+   [
+    1.7152,
+    -1.5753,
+    1.6602
+   ],
+   [
+    1.9424,
+    -0.3324,
+    -2.0728
+   ],
+   [
+    -1.9344,
+    0.3763,
+    -2.0728
+   ]
+  ],
+  "src": "estimate",
+  "by": "rests"
+ },
+ "vent_r.ball.ring": {
+  "a": "vent_r_ring",
+  "b": "vent_r_ball",
+  "type": "rest",
+  "on": "vent_r.dash",
+  "at": [
+   -0.1192,
+   -0.6522,
+   -0.2244
+  ],
+  "dir": [
+   0.1703,
+   0.9318,
+   0.3206
+  ],
+  "size": 0.3,
+  "pads": [
+   [
+    -2.0309,
+    0.0526,
+    2.013
+   ],
+   [
+    1.9182,
+    -0.6693,
+    2.013
+   ],
+   [
+    2.1496,
+    0.5968,
+    -1.7896
+   ],
+   [
+    -1.7995,
+    1.3187,
+    -1.7896
+   ]
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "vent_r.duct": {
+  "a": "vent_r_housing",
+  "b": "vent_r_duct",
+  "type": "bore",
+  "on": "vent_r.dash",
+  "at": [
+   -0.5621,
+   -3.0748,
+   -1.058
+  ],
+  "dir": [
+   -0.1703,
+   -0.9318,
+   -0.3206
+  ],
+  "size": 4.8,
+  "src": "estimate"
+ }
+}

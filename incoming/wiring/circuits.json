@@ -1,0 +1,761 @@
+{
+ "soundRear": {
+  "path": [
+   "dash_radio",
+   "dash_radio_plug",
+   "wire_i_rear_signal",
+   "wire_x05_i",
+   "wire_x05_f",
+   "wire_f_rear_signal",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "wire_r_signal",
+   "speaker_car_harness",
+   "speaker_car_connector",
+   "speaker_connector",
+   "speaker_harness",
+   "speaker_amp_plug",
+   "speaker_amp"
+  ],
+  "wires": [
+   [
+    "L/Y",
+    "Y",
+    "G/O",
+    "G/B"
+   ],
+   [
+    "L/Y",
+    "Y",
+    "G/O",
+    "G/B"
+   ],
+   [
+    "L/Y",
+    "Y",
+    "G/O",
+    "G/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "soundRear/Driver’s side speaker": {
+  "path": [
+   "speaker_amp",
+   "speaker_amp_plug",
+   "speaker_harness",
+   "speaker_plug_L",
+   "speaker_driver_L"
+  ],
+  "wires": [],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "soundRear/Passenger’s side speaker": {
+  "path": [
+   "speaker_amp",
+   "speaker_amp_plug",
+   "speaker_harness",
+   "speaker_plug_R",
+   "speaker_driver_R"
+  ],
+  "wires": [],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "soundDoors": {
+  "path": [
+   "dash_radio",
+   "dash_radio_plug",
+   "wire_i_door_signal",
+   "wire_amp_plug",
+   "wire_amp"
+  ],
+  "wires": [
+   [
+    "B",
+    "G",
+    "R",
+    "W"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "soundDoors/Driver’s door": {
+  "path": [
+   "wire_amp",
+   "wire_amp_plug",
+   "wire_i_door_left",
+   "wire_x05_i",
+   "wire_x05_f",
+   "wire_f_door_left",
+   "wire_x10",
+   "wire_d_speaker",
+   "door_speaker_connector",
+   "door_speaker"
+  ],
+  "wires": [
+   [
+    "Y/G",
+    "G"
+   ],
+   [
+    "Y/G",
+    "G"
+   ],
+   [
+    "Y/G",
+    "G"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "soundDoors/Passenger’s door": {
+  "path": [
+   "wire_amp",
+   "wire_amp_plug",
+   "wire_i_door_right",
+   "wire_x06_i",
+   "wire_x06_f",
+   "wire_f_door_right",
+   "wire_x10_r",
+   "wire_d_speaker_r",
+   "door_speaker_connector_r",
+   "door_speaker_r"
+  ],
+  "wires": [
+   [
+    "Y/R",
+    "Y/B"
+   ],
+   [
+    "Y/R",
+    "Y/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "ampPower": {
+  "path": [
+   "fuse_box",
+   "wire_f_feed",
+   "wire_fuse_block",
+   "wire_fuse_audio",
+   "wire_fuse_block",
+   "wire_f_audio",
+   "wire_x05_f",
+   "wire_x05_i",
+   "wire_i_relay_feed",
+   "wire_relay_plug",
+   "wire_relay"
+  ],
+  "wires": [
+   [
+    "R/G"
+   ],
+   [
+    "R"
+   ],
+   [
+    "R"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "ampPower/Door speaker amplifier": {
+  "path": [
+   "wire_relay",
+   "wire_relay_plug",
+   "wire_i_amp_power",
+   "wire_amp_plug",
+   "wire_amp"
+  ],
+  "wires": [
+   [
+    "L/O"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "ampPower/Windbreaker amplifier": {
+  "path": [
+   "wire_relay",
+   "wire_relay_plug",
+   "wire_i_amp_power",
+   "wire_i_rear_power",
+   "wire_x05_i",
+   "wire_x05_f",
+   "wire_f_rear_power",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "wire_r_power",
+   "speaker_car_harness",
+   "speaker_car_connector",
+   "speaker_connector",
+   "speaker_harness",
+   "speaker_amp_plug",
+   "speaker_amp"
+  ],
+  "wires": [
+   [
+    "L/O"
+   ],
+   [
+    "L/O"
+   ],
+   [
+    "L/O"
+   ],
+   [
+    "L/O"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "ampSwitch": {
+  "path": [
+   "dash_radio",
+   "dash_radio_plug",
+   "wire_i_turn_on",
+   "wire_relay_plug",
+   "wire_relay"
+  ],
+  "wires": [
+   [
+    "LG/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "ampSwitch/Relay ground": {
+  "path": [
+   "wire_relay",
+   "wire_relay_plug",
+   "wire_i_relay_ground",
+   "wire_ground_dash"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "radioPower/Always on": {
+  "path": [
+   "fuse_box",
+   "wire_f_room_feed",
+   "wire_fuse_block",
+   "wire_fuse_room",
+   "wire_fuse_block",
+   "wire_f_radio_battery",
+   "wire_x05_f",
+   "wire_x05_i",
+   "wire_i_radio_battery",
+   "dash_radio_plug",
+   "dash_radio"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ],
+   [
+    "L/R"
+   ],
+   [
+    "L/R"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "radioPower/On with the key": {
+  "path": [
+   "fuse_box",
+   "wire_f_key_feed",
+   "wire_x03",
+   "wire_f_key",
+   "wire_fuse_block",
+   "wire_fuse_radio",
+   "wire_fuse_block",
+   "wire_f_radio_key",
+   "wire_x05_f",
+   "wire_x05_i",
+   "wire_i_radio_key",
+   "dash_radio_plug",
+   "dash_radio"
+  ],
+  "wires": [
+   [
+    "W/R"
+   ],
+   [
+    "B/W"
+   ],
+   [
+    "L/B"
+   ],
+   [
+    "L/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "audioGrounds/Windbreaker amplifier": {
+  "path": [
+   "speaker_amp",
+   "speaker_amp_plug",
+   "speaker_harness",
+   "speaker_connector",
+   "speaker_car_connector",
+   "speaker_car_harness",
+   "wire_r_ground",
+   "wire_x07_rear",
+   "wire_x07_f",
+   "wire_f_rear_ground",
+   "wire_x05_f",
+   "wire_x05_i",
+   "wire_i_rear_ground",
+   "wire_ground_console"
+  ],
+  "wires": [
+   [
+    "B"
+   ],
+   [
+    "B"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "audioGrounds/Radio": {
+  "path": [
+   "dash_radio",
+   "dash_radio_plug",
+   "wire_i_radio_ground",
+   "wire_ground_console"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "audioGrounds/Audio relay": {
+  "path": [
+   "wire_relay",
+   "wire_relay_plug",
+   "wire_i_relay_ground",
+   "wire_ground_dash"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "windowPower": {
+  "path": [
+   "fuse_box",
+   "wire_f_key_feed",
+   "wire_x03",
+   "wire_f_window_feed",
+   "wire_fuse_block",
+   "wire_fuse_window",
+   "wire_fuse_block",
+   "wire_f_window_power",
+   "door_window_switch_connector",
+   "door_window_switch"
+  ],
+  "wires": [
+   [
+    "W/R"
+   ],
+   [
+    "B/R"
+   ],
+   [
+    "BR"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "windowPower/Ground": {
+  "path": [
+   "door_window_switch",
+   "door_window_switch_connector",
+   "wire_f_window_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "windowMotors/Driver’s door": {
+  "path": [
+   "door_window_switch",
+   "door_window_switch_connector",
+   "wire_f_window_left",
+   "wire_x10",
+   "door_grommet",
+   "door_harness",
+   "door_window_motor_connector",
+   "door_window_motor"
+  ],
+  "wires": [
+   [
+    "W/R",
+    "G/R"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "windowMotors/Passenger’s door": {
+  "path": [
+   "door_window_switch",
+   "door_window_switch_connector",
+   "wire_f_window_right",
+   "wire_x10_r",
+   "door_grommet_r",
+   "door_harness_r",
+   "door_window_motor_connector_r",
+   "door_window_motor_r"
+  ],
+  "wires": [
+   [
+    "R/G",
+    "R/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockPower": {
+  "path": [
+   "fuse_box",
+   "wire_f_feed",
+   "wire_fuse_block",
+   "wire_fuse_lock",
+   "wire_fuse_block",
+   "wire_f_lock_power",
+   "lock_module_plug",
+   "lock_module"
+  ],
+  "wires": [
+   [
+    "R/G"
+   ],
+   [
+    "O"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockPower/Ground": {
+  "path": [
+   "lock_module",
+   "lock_module_plug",
+   "wire_f_lock_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockPower/Second ground": {
+  "path": [
+   "lock_module",
+   "lock_module_plug"
+  ],
+  "wires": [],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockMotors/Driver’s door": {
+  "path": [
+   "lock_module",
+   "lock_module_plug",
+   "wire_f_lock_left",
+   "wire_x10",
+   "wire_d_lock",
+   "lock_actuator_plug",
+   "lock_actuator"
+  ],
+  "wires": [
+   [
+    "LG",
+    "R/Y"
+   ],
+   [
+    "LG",
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockMotors/Passenger’s door": {
+  "path": [
+   "lock_module",
+   "lock_module_plug",
+   "wire_f_lock_right",
+   "wire_x10_r",
+   "wire_d_lock_r",
+   "lock_actuator_plug_r",
+   "lock_actuator_r"
+  ],
+  "wires": [
+   [
+    "L/Y",
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockSwitches/Driver’s key": {
+  "path": [
+   "lock_key_switch",
+   "lock_key_switch_plug",
+   "wire_d_key",
+   "wire_x10",
+   "wire_f_lock_signal",
+   "lock_module_plug",
+   "lock_module"
+  ],
+  "wires": [
+   [
+    "R/L",
+    "B"
+   ],
+   [
+    "V",
+    "R/L"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockSwitches/Lock switch": {
+  "path": [
+   "lock_switch",
+   "wire_d_lock_switch",
+   "wire_x10",
+   "wire_f_lock_signal",
+   "lock_module_plug",
+   "lock_module"
+  ],
+  "wires": [
+   [
+    "V",
+    "B"
+   ],
+   [
+    "V",
+    "R/L"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockSwitches/Passenger’s key": {
+  "path": [
+   "lock_key_switch_r",
+   "lock_key_switch_plug_r",
+   "wire_d_key_r",
+   "wire_x10_r",
+   "wire_f_lock_signal_right",
+   "lock_module_plug",
+   "lock_module"
+  ],
+  "wires": [
+   [
+    "V"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockSwitches/Remote": {
+  "path": [
+   "lock_module_plug",
+   "lock_module"
+  ],
+  "wires": [],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockSwitches/Driver’s side ground": {
+  "path": [
+   "lock_key_switch",
+   "lock_key_switch_plug",
+   "wire_d_key",
+   "wire_x10"
+  ],
+  "wires": [
+   [
+    "R/L",
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "lockSwitches/Passenger’s side ground": {
+  "path": [
+   "lock_key_switch_r",
+   "lock_key_switch_plug_r",
+   "wire_d_key_r",
+   "wire_x10_r",
+   "wire_f_key_ground_right",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "mirrorPower": {
+  "path": [
+   "fuse_box",
+   "wire_f_key_feed",
+   "wire_x03",
+   "wire_f_key",
+   "wire_fuse_block",
+   "wire_fuse_radio",
+   "wire_fuse_block",
+   "wire_f_radio_key",
+   "wire_x05_f",
+   "wire_x05_i",
+   "wire_i_radio_key",
+   "wire_i_mirror_power",
+   "mirror_switch_connector",
+   "mirror_switch"
+  ],
+  "wires": [
+   [
+    "W/R"
+   ],
+   [
+    "B/W"
+   ],
+   [
+    "L/B"
+   ],
+   [
+    "L/B"
+   ],
+   [
+    "L/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "mirrorPower/Ground": {
+  "path": [
+   "mirror_switch",
+   "mirror_switch_connector",
+   "wire_i_mirror_ground",
+   "wire_i_relay_ground",
+   "wire_ground_dash"
+  ],
+  "wires": [
+   [
+    "B"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "mirrorMotors/Driver’s mirror": {
+  "path": [
+   "mirror_switch",
+   "mirror_switch_connector",
+   "wire_i_mirror_left",
+   "wire_x05_i",
+   "wire_x05_f",
+   "wire_f_mirror_left",
+   "wire_x10",
+   "door_grommet",
+   "door_harness",
+   "mirror_door_connector",
+   "mirror_connector",
+   "mirror_cable",
+   "mirror_head_wires",
+   "mirror_actuator"
+  ],
+  "wires": [
+   [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "mirrorMotors/Passenger’s mirror": {
+  "path": [
+   "mirror_switch",
+   "mirror_switch_connector",
+   "wire_i_mirror_right",
+   "wire_x06_i",
+   "wire_x06_f",
+   "wire_f_mirror_right",
+   "wire_x10_r",
+   "door_grommet_r",
+   "door_harness_r",
+   "mirror_door_connector_r",
+   "mirror_connector_r",
+   "mirror_cable_r",
+   "mirror_head_wires_r",
+   "mirror_actuator_r"
+  ],
+  "wires": [
+   [
+    "LG/R",
+    "BR/B"
+   ],
+   [
+    "LG/R",
+    "BR/B"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ },
+ "mirrorMotors/Wire shared by both mirrors": {
+  "path": [
+   "mirror_switch",
+   "mirror_switch_connector",
+   "wire_i_mirror_left",
+   "wire_x05_i",
+   "wire_x05_f",
+   "wire_f_mirror_left",
+   "wire_f_mirror_common",
+   "wire_x10_r"
+  ],
+  "wires": [
+   [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   [
+    "BR"
+   ]
+  ],
+  "src": "manual 3607-3609, 3612-3614"
+ }
+}

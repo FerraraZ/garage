@@ -1,0 +1,4498 @@
+{
+ "lines": [
+  {
+   "id": "wastegate_pressure_hose",
+   "name": "Vacuum hose, air pipe No.6 to wastegate line tee",
+   "number": null,
+   "carries": "boost pressure (signal)",
+   "from": "small nipple on air pipe No.6 (moulded elbow at throttle body), the one above the air bypass hose nipple",
+   "to": "left arm of the plastic tee in front of the timing cover",
+   "pages": [
+    5657,
+    2198,
+    2282
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "0224"
+   ],
+   "nodes": [
+    "idle_air_hose (l.209-210)",
+    "small_hoses l.217 first 4 points",
+    "small_hoses l.219 first clamp"
+   ],
+   "verdict": "reshape",
+   "od": 1.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -17.9,
+      -7.63,
+      -8.83
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      2.86,
+      -8.55,
+      -10.87
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -18.94,
+     -7.45,
+     -9.4
+    ],
+    [
+     -17.28,
+     -7.72,
+     -8.52
+    ],
+    [
+     -15.58,
+     -7.81,
+     -7.96
+    ],
+    [
+     -13.84,
+     -7.81,
+     -7.67
+    ],
+    [
+     -12.18,
+     -8.17,
+     -7.48
+    ],
+    [
+     -10.62,
+     -8.95,
+     -7.27
+    ],
+    [
+     -9.06,
+     -9.96,
+     -7.0
+    ],
+    [
+     -7.43,
+     -10.79,
+     -6.84
+    ],
+    [
+     -5.79,
+     -11.28,
+     -6.65
+    ],
+    [
+     -4.15,
+     -11.35,
+     -6.65
+    ],
+    [
+     -2.56,
+     -11.08,
+     -7.0
+    ],
+    [
+     -1.1,
+     -10.61,
+     -7.8
+    ],
+    [
+     0.33,
+     -9.97,
+     -8.88
+    ],
+    [
+     1.71,
+     -9.25,
+     -9.99
+    ],
+    [
+     2.85,
+     -8.56,
+     -10.86
+    ],
+    [
+     4.3,
+     -8.4,
+     -11.25
+    ]
+   ],
+   "end_a": [
+    -18.94,
+    -7.45,
+    -9.4
+   ],
+   "end_b": [
+    4.3,
+    -8.4,
+    -11.25
+   ],
+   "fittings": [
+    {
+     "on": "throttle_elbow",
+     "at": [
+      -18.94,
+      -7.45,
+      -9.4
+     ],
+     "dir": [
+      0.87,
+      -0.15,
+      0.48
+     ],
+     "d": 1.0,
+     "exists": false
+    },
+    {
+     "on": "plastic tee (new part)",
+     "at": [
+      4.3,
+      -8.4,
+      -11.25
+     ],
+     "dir": [
+      -0.97,
+      -0.08,
+      0.23
+     ],
+     "d": 0.9,
+     "exists": false
+    }
+   ],
+   "visible": "whole run; first 2 cm at the elbow is hidden behind the bypass vacuum hose",
+   "confidence": "seen",
+   "unsure": "Has a thicker sleeve (OD 1.8) for its last 8 cm, from about (-3.0,-10.8,-6.6) to 2 cm before the tee."
+  },
+  {
+   "id": "wastegate_actuator_hose",
+   "name": "Vacuum hose, tee to wastegate actuator",
+   "number": null,
+   "carries": "boost pressure (signal)",
+   "from": "right arm of the plastic tee",
+   "to": "nipple of the wastegate actuator, on the turbo",
+   "pages": [
+    5657,
+    2198,
+    5677
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "video 0222_011",
+    "video 0222_012"
+   ],
+   "nodes": [
+    "small_hoses l.217 (rest)",
+    "small_hoses l.219 second clamp"
+   ],
+   "verdict": "reshape",
+   "od": 1.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      6.62,
+      -8.05,
+      -11.96
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      25.4,
+      -1.06,
+      -25.4
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      14.79,
+      -5.12,
+      -12.85
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     5.9,
+     -8.4,
+     -11.55
+    ],
+    [
+     7.36,
+     -7.6,
+     -12.42
+    ],
+    [
+     8.47,
+     -6.28,
+     -13.43
+    ],
+    [
+     10.13,
+     -5.29,
+     -13.79
+    ],
+    [
+     12.16,
+     -5.15,
+     -13.56
+    ],
+    [
+     14.16,
+     -5.35,
+     -12.96
+    ],
+    [
+     15.55,
+     -4.58,
+     -12.78
+    ],
+    [
+     16.91,
+     -2.81,
+     -12.88
+    ],
+    [
+     18.78,
+     -1.16,
+     -12.71
+    ],
+    [
+     20.69,
+     -0.32,
+     -12.39
+    ],
+    [
+     22.43,
+     -0.4,
+     -12.66
+    ],
+    [
+     23.84,
+     -0.98,
+     -13.69
+    ],
+    [
+     24.75,
+     -1.29,
+     -15.66
+    ],
+    [
+     25.25,
+     -1.31,
+     -18.43
+    ],
+    [
+     25.39,
+     -1.23,
+     -22.04
+    ],
+    [
+     25.4,
+     -1.0,
+     -26.4
+    ]
+   ],
+   "end_a": [
+    5.9,
+    -8.4,
+    -11.55
+   ],
+   "end_b": [
+    25.4,
+    -1.0,
+    -26.4
+   ],
+   "fittings": [
+    {
+     "on": "plastic tee (new part)",
+     "at": [
+      5.9,
+      -8.4,
+      -11.55
+     ],
+     "dir": [
+      0.8,
+      0.39,
+      -0.46
+     ],
+     "d": 0.9,
+     "exists": false
+    },
+    {
+     "on": "wastegate actuator (new part)",
+     "at": [
+      25.4,
+      -1.0,
+      -26.4
+     ],
+     "dir": [
+      0.0,
+      -0.06,
+      1.0
+     ],
+     "d": 0.8,
+     "exists": false
+    }
+   ],
+   "visible": "tee to the back of the bellows, then from beside the bellows (clamp and square clip) to where it goes behind the woven air hose",
+   "confidence": "seen",
+   "unsure": "From x=19 on it is behind the woven hose: that part and the actuator position follow the routing diagram, estimated. The diagram draws a thin steel pipe in the middle of this run; photo shows a hose joint (clamp) at about (14.9,-5.3,-12.8)."
+  },
+  {
+   "id": "wastegate_valve_hose",
+   "name": "Vacuum hose, tee to wastegate regulating valve",
+   "number": null,
+   "carries": "boost pressure (signal)",
+   "from": "lower port of the turbocharger wastegate regulating valve",
+   "to": "top arm of the plastic tee",
+   "pages": [
+    5657,
+    2198,
+    5676
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "0224",
+    "video 0222_013-015"
+   ],
+   "nodes": [
+    "small_hoses l.216",
+    "small_hoses l.220"
+   ],
+   "verdict": "reshape",
+   "od": 1.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      1.6,
+      -5.59,
+      -6.12
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      5.17,
+      -9.92,
+      -9.57
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     1.51,
+     -4.71,
+     -6.3
+    ],
+    [
+     1.65,
+     -6.46,
+     -6.0
+    ],
+    [
+     1.48,
+     -8.02,
+     -6.24
+    ],
+    [
+     1.87,
+     -9.44,
+     -6.58
+    ],
+    [
+     2.89,
+     -10.42,
+     -7.18
+    ],
+    [
+     4.17,
+     -10.74,
+     -7.9
+    ],
+    [
+     5.07,
+     -10.32,
+     -8.96
+    ],
+    [
+     5.15,
+     -9.4,
+     -10.3
+    ]
+   ],
+   "end_a": [
+    1.51,
+    -4.71,
+    -6.3
+   ],
+   "end_b": [
+    5.15,
+    -9.4,
+    -10.3
+   ],
+   "fittings": [
+    {
+     "on": "solenoid_bracket",
+     "at": [
+      1.51,
+      -4.71,
+      -6.3
+     ],
+     "dir": [
+      0.1,
+      -0.97,
+      0.2
+     ],
+     "d": 0.8,
+     "exists": false
+    },
+    {
+     "on": "plastic tee (new part)",
+     "at": [
+      5.15,
+      -9.4,
+      -10.3
+     ],
+     "dir": [
+      0.01,
+      -0.58,
+      0.81
+     ],
+     "d": 0.9,
+     "exists": false
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "wastegate_vent_hose",
+   "name": "Vacuum hose, wastegate regulating valve to air pipe No.1",
+   "number": null,
+   "carries": "bled-off signal air back to the turbo inlet",
+   "from": "side port of the wastegate regulating valve",
+   "to": "thin metal nipple tube welded to air pipe No.1",
+   "pages": [
+    5657,
+    2198,
+    2282
+   ],
+   "photos": [
+    "0223",
+    "video 0222_013-015"
+   ],
+   "nodes": [
+    "small_hoses l.214 (hose and clamp)"
+   ],
+   "verdict": "reshape",
+   "od": 1.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      3.64,
+      -4.37,
+      -5.81
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      8.76,
+      -3.58,
+      -4.85
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     2.87,
+     -4.14,
+     -5.8
+    ],
+    [
+     4.67,
+     -4.69,
+     -5.8
+    ],
+    [
+     5.89,
+     -5.07,
+     -5.6
+    ],
+    [
+     7.03,
+     -4.94,
+     -5.35
+    ],
+    [
+     8.05,
+     -4.26,
+     -5.04
+    ],
+    [
+     9.31,
+     -3.01,
+     -4.7
+    ]
+   ],
+   "end_a": [
+    2.87,
+    -4.14,
+    -5.8
+   ],
+   "end_b": [
+    9.31,
+    -3.01,
+    -4.7
+   ],
+   "fittings": [
+    {
+     "on": "solenoid_bracket",
+     "at": [
+      2.87,
+      -4.14,
+      -5.8
+     ],
+     "dir": [
+      0.96,
+      -0.29,
+      -0.02
+     ],
+     "d": 0.8,
+     "exists": false
+    },
+    {
+     "on": "air_pipe_1 nipple tube",
+     "at": [
+      9.31,
+      -3.01,
+      -4.7
+     ],
+     "dir": [
+      -0.68,
+      -0.71,
+      -0.18
+     ],
+     "d": 0.9,
+     "exists": true
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "wastegate_vent_nipple",
+   "name": "Nipple tube of air pipe No.1",
+   "number": null,
+   "carries": "bled-off signal air",
+   "from": "hose from the wastegate regulating valve",
+   "to": "wall of air pipe No.1, just above its hose clamp",
+   "pages": [
+    2282,
+    5657
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "small_hoses l.215"
+   ],
+   "verdict": "reshape",
+   "od": 0.9,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     8.78,
+     -3.56,
+     -4.8
+    ],
+    [
+     9.83,
+     -2.52,
+     -4.38
+    ],
+    [
+     10.73,
+     -1.83,
+     -4.17
+    ],
+    [
+     11.83,
+     -1.99,
+     -4.47
+    ],
+    [
+     12.89,
+     -2.45,
+     -5.3
+    ]
+   ],
+   "end_a": [
+    8.78,
+    -3.56,
+    -4.8
+   ],
+   "end_b": [
+    12.89,
+    -2.45,
+    -5.3
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_1",
+     "at": [
+      12.89,
+      -2.45,
+      -5.3
+     ],
+     "dir": [
+      -0.73,
+      0.33,
+      0.6
+     ],
+     "d": 0.9,
+     "exists": false
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": "Part of air pipe No.1, not a separate part. Overlaps the pipe only because it is welded into it."
+  },
+  {
+   "id": "air_bypass_vacuum_hose",
+   "name": "Vacuum hose, dynamic chamber to air bypass valve",
+   "number": null,
+   "carries": "intake manifold vacuum/boost",
+   "from": "front nipple of the air bypass valve",
+   "to": "nipple at the rear end of the dynamic chamber",
+   "pages": [
+    5657,
+    2198,
+    5679,
+    2282
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "0224"
+   ],
+   "nodes": [
+    "vacuum_hose (l.202-203)",
+    "vacuum_hose_clamp",
+    "vacuum_hose_clamps_rear (l.205-207)"
+   ],
+   "verdict": "reshape",
+   "od": 1.3,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -1.19,
+      -17.26,
+      -13.63
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -23.1,
+      38.7,
+      -6.42
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -17.89,
+      -6.83,
+      -5.65
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -18.11,
+      -5.31,
+      -5.6
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -1.0,
+     -16.5,
+     -13.0
+    ],
+    [
+     -2.1,
+     -19.89,
+     -15.6
+    ],
+    [
+     -5.5,
+     -21.46,
+     -14.46
+    ],
+    [
+     -6.32,
+     -17.33,
+     -10.04
+    ],
+    [
+     -6.82,
+     -12.9,
+     -5.9
+    ],
+    [
+     -11.51,
+     -11.65,
+     -4.6
+    ],
+    [
+     -16.68,
+     -9.71,
+     -5.56
+    ],
+    [
+     -18.23,
+     -3.3,
+     -5.46
+    ],
+    [
+     -16.77,
+     4.59,
+     -4.06
+    ],
+    [
+     -14.39,
+     13.76,
+     -3.51
+    ],
+    [
+     -13.74,
+     21.33,
+     -4.2
+    ],
+    [
+     -13.53,
+     29.33,
+     -4.93
+    ],
+    [
+     -15.15,
+     37.39,
+     -5.88
+    ],
+    [
+     -19.12,
+     43.83,
+     -6.85
+    ],
+    [
+     -22.7,
+     44.04,
+     -6.54
+    ],
+    [
+     -23.1,
+     37.4,
+     -6.4
+    ]
+   ],
+   "end_a": [
+    -1.0,
+    -16.5,
+    -13.0
+   ],
+   "end_b": [
+    -23.1,
+    37.4,
+    -6.4
+   ],
+   "fittings": [
+    {
+     "on": "air_bypass_valve",
+     "at": [
+      -1.0,
+      -16.5,
+      -13.0
+     ],
+     "dir": [
+      -0.18,
+      -0.75,
+      -0.63
+     ],
+     "d": 0.8,
+     "exists": true
+    },
+    {
+     "on": "intake_manifold",
+     "at": [
+      -23.1,
+      37.4,
+      -6.4
+     ],
+     "dir": [
+      0.01,
+      1.0,
+      -0.02
+     ],
+     "d": 0.9,
+     "exists": false
+    }
+   ],
+   "visible": "front loop to the strut bar; a short clamped stub behind the silver ventilation pipe",
+   "confidence": "seen",
+   "unsure": "Two hoses in line, joined by a short plastic joiner under two pale clamps near (-17.5,-4.5,-5.5). Last 8 cm, behind the bar, is estimated from the diagram loop. In 0216 the front loop sits about 0.5 cm right of the photo hose (calibration error, not resolvable)."
+  },
+  {
+   "id": "pcv_hose",
+   "name": "PCV hose",
+   "number": null,
+   "carries": "crankcase gas",
+   "from": "nipple on top of the dynamic chamber",
+   "to": "PCV valve, in a rubber grommet in the side of the valve cover",
+   "pages": [
+    5657,
+    2282,
+    5798,
+    5799
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses l.377",
+    "intake_bolts l.247 nipple tube (keep as fitting)"
+   ],
+   "verdict": "reshape",
+   "od": 1.8,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -15.32,
+      17.17,
+      -2.31
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -11.63,
+      23.41,
+      -2.48
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -16.05,
+     16.15,
+     -3.3
+    ],
+    [
+     -15.32,
+     17.18,
+     -2.31
+    ],
+    [
+     -15.01,
+     18.54,
+     -1.77
+    ],
+    [
+     -15.06,
+     20.09,
+     -1.56
+    ],
+    [
+     -14.83,
+     21.64,
+     -1.5
+    ],
+    [
+     -14.09,
+     22.86,
+     -1.6
+    ],
+    [
+     -12.85,
+     23.44,
+     -1.98
+    ],
+    [
+     -11.42,
+     23.38,
+     -2.57
+    ],
+    [
+     -9.84,
+     23.08,
+     -3.3
+    ]
+   ],
+   "end_a": [
+    -16.05,
+    16.15,
+    -3.3
+   ],
+   "end_b": [
+    -9.84,
+    23.08,
+    -3.3
+   ],
+   "fittings": [
+    {
+     "on": "intake_manifold",
+     "at": [
+      -16.05,
+      16.15,
+      -3.3
+     ],
+     "dir": [
+      0.48,
+      0.61,
+      0.63
+     ],
+     "d": 1.2,
+     "exists": true
+    },
+    {
+     "on": "valve_cover boss (box at -9.8,23.3,-3.4)",
+     "at": [
+      -9.84,
+      23.08,
+      -3.3
+     ],
+     "dir": [
+      -0.89,
+      0.18,
+      0.42
+     ],
+     "d": 1.4,
+     "exists": true
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": "PCV valve body itself is about 1.8 cm of the engine end: pale metal, with a tilted flat lifting tab."
+  },
+  {
+   "id": "cover_breather_hose",
+   "name": "Ventilation hose, valve cover to ventilation pipe",
+   "number": null,
+   "carries": "crankcase gas",
+   "from": "metal nipple on the driver side of the valve cover",
+   "to": "branch on the silver ventilation pipe, under the strut bar",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses l.380"
+   ],
+   "verdict": "reshape",
+   "od": 1.9,
+   "material": "braid",
+   "clamps": [
+    {
+     "at": [
+      12.67,
+      14.01,
+      -2.89
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     12.63,
+     13.15,
+     -3.4
+    ],
+    [
+     12.69,
+     14.46,
+     -2.67
+    ],
+    [
+     12.73,
+     15.89,
+     -2.29
+    ],
+    [
+     12.74,
+     17.51,
+     -2.03
+    ],
+    [
+     12.69,
+     19.25,
+     -1.81
+    ],
+    [
+     12.61,
+     21.0,
+     -1.65
+    ],
+    [
+     12.6,
+     22.76,
+     -1.53
+    ],
+    [
+     12.63,
+     24.44,
+     -1.46
+    ],
+    [
+     12.81,
+     26.04,
+     -1.39
+    ],
+    [
+     13.14,
+     27.53,
+     -1.34
+    ],
+    [
+     13.63,
+     28.81,
+     -1.22
+    ],
+    [
+     14.41,
+     29.8,
+     -0.91
+    ],
+    [
+     15.41,
+     30.49,
+     -0.45
+    ],
+    [
+     16.66,
+     30.82,
+     0.2
+    ]
+   ],
+   "end_a": [
+    12.63,
+    13.15,
+    -3.4
+   ],
+   "end_b": [
+    16.66,
+    30.82,
+    0.2
+   ],
+   "fittings": [
+    {
+     "on": "valve_cover",
+     "at": [
+      12.63,
+      13.15,
+      -3.4
+     ],
+     "dir": [
+      0.04,
+      0.87,
+      0.5
+     ],
+     "d": 1.1,
+     "exists": true
+    },
+    {
+     "on": "breather_pipe",
+     "at": [
+      16.66,
+      30.82,
+      0.2
+     ],
+     "dir": [
+      -0.87,
+      -0.21,
+      -0.45
+     ],
+     "d": 1.3,
+     "exists": false
+    }
+   ],
+   "visible": "nipple to the strut bar; join is hidden by the bar",
+   "confidence": "seen",
+   "unsure": "Join under the bar from the diagram."
+  },
+  {
+   "id": "ventilation_pipe",
+   "name": "Ventilation pipe",
+   "number": null,
+   "carries": "crankcase gas",
+   "from": "ventilation hose from the oil separator",
+   "to": "ventilation hose to air hose No.1",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "breather_pipe l.373 alu tube",
+    "breather_hose l.291 first alu tube"
+   ],
+   "verdict": "reshape",
+   "od": 2.7,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     -24.8,
+     32.44,
+     1.4
+    ],
+    [
+     -20.36,
+     32.17,
+     1.49
+    ],
+    [
+     -15.88,
+     31.99,
+     1.54
+    ],
+    [
+     -11.27,
+     31.86,
+     1.57
+    ],
+    [
+     -6.79,
+     31.78,
+     1.6
+    ],
+    [
+     -2.45,
+     31.81,
+     1.62
+    ],
+    [
+     1.99,
+     31.92,
+     1.6
+    ],
+    [
+     6.34,
+     32.07,
+     1.55
+    ],
+    [
+     10.1,
+     32.14,
+     1.35
+    ],
+    [
+     13.53,
+     31.96,
+     0.76
+    ],
+    [
+     16.96,
+     31.37,
+     -0.14
+    ],
+    [
+     20.18,
+     30.7,
+     -0.85
+    ],
+    [
+     22.86,
+     29.51,
+     -1.03
+    ],
+    [
+     24.45,
+     27.64,
+     -0.93
+    ],
+    [
+     25.09,
+     24.61,
+     -0.63
+    ],
+    [
+     25.67,
+     20.83,
+     -0.2
+    ]
+   ],
+   "end_a": [
+    -24.8,
+    32.44,
+    1.4
+   ],
+   "end_b": [
+    25.67,
+    20.83,
+    -0.2
+   ],
+   "fittings": [],
+   "visible": "whole, except about 8 cm under the strut bar",
+   "confidence": "seen",
+   "unsure": "One single pipe: the model has it as two tubes that do not meet. The light grey ignition coil lead passes under it near (3,33): lower that lead to z about -0.3."
+  },
+  {
+   "id": "ventilation_hose_front",
+   "name": "Ventilation hose, pipe to air hose No.1",
+   "number": null,
+   "carries": "crankcase gas",
+   "from": "ventilation pipe, driver side",
+   "to": "rubber elbow moulded on air hose No.1",
+   "pages": [
+    5657,
+    2198,
+    2282
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "breather_hose l.291 rubber and plastic tubes",
+    "breather_hose l.292"
+   ],
+   "verdict": "reshape",
+   "od": 3.2,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      25.8,
+      20.25,
+      -0.12
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      27.01,
+      -12.66,
+      -5.13
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     25.64,
+     21.43,
+     -0.3
+    ],
+    [
+     25.92,
+     19.17,
+     0.02
+    ],
+    [
+     26.05,
+     16.97,
+     0.1
+    ],
+    [
+     26.01,
+     14.6,
+     0.05
+    ],
+    [
+     25.85,
+     11.89,
+     -0.08
+    ],
+    [
+     25.68,
+     9.05,
+     -0.26
+    ],
+    [
+     25.55,
+     6.28,
+     -0.46
+    ],
+    [
+     25.46,
+     3.43,
+     -0.67
+    ],
+    [
+     25.4,
+     0.79,
+     -0.92
+    ],
+    [
+     25.39,
+     -1.72,
+     -1.27
+    ],
+    [
+     25.4,
+     -4.21,
+     -1.73
+    ],
+    [
+     25.48,
+     -6.5,
+     -2.26
+    ],
+    [
+     25.71,
+     -8.54,
+     -2.9
+    ],
+    [
+     26.15,
+     -10.43,
+     -3.72
+    ],
+    [
+     26.7,
+     -12.07,
+     -4.7
+    ],
+    [
+     27.55,
+     -13.5,
+     -5.8
+    ]
+   ],
+   "end_a": [
+    25.64,
+    21.43,
+    -0.3
+   ],
+   "end_b": [
+    27.55,
+    -13.5,
+    -5.8
+   ],
+   "fittings": [
+    {
+     "on": "breather_pipe",
+     "at": [
+      25.64,
+      21.43,
+      -0.3
+     ],
+     "dir": [
+      0.13,
+      -0.98,
+      0.15
+     ],
+     "d": 2.7,
+     "exists": true
+    },
+    {
+     "on": "air_hose_1 elbow (l.272-273)",
+     "at": [
+      27.55,
+      -13.5,
+      -5.8
+     ],
+     "dir": [
+      -0.45,
+      0.7,
+      0.56
+     ],
+     "d": 2.7,
+     "exists": true
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": "Smooth foam/plastic sleeve OD 4.9 over the middle, from v=355 to v=590, i.e. about (26.8,12.7,0.2) to (28.2,-8.2,-3.3)."
+  },
+  {
+   "id": "oil_separator_hose",
+   "name": "Ventilation hose, oil separator to ventilation pipe",
+   "number": null,
+   "carries": "crankcase gas",
+   "from": "ventilation pipe, passenger side",
+   "to": "oil separator, upper port",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "breather_pipe l.373 rubber tube and clamp"
+   ],
+   "verdict": "reshape",
+   "od": 3.0,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -26.38,
+      33.05,
+      1.39
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -43.03,
+      30.29,
+      -7.83
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -23.89,
+     32.33,
+     1.4
+    ],
+    [
+     -25.69,
+     32.92,
+     1.4
+    ],
+    [
+     -27.5,
+     33.18,
+     1.35
+    ],
+    [
+     -29.36,
+     33.25,
+     1.3
+    ],
+    [
+     -31.14,
+     33.1,
+     1.34
+    ],
+    [
+     -32.76,
+     33.09,
+     1.13
+    ],
+    [
+     -34.24,
+     33.41,
+     0.48
+    ],
+    [
+     -35.7,
+     33.88,
+     -0.48
+    ],
+    [
+     -37.05,
+     34.39,
+     -1.65
+    ],
+    [
+     -38.22,
+     34.81,
+     -2.9
+    ],
+    [
+     -39.23,
+     34.93,
+     -4.08
+    ],
+    [
+     -40.16,
+     34.58,
+     -5.11
+    ],
+    [
+     -41.02,
+     33.73,
+     -5.98
+    ],
+    [
+     -41.83,
+     32.45,
+     -6.72
+    ],
+    [
+     -42.64,
+     30.94,
+     -7.44
+    ],
+    [
+     -43.6,
+     29.4,
+     -8.4
+    ]
+   ],
+   "end_a": [
+    -23.89,
+    32.33,
+    1.4
+   ],
+   "end_b": [
+    -43.6,
+    29.4,
+    -8.4
+   ],
+   "fittings": [
+    {
+     "on": "breather_pipe",
+     "at": [
+      -23.89,
+      32.33,
+      1.4
+     ],
+     "dir": [
+      -0.94,
+      0.33,
+      0.01
+     ],
+     "d": 2.7,
+     "exists": true
+    },
+    {
+     "on": "oil separator (new part)",
+     "at": [
+      -43.6,
+      29.4,
+      -8.4
+     ],
+     "dir": [
+      0.47,
+      0.74,
+      0.47
+     ],
+     "d": 2.4,
+     "exists": false
+    }
+   ],
+   "visible": "pipe to where it goes under the left arm of the strut bar",
+   "confidence": "seen",
+   "unsure": "Last 10 cm under the bar and the port are estimated."
+  },
+  {
+   "id": "oil_separator_drain_hose",
+   "name": "Ventilation hose, oil separator to breather pipe on block",
+   "number": null,
+   "carries": "crankcase gas up, oil back down",
+   "from": "oil separator, lower front port",
+   "to": "pipe coming up from the oil pan / crankcase",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses l.376"
+   ],
+   "verdict": "reshape",
+   "od": 3.0,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -45.17,
+      23.6,
+      -13.74
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -37.57,
+      39.25,
+      -11.37
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -46.3,
+     23.11,
+     -14.4
+    ],
+    [
+     -45.1,
+     23.65,
+     -13.7
+    ],
+    [
+     -44.13,
+     24.57,
+     -13.22
+    ],
+    [
+     -43.17,
+     25.81,
+     -12.81
+    ],
+    [
+     -42.1,
+     27.18,
+     -12.42
+    ],
+    [
+     -41.02,
+     28.59,
+     -12.1
+    ],
+    [
+     -39.99,
+     29.88,
+     -11.75
+    ],
+    [
+     -38.88,
+     30.99,
+     -11.28
+    ],
+    [
+     -37.89,
+     32.04,
+     -10.85
+    ],
+    [
+     -37.22,
+     33.21,
+     -10.59
+    ],
+    [
+     -36.92,
+     34.57,
+     -10.54
+    ],
+    [
+     -36.88,
+     36.06,
+     -10.64
+    ],
+    [
+     -37.03,
+     37.54,
+     -10.86
+    ],
+    [
+     -37.46,
+     38.96,
+     -11.28
+    ],
+    [
+     -38.05,
+     40.49,
+     -11.8
+    ]
+   ],
+   "end_a": [
+    -46.3,
+    23.11,
+    -14.4
+   ],
+   "end_b": [
+    -38.05,
+    40.49,
+    -11.8
+   ],
+   "fittings": [
+    {
+     "on": "oil separator (new part)",
+     "at": [
+      -46.3,
+      23.11,
+      -14.4
+     ],
+     "dir": [
+      0.81,
+      0.33,
+      0.48
+     ],
+     "d": 2.4,
+     "exists": false
+    },
+    {
+     "on": "crankcase_breather_pipe",
+     "at": [
+      -38.05,
+      40.49,
+      -11.8
+     ],
+     "dir": [
+      0.35,
+      -0.88,
+      0.31
+     ],
+     "d": 2.4,
+     "exists": false
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "crankcase_breather_pipe",
+   "name": "Pipe to oil pan",
+   "number": null,
+   "carries": "crankcase gas up, oil back down",
+   "from": "hose from the oil separator",
+   "to": "side of the engine block above the oil pan",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223 (top end only)"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 2.2,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -37.48,
+     38.92,
+     -11.3
+    ],
+    [
+     -36.9,
+     39.25,
+     -13.95
+    ],
+    [
+     -36.08,
+     39.59,
+     -16.3
+    ],
+    [
+     -35.13,
+     39.45,
+     -18.62
+    ],
+    [
+     -34.06,
+     38.95,
+     -20.96
+    ],
+    [
+     -32.86,
+     38.12,
+     -23.13
+    ],
+    [
+     -31.6,
+     36.99,
+     -25.16
+    ],
+    [
+     -30.19,
+     35.76,
+     -26.82
+    ],
+    [
+     -28.54,
+     34.37,
+     -28.08
+    ],
+    [
+     -26.62,
+     32.78,
+     -29.06
+    ],
+    [
+     -24.55,
+     31.32,
+     -29.83
+    ],
+    [
+     -22.29,
+     30.17,
+     -30.42
+    ],
+    [
+     -19.74,
+     29.18,
+     -30.84
+    ],
+    [
+     -16.95,
+     28.28,
+     -31.13
+    ],
+    [
+     -14.29,
+     27.57,
+     -31.26
+    ],
+    [
+     -11.4,
+     27.0,
+     -31.2
+    ]
+   ],
+   "end_a": [
+    -37.48,
+    38.92,
+    -11.3
+   ],
+   "end_b": [
+    -11.4,
+    27.0,
+    -31.2
+   ],
+   "fittings": [
+    {
+     "on": "engine_block",
+     "at": [
+      -11.4,
+      27.0,
+      -31.2
+     ],
+     "dir": [
+      -0.98,
+      0.18,
+      -0.02
+     ],
+     "d": 2.2,
+     "exists": false
+    }
+   ],
+   "visible": "only its top end in the clamp",
+   "confidence": "estimate",
+   "unsure": "Diagram only says \"to oil pan\". Path below the clamp is an estimate; it runs behind and under the intake manifold."
+  },
+  {
+   "id": "purge_tank_hose",
+   "name": "Evaporative hose, catch tank to purge solenoid valve",
+   "number": null,
+   "carries": "fuel vapour",
+   "from": "purge solenoid valve, inner port",
+   "to": "catch tank, purge solenoid side port",
+   "pages": [
+    5657,
+    2198,
+    5810,
+    5817
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "purge_canister l.440 (tangled tubes)"
+   ],
+   "verdict": "reshape",
+   "od": 1.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -56.96,
+      17.17,
+      -7.31
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -44.21,
+      5.12,
+      -13.12
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -44.96,
+      6.38,
+      -8.63
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -44.13,
+      5.36,
+      -9.67
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -57.87,
+     17.57,
+     -7.4
+    ],
+    [
+     -56.34,
+     16.92,
+     -7.26
+    ],
+    [
+     -54.9,
+     16.41,
+     -7.2
+    ],
+    [
+     -53.62,
+     15.49,
+     -7.19
+    ],
+    [
+     -52.39,
+     14.25,
+     -7.22
+    ],
+    [
+     -51.15,
+     12.7,
+     -7.28
+    ],
+    [
+     -49.9,
+     11.17,
+     -7.38
+    ],
+    [
+     -48.56,
+     9.81,
+     -7.53
+    ],
+    [
+     -47.17,
+     8.5,
+     -7.78
+    ],
+    [
+     -45.93,
+     7.27,
+     -8.15
+    ],
+    [
+     -44.9,
+     6.31,
+     -8.68
+    ],
+    [
+     -44.22,
+     5.5,
+     -9.46
+    ],
+    [
+     -43.92,
+     4.95,
+     -10.56
+    ],
+    [
+     -43.89,
+     4.84,
+     -11.84
+    ],
+    [
+     -44.21,
+     5.12,
+     -13.1
+    ],
+    [
+     -44.4,
+     5.0,
+     -14.6
+    ]
+   ],
+   "end_a": [
+    -57.87,
+    17.57,
+    -7.4
+   ],
+   "end_b": [
+    -44.4,
+    5.0,
+    -14.6
+   ],
+   "fittings": [
+    {
+     "on": "purge solenoid valve (new part)",
+     "at": [
+      -57.87,
+      17.57,
+      -7.4
+     ],
+     "dir": [
+      0.91,
+      -0.4,
+      0.09
+     ],
+     "d": 0.9,
+     "exists": false
+    },
+    {
+     "on": "purge_canister",
+     "at": [
+      -44.4,
+      5.0,
+      -14.6
+     ],
+     "dir": [
+      0.12,
+      0.1,
+      0.99
+     ],
+     "d": 0.9,
+     "exists": false
+    }
+   ],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": "Joined by a short plastic connector with two clamps near (-44.0,5.7,-8.7)."
+  },
+  {
+   "id": "purge_intake_hose",
+   "name": "Evaporative hose, purge solenoid valve to EVAP check valve",
+   "number": null,
+   "carries": "fuel vapour",
+   "from": "purge solenoid valve, outer port",
+   "to": "EVAP control system check valve (one-way), behind the throttle body",
+   "pages": [
+    5657,
+    2198,
+    5817
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "purge_canister l.440 first tube"
+   ],
+   "verdict": "reshape",
+   "od": 1.5,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -56.88,
+      14.72,
+      -6.52
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -32.68,
+      7.85,
+      -8.55
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -41.82,
+      2.38,
+      -4.95
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -57.81,
+     15.07,
+     -6.6
+    ],
+    [
+     -55.34,
+     14.04,
+     -6.38
+    ],
+    [
+     -53.47,
+     12.3,
+     -6.1
+    ],
+    [
+     -51.91,
+     9.7,
+     -5.69
+    ],
+    [
+     -50.37,
+     6.56,
+     -5.27
+    ],
+    [
+     -48.94,
+     3.65,
+     -4.92
+    ],
+    [
+     -47.3,
+     1.35,
+     -4.72
+    ],
+    [
+     -45.36,
+     -0.04,
+     -4.61
+    ],
+    [
+     -43.35,
+     -0.05,
+     -4.6
+    ],
+    [
+     -42.11,
+     1.51,
+     -4.83
+    ],
+    [
+     -41.43,
+     4.1,
+     -5.23
+    ],
+    [
+     -40.41,
+     6.5,
+     -5.86
+    ],
+    [
+     -38.81,
+     8.27,
+     -6.64
+    ],
+    [
+     -36.69,
+     8.94,
+     -7.46
+    ],
+    [
+     -34.27,
+     8.63,
+     -8.21
+    ],
+    [
+     -31.91,
+     7.42,
+     -8.7
+    ]
+   ],
+   "end_a": [
+    -57.81,
+    15.07,
+    -6.6
+   ],
+   "end_b": [
+    -31.91,
+    7.42,
+    -8.7
+   ],
+   "fittings": [
+    {
+     "on": "purge solenoid valve (new part)",
+     "at": [
+      -57.81,
+      15.07,
+      -6.6
+     ],
+     "dir": [
+      0.94,
+      -0.34,
+      0.08
+     ],
+     "d": 0.9,
+     "exists": false
+    },
+    {
+     "on": "EVAP check valve (new part)",
+     "at": [
+      -31.91,
+      7.42,
+      -8.7
+     ],
+     "dir": [
+      -0.86,
+      0.48,
+      0.17
+     ],
+     "d": 0.8,
+     "exists": false
+    }
+   ],
+   "visible": "solenoid to the throttle cable",
+   "confidence": "seen",
+   "unsure": "A clamp and joiner where it crosses the tank hose, near (-41.9,3.0,-5.0). Check valve is out of sight, position estimated."
+  },
+  {
+   "id": "purge_check_valve_hose",
+   "name": "Evaporative hose, EVAP check valve to dynamic chamber",
+   "number": null,
+   "carries": "fuel vapour",
+   "from": "EVAP control system check valve (one-way)",
+   "to": "nipple on the dynamic chamber by the throttle body flange",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.2,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -27.73,
+      7.36,
+      -7.51
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -31.32,
+     7.15,
+     -8.6
+    ],
+    [
+     -29.96,
+     7.23,
+     -8.06
+    ],
+    [
+     -28.71,
+     7.31,
+     -7.69
+    ],
+    [
+     -27.46,
+     7.4,
+     -7.47
+    ],
+    [
+     -26.2,
+     7.8,
+     -7.4
+    ]
+   ],
+   "end_a": [
+    -31.32,
+    7.15,
+    -8.6
+   ],
+   "end_b": [
+    -26.2,
+    7.8,
+    -7.4
+   ],
+   "fittings": [
+    {
+     "on": "EVAP check valve (new part)",
+     "at": [
+      -31.32,
+      7.15,
+      -8.6
+     ],
+     "dir": [
+      0.93,
+      0.05,
+      0.38
+     ],
+     "d": 0.8,
+     "exists": false
+    },
+    {
+     "on": "intake_manifold",
+     "at": [
+      -26.2,
+      7.8,
+      -7.4
+     ],
+     "dir": [
+      -0.95,
+      -0.32,
+      -0.05
+     ],
+     "d": 0.8,
+     "exists": false
+    }
+   ],
+   "visible": "last 3 cm with a pale clamp",
+   "confidence": "seen",
+   "unsure": "Assumed to be the same line as purge_intake_hose: the check valve between them is hidden."
+  },
+  {
+   "id": "canister_vapor_hose",
+   "name": "Evaporative hose, evaporative pipe to catch tank",
+   "number": null,
+   "carries": "fuel vapour",
+   "from": "catch tank, charcoal canister side port",
+   "to": "evaporative pipe beside the catch tank",
+   "pages": [
+    5657,
+    2198,
+    5810
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "purge_canister l.440"
+   ],
+   "verdict": "reshape",
+   "od": 1.5,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -44.02,
+      6.97,
+      -13.02
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -33.57,
+      5.03,
+      -20.61
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -44.2,
+     7.1,
+     -14.6
+    ],
+    [
+     -43.99,
+     6.95,
+     -12.86
+    ],
+    [
+     -43.35,
+     6.56,
+     -11.23
+    ],
+    [
+     -42.81,
+     6.55,
+     -9.55
+    ],
+    [
+     -41.87,
+     6.91,
+     -8.43
+    ],
+    [
+     -40.29,
+     7.16,
+     -8.14
+    ],
+    [
+     -38.59,
+     7.35,
+     -8.46
+    ],
+    [
+     -37.14,
+     7.5,
+     -9.33
+    ],
+    [
+     -36.4,
+     7.33,
+     -10.75
+    ],
+    [
+     -36.56,
+     7.16,
+     -12.38
+    ],
+    [
+     -36.55,
+     6.84,
+     -13.92
+    ],
+    [
+     -35.65,
+     6.08,
+     -15.16
+    ],
+    [
+     -34.46,
+     5.23,
+     -16.36
+    ],
+    [
+     -33.69,
+     4.75,
+     -17.8
+    ],
+    [
+     -33.56,
+     4.88,
+     -19.57
+    ],
+    [
+     -33.6,
+     5.2,
+     -21.6
+    ]
+   ],
+   "end_a": [
+    -44.2,
+    7.1,
+    -14.6
+   ],
+   "end_b": [
+    -33.6,
+    5.2,
+    -21.6
+   ],
+   "fittings": [
+    {
+     "on": "purge_canister",
+     "at": [
+      -44.2,
+      7.1,
+      -14.6
+     ],
+     "dir": [
+      0.09,
+      -0.08,
+      0.99
+     ],
+     "d": 0.9,
+     "exists": false
+    },
+    {
+     "on": "evaporative pipe (canister_vapor_pipe)",
+     "at": [
+      -33.6,
+      5.2,
+      -21.6
+     ],
+     "dir": [
+      0.03,
+      -0.17,
+      0.99
+     ],
+     "d": 0.8,
+     "exists": false
+    }
+   ],
+   "visible": "tank to the throttle lever",
+   "confidence": "seen",
+   "unsure": "Lower 5 cm hidden, from the diagram."
+  },
+  {
+   "id": "canister_vapor_pipe",
+   "name": "Evaporative pipe",
+   "number": null,
+   "carries": "fuel vapour from the charcoal canister at the rear",
+   "from": "hose to the catch tank",
+   "to": "goes down behind the intake manifold and rearwards under the car",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [],
+   "nodes": [
+    "bay_wiring l.474 rubber tube (delete it, this is the only real line there)"
+   ],
+   "verdict": "new",
+   "od": 0.8,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -33.6,
+     5.1,
+     -20.4
+    ],
+    [
+     -33.51,
+     5.36,
+     -23.82
+    ],
+    [
+     -33.51,
+     6.18,
+     -26.8
+    ],
+    [
+     -33.57,
+     7.51,
+     -29.39
+    ],
+    [
+     -33.71,
+     9.54,
+     -31.33
+    ],
+    [
+     -33.9,
+     12.27,
+     -32.83
+    ],
+    [
+     -34.06,
+     15.31,
+     -33.87
+    ],
+    [
+     -34.21,
+     18.69,
+     -34.41
+    ],
+    [
+     -34.35,
+     22.69,
+     -34.76
+    ],
+    [
+     -34.42,
+     26.6,
+     -35.18
+    ],
+    [
+     -34.43,
+     30.77,
+     -35.56
+    ],
+    [
+     -34.41,
+     34.77,
+     -35.98
+    ],
+    [
+     -34.4,
+     38.4,
+     -36.59
+    ],
+    [
+     -34.4,
+     42.02,
+     -37.51
+    ],
+    [
+     -34.4,
+     45.96,
+     -38.74
+    ],
+    [
+     -34.4,
+     50.0,
+     -40.0
+    ]
+   ],
+   "end_a": [
+    -33.6,
+    5.1,
+    -20.4
+   ],
+   "end_b": [
+    -34.4,
+    50.0,
+    -40.0
+   ],
+   "fittings": [],
+   "visible": "none",
+   "confidence": "estimate",
+   "unsure": "Diagram shows only its top end."
+  },
+  {
+   "id": "boost_sensor_solenoid_hose",
+   "name": "Vacuum hose, EGR boost sensor solenoid valve",
+   "number": null,
+   "carries": "intake manifold pressure",
+   "from": "EGR boost sensor solenoid valve, on the bracket by the fuse box",
+   "to": "dynamic chamber, underside at the front",
+   "pages": [
+    5657,
+    2198,
+    5807
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "purge_canister l.440"
+   ],
+   "verdict": "new",
+   "od": 0.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -68.08,
+      24.83,
+      -7.57
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -68.58,
+     25.68,
+     -7.4
+    ],
+    [
+     -66.19,
+     21.88,
+     -8.09
+    ],
+    [
+     -63.19,
+     19.44,
+     -7.92
+    ],
+    [
+     -59.71,
+     17.22,
+     -7.99
+    ],
+    [
+     -55.61,
+     14.14,
+     -9.55
+    ],
+    [
+     -51.85,
+     11.01,
+     -11.2
+    ],
+    [
+     -48.56,
+     8.96,
+     -11.95
+    ],
+    [
+     -45.14,
+     8.59,
+     -12.18
+    ],
+    [
+     -41.53,
+     8.87,
+     -12.01
+    ],
+    [
+     -38.89,
+     8.56,
+     -12.97
+    ],
+    [
+     -36.77,
+     9.21,
+     -14.42
+    ],
+    [
+     -34.59,
+     7.68,
+     -14.99
+    ],
+    [
+     -31.9,
+     4.95,
+     -15.18
+    ],
+    [
+     -29.38,
+     4.96,
+     -15.29
+    ],
+    [
+     -26.88,
+     6.5,
+     -14.23
+    ],
+    [
+     -25.0,
+     8.2,
+     -11.4
+    ]
+   ],
+   "end_a": [
+    -68.58,
+    25.68,
+    -7.4
+   ],
+   "end_b": [
+    -25.0,
+    8.2,
+    -11.4
+   ],
+   "fittings": [
+    {
+     "on": "EGR boost sensor solenoid valve (new part)",
+     "at": [
+      -68.58,
+      25.68,
+      -7.4
+     ],
+     "dir": [
+      0.5,
+      -0.85,
+      -0.17
+     ],
+     "d": 0.6,
+     "exists": false
+    },
+    {
+     "on": "intake_manifold",
+     "at": [
+      -25.0,
+      8.2,
+      -11.4
+     ],
+     "dir": [
+      -0.46,
+      -0.43,
+      -0.78
+     ],
+     "d": 0.6,
+     "exists": false
+    }
+   ],
+   "visible": "first 8 cm at the valve, then a thin line beside the purge hoses and over the catch tank",
+   "confidence": "manual",
+   "unsure": "Hoses overlap here: that both pieces are the same line, and the engine end, are inferred."
+  },
+  {
+   "id": "vtcs_switch_hose",
+   "name": "Vacuum hose, VTCS vacuum switch",
+   "number": null,
+   "carries": "VTCS vacuum",
+   "from": "VTCS vacuum switch, on the bracket by the fuse box",
+   "to": "branch into the VTCS solenoid to actuator hose",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "purge_canister l.440"
+   ],
+   "verdict": "new",
+   "od": 0.7,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     -60.19,
+     26.38,
+     -8.0
+    ],
+    [
+     -61.38,
+     25.92,
+     -10.44
+    ],
+    [
+     -60.57,
+     24.16,
+     -11.91
+    ],
+    [
+     -57.54,
+     20.19,
+     -12.03
+    ],
+    [
+     -53.87,
+     15.11,
+     -12.63
+    ],
+    [
+     -50.16,
+     11.55,
+     -13.44
+    ],
+    [
+     -45.92,
+     9.65,
+     -13.4
+    ],
+    [
+     -41.13,
+     8.88,
+     -13.42
+    ],
+    [
+     -39.05,
+     8.75,
+     -14.57
+    ],
+    [
+     -36.73,
+     8.68,
+     -16.01
+    ],
+    [
+     -33.27,
+     5.94,
+     -16.82
+    ],
+    [
+     -29.63,
+     3.42,
+     -17.0
+    ],
+    [
+     -25.82,
+     3.33,
+     -16.21
+    ],
+    [
+     -21.07,
+     4.72,
+     -14.19
+    ],
+    [
+     -16.68,
+     6.33,
+     -12.5
+    ],
+    [
+     -13.5,
+     8.6,
+     -12.4
+    ]
+   ],
+   "end_a": [
+    -60.19,
+    26.38,
+    -8.0
+   ],
+   "end_b": [
+    -13.5,
+    8.6,
+    -12.4
+   ],
+   "fittings": [
+    {
+     "on": "VTCS vacuum switch (new part)",
+     "at": [
+      -60.19,
+      26.38,
+      -8.0
+     ],
+     "dir": [
+      -0.49,
+      -0.1,
+      -0.87
+     ],
+     "d": 0.5,
+     "exists": false
+    },
+    {
+     "on": "vtcs_control_hose tee",
+     "at": [
+      -13.5,
+      8.6,
+      -12.4
+     ],
+     "dir": [
+      -0.8,
+      -0.6,
+      0.01
+     ],
+     "d": 0.5,
+     "exists": false
+    }
+   ],
+   "visible": "a thin second line over the catch tank",
+   "confidence": "manual",
+   "unsure": "Branch point is read from the non-turbo diagram on p.5657; the turbo diagram stops at the chamber."
+  },
+  {
+   "id": "vtcs_control_hose",
+   "name": "Vacuum hose, VTCS solenoid valve to shutter valve actuator (VTCS delay valve in line)",
+   "number": null,
+   "carries": "vacuum",
+   "from": "VTCS solenoid valve, between chamber and valve cover",
+   "to": "VTCS shutter valve actuator, front of the intake manifold",
+   "pages": [
+    5657,
+    2198,
+    5660,
+    5664,
+    2271
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.7,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     -13.6,
+     26.0,
+     -13.6
+    ],
+    [
+     -13.49,
+     24.06,
+     -13.11
+    ],
+    [
+     -13.41,
+     22.27,
+     -12.74
+    ],
+    [
+     -13.38,
+     20.44,
+     -12.55
+    ],
+    [
+     -13.38,
+     18.46,
+     -12.46
+    ],
+    [
+     -13.39,
+     16.31,
+     -12.42
+    ],
+    [
+     -13.41,
+     14.18,
+     -12.37
+    ],
+    [
+     -13.42,
+     12.11,
+     -12.28
+    ],
+    [
+     -13.44,
+     10.22,
+     -12.26
+    ],
+    [
+     -13.5,
+     8.52,
+     -12.41
+    ],
+    [
+     -13.58,
+     6.94,
+     -12.8
+    ],
+    [
+     -13.73,
+     5.55,
+     -13.39
+    ],
+    [
+     -14.1,
+     4.41,
+     -14.24
+    ],
+    [
+     -14.62,
+     3.52,
+     -15.3
+    ],
+    [
+     -14.97,
+     2.85,
+     -16.6
+    ],
+    [
+     -15.2,
+     2.4,
+     -18.2
+    ]
+   ],
+   "end_a": [
+    -13.6,
+    26.0,
+    -13.6
+   ],
+   "end_b": [
+    -15.2,
+    2.4,
+    -18.2
+   ],
+   "fittings": [
+    {
+     "on": "VTCS solenoid valve (new part)",
+     "at": [
+      -13.6,
+      26.0,
+      -13.6
+     ],
+     "dir": [
+      0.06,
+      -0.97,
+      0.25
+     ],
+     "d": 0.5,
+     "exists": false
+    },
+    {
+     "on": "VTCS shutter valve actuator (new part)",
+     "at": [
+      -15.2,
+      2.4,
+      -18.2
+     ],
+     "dir": [
+      0.13,
+      0.25,
+      0.96
+     ],
+     "d": 0.5,
+     "exists": false
+    }
+   ],
+   "visible": "none, hidden under the chamber and harness",
+   "confidence": "estimate",
+   "unsure": "Routing from the diagram, positions estimated. Delay valve: small cylinder d 1.3, 2.5 long, at about (-14.2,4.3,-14.6)."
+  },
+  {
+   "id": "vtcs_supply_hose",
+   "name": "Vacuum hose, vacuum chamber to VTCS solenoid valve",
+   "number": null,
+   "carries": "stored vacuum",
+   "from": "VTCS solenoid valve",
+   "to": "port under the dynamic chamber (its built-in vacuum chamber)",
+   "pages": [
+    5657,
+    2198,
+    5660,
+    2271
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.7,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     -14.2,
+     27.8,
+     -13.0
+    ],
+    [
+     -15.86,
+     27.99,
+     -12.7
+    ],
+    [
+     -17.26,
+     27.61,
+     -12.67
+    ],
+    [
+     -18.47,
+     26.77,
+     -12.75
+    ],
+    [
+     -19.33,
+     25.58,
+     -12.9
+    ],
+    [
+     -19.75,
+     24.23,
+     -12.85
+    ],
+    [
+     -19.77,
+     23.0,
+     -12.61
+    ],
+    [
+     -19.93,
+     22.09,
+     -11.74
+    ],
+    [
+     -20.2,
+     21.4,
+     -10.2
+    ]
+   ],
+   "end_a": [
+    -14.2,
+    27.8,
+    -13.0
+   ],
+   "end_b": [
+    -20.2,
+    21.4,
+    -10.2
+   ],
+   "fittings": [
+    {
+     "on": "VTCS solenoid valve (new part)",
+     "at": [
+      -14.2,
+      27.8,
+      -13.0
+     ],
+     "dir": [
+      -0.97,
+      0.15,
+      0.19
+     ],
+     "d": 0.5,
+     "exists": false
+    },
+    {
+     "on": "intake_manifold",
+     "at": [
+      -20.2,
+      21.4,
+      -10.2
+     ],
+     "dir": [
+      0.16,
+      0.37,
+      -0.92
+     ],
+     "d": 0.5,
+     "exists": false
+    }
+   ],
+   "visible": "none",
+   "confidence": "estimate",
+   "unsure": "Hidden. Diagram shows a U-shaped hose ending on the chamber."
+  },
+  {
+   "id": "vtcs_check_valve_hose",
+   "name": "Vacuum hose, dynamic chamber rear, with VTCS check valve (one-way)",
+   "number": null,
+   "carries": "vacuum",
+   "from": "dynamic chamber rear end",
+   "to": "vacuum chamber port, dynamic chamber rear end",
+   "pages": [
+    5657,
+    2198,
+    2282,
+    5667
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.8,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -25.75,
+      39.04,
+      -8.88
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -24.67,
+      42.62,
+      -10.34
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -21.55,
+      42.54,
+      -11.09
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -25.6,
+     37.6,
+     -8.8
+    ],
+    [
+     -25.78,
+     39.39,
+     -8.87
+    ],
+    [
+     -25.77,
+     40.88,
+     -9.25
+    ],
+    [
+     -25.47,
+     42.09,
+     -9.93
+    ],
+    [
+     -24.53,
+     42.88,
+     -10.55
+    ],
+    [
+     -23.25,
+     43.2,
+     -11.03
+    ],
+    [
+     -21.91,
+     42.93,
+     -11.22
+    ],
+    [
+     -20.81,
+     42.16,
+     -11.15
+    ],
+    [
+     -20.33,
+     40.88,
+     -10.77
+    ],
+    [
+     -20.13,
+     39.28,
+     -10.44
+    ],
+    [
+     -20.2,
+     37.4,
+     -10.2
+    ]
+   ],
+   "end_a": [
+    -25.6,
+    37.6,
+    -8.8
+   ],
+   "end_b": [
+    -20.2,
+    37.4,
+    -10.2
+   ],
+   "fittings": [
+    {
+     "on": "intake_manifold",
+     "at": [
+      -25.6,
+      37.6,
+      -8.8
+     ],
+     "dir": [
+      -0.12,
+      0.99,
+      -0.02
+     ],
+     "d": 0.5,
+     "exists": false
+    },
+    {
+     "on": "intake_manifold",
+     "at": [
+      -20.2,
+      37.4,
+      -10.2
+     ],
+     "dir": [
+      0.05,
+      0.99,
+      -0.12
+     ],
+     "d": 0.5,
+     "exists": false
+    }
+   ],
+   "visible": "none",
+   "confidence": "estimate",
+   "unsure": "Hidden behind the strut bar. Check valve: cylinder d 1.4, 2.5 long, in the middle of the run."
+  },
+  {
+   "id": "brake_vacuum_hose_engine",
+   "name": "Vacuum hose, intake manifold to brake vacuum pipe (check valve inside)",
+   "number": null,
+   "carries": "vacuum",
+   "from": "metal nipple at the rear end of the dynamic chamber",
+   "to": "vacuum pipe on the firewall, passenger end",
+   "pages": [
+    5271,
+    5272
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses l.378 first and third tube"
+   ],
+   "verdict": "reshape",
+   "od": 1.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -17.47,
+      41.6,
+      -3.16
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -23.6,
+      53.16,
+      -4.96
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -17.75,
+     40.55,
+     -4.2
+    ],
+    [
+     -17.47,
+     42.2,
+     -2.65
+    ],
+    [
+     -18.54,
+     43.88,
+     -1.81
+    ],
+    [
+     -20.8,
+     45.32,
+     -1.66
+    ],
+    [
+     -23.29,
+     46.6,
+     -2.09
+    ],
+    [
+     -25.4,
+     47.48,
+     -3.27
+    ],
+    [
+     -26.59,
+     47.82,
+     -5.25
+    ],
+    [
+     -27.29,
+     46.97,
+     -7.49
+    ],
+    [
+     -27.73,
+     47.44,
+     -9.88
+    ],
+    [
+     -27.69,
+     48.72,
+     -12.09
+    ],
+    [
+     -26.85,
+     50.16,
+     -13.23
+    ],
+    [
+     -25.75,
+     51.54,
+     -13.09
+    ],
+    [
+     -24.77,
+     52.53,
+     -11.65
+    ],
+    [
+     -24.21,
+     52.89,
+     -9.09
+    ],
+    [
+     -23.81,
+     53.23,
+     -6.07
+    ],
+    [
+     -23.28,
+     52.97,
+     -3.4
+    ]
+   ],
+   "end_a": [
+    -17.75,
+    40.55,
+    -4.2
+   ],
+   "end_b": [
+    -23.28,
+    52.97,
+    -3.4
+   ],
+   "fittings": [
+    {
+     "on": "intake_manifold",
+     "at": [
+      -17.75,
+      40.55,
+      -4.2
+     ],
+     "dir": [
+      0.19,
+      0.69,
+      0.69
+     ],
+     "d": 1.3,
+     "exists": false
+    },
+    {
+     "on": "cowl_pipes zinc pipe",
+     "at": [
+      -23.28,
+      52.97,
+      -3.4
+     ],
+     "dir": [
+      -0.2,
+      0.12,
+      -0.97
+     ],
+     "d": 1.2,
+     "exists": true
+    }
+   ],
+   "visible": "arch from the nipple, and the clamped end at the pipe",
+   "confidence": "seen",
+   "unsure": "Arch and pipe end are both seen going down; that they are one hose joined by a U-bend below is inferred."
+  },
+  {
+   "id": "brake_vacuum_pipe",
+   "name": "Vacuum pipe, brake booster",
+   "number": null,
+   "carries": "vacuum",
+   "from": "engine-side vacuum hose",
+   "to": "booster-side vacuum hose",
+   "pages": [
+    5272
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "cowl_pipes l.426 zinc tube"
+   ],
+   "verdict": "reshape",
+   "od": 1.2,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -23.49,
+     53.04,
+     -4.4
+    ],
+    [
+     -23.12,
+     54.43,
+     -2.4
+    ],
+    [
+     -21.4,
+     55.31,
+     -1.65
+    ],
+    [
+     -17.38,
+     54.45,
+     -1.08
+    ],
+    [
+     -12.2,
+     53.66,
+     -0.57
+    ],
+    [
+     -6.99,
+     53.16,
+     -0.14
+    ],
+    [
+     -4.13,
+     53.87,
+     0.12
+    ],
+    [
+     -0.83,
+     55.67,
+     0.35
+    ],
+    [
+     2.99,
+     56.27,
+     0.44
+    ],
+    [
+     8.2,
+     56.06,
+     0.5
+    ],
+    [
+     14.64,
+     56.02,
+     0.46
+    ],
+    [
+     20.26,
+     56.28,
+     0.34
+    ],
+    [
+     26.32,
+     56.89,
+     0.13
+    ],
+    [
+     30.01,
+     56.77,
+     -0.15
+    ],
+    [
+     33.39,
+     54.62,
+     -0.88
+    ],
+    [
+     37.54,
+     51.36,
+     -1.8
+    ]
+   ],
+   "end_a": [
+    -23.49,
+    53.04,
+    -4.4
+   ],
+   "end_b": [
+    37.54,
+    51.36,
+    -1.8
+   ],
+   "fittings": [],
+   "visible": "whole",
+   "confidence": "seen",
+   "unsure": "Yellow zinc finish. Two zinc clips at u=622 and u=851 (l.428) and one flat zinc bracket at u=595 hold it."
+  },
+  {
+   "id": "brake_vacuum_hose_booster",
+   "name": "Vacuum hose, vacuum pipe to power brake unit",
+   "number": null,
+   "carries": "vacuum",
+   "from": "vacuum pipe on the firewall, driver end",
+   "to": "power brake unit (booster)",
+   "pages": [
+    5272
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "cowl_pipes l.427"
+   ],
+   "verdict": "reshape",
+   "od": 2.2,
+   "material": "braid",
+   "clamps": [
+    {
+     "at": [
+      37.82,
+      51.16,
+      -1.74
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      54.24,
+      49.07,
+      -12.83
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     36.74,
+     52.04,
+     -1.6
+    ],
+    [
+     38.55,
+     50.53,
+     -1.8
+    ],
+    [
+     39.95,
+     48.99,
+     -1.63
+    ],
+    [
+     41.64,
+     48.27,
+     -1.14
+    ],
+    [
+     43.55,
+     48.52,
+     -0.63
+    ],
+    [
+     45.78,
+     49.1,
+     -0.33
+    ],
+    [
+     48.25,
+     49.53,
+     -0.39
+    ],
+    [
+     50.48,
+     49.74,
+     -0.79
+    ],
+    [
+     52.28,
+     49.65,
+     -1.81
+    ],
+    [
+     53.62,
+     49.59,
+     -3.4
+    ],
+    [
+     54.48,
+     49.82,
+     -5.46
+    ],
+    [
+     55.31,
+     50.49,
+     -7.3
+    ],
+    [
+     55.72,
+     50.93,
+     -9.04
+    ],
+    [
+     55.58,
+     50.72,
+     -10.65
+    ],
+    [
+     54.84,
+     49.81,
+     -12.1
+    ],
+    [
+     53.6,
+     48.3,
+     -13.5
+    ]
+   ],
+   "end_a": [
+    36.74,
+    52.04,
+    -1.6
+   ],
+   "end_b": [
+    53.6,
+    48.3,
+    -13.5
+   ],
+   "fittings": [
+    {
+     "on": "cowl_pipes zinc pipe",
+     "at": [
+      36.74,
+      52.04,
+      -1.6
+     ],
+     "dir": [
+      0.77,
+      -0.62,
+      -0.1
+     ],
+     "d": 1.2,
+     "exists": true
+    },
+    {
+     "on": "power brake unit (new part, big black drum on the firewall behind the brake fluid reservoir)",
+     "at": [
+      53.6,
+      48.3,
+      -13.5
+     ],
+     "dir": [
+      0.53,
+      0.64,
+      0.56
+     ],
+     "d": 1.3,
+     "exists": false
+    }
+   ],
+   "visible": "all but the last 3 cm",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "accelerator_cable",
+   "name": "Accelerator cable",
+   "number": null,
+   "carries": "pulls the throttle",
+   "from": "throttle lever on the throttle body",
+   "to": "passes out of sight behind the washer tank, towards the firewall on the driver side",
+   "pages": [
+    2282
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.7,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -29.38,
+     1.74,
+     -6.4
+    ],
+    [
+     -29.72,
+     8.03,
+     -4.62
+    ],
+    [
+     -32.2,
+     15.71,
+     -6.23
+    ],
+    [
+     -34.65,
+     24.59,
+     -8.68
+    ],
+    [
+     -35.33,
+     34.58,
+     -8.88
+    ],
+    [
+     -33.92,
+     41.0,
+     -6.4
+    ],
+    [
+     -30.72,
+     42.21,
+     -3.82
+    ],
+    [
+     -25.76,
+     44.92,
+     -0.64
+    ],
+    [
+     -19.53,
+     50.45,
+     0.71
+    ],
+    [
+     -13.38,
+     53.57,
+     0.52
+    ],
+    [
+     -5.41,
+     57.35,
+     -1.16
+    ],
+    [
+     4.41,
+     57.61,
+     -1.44
+    ],
+    [
+     11.07,
+     57.03,
+     -2.58
+    ],
+    [
+     17.32,
+     55.6,
+     -4.49
+    ],
+    [
+     22.42,
+     52.31,
+     -8.15
+    ],
+    [
+     26.72,
+     48.55,
+     -11.5
+    ]
+   ],
+   "end_a": [
+    -29.38,
+    1.74,
+    -6.4
+   ],
+   "end_b": [
+    26.72,
+    48.55,
+    -11.5
+   ],
+   "fittings": [
+    {
+     "on": "throttle_body",
+     "at": [
+      -29.38,
+      1.74,
+      -6.4
+     ],
+     "dir": [
+      -0.03,
+      0.95,
+      0.31
+     ],
+     "d": 0.3,
+     "exists": true
+    }
+   ],
+   "visible": "throttle to its bracket; then from behind the ventilation hose along the firewall to u=1015",
+   "confidence": "seen",
+   "unsure": "Bare steel wire (d 0.25) for the first 5 cm, brass adjuster at the cable bracket near (-28.5,1.5..3,-4.6). About 20 cm between bracket and firewall is hidden and estimated."
+  },
+  {
+   "id": "ventilation_branch_hose",
+   "name": "Unidentified hose on the ventilation pipe",
+   "number": null,
+   "carries": "unknown",
+   "from": "stub at the front end of the ventilation pipe, driver side",
+   "to": "goes out of sight under the right arm of the strut bar",
+   "pages": [
+    5657,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.7,
+   "material": "braid",
+   "clamps": [
+    {
+     "at": [
+      27.96,
+      19.67,
+      -0.57
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     26.77,
+     19.64,
+     -0.4
+    ],
+    [
+     28.41,
+     19.69,
+     -0.64
+    ],
+    [
+     29.76,
+     19.8,
+     -0.93
+    ],
+    [
+     30.92,
+     20.21,
+     -1.27
+    ],
+    [
+     31.86,
+     20.99,
+     -1.63
+    ],
+    [
+     32.62,
+     22.02,
+     -2.0
+    ],
+    [
+     33.18,
+     23.27,
+     -2.37
+    ],
+    [
+     33.6,
+     24.69,
+     -2.76
+    ],
+    [
+     33.92,
+     26.23,
+     -3.17
+    ],
+    [
+     34.15,
+     27.87,
+     -3.61
+    ],
+    [
+     34.43,
+     29.6,
+     -4.08
+    ],
+    [
+     34.75,
+     31.44,
+     -4.6
+    ]
+   ],
+   "end_a": [
+    26.77,
+    19.64,
+    -0.4
+   ],
+   "end_b": [
+    34.75,
+    31.44,
+    -4.6
+   ],
+   "fittings": [
+    {
+     "on": "breather_pipe",
+     "at": [
+      26.77,
+      19.64,
+      -0.4
+     ],
+     "dir": [
+      0.99,
+      0.02,
+      -0.14
+     ],
+     "d": 1.3,
+     "exists": false
+    }
+   ],
+   "visible": "whole up to the strut bar",
+   "confidence": "seen",
+   "unsure": "Real and also drawn in the turbo routing diagram, but not labelled there. Destination unknown: it ends under the strut bar."
+  },
+  {
+   "id": "fuel_feed_hose_rear",
+   "name": "Plastic fuel hose, fuel pipe to pulsation damper No.1",
+   "number": null,
+   "carries": "fuel",
+   "from": "comes up from the fuel pipe under the car, passenger side",
+   "to": "pulsation damper No.1, quick connector",
+   "pages": [
+    5747,
+    5751
+   ],
+   "photos": [],
+   "nodes": [
+    "bay_wiring l.474 rubber tube"
+   ],
+   "verdict": "new",
+   "od": 0.9,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -29.6,
+     50.0,
+     -44.0
+    ],
+    [
+     -29.9,
+     48.19,
+     -40.7
+    ],
+    [
+     -30.26,
+     46.47,
+     -37.73
+    ],
+    [
+     -30.9,
+     44.61,
+     -34.98
+    ],
+    [
+     -31.78,
+     42.55,
+     -32.26
+    ],
+    [
+     -32.71,
+     40.33,
+     -29.71
+    ],
+    [
+     -33.73,
+     37.93,
+     -27.35
+    ],
+    [
+     -34.82,
+     35.31,
+     -25.01
+    ],
+    [
+     -35.66,
+     32.78,
+     -22.81
+    ],
+    [
+     -36.2,
+     30.16,
+     -20.59
+    ],
+    [
+     -36.57,
+     27.3,
+     -18.25
+    ],
+    [
+     -36.82,
+     24.59,
+     -15.93
+    ],
+    [
+     -36.9,
+     22.08,
+     -14.07
+    ],
+    [
+     -36.79,
+     19.85,
+     -13.2
+    ],
+    [
+     -36.6,
+     17.97,
+     -14.04
+    ],
+    [
+     -36.5,
+     17.2,
+     -16.4
+    ]
+   ],
+   "end_a": [
+    -29.6,
+    50.0,
+    -44.0
+   ],
+   "end_b": [
+    -36.5,
+    17.2,
+    -16.4
+   ],
+   "fittings": [
+    {
+     "on": "pulsation damper No.1 (new part)",
+     "at": [
+      -36.5,
+      17.2,
+      -16.4
+     ],
+     "dir": [
+      -0.03,
+      0.22,
+      0.97
+     ],
+     "d": 0.8,
+     "exists": false
+    }
+   ],
+   "visible": "dark gap between strut tower and manifold; nothing certain",
+   "confidence": "estimate",
+   "unsure": "Position estimated from the figures."
+  },
+  {
+   "id": "fuel_feed_hose_front",
+   "name": "Plastic fuel hose, pulsation damper No.1 to fuel distributor",
+   "number": null,
+   "carries": "fuel",
+   "from": "pulsation damper No.1, quick connector",
+   "to": "front end of the fuel distributor",
+   "pages": [
+    5747,
+    5751,
+    5729
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.9,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -36.4,
+     14.0,
+     -17.0
+    ],
+    [
+     -36.51,
+     13.53,
+     -14.62
+    ],
+    [
+     -36.49,
+     12.51,
+     -13.45
+    ],
+    [
+     -36.4,
+     11.2,
+     -13.87
+    ],
+    [
+     -36.24,
+     10.59,
+     -15.65
+    ],
+    [
+     -35.87,
+     9.9,
+     -18.23
+    ],
+    [
+     -34.87,
+     8.89,
+     -20.13
+    ],
+    [
+     -33.17,
+     7.59,
+     -21.61
+    ],
+    [
+     -30.86,
+     6.48,
+     -22.52
+    ],
+    [
+     -28.17,
+     5.55,
+     -22.81
+    ],
+    [
+     -25.28,
+     4.85,
+     -22.43
+    ],
+    [
+     -22.52,
+     4.43,
+     -21.46
+    ],
+    [
+     -20.08,
+     4.34,
+     -19.96
+    ],
+    [
+     -18.1,
+     4.83,
+     -18.19
+    ],
+    [
+     -16.87,
+     5.81,
+     -16.57
+    ],
+    [
+     -16.4,
+     7.8,
+     -15.0
+    ]
+   ],
+   "end_a": [
+    -36.4,
+    14.0,
+    -17.0
+   ],
+   "end_b": [
+    -16.4,
+    7.8,
+    -15.0
+   ],
+   "fittings": [
+    {
+     "on": "pulsation damper No.1 (new part)",
+     "at": [
+      -36.4,
+      14.0,
+      -17.0
+     ],
+     "dir": [
+      -0.05,
+      -0.14,
+      0.99
+     ],
+     "d": 0.8,
+     "exists": false
+    },
+    {
+     "on": "fuel distributor (new part)",
+     "at": [
+      -16.4,
+      7.8,
+      -15.0
+     ],
+     "dir": [
+      -0.13,
+      -0.8,
+      -0.58
+     ],
+     "d": 0.8,
+     "exists": false
+    }
+   ],
+   "visible": "none",
+   "confidence": "estimate",
+   "unsure": "Hidden under the throttle body."
+  },
+  {
+   "id": "fuel_distributor",
+   "name": "Fuel distributor (fuel rail)",
+   "number": null,
+   "carries": "fuel",
+   "from": "plastic fuel hose, front end",
+   "to": "closed rear end",
+   "pages": [
+    5729,
+    5751
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.6,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -16.4,
+     7.6,
+     -14.6
+    ],
+    [
+     -16.4,
+     9.26,
+     -14.6
+    ],
+    [
+     -16.4,
+     10.92,
+     -14.6
+    ],
+    [
+     -16.4,
+     12.58,
+     -14.6
+    ],
+    [
+     -16.4,
+     14.24,
+     -14.6
+    ],
+    [
+     -16.4,
+     15.9,
+     -14.6
+    ],
+    [
+     -16.4,
+     17.56,
+     -14.6
+    ],
+    [
+     -16.4,
+     19.22,
+     -14.6
+    ],
+    [
+     -16.4,
+     20.88,
+     -14.6
+    ],
+    [
+     -16.4,
+     22.54,
+     -14.6
+    ],
+    [
+     -16.4,
+     24.2,
+     -14.6
+    ],
+    [
+     -16.4,
+     25.86,
+     -14.6
+    ],
+    [
+     -16.4,
+     27.52,
+     -14.6
+    ],
+    [
+     -16.4,
+     29.18,
+     -14.6
+    ],
+    [
+     -16.4,
+     30.84,
+     -14.6
+    ],
+    [
+     -16.4,
+     32.5,
+     -14.6
+    ]
+   ],
+   "end_a": [
+    -16.4,
+    7.6,
+    -14.6
+   ],
+   "end_b": [
+    -16.4,
+    32.5,
+    -14.6
+   ],
+   "fittings": [],
+   "visible": "none, it is under the dynamic chamber",
+   "confidence": "estimate",
+   "unsure": "Four injectors point down to the head side at y 13, 19, 25, 31. Pulsation damper No.2 (BP4W20180 is listed for \"Damper\", p.1106) hangs on a two-bolt flange at the front end."
+  }
+ ],
+ "remove": [
+  {
+   "node": "build.py l.478-509 (routine 'carry the run on')",
+   "why": "It extends every open tube end down to z=-56. That is what makes the invented vertical drops on small_hoses, breather_hose, breather_pipe, purge_canister, rear_hoses, cowl_pipes, engine_harness. No real part does this. Turn it off once the ends sit on fittings."
+  },
+  {
+   "node": "purge_canister l.440-441, all five tubes and four clamps",
+   "why": "Tangle with wrong ends. Replaced by purge_tank_hose, purge_intake_hose, canister_vapor_hose, boost_sensor_solenoid_hose, vtcs_switch_hose."
+  },
+  {
+   "node": "rear_hoses l.378 first and third tube",
+   "why": "Two pieces of one hose: see brake_vacuum_hose_engine. The second tube on that line is a heater hose, not this system."
+  },
+  {
+   "node": "bay_wiring l.474 rubber tube (-36,20,-20)..(-34,4,-20)",
+   "why": "No such hose. It floats free; the real lines in that gap are the fuel hose and the evaporative pipe."
+  },
+  {
+   "node": "breather_hose l.291 first alu tube",
+   "why": "Duplicate of the front end of the ventilation pipe."
+  },
+  {
+   "node": "elbow_fitting l.257 plastic tube and rubber tube",
+   "why": "Steel body is IAT sensor No.2 screwed into air pipe No.6 (p.2282) with a wire connector on it, not a hose fitting. The short rubber tube on the other side should become two nipples: a big one for air_bypass_hose and, above it, a small one (d 1.0) at the start of wastegate_pressure_hose."
+  },
+  {
+   "node": "any fuel return hose, any fuel pressure regulator in the bay",
+   "why": "Do not add. This car is returnless: p.5750 and p.5754 put the regulator in the tank with the fuel pump."
+  }
+ ],
+ "notes": [
+  "Renames: idle_air_hose is not idle air, it is the wastegate boost signal line. solenoid_bracket is the turbocharger wastegate regulating valve on its bracket (p.5676). purge_canister is the catch tank (liquid vapour separator, p.5810), the charcoal canister is at the rear of the car. small_hoses are the wastegate hoses. The IAC valve is bolted under the throttle body and has no hose in view.",
+  "Small hose behind the woven air hose on the driver side: it is wastegate_actuator_hose. It runs from the tee, under the ribbed air hose No.1, is clipped to the silver air bypass pipe near (16.5,-3.2,-12.9), and goes to the wastegate actuator.",
+  "New small part, plastic tee: centre (5.15,-8.4,-11.4), arms d 0.9: left to (3.6,-8.4,-11.1), right to (6.7,-8.35,-11.7), top arm towards (5.15,-9.6,-10.2). Three pale spring clamps.",
+  "New part, wastegate actuator: can d 4.8, axis along y, front face y about -0.5, back y about 4, centre (25.4, ,-29), nipple up from the front face to (25.4,-1,-26.4), rod rearwards. Position estimated from the diagram and Atlas (Atlas calls it representative). Check it against the real turbo shape.",
+  "New part, oil separator: black plastic box behind and under the left arm of the strut bar, seen at u 320-420, v 190-320 in 0223, the hoses need its upper port at (-43.6,29.4,-8.4) and its lower front port at (-46.3,23.1,-14.4). Body size about 9 x 11 x 7, below and outside the drain hose, centre estimated (-47,29,-14). The model strut tower may have to give way.",
+  "catch tank (purge_canister) should move to axis x -43.9, y 7.4, lid at z about -14.2 (now -40, 2.5, -13), and have TWO ports only, at (-44.4,5.0) and (-44.2,7.1) (manual figure p.5810). The model has three. It must also clear the coolant reservoir.",
+  "Bracket by the fuse box carries, from outside in: EGR boost sensor solenoid valve (u 112,v 250), BARO/MAP sensor (yellow label, u 150,v 212), VTCS vacuum switch (round black, u 200,v 245), purge solenoid valve below (u 180,v 285, ports towards the front at v 312 and v 325). In the model these are only partly there, inside fuse_box l.451.",
+  "Pulsation damper No.1: can d 5 on a bracket, centre about (-37,15.5,-20), two upright quick-connect pipes 3 cm apart at (-36.4,14,-16) and (-36.5,17.2,-16). Estimated. Check it against strut tower, coolant and brake lines.",
+  "Dynamic chamber (intake_manifold) must reach further back: photo shows its rear nipples at y 40 to 42, model ends at y 34. Extend the rear end to y about 38, then the three rear hoses land on it.",
+  "engine_harness l.383 overlaps air_bypass_vacuum_hose between y 10 and 30 (gap -1.6 cm). In the photo they lie side by side under one black clip at u 612,v 295. Move the harness about 2 cm towards the valve cover and down to z about -6.5.",
+  "small_hoses l.218 (ribbed) is a wire loom, real (seen in 0224 and 0216 behind the air bypass valve), not a hose. Belongs to the wiring, check its ends there. l.224 loom tubes are the wiring of the regulating valve.",
+  "Second black cable next to the accelerator cable, u 485-570, v 45-115: not identified, not added. No cruise control actuator or its cable could be confirmed on this car from the photos, so none is included. A brass-tipped tube at u 420, v 260-335 beside the manifold is also unidentified.",
+  "Valve cover nipple (driver side, u 870-900, v 350): plain metal tube d 1.1, points sideways to +x, the hose drops onto an upturned end at u 888.",
+  "Touching values that are meant to be there: a hose end inside its fitting, chamber ports, and pipe ends inside hoses. No other two lines in this file touch. The 0.3 cm target is missed, gap left in cm: actuator hose to air hose No.1 0.2, vent hose to air hose No.1 0.25, regulating valve hose to vent hose at the valve 0.15, hoses at the tee 0.2, canister hose to purge tank hose 0.2 and to VTCS switch hose 0.15, accelerator cable to front intake runner 0.05 and to the brake vacuum pipe 0.1, EGR boost sensor hose to the mounting tab of the coolant reservoir 0.15. Clearance was checked against tube approximations from build.py and bounding boxes, not the real meshes."
+ ]
+}

@@ -1,0 +1,2754 @@
+{
+ "lines": [
+  {
+   "id": "air_pipe_1_inlet",
+   "name": "Air pipe No. 1 (turbo inlet branch)",
+   "number": null,
+   "carries": "filtered air, MAF to turbocharger compressor",
+   "from": "air hose No. 1, rear cuff",
+   "to": "air hose No. 4, top opening (which goes to the compressor inlet)",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    4536
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "air_pipe_1 (build.py line 267)"
+   ],
+   "verdict": "reshape",
+   "od": 4.6,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     12.92,
+     -3.17,
+     -6.3
+    ],
+    [
+     14.55,
+     -1.09,
+     -5.1
+    ],
+    [
+     15.82,
+     1.72,
+     -4.4
+    ],
+    [
+     16.35,
+     5.22,
+     -4.2
+    ],
+    [
+     16.3,
+     9.2,
+     -4.2
+    ],
+    [
+     16.72,
+     12.04,
+     -4.96
+    ],
+    [
+     17.18,
+     14.16,
+     -7.04
+    ],
+    [
+     17.55,
+     14.97,
+     -9.87
+    ],
+    [
+     18.6,
+     15.0,
+     -14.0
+    ],
+    [
+     19.3,
+     14.9,
+     -18.0
+    ],
+    [
+     19.6,
+     14.8,
+     -22.0
+    ]
+   ],
+   "end_a": [
+    12.92,
+    -3.17,
+    -6.3
+   ],
+   "end_b": [
+    19.6,
+    14.8,
+    -22.0
+   ],
+   "fittings": [],
+   "visible": "front end back to the rear elbow at about y 14; the leg going down is hidden",
+   "confidence": "seen",
+   "unsure": "Downward leg (z below -6) is from the manual drawing; its exact depth and lean are estimates",
+   "group": "air_pipe_1",
+   "group_note": "part of the single welded assembly \"Air pipe No. 1\"; model all four branches as ONE object with one label",
+   "od_profile": "flares to 5.4 with a bead over the front 3 cm; bead at bottom end"
+  },
+  {
+   "id": "air_pipe_1_charge",
+   "name": "Air pipe No. 1 (charge branch)",
+   "number": null,
+   "carries": "hot boosted air, turbocharger to intercooler",
+   "from": "air hose No. 2, rear cuff",
+   "to": "air hose No. 3, front opening",
+   "pages": [
+    2282,
+    2292,
+    6294
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "air_pipe_2 (build.py line 280), silver tube only: it is mis-named"
+   ],
+   "verdict": "reshape",
+   "od": 4.7,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     21.19,
+     -3.45,
+     -6.4
+    ],
+    [
+     21.2,
+     -0.83,
+     -5.2
+    ],
+    [
+     21.29,
+     3.49,
+     -4.2
+    ],
+    [
+     21.48,
+     8.39,
+     -3.7
+    ],
+    [
+     21.57,
+     12.76,
+     -3.6
+    ],
+    [
+     21.71,
+     17.55,
+     -3.7
+    ]
+   ],
+   "end_a": [
+    21.19,
+    -3.45,
+    -6.4
+   ],
+   "end_b": [
+    21.71,
+    17.55,
+    -3.7
+   ],
+   "fittings": [],
+   "visible": "whole branch between the two hoses",
+   "confidence": "seen",
+   "unsure": null,
+   "group": "air_pipe_1",
+   "group_note": "part of the single welded assembly \"Air pipe No. 1\"; model all four branches as ONE object with one label",
+   "od_profile": "bead at each end, stepped to about 4.5 inside the hoses"
+  },
+  {
+   "id": "air_pipe_1_bypass",
+   "name": "Air pipe No. 1 (bypass return branch)",
+   "number": null,
+   "carries": "air dumped by the air bypass valve back to the turbo inlet",
+   "from": "air bypass valve outlet elbow",
+   "to": "welded into the underside of the turbo inlet branch",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2343
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "0224"
+   ],
+   "nodes": [
+    "air_bypass_pipe (build.py line 199)"
+   ],
+   "verdict": "reshape",
+   "od": 2.4,
+   "material": "alu",
+   "clamps": [
+    {
+     "at": [
+      3.49,
+      -6.22,
+      -9.44
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     2.29,
+     -6.21,
+     -9.4
+    ],
+    [
+     5.07,
+     -6.17,
+     -9.6
+    ],
+    [
+     7.33,
+     -5.63,
+     -10.6
+    ],
+    [
+     9.74,
+     -4.52,
+     -12.6
+    ],
+    [
+     12.3,
+     -4.1,
+     -14.4
+    ],
+    [
+     14.5,
+     -2.9,
+     -14.6
+    ],
+    [
+     15.78,
+     -0.34,
+     -13.0
+    ],
+    [
+     16.5,
+     1.23,
+     -10.9
+    ],
+    [
+     16.44,
+     0.89,
+     -6.8
+    ]
+   ],
+   "end_a": [
+    2.29,
+    -6.21,
+    -9.4
+   ],
+   "end_b": [
+    16.44,
+    0.89,
+    -6.8
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_1_inlet",
+     "at": [
+      16.44,
+      0.89,
+      -6.8
+     ],
+     "dir": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "d": 2.4,
+     "exists": false,
+     "what": "weld joint"
+    }
+   ],
+   "visible": "straight run u 766-826; it passes under the neck of air hose No. 1 and its return bend shows at u 915-945, v 515-555",
+   "confidence": "seen",
+   "unsure": "Depth where it passes under air hose No. 1 is estimated from clearance",
+   "group": "air_pipe_1",
+   "group_note": "part of the single welded assembly \"Air pipe No. 1\"; model all four branches as ONE object with one label"
+  },
+  {
+   "id": "air_pipe_1_nipple",
+   "name": "Air pipe No. 1 (wastegate regulating valve nipple)",
+   "number": null,
+   "carries": "air bled by the wastegate regulating valve back to the turbo inlet",
+   "from": "small hose from the turbocharger wastegate regulating valve",
+   "to": "welded into the inboard side of the turbo inlet branch near its front",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2198,
+    5657,
+    2343
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "small_hoses (build.py line 214 on: the alu tube C1(1250,352)..C1(1355,315))"
+   ],
+   "verdict": "reshape",
+   "od": 0.95,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     8.79,
+     -2.64,
+     -6.4
+    ],
+    [
+     9.69,
+     -1.51,
+     -5.6
+    ],
+    [
+     10.38,
+     -1.17,
+     -5.0
+    ],
+    [
+     11.18,
+     -1.14,
+     -4.8
+    ],
+    [
+     12.04,
+     -1.4,
+     -5.2
+    ],
+    [
+     13.09,
+     -1.49,
+     -6.0
+    ]
+   ],
+   "end_a": [
+    8.79,
+    -2.64,
+    -6.4
+   ],
+   "end_b": [
+    13.09,
+    -1.49,
+    -6.0
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_1_inlet",
+     "at": [
+      13.09,
+      -1.49,
+      -6.0
+     ],
+     "dir": [
+      0.85,
+      -0.17,
+      -0.51
+     ],
+     "d": 0.95,
+     "exists": false,
+     "what": "weld joint"
+    }
+   ],
+   "visible": "all of it",
+   "confidence": "seen",
+   "unsure": null,
+   "group": "air_pipe_1",
+   "group_note": "part of the single welded assembly \"Air pipe No. 1\"; model all four branches as ONE object with one label"
+  },
+  {
+   "id": "air_hose_1",
+   "name": "Air hose No. 1",
+   "number": null,
+   "carries": "filtered air",
+   "from": "air pipe No. 1, front end of the turbo inlet branch",
+   "to": "MAF sensor, front opening",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    4536
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "0224"
+   ],
+   "nodes": [
+    "air_hose_1 (build.py line 269-271)"
+   ],
+   "verdict": "reshape",
+   "od": 7.0,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      12.16,
+      -4.94,
+      -7.09
+     ],
+     "type": "worm"
+    },
+    {
+     "at": [
+      33.51,
+      -3.65,
+      -11.37
+     ],
+     "type": "worm"
+    }
+   ],
+   "path": [
+    [
+     12.7,
+     -3.55,
+     -6.5
+    ],
+    [
+     11.9,
+     -5.71,
+     -7.5
+    ],
+    [
+     11.46,
+     -7.82,
+     -9.2
+    ],
+    [
+     11.45,
+     -9.87,
+     -11.6
+    ],
+    [
+     11.99,
+     -11.93,
+     -14.2
+    ],
+    [
+     13.4,
+     -13.09,
+     -17.7
+    ],
+    [
+     15.96,
+     -13.28,
+     -20.3
+    ],
+    [
+     19.16,
+     -12.88,
+     -21.8
+    ],
+    [
+     23.63,
+     -12.41,
+     -21.8
+    ],
+    [
+     28.27,
+     -11.24,
+     -20.4
+    ],
+    [
+     31.64,
+     -9.46,
+     -17.4
+    ],
+    [
+     33.24,
+     -7.1,
+     -14.2
+    ],
+    [
+     33.6,
+     -4.7,
+     -12.0
+    ],
+    [
+     33.2,
+     -1.7,
+     -10.4
+    ]
+   ],
+   "end_a": [
+    12.7,
+    -3.55,
+    -6.5
+   ],
+   "end_b": [
+    33.2,
+    -1.7,
+    -10.4
+   ],
+   "fittings": [],
+   "visible": "both ends; the crossing under air hose No. 2 is hidden",
+   "confidence": "seen",
+   "unsure": "Lowest part of the U is estimated",
+   "od_profile": "neck 6.2 for the first 5 cm, then five bellows ribs 7.6 to about s=12, 7.0 tube, 7.7 cuff over the MAF for the last 4 cm"
+  },
+  {
+   "id": "air_hose_1_nipple",
+   "name": "Air hose No. 1 (moulded ventilation elbow)",
+   "number": null,
+   "carries": "crankcase vapour",
+   "from": "ventilation hose",
+   "to": "side of air hose No. 1 below the MAF sensor",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "air_hose_1 (build.py line 272-273)",
+    "breather_hose (build.py line 292, last tube)"
+   ],
+   "verdict": "reshape",
+   "od": 2.6,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     26.59,
+     -12.75,
+     -4.4
+    ],
+    [
+     27.35,
+     -13.84,
+     -6.0
+    ],
+    [
+     28.84,
+     -13.99,
+     -7.8
+    ],
+    [
+     30.47,
+     -12.81,
+     -9.6
+    ],
+    [
+     31.91,
+     -10.75,
+     -11.4
+    ],
+    [
+     32.63,
+     -9.04,
+     -12.6
+    ]
+   ],
+   "end_a": [
+    26.59,
+    -12.75,
+    -4.4
+   ],
+   "end_b": [
+    32.63,
+    -9.04,
+    -12.6
+   ],
+   "fittings": [
+    {
+     "on": "air_hose_1",
+     "at": [
+      32.63,
+      -9.04,
+      -12.6
+     ],
+     "dir": [
+      0.32,
+      0.78,
+      -0.54
+     ],
+     "d": 2.6,
+     "exists": false,
+     "what": "round collar about 4.4 wide"
+    }
+   ],
+   "visible": "all of it, glossy black elbow with a round collar on the hose",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "ventilation_hose",
+   "name": "Ventilation hose",
+   "number": null,
+   "carries": "crankcase vapour from the oil separator to the turbo inlet",
+   "from": "driver-side end of the ventilation pipe on the strut bar",
+   "to": "moulded elbow on air hose No. 1",
+   "pages": [
+    2198,
+    5657,
+    5072
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "breather_hose (build.py lines 291-292: the alu tube at the rear belongs to ventilation_pipe)"
+   ],
+   "verdict": "reshape",
+   "od": 2.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      25.64,
+      20.57,
+      0.37
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      26.36,
+      -12.36,
+      -3.98
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     25.35,
+     22.14,
+     0.4
+    ],
+    [
+     26.01,
+     18.03,
+     0.3
+    ],
+    [
+     25.9,
+     13.14,
+     0.0
+    ],
+    [
+     25.52,
+     5.96,
+     -0.4
+    ],
+    [
+     25.41,
+     -3.04,
+     -1.4
+    ],
+    [
+     25.58,
+     -9.5,
+     -2.4
+    ],
+    [
+     26.37,
+     -12.38,
+     -4.0
+    ],
+    [
+     27.08,
+     -13.56,
+     -5.4
+    ]
+   ],
+   "end_a": [
+    25.35,
+    22.14,
+    0.4
+   ],
+   "end_b": [
+    27.08,
+    -13.56,
+    -5.4
+   ],
+   "fittings": [],
+   "visible": "all of it",
+   "confidence": "seen",
+   "unsure": null,
+   "od_profile": "foam sleeve 4.1 wide from about y 14 to y -8, bare 2.9 hose outside that"
+  },
+  {
+   "id": "ventilation_pipe",
+   "name": "Ventilation pipe on the front strut bar",
+   "number": null,
+   "carries": "crankcase vapour",
+   "from": "oil separator outlet hose",
+   "to": "ventilation hose",
+   "pages": [
+    5072,
+    2198,
+    5657
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "breather_pipe (build.py line 373, alu tube)",
+    "breather_hose (build.py line 291, alu tube)"
+   ],
+   "verdict": "reshape",
+   "od": 2.7,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     -24.82,
+     31.88,
+     1.6
+    ],
+    [
+     -19.07,
+     30.8,
+     2.3
+    ],
+    [
+     -12.15,
+     29.94,
+     2.9
+    ],
+    [
+     -5.58,
+     29.86,
+     3.0
+    ],
+    [
+     7.28,
+     29.82,
+     3.0
+    ],
+    [
+     10.96,
+     29.15,
+     2.6
+    ],
+    [
+     15.57,
+     29.02,
+     1.6
+    ],
+    [
+     20.73,
+     29.28,
+     0.4
+    ],
+    [
+     23.16,
+     27.64,
+     0.2
+    ],
+    [
+     24.45,
+     24.98,
+     0.3
+    ],
+    [
+     25.69,
+     20.31,
+     0.4
+    ]
+   ],
+   "end_a": [
+    -24.82,
+    31.88,
+    1.6
+   ],
+   "end_b": [
+    25.69,
+    20.31,
+    0.4
+   ],
+   "fittings": [],
+   "visible": "all but the stretch under the strut bar at x 15-24",
+   "confidence": "seen",
+   "unsure": "Fixed to the strut bar: it is a factory part of it"
+  },
+  {
+   "id": "oil_separator_out_hose",
+   "name": "Oil separator hose (upper)",
+   "number": null,
+   "carries": "crankcase vapour",
+   "from": "ventilation pipe, passenger-side end",
+   "to": "top of the oil separator",
+   "pages": [
+    5072,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "breather_pipe (build.py line 373, rubber tube)"
+   ],
+   "verdict": "reshape",
+   "od": 3.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -24.92,
+      31.82,
+      1.63
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -42.23,
+      33.12,
+      -7.11
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -22.74,
+     31.57,
+     1.8
+    ],
+    [
+     -26.37,
+     32.08,
+     1.5
+    ],
+    [
+     -30.34,
+     33.44,
+     1.0
+    ],
+    [
+     -34.44,
+     34.27,
+     0.0
+    ],
+    [
+     -37.79,
+     34.55,
+     -2.2
+    ],
+    [
+     -40.78,
+     34.03,
+     -5.2
+    ],
+    [
+     -42.88,
+     32.65,
+     -8.0
+    ]
+   ],
+   "end_a": [
+    -22.74,
+    31.57,
+    1.8
+   ],
+   "end_b": [
+    -42.88,
+    32.65,
+    -8.0
+   ],
+   "fittings": [
+    {
+     "on": "oil_separator",
+     "at": [
+      -42.88,
+      32.65,
+      -8.0
+     ],
+     "dir": [
+      -0.55,
+      -0.38,
+      -0.74
+     ],
+     "d": 2.6,
+     "exists": false
+    }
+   ],
+   "visible": "from the pipe until it goes under the strut bar end",
+   "confidence": "seen",
+   "unsure": "Last 6 cm hidden under the strut bar end"
+  },
+  {
+   "id": "oil_separator_drain_hose",
+   "name": "Oil separator hose (lower)",
+   "number": null,
+   "carries": "separated oil and crankcase gas",
+   "from": "lower end elbow of the oil separator",
+   "to": "T-fitting under the strut bar, passenger side (one leg goes down to the oil pan)",
+   "pages": [
+    5072,
+    2198,
+    2343
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses (build.py line 376, first tube)"
+   ],
+   "verdict": "keep",
+   "od": 3.0,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -42.1,
+      20.89,
+      -9.33
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -33.09,
+      30.53,
+      -4.3
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -42.96,
+     20.1,
+     -9.6
+    ],
+    [
+     -41.76,
+     21.16,
+     -9.2
+    ],
+    [
+     -39.52,
+     22.37,
+     -8.2
+    ],
+    [
+     -36.75,
+     24.72,
+     -6.8
+    ],
+    [
+     -34.0,
+     27.68,
+     -5.2
+    ],
+    [
+     -33.14,
+     30.15,
+     -4.4
+    ],
+    [
+     -33.06,
+     31.9,
+     -4.0
+    ]
+   ],
+   "end_a": [
+    -42.96,
+    20.1,
+    -9.6
+   ],
+   "end_b": [
+    -33.06,
+    31.9,
+    -4.0
+   ],
+   "fittings": [
+    {
+     "on": "oil_separator",
+     "at": [
+      -42.96,
+      20.1,
+      -9.6
+     ],
+     "dir": [
+      -0.78,
+      -0.59,
+      -0.2
+     ],
+     "d": 2.4,
+     "exists": false
+    },
+    {
+     "on": "strut_bar",
+     "at": [
+      -33.06,
+      31.9,
+      -4.0
+     ],
+     "dir": [
+      0.0,
+      0.98,
+      0.2
+     ],
+     "d": 2.4,
+     "exists": false,
+     "what": "T-fitting"
+    }
+   ],
+   "visible": "all of it",
+   "confidence": "seen",
+   "unsure": "Its connections come from the drawing on page 5072; the T itself is hidden under the bar"
+  },
+  {
+   "id": "cover_ventilation_hose",
+   "name": "Ventilation hose, valve cover to strut bar pipe",
+   "number": null,
+   "carries": "crankcase vapour from the valve cover",
+   "from": "nipple on the driver side of the valve cover",
+   "to": "small nipple on the ventilation pipe on the strut bar",
+   "pages": [
+    5072,
+    2198,
+    2343
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      12.63,
+      17.12,
+      -4.21
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      15.69,
+      31.49,
+      1.83
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     12.65,
+     16.2,
+     -4.6
+    ],
+    [
+     12.6,
+     19.0,
+     -3.5
+    ],
+    [
+     12.5,
+     24.5,
+     -2.5
+    ],
+    [
+     12.6,
+     29.5,
+     -2.4
+    ],
+    [
+     12.9,
+     32.0,
+     -1.5
+    ],
+    [
+     14.0,
+     33.4,
+     0.2
+    ],
+    [
+     15.4,
+     32.7,
+     1.6
+    ],
+    [
+     15.8,
+     30.6,
+     1.9
+    ]
+   ],
+   "end_a": [
+    12.65,
+    16.2,
+    -4.6
+   ],
+   "end_b": [
+    15.8,
+    30.6,
+    1.9
+   ],
+   "fittings": [
+    {
+     "on": "valve_cover",
+     "at": [
+      12.3,
+      14.9,
+      -5.0
+     ],
+     "dir": [
+      0.0,
+      0.6,
+      0.8
+     ],
+     "d": 1.6,
+     "exists": false,
+     "what": "horizontal T-shaped nipple, brass coloured, x 11 to 14"
+    },
+    {
+     "on": "ventilation_pipe",
+     "at": [
+      15.8,
+      30.6,
+      1.9
+     ],
+     "dir": [
+      0.1,
+      -1.0,
+      0.0
+     ],
+     "d": 1.4,
+     "exists": false
+    }
+   ],
+   "visible": "from the valve cover nipple to the strut bar (braided sleeve in the middle)",
+   "confidence": "seen",
+   "unsure": "The last loop behind the strut bar is from the drawing"
+  },
+  {
+   "id": "strut_bar_drain_hose",
+   "name": "Small hose, ventilation pipe to strut bar",
+   "number": null,
+   "carries": "separated oil and crankcase gas",
+   "from": "side nipple at the driver-side end of the ventilation pipe",
+   "to": "hose running inside the strut bar to the oil separator",
+   "pages": [
+    5072,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.9,
+   "material": "braid",
+   "clamps": [
+    {
+     "at": [
+      28.73,
+      20.5,
+      -1.28
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     27.8,
+     20.47,
+     -0.9
+    ],
+    [
+     29.34,
+     20.57,
+     -1.5
+    ],
+    [
+     31.04,
+     21.09,
+     -1.9
+    ],
+    [
+     32.51,
+     22.38,
+     -2.1
+    ],
+    [
+     33.17,
+     24.2,
+     -2.0
+    ],
+    [
+     33.22,
+     26.08,
+     -1.6
+    ],
+    [
+     32.94,
+     27.22,
+     -0.9
+    ]
+   ],
+   "end_a": [
+    27.8,
+    20.47,
+    -0.9
+   ],
+   "end_b": [
+    32.94,
+    27.22,
+    -0.9
+   ],
+   "fittings": [
+    {
+     "on": "ventilation_pipe",
+     "at": [
+      27.8,
+      20.47,
+      -0.9
+     ],
+     "dir": [
+      0.95,
+      0.1,
+      -0.29
+     ],
+     "d": 1.2,
+     "exists": false
+    }
+   ],
+   "visible": "all of it until it goes up into the strut bar",
+   "confidence": "seen",
+   "unsure": "The part inside the bar is not visible and need not be modelled"
+  },
+  {
+   "id": "air_hose_2",
+   "name": "Air hose No. 2",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air pipe No. 1, front end of the charge branch",
+   "to": "air pipe No. 3",
+   "pages": [
+    2282,
+    2292,
+    6294
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "air_hose_2 (build.py line 282-283)"
+   ],
+   "verdict": "keep",
+   "od": 5.9,
+   "material": "weave",
+   "clamps": [
+    {
+     "at": [
+      21.2,
+      -3.04,
+      -6.12
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      30.09,
+      -19.11,
+      -13.88
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     21.23,
+     -1.18,
+     -5.4
+    ],
+    [
+     21.17,
+     -3.51,
+     -6.3
+    ],
+    [
+     20.76,
+     -7.01,
+     -7.6
+    ],
+    [
+     20.97,
+     -10.66,
+     -9.3
+    ],
+    [
+     21.75,
+     -13.78,
+     -11.0
+    ],
+    [
+     23.35,
+     -16.51,
+     -12.4
+    ],
+    [
+     26.0,
+     -18.28,
+     -13.4
+    ],
+    [
+     29.17,
+     -19.03,
+     -13.8
+    ],
+    [
+     32.09,
+     -19.13,
+     -14.0
+    ]
+   ],
+   "end_a": [
+    21.23,
+    -1.18,
+    -5.4
+   ],
+   "end_b": [
+    32.09,
+    -19.13,
+    -14.0
+   ],
+   "fittings": [],
+   "visible": "all of it",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "air_pipe_3",
+   "name": "Air pipe No. 3",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air hose No. 2",
+   "to": "air hose No. 5",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    6219
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "air_pipe_3 (build.py line 289)"
+   ],
+   "verdict": "reshape",
+   "od": 5.1,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     29.96,
+     -19.18,
+     -13.9
+    ],
+    [
+     34.32,
+     -19.12,
+     -14.2
+    ],
+    [
+     39.09,
+     -18.99,
+     -14.6
+    ],
+    [
+     44.01,
+     -18.45,
+     -15.2
+    ],
+    [
+     51.0,
+     -17.2,
+     -15.9
+    ],
+    [
+     53.24,
+     -16.2,
+     -16.51
+    ],
+    [
+     55.17,
+     -15.33,
+     -18.0
+    ],
+    [
+     56.48,
+     -14.72,
+     -20.15
+    ],
+    [
+     56.97,
+     -14.48,
+     -22.62
+    ],
+    [
+     57.2,
+     -14.1,
+     -27.5
+    ]
+   ],
+   "end_a": [
+    29.96,
+    -19.18,
+    -13.9
+   ],
+   "end_b": [
+    57.2,
+    -14.1,
+    -27.5
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_3",
+     "at": [
+      44.3,
+      -23.9,
+      -17.0
+     ],
+     "dir": [
+      0.0,
+      -0.98,
+      -0.2
+     ],
+     "d": 2.6,
+     "exists": false,
+     "what": "front bracket: flat silver tab bolted to the rubber-mounted bracket on the radiator support"
+    },
+    {
+     "on": "air_pipe_3",
+     "at": [
+      58.5,
+      -11.5,
+      -17.0
+     ],
+     "dir": [
+      0.71,
+      0.71,
+      0.0
+     ],
+     "d": 2,
+     "exists": false,
+     "what": "second bracket at the bend, to the inner fender"
+    }
+   ],
+   "visible": "from air hose No. 2 to the bend where it turns down beside the headlight",
+   "confidence": "seen",
+   "unsure": "Below z -20 it is hidden"
+  },
+  {
+   "id": "air_hose_3",
+   "name": "Air hose No. 3",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air pipe No. 1, rear end of the charge branch",
+   "to": "air pipe No. 2",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2266
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "air_pipe_2 (build.py line 280, black tube)"
+   ],
+   "verdict": "split",
+   "od": 5.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      21.66,
+      16.29,
+      -3.67
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      22.08,
+      25.6,
+      -12.1
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     21.62,
+     14.49,
+     -3.6
+    ],
+    [
+     21.7,
+     18.2,
+     -3.8
+    ],
+    [
+     21.77,
+     20.97,
+     -4.35
+    ],
+    [
+     21.87,
+     23.33,
+     -5.91
+    ],
+    [
+     21.97,
+     24.94,
+     -8.24
+    ],
+    [
+     22.06,
+     25.54,
+     -11.0
+    ],
+    [
+     22.1,
+     25.6,
+     -13.5
+    ]
+   ],
+   "end_a": [
+    21.62,
+    14.49,
+    -3.6
+   ],
+   "end_b": [
+    22.1,
+    25.6,
+    -13.5
+   ],
+   "fittings": [],
+   "visible": "upper half; it turns down out of sight at y 25",
+   "confidence": "seen",
+   "unsure": "Lower half estimated"
+  },
+  {
+   "id": "air_pipe_2",
+   "name": "Air pipe No. 2",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air hose No. 3",
+   "to": "turbocharger compressor outlet flange",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2008,
+    2266
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 4.4,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     22.0,
+     25.4,
+     -11.3
+    ],
+    [
+     22.5,
+     25.8,
+     -14.5
+    ],
+    [
+     23.3,
+     26.6,
+     -18.5
+    ],
+    [
+     23.8,
+     27.3,
+     -21.4
+    ],
+    [
+     23.45,
+     27.63,
+     -23.75
+    ],
+    [
+     22.21,
+     28.0,
+     -25.75
+    ],
+    [
+     20.28,
+     28.36,
+     -27.08
+    ],
+    [
+     17.94,
+     28.65,
+     -27.55
+    ]
+   ],
+   "end_a": [
+    22.0,
+    25.4,
+    -11.3
+   ],
+   "end_b": [
+    17.94,
+    28.65,
+    -27.55
+   ],
+   "fittings": [
+    {
+     "on": "turbocharger",
+     "at": [
+      17.94,
+      28.65,
+      -27.55
+     ],
+     "dir": [
+      1.0,
+      0.0,
+      0.1
+     ],
+     "d": 4.4,
+     "exists": false,
+     "what": "two-bolt flange, 7 wide"
+    }
+   ],
+   "visible": "nothing, it is hidden below air hose No. 3",
+   "confidence": "manual",
+   "unsure": "Placement estimated; the drawing gives the shape: straight leg with a bend at the bottom into a two-bolt flange with gasket"
+  },
+  {
+   "id": "air_hose_4",
+   "name": "Air hose No. 4",
+   "number": null,
+   "carries": "filtered air",
+   "from": "air pipe No. 1, lower end of the turbo inlet branch",
+   "to": "turbocharger compressor inlet",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2265
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 5.7,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      19.56,
+      14.77,
+      -21.4
+     ],
+     "type": "worm"
+    },
+    {
+     "at": [
+      18.83,
+      22.41,
+      -29.96
+     ],
+     "type": "worm"
+    }
+   ],
+   "path": [
+    [
+     19.5,
+     14.8,
+     -20.0
+    ],
+    [
+     19.6,
+     14.8,
+     -23.0
+    ],
+    [
+     19.55,
+     15.32,
+     -25.64
+    ],
+    [
+     19.4,
+     16.81,
+     -27.88
+    ],
+    [
+     19.18,
+     19.04,
+     -29.37
+    ],
+    [
+     18.91,
+     21.67,
+     -29.9
+    ],
+    [
+     18.7,
+     23.6,
+     -30.0
+    ]
+   ],
+   "end_a": [
+    19.5,
+    14.8,
+    -20.0
+   ],
+   "end_b": [
+    18.7,
+    23.6,
+    -30.0
+   ],
+   "fittings": [
+    {
+     "on": "turbocharger",
+     "at": [
+      18.7,
+      23.6,
+      -30.0
+     ],
+     "dir": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "d": 5.0,
+     "exists": false,
+     "what": "compressor inlet, faces forward"
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Placement estimated; the drawing shows a plain 90 degree elbow"
+  },
+  {
+   "id": "air_hose_5",
+   "name": "Air hose No. 5",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air pipe No. 3",
+   "to": "air pipe No. 4",
+   "pages": [
+    2282,
+    2292,
+    6294
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 5.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      57.21,
+      -14.12,
+      -27.1
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      57.06,
+      -14.48,
+      -33.61
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     57.2,
+     -14.1,
+     -25.7
+    ],
+    [
+     57.2,
+     -14.2,
+     -30.0
+    ],
+    [
+     57.0,
+     -14.6,
+     -35.0
+    ]
+   ],
+   "end_a": [
+    57.2,
+    -14.1,
+    -25.7
+   ],
+   "end_b": [
+    57.0,
+    -14.6,
+    -35.0
+   ],
+   "fittings": [],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Placement estimated"
+  },
+  {
+   "id": "air_pipe_4",
+   "name": "Air pipe No. 4",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air hose No. 5",
+   "to": "air hose No. 6",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    5689
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 5.1,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     57.1,
+     -14.3,
+     -33.0
+    ],
+    [
+     56.9,
+     -15.0,
+     -38.0
+    ],
+    [
+     56.0,
+     -17.4,
+     -42.3
+    ],
+    [
+     53.8,
+     -22.0,
+     -45.2
+    ],
+    [
+     50.5,
+     -28.0,
+     -46.4
+    ],
+    [
+     46.0,
+     -34.0,
+     -46.8
+    ],
+    [
+     40.0,
+     -38.6,
+     -46.9
+    ],
+    [
+     32.0,
+     -41.3,
+     -47.0
+    ],
+    [
+     23.0,
+     -42.0,
+     -47.0
+    ]
+   ],
+   "end_a": [
+    57.1,
+    -14.3,
+    -33.0
+   ],
+   "end_b": [
+    23.0,
+    -42.0,
+    -47.0
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_4",
+     "at": [
+      57.0,
+      -16.5,
+      -31.0
+     ],
+     "dir": [
+      0.0,
+      -0.96,
+      0.29
+     ],
+     "d": 2,
+     "exists": false,
+     "what": "one bracket at the upper end, one bolt"
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Shape from the drawing, position estimated"
+  },
+  {
+   "id": "air_hose_6",
+   "name": "Air hose No. 6",
+   "number": null,
+   "carries": "hot boosted air",
+   "from": "air pipe No. 4",
+   "to": "intercooler (charge air cooler), driver-side port",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    5689
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 5.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      23.4,
+      -42.0,
+      -47.0
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      19.2,
+      -42.0,
+      -47.0
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     24.8,
+     -42.0,
+     -47.0
+    ],
+    [
+     21.5,
+     -42.0,
+     -47.0
+    ],
+    [
+     17.8,
+     -42.0,
+     -47.0
+    ]
+   ],
+   "end_a": [
+    24.8,
+    -42.0,
+    -47.0
+   ],
+   "end_b": [
+    17.8,
+    -42.0,
+    -47.0
+   ],
+   "fittings": [
+    {
+     "on": "charge_air_cooler",
+     "at": [
+      17.5,
+      -42.0,
+      -47.0
+     ],
+     "dir": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "d": 5.0,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Placement estimated"
+  },
+  {
+   "id": "air_hose_7",
+   "name": "Air hose No. 7",
+   "number": null,
+   "carries": "cooled boosted air",
+   "from": "intercooler (charge air cooler), passenger-side port",
+   "to": "air pipe No. 5",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    5689
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 5.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -19.2,
+      -42.0,
+      -42.0
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -23.6,
+      -42.0,
+      -42.0
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -17.8,
+     -42.0,
+     -42.0
+    ],
+    [
+     -21.5,
+     -42.0,
+     -42.0
+    ],
+    [
+     -25.0,
+     -42.0,
+     -42.0
+    ]
+   ],
+   "end_a": [
+    -17.8,
+    -42.0,
+    -42.0
+   ],
+   "end_b": [
+    -25.0,
+    -42.0,
+    -42.0
+   ],
+   "fittings": [
+    {
+     "on": "charge_air_cooler",
+     "at": [
+      -17.5,
+      -42.0,
+      -42.0
+     ],
+     "dir": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "d": 5.0,
+     "exists": false
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Placement estimated"
+  },
+  {
+   "id": "air_pipe_5",
+   "name": "Air pipe No. 5",
+   "number": null,
+   "carries": "cooled boosted air",
+   "from": "air hose No. 7",
+   "to": "air hose No. 8",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    5689
+   ],
+   "photos": [],
+   "nodes": [
+    "throttle_elbow (build.py line 255: the part that ran on straight down)"
+   ],
+   "verdict": "new",
+   "od": 5.1,
+   "material": "alu",
+   "clamps": [],
+   "path": [
+    [
+     -23.0,
+     -42.0,
+     -42.0
+    ],
+    [
+     -31.0,
+     -41.6,
+     -42.4
+    ],
+    [
+     -38.5,
+     -39.0,
+     -43.4
+    ],
+    [
+     -43.0,
+     -34.0,
+     -44.4
+    ],
+    [
+     -44.8,
+     -27.5,
+     -45.0
+    ],
+    [
+     -43.6,
+     -21.0,
+     -45.2
+    ],
+    [
+     -39.6,
+     -15.4,
+     -45.0
+    ],
+    [
+     -34.0,
+     -12.2,
+     -44.2
+    ],
+    [
+     -28.6,
+     -11.0,
+     -41.6
+    ],
+    [
+     -26.2,
+     -10.6,
+     -37.4
+    ],
+    [
+     -25.9,
+     -10.4,
+     -33.0
+    ]
+   ],
+   "end_a": [
+    -23.0,
+    -42.0,
+    -42.0
+   ],
+   "end_b": [
+    -25.9,
+    -10.4,
+    -33.0
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_5",
+     "at": [
+      -39.0,
+      -16.5,
+      -48.5
+     ],
+     "dir": [
+      0.0,
+      -0.29,
+      -0.96
+     ],
+     "d": 2,
+     "exists": false,
+     "what": "one bracket at the middle, one nut"
+    }
+   ],
+   "visible": "nothing",
+   "confidence": "manual",
+   "unsure": "Shape from the drawing, position estimated"
+  },
+  {
+   "id": "air_hose_8",
+   "name": "Air hose No. 8",
+   "number": null,
+   "carries": "cooled boosted air",
+   "from": "air pipe No. 5",
+   "to": "air pipe No. 6, lower end",
+   "pages": [
+    2282,
+    2292,
+    6294
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 5.9,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -25.91,
+      -10.46,
+      -33.1
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -25.13,
+      -8.92,
+      -21.88
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -25.9,
+     -10.4,
+     -34.5
+    ],
+    [
+     -25.9,
+     -10.5,
+     -31.0
+    ],
+    [
+     -25.6,
+     -10.2,
+     -27.5
+    ],
+    [
+     -25.2,
+     -9.3,
+     -24.0
+    ],
+    [
+     -25.1,
+     -8.7,
+     -20.5
+    ]
+   ],
+   "end_a": [
+    -25.9,
+    -10.4,
+    -34.5
+   ],
+   "end_b": [
+    -25.1,
+    -8.7,
+    -20.5
+   ],
+   "fittings": [],
+   "visible": "nothing, the upper radiator hose covers it",
+   "confidence": "manual",
+   "unsure": "Placement estimated; the drawing shows a slight S shape"
+  },
+  {
+   "id": "air_pipe_6",
+   "name": "Air pipe No. 6",
+   "number": null,
+   "carries": "cooled boosted air",
+   "from": "throttle body",
+   "to": "air hose No. 8",
+   "pages": [
+    2282,
+    2292,
+    6294
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "throttle_elbow (build.py line 255-256)",
+    "elbow_fitting (build.py line 257)"
+   ],
+   "verdict": "reshape",
+   "od": 8.0,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -24.36,
+      -1.95,
+      -9.27
+     ],
+     "type": "worm"
+    }
+   ],
+   "path": [
+    [
+     -24.3,
+     -0.4,
+     -8.9
+    ],
+    [
+     -24.4,
+     -2.6,
+     -9.5
+    ],
+    [
+     -24.7,
+     -5.4,
+     -11.2
+    ],
+    [
+     -24.9,
+     -7.6,
+     -14.4
+    ],
+    [
+     -25.0,
+     -8.3,
+     -18.0
+    ],
+    [
+     -25.05,
+     -8.6,
+     -22.0
+    ]
+   ],
+   "end_a": [
+    -24.3,
+    -0.4,
+    -8.9
+   ],
+   "end_b": [
+    -25.05,
+    -8.6,
+    -22.0
+   ],
+   "fittings": [
+    {
+     "on": "air_pipe_6",
+     "at": [
+      -28.6,
+      -6.4,
+      -13.0
+     ],
+     "dir": [
+      -1.0,
+      -0.05,
+      0.05
+     ],
+     "d": 5.0,
+     "exists": true,
+     "what": "port with IAT sensor No. 2: short rubber neck, wide silver band clamp, hex plug, black 2-pin connector"
+    },
+    {
+     "on": "air_pipe_6",
+     "at": [
+      -20.8,
+      -8.4,
+      -13.4
+     ],
+     "dir": [
+      1.0,
+      -0.1,
+      0.0
+     ],
+     "d": 2.8,
+     "exists": true,
+     "what": "large nipple for the air bypass valve hose"
+    },
+    {
+     "on": "air_pipe_6",
+     "at": [
+      -20.2,
+      -5.6,
+      -10.8
+     ],
+     "dir": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "d": 1.0,
+     "exists": true,
+     "what": "small nipple: boost signal hose to the wastegate regulating valve and wastegate actuator"
+    }
+   ],
+   "visible": "top to where it goes behind the upper radiator hose",
+   "confidence": "seen",
+   "unsure": "Lower neck hidden",
+   "od_profile": "8.3 at the throttle body, 8.0 through the bend, necks down to 5.4 from z -14 downward so it clears the upper radiator hose; bead at the lower end"
+  },
+  {
+   "id": "air_bypass_hose",
+   "name": "Air bypass valve hose",
+   "number": null,
+   "carries": "boosted air",
+   "from": "air bypass valve, side port",
+   "to": "air pipe No. 6, large nipple",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2198,
+    5657,
+    2343
+   ],
+   "photos": [
+    "0223",
+    "0224",
+    "0216",
+    "0218"
+   ],
+   "nodes": [
+    "air_bypass_hose (build.py line 193)"
+   ],
+   "verdict": "keep",
+   "od": 3.44,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -4.23,
+      -11.7,
+      -11.6
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -19.27,
+      -8.67,
+      -13.15
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -3.3,
+     -11.4,
+     -11.8
+    ],
+    [
+     -5.6,
+     -12.0,
+     -11.4
+    ],
+    [
+     -9.0,
+     -11.5,
+     -11.7
+    ],
+    [
+     -13.0,
+     -10.4,
+     -12.3
+    ],
+    [
+     -17.4,
+     -9.2,
+     -12.9
+    ],
+    [
+     -20.4,
+     -8.4,
+     -13.3
+    ],
+    [
+     -22.0,
+     -8.2,
+     -13.5
+    ]
+   ],
+   "end_a": [
+    -3.3,
+    -11.4,
+    -11.8
+   ],
+   "end_b": [
+    -22.0,
+    -8.2,
+    -13.5
+   ],
+   "fittings": [],
+   "visible": "all of it",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "fresh_air_duct",
+   "name": "Fresh-air duct",
+   "number": null,
+   "carries": "outside air",
+   "from": "air cleaner case, oval port on its outboard side",
+   "to": "open mouth behind the driver-side headlight",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "fresh_air_duct (build.py line 305)"
+   ],
+   "verdict": "reshape",
+   "od": 8.8,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     44.2,
+     -1.2,
+     -18.6
+    ],
+    [
+     47.0,
+     1.2,
+     -15.4
+    ],
+    [
+     49.61,
+     4.12,
+     -11.4
+    ],
+    [
+     51.87,
+     7.41,
+     -8.6
+    ],
+    [
+     55.32,
+     8.27,
+     -7.4
+    ],
+    [
+     58.52,
+     6.08,
+     -7.8
+    ],
+    [
+     59.35,
+     0.66,
+     -9.2
+    ],
+    [
+     59.49,
+     -3.8,
+     -11.4
+    ],
+    [
+     59.61,
+     -5.41,
+     -12.6
+    ]
+   ],
+   "end_a": [
+    44.2,
+    -1.2,
+    -18.6
+   ],
+   "end_b": [
+    59.61,
+    -5.41,
+    -12.6
+   ],
+   "fittings": [
+    {
+     "on": "air_box",
+     "at": [
+      44.4,
+      -1.5,
+      -18.8
+     ],
+     "dir": [
+      0.76,
+      0.46,
+      0.46
+     ],
+     "d": 8.6,
+     "exists": false,
+     "what": "oval port"
+    },
+    {
+     "on": "body",
+     "at": [
+      62.0,
+      6.0,
+      -11.0
+     ],
+     "dir": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "d": 1,
+     "exists": false,
+     "what": "one bolt through a rubber mount on the outboard side"
+    }
+   ],
+   "visible": "all but the joint into the air cleaner case",
+   "confidence": "seen",
+   "unsure": "The bend is a tight moulding, keep it as drawn. Port position on the case estimated",
+   "open_end": "end_b is really open: it is the air intake, not a missing connection"
+  },
+  {
+   "id": "fresh_air_duct_resonator",
+   "name": "Fresh-air duct (resonator branch)",
+   "number": null,
+   "carries": "nothing flows through: noise chamber",
+   "from": "top of the fresh-air duct",
+   "to": "closed end beside itself",
+   "pages": [
+    2282,
+    2292,
+    6294,
+    2198
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "fresh_air_duct (build.py line 306)"
+   ],
+   "verdict": "reshape",
+   "od": 3.9,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     54.21,
+     10.17,
+     -6.5
+    ],
+    [
+     53.66,
+     12.52,
+     -5.4
+    ],
+    [
+     53.32,
+     16.88,
+     -4.6
+    ],
+    [
+     53.64,
+     20.29,
+     -4.2
+    ],
+    [
+     54.71,
+     22.17,
+     -4.2
+    ],
+    [
+     56.21,
+     22.38,
+     -4.2
+    ],
+    [
+     57.03,
+     20.93,
+     -4.4
+    ],
+    [
+     56.84,
+     17.38,
+     -4.9
+    ],
+    [
+     56.8,
+     14.01,
+     -5.6
+    ]
+   ],
+   "end_a": [
+    54.21,
+    10.17,
+    -6.5
+   ],
+   "end_b": [
+    56.8,
+    14.01,
+    -5.6
+   ],
+   "fittings": [],
+   "visible": "all of it",
+   "confidence": "seen",
+   "unsure": "Tight U is real: two tubes moulded side by side",
+   "group": "fresh_air_duct",
+   "closed_end": "end_b is a real closed, rounded end; cap it"
+  }
+ ],
+ "assemblies": [
+  {
+   "id": "air_pipe_1",
+   "note": "one welded part made of inlet branch, charge branch, bypass return branch and the thin nipple. Two bolts, 7.8-10.8 N·m: one downward through a tab between the two big pipes near the rear, one sideways into the cylinder head"
+  }
+ ],
+ "remove": [
+  {
+   "node": "air_pipe_2 (as a name)",
+   "why": "The straight silver pipe beside the inlet pipe is part of air pipe No. 1. The real air pipe No. 2 is a separate flanged pipe at the turbo outlet, hidden below air hose No. 3."
+  },
+  {
+   "node": "elbow_fitting (build.py line 257), second plastic tube and rubber stub",
+   "why": "Not separate parts. The left piece is IAT sensor No. 2 in its port; the right stub is a nipple of air pipe No. 6."
+  },
+  {
+   "node": "throttle_elbow, straight part below z -22 down to z -56",
+   "why": "Filler. Real chain: air hose No. 8, air pipe No. 5, air hose No. 7, intercooler."
+  },
+  {
+   "node": "air_pipe_3 below z -27 straight down to z -56",
+   "why": "Filler. Real chain: air hose No. 5, air pipe No. 4, air hose No. 6, intercooler."
+  },
+  {
+   "node": "air_pipe_1 first point (19,0,-15) / any tail from the inlet pipe to the front-mounted turbocharger",
+   "why": "The pipe turns down at y about 15 and the turbo sits further back."
+  }
+ ],
+ "notes": [
+  "OWNER'S QUESTION: all three silver pipes highlighted as Air pipe No. 1 really are one welded part (pages 2282/2292/6294, item 9). A fourth, the thin chrome tube, and the straight pipe now called Air pipe No. 2 also belong to it. So one highlight over all of them is right; the names Air pipe No. 2 and Bypass pipe are wrong.",
+  "Horizontal silver pipe (u 760-870, v 560-580, photo 0223): the bypass return branch of air pipe No. 1. Left end clips onto the air bypass valve outlet. Right end runs under the neck of air hose No. 1, turns rearward (the bend shows at u 915-945, v 515-555) and is welded into the underside of the turbo inlet branch. It does not open into air hose No. 1.",
+  "Thin chrome tube (u 840-885, v 490-510): a nipple welded to the inboard side of the turbo inlet branch. The small hose on it comes from the turbocharger wastegate regulating valve (the solenoid on the front of the valve cover).",
+  "Full air order: fresh-air duct, air cleaner, MAF sensor, air hose 1, air pipe 1 inlet branch, air hose 4, compressor, air pipe 2, air hose 3, air pipe 1 charge branch, air hose 2, air pipe 3, air hose 5, air pipe 4, air hose 6, intercooler, air hose 7, air pipe 5, air hose 8, air pipe 6, throttle body.",
+  "Mounting, from the drawings: air pipe 1 two bolts; air pipe 2 two-bolt flange with gasket on the turbo, no bracket; air pipe 3 two brackets, one bolt each; air pipe 4 one bracket, one bolt; air pipe 5 one bracket, one nut; air pipe 6 none, held by the throttle body clamp and air hose 8; intercooler two bolts plus one nut.",
+  "TURBOCHARGER is wrong in the model (now at x 14-29, y 0-8, z -27..-14, in front of the engine). Real: IHI VJ35, BP8J-13-700C (page 1083), shaft fore-and-aft, hangs under the exhaust manifold at the rear third of the driver side of the engine. Suggested (estimate): shaft line x 18.7, z -30; compressor snail y 23.5-29.5, about 11 wide; centre housing y 29.5-34; turbine housing y 34-41, about 11 wide; square manifold flange on top of the turbine at y 37, z -23; exhaust outlet at the rear. Compressor inlet is a 5 cm round opening facing forward at (18.7,23.6,-30). Compressor outlet is a two-bolt flange on the upper outboard side at (17.9,28.6,-27.6). Round wastegate actuator can on the front outboard side below the outlet, with a rod running rearward (drawing on page 2008).",
+  "INTERCOOLER (charge air cooler), BP8J-13-560C (page 1093), is missing from the model. Upright finned core with a tank each side, low in front of the radiator behind the bumper. Suggested (estimate): core x -11..11, y -45..-39, z -54..-36, tanks out to x +-15, driver-side port at (17,-42,-47), passenger-side port at (-17,-42,-42).",
+  "Air bypass valve BP26-20-250A (page 1119). It opens under vacuum and lets boost from air pipe 6 back to the turbo inlet. Its front nipple takes the vacuum hose from the intake manifold side.",
+  "The strut bar with the breather pipe on it is the factory Mazdaspeed part (page 5072), not aftermarket. The black canister under its passenger end is the OIL SEPARATOR, at about (-43,25,-9); the model should name it.",
+  "MAF sensor bolts to the front opening of the air cleaner cover; air hose 1 clamps onto its front opening with a worm clamp. The square black box is its housing, connector on the side. IAT sensor No. 1 screws into the outboard side of the air cleaner cover (connector seen at u 1245, v 440).",
+  "No separate resonator box exists on this car's intake; the only resonator is the U-shaped closed branch on the fresh-air duct.",
+  "exhaust_heat_shield: cut it back so x stays below about 15 between y 10 and y 19, where the turbo inlet branch goes down.",
+  "coolant.json places turbo_coolant_in and turbo_coolant_out on the old, wrong turbo position (y 8). Those two need moving to the new turbo.",
+  "power_steering_pump, radiator and fans stay clear of these paths. The Atlas only marks its charge pipe routing as estimated and does not match the manual here, so it was used only for the turbo and intercooler location."
+ ]
+}

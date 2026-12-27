@@ -1,0 +1,51 @@
+{
+ "solid": [
+  "lug_wrench_front",
+  "lug_wrench_rear",
+  "sill_jack_front_base",
+  "sill_jack_front_handle",
+  "sill_jack_front_lower_a",
+  "sill_jack_front_lower_b",
+  "sill_jack_front_nut_a",
+  "sill_jack_front_nut_b",
+  "sill_jack_front_saddle",
+  "sill_jack_front_screw",
+  "sill_jack_front_upper_a",
+  "sill_jack_front_upper_b",
+  "sill_jack_rear_base",
+  "sill_jack_rear_handle",
+  "sill_jack_rear_lower_a",
+  "sill_jack_rear_lower_b",
+  "sill_jack_rear_nut_a",
+  "sill_jack_rear_nut_b",
+  "sill_jack_rear_saddle",
+  "sill_jack_rear_screw",
+  "sill_jack_rear_upper_a",
+  "sill_jack_rear_upper_b",
+  "spare_hold_wrench",
+  "spare_jack",
+  "spare_jack_bracket",
+  "spare_jack_handle",
+  "spare_lug_wrench",
+  "spare_mounted_front",
+  "spare_mounted_front_tire",
+  "spare_mounted_front_valve",
+  "spare_mounted_rear",
+  "spare_mounted_rear_tire",
+  "spare_mounted_rear_valve",
+  "spare_tire",
+  "spare_valve",
+  "spare_wheel"
+ ],
+ "set": [
+  "diagonal_chocks_front",
+  "diagonal_chocks_rear"
+ ],
+ "fastener": [
+  "spare_hold_down",
+  "spare_jack_wing_bolt"
+ ],
+ "soft": [
+  "spare_trunk_mat"
+ ]
+}

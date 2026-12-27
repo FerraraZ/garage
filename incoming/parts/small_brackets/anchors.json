@@ -1,0 +1,454 @@
+{
+ "body.front_bracket": {
+  "a": "frame_rail_right",
+  "b": "front_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   -39.75,
+   -8.5,
+   -27.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   4.4,
+   2.6
+  ],
+  "src": "estimate",
+  "by": [
+   "front_bracket_bolts"
+  ],
+  "open": false
+ },
+ "front_bracket.bolts.1": {
+  "a": "frame_rail_right",
+  "b": "front_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -40.6,
+   -8.5,
+   -27.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "front_bracket.bolts.1.seat": {
+  "a": "front_bracket",
+  "b": "front_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -40.6,
+   -8.5,
+   -27.25
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.5,
+  "src": "estimate",
+  "open": false
+ },
+ "front_bracket.bolts.2": {
+  "a": "front_bracket",
+  "b": "front_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -34.5,
+   -10.4,
+   -18.2
+  ],
+  "dir": [
+   0.0,
+   -0.454,
+   0.891
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "body.duct_bracket": {
+  "a": "body",
+  "b": "duct_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   52.507,
+   -2.59,
+   -25.4
+  ],
+  "dir": [
+   0.9976,
+   0.0,
+   0.0698
+  ],
+  "size": [
+   4.0,
+   1.2
+  ],
+  "src": "estimate",
+  "by": [
+   "duct_bracket_bolts"
+  ],
+  "open": false
+ },
+ "duct_bracket.bolts.1": {
+  "a": "body",
+  "b": "duct_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   52.504,
+   -3.75,
+   -25.35
+  ],
+  "dir": [
+   0.9976,
+   0.0,
+   0.0698
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "duct_bracket.bolts.1.seat": {
+  "a": "duct_bracket",
+  "b": "duct_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   52.753,
+   -3.75,
+   -25.333
+  ],
+  "dir": [
+   0.9976,
+   0.0,
+   0.0698
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "open": false
+ },
+ "duct_bracket.bolts.2": {
+  "a": "body",
+  "b": "duct_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   52.504,
+   -1.35,
+   -25.35
+  ],
+  "dir": [
+   0.9976,
+   0.0,
+   0.0698
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "duct_bracket.bolts.2.seat": {
+  "a": "duct_bracket",
+  "b": "duct_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   52.753,
+   -1.35,
+   -25.333
+  ],
+  "dir": [
+   0.9976,
+   0.0,
+   0.0698
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "open": false
+ },
+ "duct_bracket.fresh_air_duct": {
+  "a": "duct_bracket",
+  "b": "fresh_air_duct",
+  "type": "rest",
+  "on": "",
+  "at": [
+   54.6,
+   5.7,
+   -8.448
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   2.2,
+   1.8
+  ],
+  "src": "estimate",
+  "by": [
+   "duct_bracket_bolts"
+  ]
+ },
+ "duct_bracket.bolts.3": {
+  "a": "fresh_air_duct",
+  "b": "duct_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   54.6,
+   5.7,
+   -8.448
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "duct_bracket.bolts.3.seat": {
+  "a": "duct_bracket",
+  "b": "duct_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   54.6,
+   5.7,
+   -8.997
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "open": false
+ },
+ "body.ac_joint_bracket.1": {
+  "a": "body",
+  "b": "ac_joint_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   -64.9,
+   2.5,
+   -27.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   1.1,
+   1.8
+  ],
+  "src": "estimate",
+  "by": [
+   "ac_joint_bracket_bolts"
+  ],
+  "open": false
+ },
+ "ac_joint_bracket.bolts.1": {
+  "a": "body",
+  "b": "ac_joint_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -64.9,
+   2.5,
+   -27.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.5,
+  "src": "estimate"
+ },
+ "ac_joint_bracket.bolts.1.seat": {
+  "a": "ac_joint_bracket",
+  "b": "ac_joint_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -64.9,
+   2.5,
+   -27.3
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.95,
+  "src": "estimate",
+  "open": false
+ },
+ "body.ac_joint_bracket.2": {
+  "a": "body",
+  "b": "ac_joint_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   -54.45,
+   2.5,
+   -27.53
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   1.1,
+   1.8
+  ],
+  "src": "estimate",
+  "by": [
+   "ac_joint_bracket_bolts"
+  ],
+  "open": false
+ },
+ "ac_joint_bracket.bolts.2": {
+  "a": "body",
+  "b": "ac_joint_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -54.45,
+   2.5,
+   -27.53
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.5,
+  "src": "estimate"
+ },
+ "ac_joint_bracket.bolts.2.seat": {
+  "a": "ac_joint_bracket",
+  "b": "ac_joint_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -54.45,
+   2.5,
+   -27.33
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.95,
+  "src": "estimate",
+  "open": false
+ },
+ "ac_joint_bracket.ac_cooler_pipe_1_fittings": {
+  "a": "ac_joint_bracket",
+  "b": "ac_cooler_pipe_1_fittings",
+  "type": "face",
+  "on": "",
+  "at": [
+   -62.26,
+   2.87,
+   -25.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   2.4,
+   1.0
+  ],
+  "src": "estimate",
+  "open": false
+ },
+ "ac_joint_bracket.ac_cooler_pipe_2_fittings": {
+  "a": "ac_joint_bracket",
+  "b": "ac_cooler_pipe_2_fittings",
+  "type": "face",
+  "on": "",
+  "at": [
+   -56.6,
+   2.86,
+   -25.46
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   2.9,
+   0.9
+  ],
+  "src": "estimate",
+  "open": false
+ },
+ "ac_joint_bracket.ac_cooler_pipe_3_fittings": {
+  "a": "ac_joint_bracket",
+  "b": "ac_cooler_pipe_3_fittings",
+  "type": "face",
+  "on": "",
+  "at": [
+   -62.27,
+   2.22,
+   -25.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   2.5,
+   0.4
+  ],
+  "src": "estimate",
+  "open": false
+ },
+ "ac_joint_bracket.ac_flexible_hose_lo_fittings": {
+  "a": "ac_joint_bracket",
+  "b": "ac_flexible_hose_lo_fittings",
+  "type": "face",
+  "on": "",
+  "at": [
+   -56.58,
+   2.23,
+   -25.46
+  ],
+  "dir": [
+   0.03,
+   -0.19,
+   0.98
+  ],
+  "size": [
+   2.9,
+   0.4
+  ],
+  "src": "estimate",
+  "open": false
+ }
+}

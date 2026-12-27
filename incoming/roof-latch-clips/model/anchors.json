@@ -1,0 +1,1298 @@
+{
+ "roof.bow.latch": {
+  "a": "roof_bow",
+  "b": "roof_latch_base",
+  "type": "face",
+  "on": "",
+  "at": [
+   44.6212,
+   132.2283,
+   37.7941
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   7.6,
+   7.5
+  ],
+  "src": "manual, size estimate from photo",
+  "bolts": [
+   [
+    2.7328,
+    -2.1249,
+    -0.6175
+   ],
+   [
+    -2.8975,
+    -2.5772,
+    -0.0241
+   ],
+   [
+    -2.6677,
+    -0.3371,
+    0.2639
+   ]
+  ],
+  "bolt": 0.5,
+  "open": false
+ },
+ "roof.latch.screw.1": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   47.3195,
+   130.1449,
+   36.8815
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "through": "roof_bow"
+ },
+ "roof.latch.screw.2": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   41.6893,
+   129.6926,
+   37.4749
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "through": "roof_bow"
+ },
+ "roof.latch.screw.3": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   41.919,
+   131.9327,
+   37.7629
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "through": "roof_bow"
+ },
+ "roof.bow.stud.1": {
+  "a": "roof_bow",
+  "b": "roof_latch_base",
+  "type": "bore",
+  "on": "",
+  "at": [
+   47.5977,
+   131.3046,
+   37.317
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo"
+ },
+ "roof.bow.stud.2": {
+  "a": "roof_bow",
+  "b": "roof_latch_base",
+  "type": "bore",
+  "on": "",
+  "at": [
+   41.4681,
+   130.9607,
+   37.9839
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo"
+ },
+ "roof.cap.seat": {
+  "a": "roof_latch_base",
+  "b": "roof_cap",
+  "type": "face",
+  "on": "",
+  "at": [
+   44.9828,
+   129.7083,
+   37.2453
+  ],
+  "dir": [
+   0.1148,
+   -0.1383,
+   0.9837
+  ],
+  "size": [
+   1.3,
+   1.3
+  ],
+  "src": "photo",
+  "open": false
+ },
+ "roof.cap.peg": {
+  "a": "roof_latch_base",
+  "b": "roof_cap",
+  "type": "bore",
+  "on": "",
+  "at": [
+   45.178,
+   128.1904,
+   36.6737
+  ],
+  "dir": [
+   0.1457,
+   -0.9772,
+   -0.1543
+  ],
+  "size": 1.0,
+  "src": "photo"
+ },
+ "roof.cap.screw": {
+  "a": "roof_cap",
+  "b": "roof_cap_screw",
+  "type": "thread",
+  "on": "",
+  "at": [
+   44.9914,
+   129.6979,
+   37.319
+  ],
+  "dir": [
+   0.1148,
+   -0.1383,
+   0.9837
+  ],
+  "size": 0.33,
+  "src": "photo",
+  "through": "roof_latch_base"
+ },
+ "roof.cap.striker": {
+  "a": "roof_striker",
+  "b": "roof_cap",
+  "type": "bore",
+  "on": "",
+  "at": [
+   45.1692,
+   128.2812,
+   36.7383
+  ],
+  "dir": [
+   -0.1457,
+   0.9772,
+   0.1543
+  ],
+  "size": [
+   1.3,
+   1.0
+  ],
+  "src": "estimate",
+  "gap": 0.05
+ },
+ "roof.striker.seat": {
+  "a": "roof_header",
+  "b": "roof_striker",
+  "type": "face",
+  "on": "",
+  "at": [
+   45.4301,
+   127.0048,
+   37.2909
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   2.3,
+   5.0
+  ],
+  "src": "manual, size estimate",
+  "open": false
+ },
+ "roof.striker.bolt.1": {
+  "a": "roof_striker",
+  "b": "roof_striker_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   47.2142,
+   126.728,
+   36.8405
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "estimate (manual draws one per striker)",
+  "through": "roof_header"
+ },
+ "roof.striker.bolt.2": {
+  "a": "roof_striker",
+  "b": "roof_striker_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   43.775,
+   126.1643,
+   37.1626
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "estimate (manual draws one per striker)",
+  "through": "roof_header"
+ },
+ "roof.hook.bar": {
+  "a": "roof_striker",
+  "b": "roof_latch_hook",
+  "type": "rest",
+  "on": "",
+  "at": [
+   45.2759,
+   127.1425,
+   35.8847
+  ],
+  "dir": [
+   0.1457,
+   -0.9772,
+   -0.1543
+  ],
+  "size": 1.9,
+  "src": "manual, place estimate"
+ },
+ "roof.handle.hinge.1": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_pins",
+  "type": "bore",
+  "on": "",
+  "at": [
+   46.1554,
+   132.044,
+   36.5218
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.hinge.2": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_pins",
+  "type": "bore",
+  "on": "",
+  "at": [
+   43.0207,
+   131.5303,
+   36.8154
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.pin.1": {
+  "a": "roof_latch_pins",
+  "b": "roof_latch_handle",
+  "type": "bore",
+  "on": "",
+  "at": [
+   45.8164,
+   131.9885,
+   36.5536
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.pin.2": {
+  "a": "roof_latch_pins",
+  "b": "roof_latch_handle",
+  "type": "bore",
+  "on": "",
+  "at": [
+   43.3598,
+   131.5859,
+   36.7836
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.link.1": {
+  "a": "roof_latch_handle",
+  "b": "roof_latch_hook",
+  "type": "bore",
+  "on": "",
+  "at": [
+   45.7366,
+   132.4854,
+   36.5717
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.27,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.link.2": {
+  "a": "roof_latch_handle",
+  "b": "roof_latch_hook",
+  "type": "bore",
+  "on": "",
+  "at": [
+   43.28,
+   132.0828,
+   36.8018
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.27,
+  "src": "photo, place estimate"
+ },
+ "roof.hook.nut": {
+  "a": "roof_latch_hook",
+  "b": "roof_latch_nut",
+  "type": "thread",
+  "on": "",
+  "at": [
+   44.8519,
+   129.9862,
+   36.3339
+  ],
+  "dir": [
+   -0.1457,
+   0.9772,
+   0.1543
+  ],
+  "size": 0.33,
+  "src": "manual"
+ },
+ "roof.nut.protector": {
+  "a": "roof_latch_nut",
+  "b": "roof_latch_protector",
+  "type": "rest",
+  "on": "",
+  "at": [
+   44.8563,
+   129.9569,
+   36.3292
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   0.9,
+   0.8
+  ],
+  "src": "manual, shape estimate"
+ },
+ "roof.hook.protector": {
+  "a": "roof_latch_hook",
+  "b": "roof_latch_protector",
+  "type": "rest",
+  "on": "",
+  "at": [
+   44.921,
+   129.3017,
+   35.8738
+  ],
+  "dir": [
+   -0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   0.6,
+   1.6
+  ],
+  "src": "manual, shape estimate"
+ },
+ "roof.lock.pin": {
+  "a": "roof_latch_pins",
+  "b": "roof_latch_lock",
+  "type": "bore",
+  "on": "",
+  "at": [
+   44.5281,
+   132.7013,
+   37.6275
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.23,
+  "src": "photo, place estimate"
+ },
+ "roof.lock.pinhole.1": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_pins",
+  "type": "bore",
+  "on": "",
+  "at": [
+   46.5425,
+   133.0314,
+   37.4388
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.23,
+  "src": "photo, place estimate"
+ },
+ "roof.lock.pinhole.2": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_pins",
+  "type": "bore",
+  "on": "",
+  "at": [
+   42.5136,
+   132.3711,
+   37.8161
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.23,
+  "src": "photo, place estimate"
+ },
+ "roof.lock.catch": {
+  "a": "roof_latch_handle",
+  "b": "roof_latch_lock",
+  "type": "rest",
+  "on": "",
+  "at": [
+   44.4885,
+   132.6125,
+   37.0503
+  ],
+  "dir": [
+   -0.1457,
+   0.9772,
+   0.1543
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "gap": 0.08
+ },
+ "roof.lock.spring": {
+  "a": "roof_latch_pins",
+  "b": "roof_latch_spring",
+  "type": "clamp",
+  "on": "",
+  "at": [
+   43.5749,
+   132.545,
+   37.7167
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.35,
+  "src": "estimate"
+ },
+ "roof.lock.springleg": {
+  "a": "roof_latch_lock",
+  "b": "roof_latch_spring",
+  "type": "rest",
+  "on": "",
+  "at": [
+   43.7264,
+   133.2066,
+   37.5582
+  ],
+  "dir": [
+   0.1148,
+   -0.1383,
+   0.9837
+  ],
+  "size": 0.3,
+  "src": "estimate"
+ },
+ "roof.hook.spring.front": {
+  "a": "roof_latch_base",
+  "b": "roof_latch_spring",
+  "type": "clamp",
+  "on": "",
+  "at": [
+   43.7411,
+   128.6164,
+   36.6369
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.3,
+  "src": "photo, place estimate"
+ },
+ "roof.hook.spring.rear": {
+  "a": "roof_latch_hook",
+  "b": "roof_latch_spring",
+  "type": "clamp",
+  "on": "",
+  "at": [
+   43.464,
+   130.6315,
+   36.7695
+  ],
+  "dir": [
+   -0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.3,
+  "src": "photo, place estimate"
+ },
+ "roof.bow.fabric": {
+  "a": "roof_bow",
+  "b": "roof_fabric",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   127.5143,
+   43.0957
+  ],
+  "dir": [
+   0.0,
+   -0.1392,
+   0.9903
+  ],
+  "size": [
+   122,
+   10
+  ],
+  "src": "manual, size estimate",
+  "open": false
+ },
+ "roof.bow.weatherstrip": {
+  "a": "roof_bow",
+  "b": "roof_weatherstrip",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   124.908,
+   40.6593
+  ],
+  "dir": [
+   0.0,
+   -0.9903,
+   -0.1392
+  ],
+  "size": [
+   118,
+   1.4
+  ],
+  "src": "manual, size estimate",
+  "open": false
+ },
+ "roof.header.weatherstrip": {
+  "a": "roof_header",
+  "b": "roof_weatherstrip",
+  "type": "rest",
+  "on": "",
+  "at": [
+   0.0,
+   122.8839,
+   40.4758
+  ],
+  "dir": [
+   0.0,
+   0.9903,
+   0.1392
+  ],
+  "size": [
+   118,
+   2.2
+  ],
+  "src": "manual, size estimate"
+ },
+ "roof.body.header": {
+  "a": "body",
+  "b": "roof_header",
+  "type": "weld",
+  "on": "",
+  "at": [
+   0.0,
+   120.4229,
+   40.3824
+  ],
+  "dir": [
+   0.0,
+   -0.9903,
+   -0.1392
+  ],
+  "size": [
+   122,
+   4
+  ],
+  "src": "estimate: pillars and glass are cut short here"
+ },
+ "roof.bow.latch_r": {
+  "a": "roof_bow",
+  "b": "roof_latch_base_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -44.6212,
+   132.2283,
+   37.7941
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   7.6,
+   7.5
+  ],
+  "src": "manual, size estimate from photo",
+  "bolts": [
+   [
+    -2.7328,
+    -2.1249,
+    -0.6175
+   ],
+   [
+    2.8975,
+    -2.5772,
+    -0.0241
+   ],
+   [
+    2.6677,
+    -0.3371,
+    0.2639
+   ]
+  ],
+  "bolt": 0.5,
+  "open": false
+ },
+ "roof.latch.screw.1_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_screws_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -47.3195,
+   130.1449,
+   36.8815
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "through": "roof_bow"
+ },
+ "roof.latch.screw.2_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_screws_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -41.6893,
+   129.6926,
+   37.4749
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "through": "roof_bow"
+ },
+ "roof.latch.screw.3_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_screws_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -41.919,
+   131.9327,
+   37.7629
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo",
+  "through": "roof_bow"
+ },
+ "roof.bow.stud.1_r": {
+  "a": "roof_bow",
+  "b": "roof_latch_base_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -47.5977,
+   131.3046,
+   37.317
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo"
+ },
+ "roof.bow.stud.2_r": {
+  "a": "roof_bow",
+  "b": "roof_latch_base_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -41.4681,
+   130.9607,
+   37.9839
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "photo"
+ },
+ "roof.cap.seat_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_cap_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -44.9828,
+   129.7083,
+   37.2453
+  ],
+  "dir": [
+   -0.1148,
+   -0.1383,
+   0.9837
+  ],
+  "size": [
+   1.3,
+   1.3
+  ],
+  "src": "photo",
+  "open": false
+ },
+ "roof.cap.peg_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_cap_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -45.178,
+   128.1904,
+   36.6737
+  ],
+  "dir": [
+   -0.1457,
+   -0.9772,
+   -0.1543
+  ],
+  "size": 1.0,
+  "src": "photo"
+ },
+ "roof.cap.screw_r": {
+  "a": "roof_cap_r",
+  "b": "roof_cap_screw_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -44.9914,
+   129.6979,
+   37.319
+  ],
+  "dir": [
+   -0.1148,
+   -0.1383,
+   0.9837
+  ],
+  "size": 0.33,
+  "src": "photo",
+  "through": "roof_latch_base_r"
+ },
+ "roof.cap.striker_r": {
+  "a": "roof_striker_r",
+  "b": "roof_cap_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -45.1692,
+   128.2812,
+   36.7383
+  ],
+  "dir": [
+   0.1457,
+   0.9772,
+   0.1543
+  ],
+  "size": [
+   1.3,
+   1.0
+  ],
+  "src": "estimate",
+  "gap": 0.05
+ },
+ "roof.striker.seat_r": {
+  "a": "roof_header",
+  "b": "roof_striker_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -45.4301,
+   127.0048,
+   37.2909
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   2.3,
+   5.0
+  ],
+  "src": "manual, size estimate",
+  "open": false
+ },
+ "roof.striker.bolt.1_r": {
+  "a": "roof_striker_r",
+  "b": "roof_striker_bolts_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -47.2142,
+   126.728,
+   36.8405
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "estimate (manual draws one per striker)",
+  "through": "roof_header"
+ },
+ "roof.striker.bolt.2_r": {
+  "a": "roof_striker_r",
+  "b": "roof_striker_bolts_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -43.775,
+   126.1643,
+   37.1626
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": 0.5,
+  "src": "estimate (manual draws one per striker)",
+  "through": "roof_header"
+ },
+ "roof.hook.bar_r": {
+  "a": "roof_striker_r",
+  "b": "roof_latch_hook_r",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -45.2759,
+   127.1425,
+   35.8847
+  ],
+  "dir": [
+   -0.1457,
+   -0.9772,
+   -0.1543
+  ],
+  "size": 1.9,
+  "src": "manual, place estimate"
+ },
+ "roof.handle.hinge.1_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_pins_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -46.1554,
+   132.044,
+   36.5218
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.hinge.2_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_pins_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -43.0207,
+   131.5303,
+   36.8154
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.pin.1_r": {
+  "a": "roof_latch_pins_r",
+  "b": "roof_latch_handle_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -45.8164,
+   131.9885,
+   36.5536
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.pin.2_r": {
+  "a": "roof_latch_pins_r",
+  "b": "roof_latch_handle_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -43.3598,
+   131.5859,
+   36.7836
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.28,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.link.1_r": {
+  "a": "roof_latch_handle_r",
+  "b": "roof_latch_hook_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -45.7366,
+   132.4854,
+   36.5717
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.27,
+  "src": "photo, place estimate"
+ },
+ "roof.handle.link.2_r": {
+  "a": "roof_latch_handle_r",
+  "b": "roof_latch_hook_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -43.28,
+   132.0828,
+   36.8018
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.27,
+  "src": "photo, place estimate"
+ },
+ "roof.hook.nut_r": {
+  "a": "roof_latch_hook_r",
+  "b": "roof_latch_nut_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -44.8519,
+   129.9862,
+   36.3339
+  ],
+  "dir": [
+   0.1457,
+   0.9772,
+   0.1543
+  ],
+  "size": 0.33,
+  "src": "manual"
+ },
+ "roof.nut.protector_r": {
+  "a": "roof_latch_nut_r",
+  "b": "roof_latch_protector_r",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -44.8563,
+   129.9569,
+   36.3292
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   0.9,
+   0.8
+  ],
+  "src": "manual, shape estimate"
+ },
+ "roof.hook.protector_r": {
+  "a": "roof_latch_hook_r",
+  "b": "roof_latch_protector_r",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -44.921,
+   129.3017,
+   35.8738
+  ],
+  "dir": [
+   0.1148,
+   0.1383,
+   -0.9837
+  ],
+  "size": [
+   0.6,
+   1.6
+  ],
+  "src": "manual, shape estimate"
+ },
+ "roof.lock.pin_r": {
+  "a": "roof_latch_pins_r",
+  "b": "roof_latch_lock_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -44.5281,
+   132.7013,
+   37.6275
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.23,
+  "src": "photo, place estimate"
+ },
+ "roof.lock.pinhole.1_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_pins_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -46.5425,
+   133.0314,
+   37.4388
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.23,
+  "src": "photo, place estimate"
+ },
+ "roof.lock.pinhole.2_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_pins_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -42.5136,
+   132.3711,
+   37.8161
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.23,
+  "src": "photo, place estimate"
+ },
+ "roof.lock.catch_r": {
+  "a": "roof_latch_handle_r",
+  "b": "roof_latch_lock_r",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -44.4885,
+   132.6125,
+   37.0503
+  ],
+  "dir": [
+   0.1457,
+   0.9772,
+   0.1543
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "gap": 0.08
+ },
+ "roof.lock.spring_r": {
+  "a": "roof_latch_pins_r",
+  "b": "roof_latch_spring_r",
+  "type": "clamp",
+  "on": "",
+  "at": [
+   -43.5749,
+   132.545,
+   37.7167
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.35,
+  "src": "estimate"
+ },
+ "roof.lock.springleg_r": {
+  "a": "roof_latch_lock_r",
+  "b": "roof_latch_spring_r",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -43.7264,
+   133.2066,
+   37.5582
+  ],
+  "dir": [
+   -0.1148,
+   -0.1383,
+   0.9837
+  ],
+  "size": 0.3,
+  "src": "estimate"
+ },
+ "roof.hook.spring.front_r": {
+  "a": "roof_latch_base_r",
+  "b": "roof_latch_spring_r",
+  "type": "clamp",
+  "on": "",
+  "at": [
+   -43.7411,
+   128.6164,
+   36.6369
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.3,
+  "src": "photo, place estimate"
+ },
+ "roof.hook.spring.rear_r": {
+  "a": "roof_latch_hook_r",
+  "b": "roof_latch_spring_r",
+  "type": "clamp",
+  "on": "",
+  "at": [
+   -43.464,
+   130.6315,
+   36.7695
+  ],
+  "dir": [
+   0.9826,
+   -0.161,
+   0.092
+  ],
+  "size": 0.3,
+  "src": "photo, place estimate"
+ }
+}

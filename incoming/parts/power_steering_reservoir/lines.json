@@ -1,0 +1,134 @@
+[
+ {
+  "id": "ps_suction_hose",
+  "name": "Power steering return hose (reservoir to pump inlet)",
+  "number": null,
+  "carries": "power steering fluid (ATF), no pressure",
+  "from": "power steering reservoir, lower nipple",
+  "to": "power steering pump, inlet pipe on its driver side",
+  "pages": [
+   5108,
+   2791,
+   5111
+  ],
+  "photos": [
+   "0223"
+  ],
+  "nodes": [
+   "misc_front line 468, first tube"
+  ],
+  "verdict": "reshape",
+  "od": 2.2,
+  "material": "rubber",
+  "visible": "none of the hose; the reservoir is clear at u 1125-1232 v 640-740",
+  "confidence": "manual",
+  "unsure": "Page 5108 calls this hose \"Return hose\" though it feeds the pump. Give the pump a 4 cm steel inlet pipe with a bead, from (19.6,2.4,-29.4) to (23.8,3.5,-29.9), with the hose pushed over it. Route estimated.",
+  "owner": "oil_ps_ac",
+  "source": "oil_ps_ac",
+  "path": [
+   [
+    34.816,
+    -7.998,
+    -25.862
+   ],
+   [
+    34.132,
+    -7.447,
+    -26.524
+   ],
+   [
+    32.28,
+    -4.78,
+    -29.09
+   ],
+   [
+    30.1,
+    0.95,
+    -30.33
+   ],
+   [
+    26.7,
+    3.27,
+    -30.31
+   ],
+   [
+    23.025,
+    3.296,
+    -29.792
+   ],
+   [
+    22.063,
+    3.043,
+    -29.696
+   ]
+  ]
+ },
+ {
+  "id": "ps_reservoir_return_hose",
+  "name": "Return hose (cooler pipe to reservoir)",
+  "number": null,
+  "carries": "power steering fluid into the reservoir",
+  "from": "cooler pipe, front leg end",
+  "to": "power steering reservoir, second lower nipple",
+  "pages": [
+   2791
+  ],
+  "photos": [],
+  "nodes": [],
+  "verdict": "new",
+  "od": 1.7,
+  "material": "rubber",
+  "visible": "nothing",
+  "confidence": "estimate",
+  "unsure": "Ends from page 2791, route estimated.",
+  "owner": "oil_ps_ac",
+  "source": "oil_ps_ac",
+  "path": [
+   [
+    38.1,
+    -17.4,
+    -56.0
+   ],
+   [
+    38.033,
+    -16.704,
+    -55.973
+   ],
+   [
+    37.1,
+    -14.6,
+    -55.2
+   ],
+   [
+    35.4,
+    -12.4,
+    -53.0
+   ],
+   [
+    34.6,
+    -11.4,
+    -50.0
+   ],
+   [
+    34.2,
+    -11.0,
+    -44.0
+   ],
+   [
+    33.6,
+    -11.6,
+    -38.5
+   ],
+   [
+    33.3,
+    -13.0,
+    -32.0
+   ],
+   [
+    33.959,
+    -13.762,
+    -26.82
+   ]
+  ]
+ }
+]

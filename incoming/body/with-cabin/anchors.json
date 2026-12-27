@@ -1,0 +1,59 @@
+{
+ "wire.x06_f.clip": {
+  "a": "front_pillar_right",
+  "b": "wire_x06_f",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -69.3,
+   70.7,
+   -18.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.fuse_block.clip.upper": {
+  "a": "front_pillar_left",
+  "b": "wire_fuse_block",
+  "type": "plug",
+  "on": "",
+  "at": [
+   69.3,
+   72.7,
+   -22.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.fuse_block.clip.lower": {
+  "a": "front_pillar_left",
+  "b": "wire_fuse_block",
+  "type": "plug",
+  "on": "",
+  "at": [
+   69.3,
+   72.7,
+   -29.8
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ }
+}

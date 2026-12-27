@@ -1,0 +1,9 @@
+{
+ "solid": [
+  "jack_front_arm", "jack_front_frame", "jack_front_handle", "jack_front_saddle", "jack_rear_arm", "jack_rear_frame", "jack_rear_handle",
+  "jack_rear_saddle", "stand_front", "stand_rear"
+ ],
+ "set": [
+  "chocks_front", "chocks_rear"
+ ]
+}

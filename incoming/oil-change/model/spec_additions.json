@@ -1,0 +1,150 @@
+{
+ "anchors.json": {
+  "oil_pan.oil_drain_washer": {
+   "a": "oil_pan",
+   "b": "oil_drain_washer",
+   "type": "rest",
+   "on": "",
+   "at": [
+    -8.0,
+    34.0,
+    -58.16
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "size": 2.2,
+   "pads": [
+    [
+     0,
+     0.92,
+     0
+    ],
+    [
+     0,
+     -0.92,
+     0
+    ],
+    [
+     0,
+     0,
+     0.92
+    ],
+    [
+     0,
+     0,
+     -0.92
+    ]
+   ],
+   "src": "estimate"
+  },
+  "oil_drain_washer.oil_drain_plug": {
+   "a": "oil_drain_washer",
+   "b": "oil_drain_plug",
+   "type": "rest",
+   "on": "oil_pan.oil_drain_washer",
+   "at": [
+    -0.15,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "size": 2.2,
+   "pads": [
+    [
+     0,
+     0.92,
+     0
+    ],
+    [
+     0,
+     -0.92,
+     0
+    ],
+    [
+     0,
+     0,
+     0.92
+    ],
+    [
+     0,
+     0,
+     -0.92
+    ]
+   ],
+   "src": "estimate"
+  },
+  "oil_pan.oil_drain_plug": {
+   "a": "oil_pan",
+   "b": "oil_drain_plug",
+   "type": "thread",
+   "on": "oil_pan.oil_drain_washer",
+   "at": [
+    1.0,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "size": 1.4,
+   "src": "estimate"
+  },
+  "oil_cooler.oil_filter_stud": {
+   "a": "oil_cooler",
+   "b": "oil_filter_stud",
+   "type": "thread",
+   "on": "oil_cooler.oil_filter",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ],
+   "size": 1.6,
+   "src": "estimate"
+  }
+ },
+ "solids.json": {
+  "oil_drain_plug": {
+   "name": "Oil drain plug",
+   "page": 6306,
+   "confidence": "estimate"
+  },
+  "oil_drain_washer": {
+   "name": "Oil drain plug washer",
+   "page": 6306,
+   "confidence": "estimate"
+  },
+  "oil_filter_stud": {
+   "name": "Oil filter stud",
+   "page": 6304,
+   "confidence": "estimate"
+  }
+ },
+ "allowed_contacts.json, add to contacts": [
+  {
+   "a": "dipstick",
+   "b": "dipstick_tube",
+   "at": [
+    16.3,
+    37.2,
+    -6.5
+   ],
+   "r": 2.6,
+   "why": "the blade of the dipstick runs down inside its tube"
+  }
+ ]
+}

@@ -1,0 +1,2023 @@
+{
+"dash.seam": {
+"a": "dash_upper",
+"b": "dash_lower",
+"type": "face",
+"on": "",
+"at": [
+-38,
+74.5,
+-10
+],
+"dir": [
+0,
+0,
+-1
+],
+"size": [
+40,
+1.5
+],
+"src": "photo",
+"note": "upper pad rests on the lower dash along the seam, both sides of the center panel",
+"by": "weld"
+},
+"dash.airbag_door": {
+"a": "dash_upper",
+"b": "dash_airbag_door",
+"type": "face",
+"on": "",
+"at": [
+-34,
+73.5,
+1.0
+],
+"dir": [
+0,
+0.9,
+0.43
+],
+"size": [
+34,
+15
+],
+"src": "photo + manual 2921",
+"by": "itself"
+},
+"dash.hazard": {
+"a": "dash_upper",
+"b": "dash_hazard_switch",
+"type": "bore",
+"on": "",
+"at": [
+0,
+74.549,
+-2.007
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 4.3,
+"src": "photo",
+"by": "itself"
+},
+"dash.glovebox_pin_l": {
+"a": "dash_lower",
+"b": "dash_glovebox",
+"type": "bore",
+"on": "",
+"at": [
+-15.5,
+75.5,
+-18.5
+],
+"dir": [
+1,
+0,
+0
+],
+"size": 0.8,
+"src": "manual 4523",
+"by": "itself"
+},
+"dash.glovebox_pin_r": {
+"a": "dash_lower",
+"b": "dash_glovebox",
+"type": "bore",
+"on": "",
+"at": [
+-50.5,
+75.5,
+-18.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"size": 0.8,
+"src": "manual 4523",
+"by": "itself"
+},
+"dash.lower_panel": {
+"a": "dash_lower",
+"b": "dash_lower_panel",
+"type": "face",
+"on": "",
+"at": [
+31,
+76,
+-19
+],
+"dir": [
+0,
+0.94,
+-0.34
+],
+"size": [
+36,
+8
+],
+"src": "manual 3119",
+"by": [
+"dash_lower_panel_screw"
+]
+},
+"dash.lower_panel_screw": {
+"a": "dash_lower",
+"b": "dash_lower_panel_screw",
+"type": "thread",
+"on": "",
+"at": [
+31,
+76.5,
+-24.5
+],
+"dir": [
+0,
+0.3,
+-0.95
+],
+"size": 0.5,
+"src": "manual 3119, place estimate",
+"by": "itself"
+},
+"dash.frame_l": {
+"a": "dash_lower",
+"b": "dash_center_frame",
+"type": "face",
+"on": "",
+"at": [
+11.0,
+72.0,
+-18
+],
+"dir": [
+-1,
+0,
+0
+],
+"size": [
+8,
+16
+],
+"src": "estimate",
+"by": "weld"
+},
+"dash.frame_r": {
+"a": "dash_lower",
+"b": "dash_center_frame",
+"type": "face",
+"on": "",
+"at": [
+-11.0,
+72.0,
+-18
+],
+"dir": [
+1,
+0,
+0
+],
+"size": [
+8,
+16
+],
+"src": "estimate",
+"by": "weld"
+},
+"panel.clip_a1": {
+"a": "dash_center_frame",
+"b": "dash_center_panel",
+"type": "bore",
+"on": "",
+"at": [
+10.7,
+75.637,
+-10.304
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.clip_a2": {
+"a": "dash_center_frame",
+"b": "dash_center_panel",
+"type": "bore",
+"on": "",
+"at": [
+10.7,
+79.57,
+-20.039
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.clip_a3": {
+"a": "dash_center_frame",
+"b": "dash_center_panel",
+"type": "bore",
+"on": "",
+"at": [
+-10.7,
+75.637,
+-10.304
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.clip_a4": {
+"a": "dash_center_frame",
+"b": "dash_center_panel",
+"type": "bore",
+"on": "",
+"at": [
+-10.7,
+79.57,
+-20.039
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.clip_b1": {
+"a": "dash_upper",
+"b": "dash_center_panel",
+"type": "bore",
+"on": "",
+"at": [
+5.0,
+74.211,
+-6.242
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.clip_b2": {
+"a": "dash_upper",
+"b": "dash_center_panel",
+"type": "bore",
+"on": "",
+"at": [
+-5.0,
+74.211,
+-6.242
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.screw_l": {
+"a": "dash_center_frame",
+"b": "dash_center_panel_screws",
+"type": "thread",
+"on": "",
+"at": [
+7.2,
+84.843,
+-30.42
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 0.5,
+"src": "manual 4514, place estimate",
+"note": "ear of the panel at the bottom edge, hidden by the front lip of the console",
+"by": "itself"
+},
+"panel.screw_r": {
+"a": "dash_center_frame",
+"b": "dash_center_panel_screws",
+"type": "thread",
+"on": "",
+"at": [
+-7.2,
+84.843,
+-30.42
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 0.5,
+"src": "manual 4514, place estimate",
+"note": "ear of the panel at the bottom edge, hidden by the front lip of the console",
+"by": "itself"
+},
+"panel.radio": {
+"a": "dash_center_frame",
+"b": "dash_radio",
+"type": "bore",
+"on": "",
+"at": [
+0,
+75.648,
+-13.535
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+17.5,
+9.7
+],
+"src": "photo",
+"by": "itself",
+"note": "the radio stands on two rails and is held by springs of the frame at both sides and on top; it slides straight out"
+},
+"panel.heater": {
+"a": "dash_center_frame",
+"b": "dash_heater_panel",
+"type": "bore",
+"on": "",
+"at": [
+0,
+81.17,
+-20.795
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+18.4,
+5.4
+],
+"src": "photo",
+"by": "itself"
+},
+"panel.hole_cover_l": {
+"a": "dash_heater_panel",
+"b": "dash_heater_covers",
+"type": "bore",
+"on": "",
+"at": [
+8.8,
+81.309,
+-20.739
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+0.8,
+4.8
+],
+"src": "manual 4964",
+"by": "itself"
+},
+"panel.hole_cover_r": {
+"a": "dash_heater_panel",
+"b": "dash_heater_covers",
+"type": "bore",
+"on": "",
+"at": [
+-8.8,
+81.309,
+-20.739
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+0.8,
+4.8
+],
+"src": "manual 4964",
+"by": "itself"
+},
+"panel.airbag_switch": {
+"a": "dash_center_panel",
+"b": "dash_airbag_switch",
+"type": "bore",
+"on": "",
+"at": [
+2.6,
+83.585,
+-26.506
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+11.6,
+4.4
+],
+"src": "manual 4688, 2942, size estimate",
+"by": "itself"
+},
+"panel.lighter": {
+"a": "dash_center_panel",
+"b": "dash_lighter_socket",
+"type": "bore",
+"on": "",
+"at": [
+-6.6,
+83.585,
+-26.506
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 2.9,
+"src": "manual 4328, size estimate",
+"by": "itself"
+},
+"panel.lighter_plug": {
+"a": "dash_lighter_socket",
+"b": "dash_lighter_plug",
+"type": "bore",
+"on": "",
+"at": [
+-6.6,
+83.956,
+-26.356
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 2.1,
+"src": "manual 4328",
+"by": "itself"
+},
+"panel.transceiver": {
+"a": "dash_transceiver_bracket",
+"b": "dash_transceiver",
+"type": "plug",
+"on": "",
+"at": [
+0.2,
+81.469,
+-26.93
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+7.2,
+4.6
+],
+"src": "photo",
+"note": "as the car is now: back of the radio front on the plate of its bracket, two tongues in its back",
+"by": "itself"
+},
+"plug.radio": {
+"a": "dash_radio",
+"b": "dash_radio_plug",
+"type": "plug",
+"on": "",
+"at": [
+3.0,
+72.124,
+-14.958
+],
+"dir": [
+0,
+-0.9272,
+-0.3746
+],
+"size": [
+5,
+2.4
+],
+"src": "estimate",
+"by": "itself"
+},
+"harness.radio": {
+"a": "dash_center_frame",
+"b": "dash_radio_loom",
+"type": "plug",
+"on": "",
+"at": [
+9.5,
+68.23,
+-15.47
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 0.8,
+"src": "estimate",
+"by": "itself",
+"note": "push clip of the loom in the hole of the tab on the driver's side plate"
+},
+"plug.airbag_key": {
+"a": "dash_airbag_switch",
+"b": "dash_airbag_switch_key",
+"type": "bore",
+"on": "",
+"at": [
+5.15,
+83.713,
+-26.584
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.6,
+"src": "manual 2942, size estimate",
+"note": "turning key cylinder of the switch; middle = where the cylinder of dash_panel.py stands",
+"by": "itself"
+},
+"plug.airbag_switch": {
+"a": "dash_airbag_switch",
+"b": "dash_airbag_switch_plug",
+"type": "plug",
+"on": "",
+"at": [
+1.2,
+77.227,
+-29.722
+],
+"dir": [
+0,
+-0.9272,
+-0.3746
+],
+"size": [
+2.6,
+1.5
+],
+"src": "manual 4689, 4686: 8 places, 6 wires",
+"by": "itself"
+},
+"plug.lighter": {
+"a": "dash_lighter_socket",
+"b": "dash_lighter_connector",
+"type": "plug",
+"on": "",
+"at": [
+-6.6,
+79.227,
+-28.267
+],
+"dir": [
+0,
+-0.9272,
+-0.3746
+],
+"size": 1.6,
+"src": "manual 3604: 2 wires",
+"by": "itself"
+},
+"plug.transceiver": {
+"a": "dash_transceiver",
+"b": "dash_transceiver_cable",
+"type": "plug",
+"on": "",
+"at": [
+5.5,
+81.825,
+-27.756
+],
+"dir": [
+0,
+-0.9272,
+-0.3746
+],
+"size": 1.2,
+"src": "estimate",
+"by": "itself"
+},
+"harness.airbag": {
+"a": "dash_center_frame",
+"b": "dash_airbag_switch_plug",
+"type": "clamp",
+"on": "",
+"at": [
+10.12,
+72.4,
+-25.0
+],
+"dir": [
+0,
+0,
+1
+],
+"size": 1.0,
+"src": "estimate, S-1a routing",
+"by": "itself"
+},
+"harness.lighter": {
+"a": "dash_center_frame",
+"b": "dash_lighter_connector",
+"type": "clamp",
+"on": "",
+"at": [
+-10.25,
+72.4,
+-25.0
+],
+"dir": [
+0,
+0,
+1
+],
+"size": 0.7,
+"src": "estimate",
+"by": "itself"
+},
+"console.screw_side_l": {
+"a": "dash_lower",
+"b": "dash_console_screw_side_l",
+"type": "thread",
+"on": "",
+"at": [
+12.1,
+86.5,
+-35.5
+],
+"dir": [
+1,
+0,
+0
+],
+"size": 0.5,
+"src": "manual 4526, place estimate",
+"by": "itself"
+},
+"console.screw_side_r": {
+"a": "dash_lower",
+"b": "dash_console_screw_side_r",
+"type": "thread",
+"on": "",
+"at": [
+-12.1,
+86.5,
+-35.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"size": 0.5,
+"src": "manual 4526, place estimate",
+"by": "itself"
+},
+"console.screw_cover_l": {
+"a": "dash_console",
+"b": "dash_console_screw_cover_l",
+"type": "bore",
+"on": "",
+"at": [
+12.1,
+86.5,
+-35.5
+],
+"dir": [
+1,
+0,
+0
+],
+"size": 1.8,
+"src": "estimate",
+"by": "itself"
+},
+"console.screw_cover_r": {
+"a": "dash_console",
+"b": "dash_console_screw_cover_r",
+"type": "bore",
+"on": "",
+"at": [
+-12.1,
+86.5,
+-35.5
+],
+"dir": [
+-1,
+0,
+0
+],
+"size": 1.8,
+"src": "estimate",
+"by": "itself"
+},
+"console.screw_switch": {
+"a": "dash_tunnel",
+"b": "dash_console_screw_switch",
+"type": "thread",
+"on": "",
+"at": [
+0,
+105.4,
+-32.0
+],
+"dir": [
+0,
+0,
+1
+],
+"size": 0.5,
+"src": "manual 4526, place estimate",
+"note": "under the power window switch",
+"by": "itself"
+},
+"console.screw_bin_l": {
+"a": "dash_tunnel",
+"b": "dash_console_screws_bin",
+"type": "thread",
+"on": "",
+"at": [
+3.6,
+138.0,
+-37.0
+],
+"dir": [
+0,
+0,
+1
+],
+"size": 0.5,
+"src": "manual 4526, place estimate",
+"by": "itself"
+},
+"console.screw_bin_r": {
+"a": "dash_tunnel",
+"b": "dash_console_screws_bin",
+"type": "thread",
+"on": "",
+"at": [
+-3.6,
+138.0,
+-37.0
+],
+"dir": [
+0,
+0,
+1
+],
+"size": 0.5,
+"src": "manual 4526, place estimate",
+"by": "itself"
+},
+"console.front_lip": {
+"a": "dash_center_panel",
+"b": "dash_console",
+"type": "rest",
+"on": "",
+"at": [
+0,
+85.493,
+-30.696
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": [
+18,
+1.2
+],
+"src": "manual 4526, photo",
+"note": "tabbed front edge of the console tucks over the bottom ears of the center panel",
+"by": "rests"
+},
+"console.window_switch": {
+"a": "dash_console",
+"b": "door_window_switch",
+"type": "bore",
+"on": "",
+"at": [
+0,
+107,
+-27
+],
+"dir": [
+0,
+-0.05,
+1
+],
+"size": [
+6.4,
+6.0
+],
+"src": "manual 4526, size estimate",
+"by": "itself"
+},
+"console.boot": {
+"a": "dash_console",
+"b": "dash_shift_boot",
+"type": "face",
+"on": "",
+"at": [
+0,
+95.0,
+-28.8
+],
+"dir": [
+0,
+-0.1,
+1
+],
+"size": [
+11,
+14
+],
+"src": "manual 4526",
+"by": "itself"
+},
+"shift.lever": {
+"a": "gearbox",
+"b": "dash_shift_lever",
+"type": "bore",
+"on": "",
+"at": [
+0.7,
+93.0,
+-38.115
+],
+"dir": [
+0.053,
+0.1,
+1
+],
+"size": 4.6,
+"src": "estimate",
+"by": "itself",
+"note": "plate of the lever on the turret of the gearbox"
+},
+"shift.knob": {
+"a": "dash_shift_lever",
+"b": "dash_shift_knob",
+"type": "thread",
+"on": "",
+"at": [
+1.8,
+97.1,
+-17.4
+],
+"dir": [
+0.053,
+0.1,
+1
+],
+"size": 1.0,
+"src": "estimate, photo",
+"by": "itself"
+},
+"tunnel.console": {
+"a": "dash_tunnel",
+"b": "dash_console",
+"type": "rest",
+"on": "",
+"at": [
+0,
+125,
+-37.25
+],
+"dir": [
+0,
+0,
+1
+],
+"size": [
+14,
+40
+],
+"src": "estimate",
+"by": [
+"dash_console_screws_bin",
+"dash_console_screw_switch"
+]
+},
+"cluster.boss.1": {
+"a": "dash_upper",
+"b": "cluster_screw_1",
+"type": "thread",
+"on": "",
+"at": [
+44.0,
+85.617,
+4.411
+],
+"dir": [
+0.0,
+0.94,
+0.341
+],
+"size": 0.42,
+"src": "estimate",
+"depth": 1.26,
+"by": "itself"
+},
+"cluster.boss.2": {
+"a": "dash_upper",
+"b": "cluster_screw_2",
+"type": "thread",
+"on": "",
+"at": [
+18.0,
+85.617,
+4.411
+],
+"dir": [
+0.0,
+0.94,
+0.341
+],
+"size": 0.42,
+"src": "estimate",
+"depth": 1.26,
+"by": "itself"
+},
+"cluster.boss.3": {
+"a": "dash_upper",
+"b": "cluster_screw_3",
+"type": "thread",
+"on": "",
+"at": [
+37.9,
+89.986,
+-4.109
+],
+"dir": [
+0.0,
+0.94,
+0.341
+],
+"size": 0.42,
+"src": "estimate",
+"depth": 1.26,
+"by": "itself"
+},
+"cluster.boss.4": {
+"a": "dash_upper",
+"b": "cluster_screw_4",
+"type": "thread",
+"on": "",
+"at": [
+24.1,
+89.986,
+-4.109
+],
+"dir": [
+0.0,
+0.94,
+0.341
+],
+"size": 0.42,
+"src": "estimate",
+"depth": 1.26,
+"by": "itself"
+},
+"cluster.loom_clip.left": {
+"a": "dash_lower",
+"b": "cluster_harness",
+"type": "rest",
+"on": "",
+"at": [
+42.0,
+78,
+-9
+],
+"dir": [
+-0.0,
+0.94,
+0.341
+],
+"size": 1.9,
+"src": "estimate",
+"hole": [
+42.0,
+78.55,
+-10.5
+],
+"hole_size": 0.4
+},
+"cluster.loom_clip.right": {
+"a": "dash_lower",
+"b": "cluster_harness",
+"type": "rest",
+"on": "",
+"at": [
+20,
+78,
+-9
+],
+"dir": [
+-0.0,
+0.94,
+0.341
+],
+"size": 1.9,
+"src": "estimate",
+"hole": [
+20,
+78.55,
+-10.5
+],
+"hole_size": 0.4
+},
+"cluster.hood_clip.1": {
+"a": "dash_upper",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+30.25,
+70.2,
+6.2
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_clip.2": {
+"a": "dash_upper",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+41.9,
+71.7,
+4.1
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_clip.3": {
+"a": "dash_upper",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+20.1,
+71.7,
+4.1
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_clip.4": {
+"a": "dash_lower",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+47.3,
+86.0,
+-4.2
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_clip.5": {
+"a": "dash_lower",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+42.6,
+86.0,
+-4.8
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_clip.6": {
+"a": "dash_lower",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+19.4,
+86.0,
+-4.8
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_clip.7": {
+"a": "dash_lower",
+"b": "cluster_hood_clips",
+"type": "bore",
+"on": "",
+"at": [
+14.7,
+86.0,
+-4.2
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": [
+1.0,
+0.6
+],
+"src": "manual 3120, place estimate"
+},
+"cluster.hood_pin": {
+"a": "dash_upper",
+"b": "cluster_hood",
+"type": "bore",
+"on": "",
+"at": [
+31.95,
+70.2,
+6.2
+],
+"dir": [
+-0.0,
+1.0,
+-0.0
+],
+"size": 0.54,
+"src": "manual 3120, place estimate"
+},
+"cluster.column.mount_left": {
+"a": "dash_crossbar",
+"b": "cluster_column",
+"type": "thread",
+"on": "",
+"at": [
+36.3,
+82.306,
+-13.385
+],
+"dir": [
+-0.0,
+0.391,
+-0.921
+],
+"size": 0.76,
+"src": "estimate",
+"by": "itself"
+},
+"cluster.column.mount_right": {
+"a": "dash_crossbar",
+"b": "cluster_column",
+"type": "thread",
+"on": "",
+"at": [
+25.7,
+82.306,
+-13.385
+],
+"dir": [
+-0.0,
+0.391,
+-0.921
+],
+"size": 0.76,
+"src": "estimate",
+"by": "itself"
+},
+"harness.radio_loom": {
+"a": "dash_radio_plug",
+"b": "dash_radio_loom",
+"type": "weld",
+"on": "",
+"at": [
+3.72,
+71.18,
+-15.34
+],
+"dir": [
+0,
+-0.9272,
+-0.3746
+],
+"size": 1.0,
+"src": "estimate",
+"by": "weld",
+"note": "wires of the loom in the wire side of the plugs; the wiring model takes over from here"
+},
+"panel.transceiver_bracket": {
+"a": "dash_center_frame",
+"b": "dash_transceiver_bracket",
+"type": "face",
+"at": [
+0.2,
+83.43,
+-30.1
+],
+"size": [
+7,
+1.2
+],
+"by": [
+"dash_transceiver_screws"
+],
+"on": "",
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"src": "estimate"
+},
+"panel.transceiver_screw_l": {
+"a": "dash_center_frame",
+"b": "dash_transceiver_screws",
+"type": "thread",
+"at": [
+3.0,
+83.63,
+-30.1
+],
+"size": 0.4,
+"by": "itself",
+"on": "",
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"src": "estimate"
+},
+"panel.transceiver_screw_r": {
+"a": "dash_center_frame",
+"b": "dash_transceiver_screws",
+"type": "thread",
+"at": [
+-2.6,
+83.63,
+-30.1
+],
+"size": 0.4,
+"by": "itself",
+"on": "",
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"src": "estimate"
+},
+"panel.cut_clip_a1": {
+"a": "dash_center_frame",
+"b": "dash_center_panel_cut",
+"type": "bore",
+"on": "",
+"at": [
+10.7,
+75.637,
+-10.304
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.cut_clip_a2": {
+"a": "dash_center_frame",
+"b": "dash_center_panel_cut",
+"type": "bore",
+"on": "",
+"at": [
+10.7,
+79.57,
+-20.039
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.cut_clip_a3": {
+"a": "dash_center_frame",
+"b": "dash_center_panel_cut",
+"type": "bore",
+"on": "",
+"at": [
+-10.7,
+75.637,
+-10.304
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.cut_clip_a4": {
+"a": "dash_center_frame",
+"b": "dash_center_panel_cut",
+"type": "bore",
+"on": "",
+"at": [
+-10.7,
+79.57,
+-20.039
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.cut_clip_b1": {
+"a": "dash_upper",
+"b": "dash_center_panel_cut",
+"type": "bore",
+"on": "",
+"at": [
+5.0,
+74.211,
+-6.242
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.cut_clip_b2": {
+"a": "dash_upper",
+"b": "dash_center_panel_cut",
+"type": "bore",
+"on": "",
+"at": [
+-5.0,
+74.211,
+-6.242
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 1.0,
+"src": "manual 4514, place estimate",
+"by": "itself"
+},
+"panel.radio_trim": {
+"a": "dash_center_frame",
+"b": "dash_radio_trim",
+"type": "bore",
+"on": "",
+"at": [
+0,
+76.611,
+-12.715
+],
+"dir": [
+0,
+0.9272,
+0.3746
+],
+"size": 19.5,
+"src": "estimate",
+"by": "itself",
+"pads": [
+[
+-9.75,
+0,
+0
+],
+[
+9.75,
+0,
+0
+]
+],
+"note": "two snap pins of the trim in the holes of the frame"
+},
+"tunnel.body": {
+"a": "body",
+"b": "dash_tunnel",
+"type": "weld",
+"on": "",
+"at": [
+0,
+121,
+-37.7
+],
+"dir": [
+0,
+0,
+1
+],
+"size": [
+20,
+86
+],
+"src": "estimate",
+"by": "weld"
+},
+"dash.crossbar_l": {
+"a": "body",
+"b": "dash_crossbar",
+"type": "weld",
+"on": "",
+"at": [
+62.55,
+64.5,
+-3.0
+],
+"dir": [
+-1,
+0,
+0
+],
+"size": [
+9.5,
+7.6
+],
+"src": "estimate",
+"by": "weld"
+},
+"dash.crossbar_r": {
+"a": "body",
+"b": "dash_crossbar",
+"type": "weld",
+"on": "",
+"at": [
+-62.55,
+64.5,
+-3.0
+],
+"dir": [
+1,
+0,
+0
+],
+"size": [
+9.5,
+7.6
+],
+"src": "estimate",
+"by": "weld"
+},
+"dash.frame_upper": {
+"a": "dash_upper",
+"b": "dash_center_frame",
+"type": "rest",
+"on": "",
+"at": [
+-10.848,
+74.183,
+-7.116
+],
+"dir": [
+0.734,
+0.255,
+-0.63
+],
+"size": 0.3,
+"src": "estimate",
+"by": "rests"
+},
+"panel.transceiver_screw_heads": {
+"a": "dash_transceiver_bracket",
+"b": "dash_transceiver_screws",
+"type": "rest",
+"on": "",
+"at": [
+-2.61,
+83.352,
+-30.106
+],
+"dir": [
+0.0,
+0.927,
+0.375
+],
+"size": 0.5,
+"src": "estimate",
+"by": "rests"
+},
+"panel.heater_edge": {
+"a": "dash_center_panel",
+"b": "dash_heater_panel",
+"type": "rest",
+"on": "",
+"at": [
+8.666,
+81.792,
+-23.456
+],
+"dir": [
+0.0,
+-0.375,
+0.927
+],
+"size": 0.9,
+"src": "estimate",
+"by": "rests"
+},
+"panel.cut_heater_edge": {
+"a": "dash_center_panel_cut",
+"b": "dash_heater_panel",
+"type": "rest",
+"on": "",
+"at": [
+-8.854,
+81.583,
+-23.54
+],
+"dir": [
+0.996,
+-0.033,
+0.081
+],
+"size": 0.6,
+"src": "estimate",
+"by": "rests"
+},
+"panel.screw_heads": {
+"a": "dash_center_panel",
+"b": "dash_center_panel_screws",
+"type": "rest",
+"on": "",
+"at": [
+-7.14,
+84.754,
+-30.172
+],
+"dir": [
+-0.434,
+0.338,
+-0.835
+],
+"size": 1.1,
+"src": "estimate",
+"by": "rests"
+},
+"panel.cut_screw_heads": {
+"a": "dash_center_panel_cut",
+"b": "dash_center_panel_screws",
+"type": "rest",
+"on": "",
+"at": [
+-7.272,
+84.771,
+-30.215
+],
+"dir": [
+-0.0,
+0.927,
+0.375
+],
+"size": 1.0,
+"src": "estimate",
+"by": "rests"
+},
+"panel.covers_edge": {
+"a": "dash_center_panel",
+"b": "dash_heater_covers",
+"type": "rest",
+"on": "",
+"at": [
+8.61,
+82.052,
+-23.324
+],
+"dir": [
+0.0,
+-0.127,
+0.992
+],
+"size": 0.4,
+"src": "estimate",
+"by": "rests"
+},
+"panel.lower_edge": {
+"a": "dash_lower",
+"b": "dash_center_panel",
+"type": "rest",
+"on": "",
+"at": [
+10.984,
+80.005,
+-20.461
+],
+"dir": [
+-0.0,
+0.927,
+0.375
+],
+"size": 0.7,
+"src": "estimate",
+"by": "rests"
+},
+"panel.cut_lower_edge": {
+"a": "dash_lower",
+"b": "dash_center_panel_cut",
+"type": "rest",
+"on": "",
+"at": [
+-10.997,
+79.756,
+-20.247
+],
+"dir": [
+0.994,
+-0.042,
+0.103
+],
+"size": 1.0,
+"src": "estimate",
+"by": "rests"
+},
+"panel.radio_trim_edge": {
+"a": "dash_radio",
+"b": "dash_radio_trim",
+"type": "rest",
+"on": "",
+"at": [
+8.955,
+77.906,
+-12.773
+],
+"dir": [
+0.991,
+-0.051,
+0.126
+],
+"size": 0.3,
+"src": "estimate",
+"by": "rests"
+},
+"harness.airbag_pass": {
+"a": "dash_lower",
+"b": "dash_airbag_switch_plug",
+"type": "rest",
+"on": "",
+"at": [
+11.0,
+68.864,
+-19.418
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.8,
+"src": "estimate",
+"by": "rests"
+},
+"harness.lighter_pass": {
+"a": "dash_lower",
+"b": "dash_lighter_connector",
+"type": "rest",
+"on": "",
+"at": [
+-10.985,
+68.684,
+-18.985
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "estimate",
+"by": "rests"
+},
+"harness.transceiver_pass": {
+"a": "dash_center_frame",
+"b": "dash_transceiver_cable",
+"type": "rest",
+"on": "",
+"at": [
+7.249,
+71.433,
+-31.938
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.9,
+"src": "estimate",
+"by": "rests"
+},
+"console.screw_switch_head": {
+"a": "dash_console",
+"b": "dash_console_screw_switch",
+"type": "rest",
+"on": "",
+"at": [
+-0.089,
+105.136,
+-32.0
+],
+"dir": [
+0.559,
+0.824,
+-0.091
+],
+"size": 1.2,
+"src": "estimate",
+"by": "rests"
+},
+"console.screw_side_l_head": {
+"a": "dash_console",
+"b": "dash_console_screw_side_l",
+"type": "rest",
+"on": "",
+"at": [
+11.9,
+86.23,
+-35.601
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.1,
+"src": "estimate",
+"by": "rests"
+},
+"console.screw_side_r_head": {
+"a": "dash_console",
+"b": "dash_console_screw_side_r",
+"type": "rest",
+"on": "",
+"at": [
+-11.9,
+86.55,
+-35.786
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.2,
+"src": "estimate",
+"by": "rests"
+},
+"console.screws_bin_heads": {
+"a": "dash_console",
+"b": "dash_console_screws_bin",
+"type": "rest",
+"on": "",
+"at": [
+-3.411,
+138.417,
+-37.0
+],
+"dir": [
+0.0,
+-0.0,
+1.0
+],
+"size": 1.0,
+"src": "estimate",
+"by": "rests"
+},
+"console.screw_cover_l_back": {
+"a": "dash_console_screw_side_l",
+"b": "dash_console_screw_cover_l",
+"type": "rest",
+"on": "",
+"at": [
+12.121,
+86.286,
+-35.55
+],
+"dir": [
+0.992,
+-0.124,
+-0.025
+],
+"size": 1.1,
+"src": "estimate",
+"by": "rests"
+},
+"console.screw_cover_r_back": {
+"a": "dash_console_screw_side_r",
+"b": "dash_console_screw_cover_r",
+"type": "rest",
+"on": "",
+"at": [
+-12.121,
+86.45,
+-35.714
+],
+"dir": [
+-0.992,
+-0.025,
+-0.124
+],
+"size": 1.1,
+"src": "estimate",
+"by": "rests"
+},
+"console.lower": {
+"a": "dash_lower",
+"b": "dash_console",
+"type": "rest",
+"on": "",
+"at": [
+-11.735,
+86.26,
+-35.344
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.0,
+"src": "estimate",
+"by": "rests"
+},
+"dash.crossbar_lower_l": {
+"a": "dash_crossbar",
+"b": "dash_lower",
+"type": "rest",
+"on": "",
+"at": [
+11.41,
+68.968,
+-11.991
+],
+"dir": [
+-1.0,
+-0.0,
+0.0
+],
+"size": 0.9,
+"src": "estimate",
+"by": "rests"
+},
+"dash.crossbar_lower_r": {
+"a": "dash_crossbar",
+"b": "dash_lower",
+"type": "rest",
+"on": "",
+"at": [
+-11.41,
+68.968,
+-11.991
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 0.9,
+"src": "estimate",
+"by": "rests"
+},
+"dash.lower_panel_screw_head": {
+"a": "dash_lower_panel",
+"b": "dash_lower_panel_screw",
+"type": "rest",
+"on": "",
+"at": [
+31.156,
+76.363,
+-24.778
+],
+"dir": [
+-0.556,
+0.793,
+0.25
+],
+"size": 1.1,
+"src": "estimate",
+"by": "rests"
+},
+"shift.boot_top": {
+"a": "dash_shift_knob",
+"b": "dash_shift_boot",
+"type": "rest",
+"on": "",
+"at": [
+2.993,
+97.191,
+-17.17
+],
+"dir": [
+0.986,
+0.125,
+-0.109
+],
+"size": 0.6,
+"src": "estimate",
+"by": "rests"
+}
+}

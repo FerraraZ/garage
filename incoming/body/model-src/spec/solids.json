@@ -1,0 +1,937 @@
+{
+ "valve_cover": {
+  "name": "Cylinder head cover (valve cover)",
+  "page": 3794,
+  "confidence": "seen"
+ },
+ "valve_cover_lettering": {
+  "name": "Raised lettering on the valve cover",
+  "page": null,
+  "confidence": "seen"
+ },
+ "valve_cover_bolts": {
+  "name": "Valve cover bolts",
+  "page": 3794,
+  "confidence": "seen"
+ },
+ "oil_cap": {
+  "name": "Oil filler cap",
+  "page": 6306,
+  "confidence": "seen"
+ },
+ "ignition_coils": {
+  "name": "Ignition coils with their leads",
+  "page": 5615,
+  "confidence": "seen"
+ },
+ "engine_block": {
+  "name": "Cylinder head and engine block",
+  "page": 3794,
+  "confidence": "estimate"
+ },
+ "water_pump_pulley": {
+  "name": "Water pump pulley",
+  "page": 3794,
+  "confidence": "seen"
+ },
+ "water_pump": {
+  "name": "Water pump",
+  "page": 6204,
+  "confidence": "manual"
+ },
+ "crank_pulley": {
+  "name": "Crankshaft pulley",
+  "page": 3794,
+  "confidence": "seen"
+ },
+ "power_steering_pulley": {
+  "name": "Power steering pump pulley",
+  "page": 5108,
+  "confidence": "seen"
+ },
+ "ac_pulley": {
+  "name": "A/C compressor pulley",
+  "page": 2840,
+  "confidence": "seen"
+ },
+ "power_steering_pump": {
+  "name": "Power steering oil pump",
+  "page": 5108,
+  "confidence": "manual"
+ },
+ "ac_compressor": {
+  "name": "A/C compressor",
+  "page": 2840,
+  "confidence": "manual"
+ },
+ "power_steering_adjuster": {
+  "name": "Power steering pump bracket",
+  "page": 6313,
+  "confidence": "seen"
+ },
+ "ps_bolt_a": {
+  "name": "Power steering pump bolt A",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "ps_bolt_b": {
+  "name": "Power steering pump bolt B",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "ps_nut_c": {
+  "name": "Power steering pump nut C",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "ps_adjusting_bolt": {
+  "name": "Power steering belt adjusting bolt",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "alternator": {
+  "name": "Alternator",
+  "page": 2710,
+  "confidence": "seen"
+ },
+ "alternator_pulley": {
+  "name": "Alternator pulley",
+  "page": 2710,
+  "confidence": "seen"
+ },
+ "alternator_adjuster": {
+  "name": "Alternator adjusting bracket",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "alt_bolt_b": {
+  "name": "Alternator bolt B",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "alt_adjusting_bolt": {
+  "name": "Alternator belt adjusting bolt",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "alternator_pivot": {
+  "name": "Alternator lower mount",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "alt_bolt_a": {
+  "name": "Alternator bolt A",
+  "page": 6313,
+  "confidence": "manual"
+ },
+ "alternator_belt": {
+  "name": "Alternator belt",
+  "page": 6312,
+  "confidence": "seen"
+ },
+ "power_steering_belt": {
+  "name": "Power steering belt",
+  "page": 6312,
+  "confidence": "seen"
+ },
+ "thermostat_cover": {
+  "name": "Thermostat cover",
+  "page": 1999,
+  "confidence": "seen"
+ },
+ "thermostat_gasket": {
+  "name": "Thermostat cover gasket",
+  "page": 1999,
+  "confidence": "manual"
+ },
+ "thermostat_housing": {
+  "name": "Thermostat housing",
+  "page": 1999,
+  "confidence": "seen"
+ },
+ "thermostat_cover_bolts": {
+  "name": "Thermostat cover bolt and nut",
+  "page": 1999,
+  "confidence": "seen"
+ },
+ "coolant_tee": {
+  "name": "Coolant tee on the thermostat housing",
+  "page": 1999,
+  "confidence": "seen"
+ },
+ "air_bypass_valve": {
+  "name": "Air bypass valve",
+  "page": 5679,
+  "confidence": "seen"
+ },
+ "solenoid_bracket": {
+  "name": "Turbocharger wastegate regulating valve on its bracket",
+  "page": 5676,
+  "confidence": "seen"
+ },
+ "cam_sensor": {
+  "name": "Camshaft position sensor",
+  "page": 5608,
+  "confidence": "seen"
+ },
+ "crank_sensor_connector": {
+  "name": "Crankshaft position sensor connector",
+  "page": 5619,
+  "confidence": "seen"
+ },
+ "intake_manifold": {
+  "name": "Intake manifold",
+  "page": 6294,
+  "confidence": "seen"
+ },
+ "intake_bolts": {
+  "name": "Intake manifold bolts and PCV valve",
+  "page": 6294,
+  "confidence": "seen"
+ },
+ "throttle_body": {
+  "name": "Throttle body",
+  "page": 2282,
+  "confidence": "seen"
+ },
+ "exhaust_manifold": {
+  "name": "Exhaust manifold",
+  "page": 2008,
+  "confidence": "manual"
+ },
+ "exhaust_heat_shield": {
+  "name": "Exhaust manifold heat shield",
+  "page": 2008,
+  "confidence": "seen"
+ },
+ "turbocharger": {
+  "name": "Turbocharger",
+  "page": 2008,
+  "confidence": "manual"
+ },
+ "wastegate_actuator": {
+  "name": "Wastegate actuator",
+  "page": 5677,
+  "confidence": "estimate"
+ },
+ "wastegate_tee": {
+  "name": "Plastic tee of the wastegate hoses",
+  "page": null,
+  "confidence": "seen"
+ },
+ "air_box": {
+  "name": "Air cleaner",
+  "page": 2282,
+  "confidence": "seen"
+ },
+ "maf_sensor": {
+  "name": "Mass air flow (MAF) sensor",
+  "page": 2282,
+  "confidence": "seen"
+ },
+ "radiator": {
+  "name": "Radiator (Mishimoto, aluminum)",
+  "page": 6219,
+  "confidence": "seen"
+ },
+ "radiator_cap": {
+  "name": "Radiator cap",
+  "page": 6217,
+  "confidence": "seen"
+ },
+ "radiator_drain_plug": {
+  "name": "Radiator drain plug",
+  "page": 6219,
+  "confidence": "estimate"
+ },
+ "cooling_fans": {
+  "name": "Cooling fans with shrouds",
+  "page": 6219,
+  "confidence": "seen"
+ },
+ "radiator_mounts": {
+  "name": "Radiator upper mounts",
+  "page": 6219,
+  "confidence": "seen"
+ },
+ "strut_bar": {
+  "name": "Front strut bar",
+  "page": 5072,
+  "confidence": "seen"
+ },
+ "dipstick": {
+  "name": "Engine oil dipstick",
+  "page": 2008,
+  "confidence": "seen"
+ },
+ "body": {
+  "name": "Firewall, cowl, floor and gearbox tunnel",
+  "page": null,
+  "confidence": "seen"
+ },
+ "subframe": {
+  "name": "Front crossmember",
+  "page": 4536,
+  "confidence": "manual"
+ },
+ "steering_gear": {
+  "name": "Steering gear",
+  "page": 5101,
+  "confidence": "manual"
+ },
+ "charge_air_cooler": {
+  "name": "Charge air cooler (intercooler)",
+  "page": 5689,
+  "confidence": "manual"
+ },
+ "ac_condenser": {
+  "name": "A/C condenser with receiver",
+  "page": 4992,
+  "confidence": "manual"
+ },
+ "oil_cooler": {
+  "name": "Oil cooler with oil filter",
+  "page": 6304,
+  "confidence": "manual"
+ },
+ "coolant_reservoir": {
+  "name": "Coolant reserve tank",
+  "page": 6238,
+  "confidence": "seen"
+ },
+ "purge_canister": {
+  "name": "Catch tank (liquid vapor separator)",
+  "page": 5810,
+  "confidence": "seen"
+ },
+ "oil_separator": {
+  "name": "Oil separator",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "abs_unit": {
+  "name": "ABS unit",
+  "page": 5269,
+  "confidence": "seen"
+ },
+ "fuse_box": {
+  "name": "Fuse box in the engine compartment",
+  "page": 5189,
+  "confidence": "seen"
+ },
+ "evap_check_valve": {
+  "name": "Check valve of the purge line",
+  "page": null,
+  "confidence": "seen"
+ },
+ "pulsation_damper": {
+  "name": "Fuel pulsation damper",
+  "page": 5747,
+  "confidence": "estimate"
+ },
+ "vtcs_valves": {
+  "name": "VTCS solenoid valve and shutter valve actuator",
+  "page": 5662,
+  "confidence": "manual"
+ },
+ "power_steering_reservoir": {
+  "name": "Power steering fluid reservoir",
+  "page": 5111,
+  "confidence": "seen"
+ },
+ "brake_master_cylinder": {
+  "name": "Brake master cylinder with vacuum booster",
+  "page": 5272,
+  "confidence": "seen"
+ },
+ "clutch_master_cylinder": {
+  "name": "Clutch master cylinder",
+  "page": 5433,
+  "confidence": "seen"
+ },
+ "brake_pipe_joint": {
+  "name": "Brake pipe junction block with bracket",
+  "page": 5282,
+  "confidence": "manual"
+ },
+ "front_bracket": {
+  "name": "Bracket with two-color cap at the front of the bay",
+  "page": null,
+  "confidence": "seen"
+ },
+ "headlamps": {
+  "name": "Headlamps",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "cylinder_head": {
+  "name": "Cylinder head",
+  "page": 3794,
+  "confidence": "estimate"
+ },
+ "oil_pan": {
+  "name": "Oil pan",
+  "page": 6301,
+  "confidence": "manual"
+ },
+ "gearbox": {
+  "name": "Manual transmission",
+  "page": 2533,
+  "confidence": "estimate"
+ },
+ "gearbox_fill_plug": {
+  "name": "Transmission fill plug",
+  "page": 2533,
+  "confidence": "estimate"
+ },
+ "gearbox_drain_plug": {
+  "name": "Transmission drain plug",
+  "page": 2533,
+  "confidence": "estimate"
+ },
+ "clutch_release_cylinder": {
+  "name": "Clutch release cylinder",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "pcv_valve": {
+  "name": "PCV valve",
+  "page": 6294,
+  "confidence": "seen"
+ },
+ "oil_filter": {
+  "name": "Oil filter",
+  "page": 6306,
+  "confidence": "manual"
+ },
+ "valve_bracket": {
+  "name": "Vacuum valve bracket",
+  "page": null,
+  "confidence": "seen"
+ },
+ "egr_boost_solenoid": {
+  "name": "EGR boost sensor solenoid valve",
+  "page": 5676,
+  "confidence": "seen"
+ },
+ "boost_sensor": {
+  "name": "EGR boost sensor",
+  "page": 5676,
+  "confidence": "seen"
+ },
+ "vtcs_switch": {
+  "name": "VTCS vacuum switch",
+  "page": null,
+  "confidence": "seen"
+ },
+ "purge_solenoid": {
+  "name": "Purge solenoid valve",
+  "page": null,
+  "confidence": "seen"
+ },
+ "washer_tank": {
+  "name": "Windshield washer tank",
+  "page": null,
+  "confidence": "seen"
+ },
+ "xenon_ballast": {
+  "name": "Xenon ballast",
+  "page": null,
+  "confidence": "seen"
+ },
+ "xenon_igniter": {
+  "name": "Xenon igniter",
+  "page": null,
+  "confidence": "seen"
+ },
+ "duct_bracket": {
+  "name": "Bracket below the fresh-air duct",
+  "page": null,
+  "confidence": "seen"
+ },
+ "brake_booster": {
+  "name": "Brake booster",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "joint_pipe": {
+  "name": "Joint pipe",
+  "page": 2008,
+  "confidence": "manual"
+ },
+ "oxygen_sensor_front": {
+  "name": "Front oxygen sensor",
+  "page": 2008,
+  "confidence": "manual"
+ },
+ "catalytic_converter": {
+  "name": "Catalytic converter",
+  "page": 5677,
+  "confidence": "manual"
+ },
+ "oxygen_sensor_rear": {
+  "name": "Rear oxygen sensor",
+  "page": 5677,
+  "confidence": "manual"
+ },
+ "oil_drain_plug": {
+  "name": "Oil drain plug",
+  "page": 6306,
+  "confidence": "estimate"
+ },
+ "oil_drain_washer": {
+  "name": "Oil drain plug washer",
+  "page": 6306,
+  "confidence": "estimate"
+ },
+ "oil_filter_stud": {
+  "name": "Oil filter stud",
+  "page": 6304,
+  "confidence": "estimate"
+ },
+ "timing_belt": {
+  "name": "Timing belt",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "cam_sprocket_intake": {
+  "name": "Camshaft sprocket, intake",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "cam_sprocket_exhaust": {
+  "name": "Camshaft sprocket, exhaust",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "crank_sprocket": {
+  "name": "Timing belt pulley (crankshaft sprocket)",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "crank_sprocket_key": {
+  "name": "Key of the crankshaft sprocket",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_tensioner": {
+  "name": "Timing belt tensioner",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_tensioner_bolt": {
+  "name": "Tensioner lock bolt",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_tensioner_spring": {
+  "name": "Tensioner spring with its sleeve",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_idler": {
+  "name": "Timing belt idler",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_idler_bolt": {
+  "name": "Idler bolt",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "crank_pulley_bolts": {
+  "name": "Crankshaft pulley bolts",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "crank_sensor_plate": {
+  "name": "Crankshaft position sensor plate",
+  "page": 5590,
+  "confidence": "estimate"
+ },
+ "crank_pulley_boss": {
+  "name": "Crankshaft pulley boss",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "crank_pulley_lock_bolt": {
+  "name": "Crankshaft pulley lock bolt, with the nose of the crankshaft",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "crank_sensor": {
+  "name": "Crankshaft position sensor",
+  "page": 5594,
+  "confidence": "estimate"
+ },
+ "crank_sensor_bolt": {
+  "name": "Crankshaft position sensor bolt",
+  "page": 5594,
+  "confidence": "estimate"
+ },
+ "timing_backplate": {
+  "name": "Plate behind the timing belt",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "valve_cover_gasket": {
+  "name": "Valve cover gasket",
+  "page": 1861,
+  "confidence": "estimate"
+ },
+ "timing_cover_upper": {
+  "name": "Upper timing belt cover",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_cover_upper_bolts": {
+  "name": "Upper timing belt cover bolts",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_cover_middle": {
+  "name": "Middle timing belt cover",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_cover_middle_bolts": {
+  "name": "Middle timing belt cover bolts",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_cover_lower": {
+  "name": "Lower timing belt cover",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "timing_cover_lower_bolts": {
+  "name": "Lower timing belt cover bolts",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "water_pump_bolts": {
+  "name": "Water pump bolts",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "water_pump_gasket": {
+  "name": "Water pump gasket",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "water_pump_seal": {
+  "name": "Rubber seal on the water pump",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "water_pump_pulley_bolts": {
+  "name": "Water pump pulley bolts",
+  "page": 1922,
+  "confidence": "estimate"
+ },
+ "water_inlet_pipe": {
+  "name": "Water inlet pipe",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "water_inlet_pipe_bolts": {
+  "name": "Water inlet pipe bolts",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "water_inlet_gasket": {
+  "name": "Water inlet pipe gasket",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "water_inlet_o_ring": {
+  "name": "O-ring of the water bypass pipe",
+  "page": 6204,
+  "confidence": "estimate"
+ },
+ "gearbox_bolts": {
+  "name": "Bolts between engine and transmission",
+  "page": 2485,
+  "confidence": "estimate"
+ },
+ "ac_compressor_bracket": {
+  "name": "A/C compressor bracket",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "frame_rail_left": {
+  "name": "Front frame rail, driver's side",
+  "page": null,
+  "confidence": "manual"
+ },
+ "frame_rail_right": {
+  "name": "Front frame rail, passenger's side",
+  "page": null,
+  "confidence": "manual"
+ },
+ "inner_fender_left": {
+  "name": "Inner fender, driver's side",
+  "page": null,
+  "confidence": "seen"
+ },
+ "inner_fender_right": {
+  "name": "Inner fender, passenger's side",
+  "page": null,
+  "confidence": "seen"
+ },
+ "strut_tower_left": {
+  "name": "Strut tower, driver's side",
+  "page": null,
+  "confidence": "seen"
+ },
+ "strut_tower_right": {
+  "name": "Strut tower, passenger's side",
+  "page": null,
+  "confidence": "seen"
+ },
+ "strut_bracket_left": {
+  "name": "Strut bar bracket, driver's side",
+  "page": null,
+  "confidence": "seen"
+ },
+ "strut_bracket_right": {
+  "name": "Strut bar bracket, passenger's side",
+  "page": null,
+  "confidence": "seen"
+ },
+ "radiator_support": {
+  "name": "Radiator support, upper",
+  "page": null,
+  "confidence": "seen"
+ },
+ "radiator_lower_support": {
+  "name": "Radiator support, lower",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "radiator_support_bolts": {
+  "name": "Radiator support bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "front_crossbar": {
+  "name": "Front crossbar",
+  "page": 4536,
+  "confidence": "manual"
+ },
+ "crossmember_nuts": {
+  "name": "Crossmember nuts",
+  "page": 4536,
+  "confidence": "manual"
+ },
+ "crossmember_bolts": {
+  "name": "Crossmember bolts",
+  "page": 4536,
+  "confidence": "manual"
+ },
+ "engine_mount_left": {
+  "name": "Engine mount, driver's side",
+  "page": 6301,
+  "confidence": "manual"
+ },
+ "engine_mount_right": {
+  "name": "Engine mount, passenger's side",
+  "page": 6301,
+  "confidence": "manual"
+ },
+ "engine_mount_bolts": {
+  "name": "Engine mount bracket bolts",
+  "page": 6301,
+  "confidence": "manual"
+ },
+ "engine_mount_nuts": {
+  "name": "Engine mount nuts",
+  "page": 6301,
+  "confidence": "manual"
+ },
+ "steering_gear_clamps": {
+  "name": "Steering gear clamps",
+  "page": 5101,
+  "confidence": "manual"
+ },
+ "steering_gear_bolts": {
+  "name": "Steering gear clamp bolts",
+  "page": 5101,
+  "confidence": "manual"
+ },
+ "xenon_igniter_screws": {
+  "name": "Xenon igniter screws",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "xenon_bracket_bolts": {
+  "name": "Xenon bracket bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "xenon_bracket": {
+  "name": "Xenon bracket",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "xenon_ballast_screws": {
+  "name": "Xenon ballast screws",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "xenon_ballast_lead": {
+  "name": "Xenon ballast lead",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "washer_tank_bolt": {
+  "name": "Washer tank bolt",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "vtcs_switch_nut": {
+  "name": "Vtcs switch nut",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "valve_bracket_bolts": {
+  "name": "Valve bracket bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "radiator_mounts_nuts": {
+  "name": "Radiator mounts nuts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "purge_solenoid_bolt": {
+  "name": "Purge solenoid bolt",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "power_steering_reservoir_bolts": {
+  "name": "Power steering reservoir bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "maf_sensor_bolts": {
+  "name": "Maf sensor bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "iat_sensor_1": {
+  "name": "Iat sensor 1",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "headlamp_bolts": {
+  "name": "Headlamp bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "fuse_box_nut": {
+  "name": "Fuse box nut",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "fuse_box_bracket_bolts": {
+  "name": "Fuse box bracket bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "fuse_box_bracket": {
+  "name": "Fuse box bracket",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "cooling_fans_bolts": {
+  "name": "Cooling fans bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "clutch_master_cylinder_nuts": {
+  "name": "Clutch master cylinder nuts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "charge_air_cooler_stay": {
+  "name": "Charge air cooler stay",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "charge_air_cooler_nut": {
+  "name": "Charge air cooler nut",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "charge_air_cooler_bolts": {
+  "name": "Charge air cooler bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "brake_master_cylinder_nuts": {
+  "name": "Brake master cylinder nuts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "brake_booster_nuts": {
+  "name": "Brake booster nuts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "boost_sensor_hose_clamps": {
+  "name": "Boost sensor hose clamps",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "boost_sensor_hose": {
+  "name": "Boost sensor hose",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "boost_sensor_bolts": {
+  "name": "Boost sensor bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "air_box_nut": {
+  "name": "Air box nut",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "air_box_bolt": {
+  "name": "Air box bolt",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "ac_condenser_bolts": {
+  "name": "Ac condenser bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "abs_unit_nuts": {
+  "name": "Abs unit nuts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "abs_unit_bracket_bolts": {
+  "name": "Abs unit bracket bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "abs_unit_bracket": {
+  "name": "Abs unit bracket",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "abs_unit_body_bracket_bolts": {
+  "name": "Abs unit body bracket bolts",
+  "page": null,
+  "confidence": "estimate"
+ },
+ "abs_unit_body_bracket": {
+  "name": "Abs unit body bracket",
+  "page": null,
+  "confidence": "estimate"
+ }
+}

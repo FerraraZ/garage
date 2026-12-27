@@ -1,0 +1,37 @@
+name: Add a car
+description: Tell us which car you want to add, so that nobody builds it twice.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: car
+    attributes:
+      label: The car
+      description: Year, make, model, version, engine, market. No VIN or plate.
+    validations:
+      required: true
+  - type: textarea
+    id: same
+    attributes:
+      label: What it shares with the 2005 Mazdaspeed MX-5
+      description: For example the same body with another engine, or nothing.
+    validations:
+      required: true
+  - type: textarea
+    id: first
+    attributes:
+      label: The first job you want to add
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources for values, and for the shape of the parts
+      description: Which manual you have, and whether you can measure or scan the car. Models from elsewhere need a license that allows it.
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Will you or your agent build it?
+    validations:
+      required: true

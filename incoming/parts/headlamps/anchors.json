@@ -1,0 +1,385 @@
+{
+ "body.headlamps.1": null,
+ "body.headlamps.2": null,
+ "body.headlamps.3": {
+  "a": "body",
+  "b": "headlamps",
+  "type": "face",
+  "on": "",
+  "at": [
+   -30.6,
+   -42,
+   -15.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   3.0,
+   2.4
+  ],
+  "by": [
+   "headlamp_bolts"
+  ],
+  "src": "scan, manual 3366",
+  "open": false
+ },
+ "body.headlamps.4": {
+  "a": "body",
+  "b": "headlamps",
+  "type": "face",
+  "on": "",
+  "at": [
+   30.6,
+   -42,
+   -15.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   3.0,
+   2.4
+  ],
+  "by": [
+   "headlamp_bolts"
+  ],
+  "src": "scan, manual 3366",
+  "open": false
+ },
+ "body.headlamps.5": {
+  "a": "body",
+  "b": "headlamps",
+  "type": "face",
+  "on": "",
+  "at": [
+   -58.9,
+   -18.4,
+   -7.3
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   3.0,
+   2.4
+  ],
+  "by": [
+   "headlamp_bolts"
+  ],
+  "src": "scan, manual 3366",
+  "open": false
+ },
+ "body.headlamps.6": {
+  "a": "body",
+  "b": "headlamps",
+  "type": "face",
+  "on": "",
+  "at": [
+   58.9,
+   -18.4,
+   -7.3
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   3.0,
+   2.4
+  ],
+  "by": [
+   "headlamp_bolts"
+  ],
+  "src": "scan, manual 3366",
+  "open": false
+ },
+ "headlamps.bolts.3": {
+  "a": "body",
+  "b": "headlamp_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -30.6,
+   -42,
+   -15.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "scan, manual 3366"
+ },
+ "headlamps.bolts.4": {
+  "a": "body",
+  "b": "headlamp_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   30.6,
+   -42,
+   -15.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "scan, manual 3366"
+ },
+ "headlamps.bolts.5": {
+  "a": "body",
+  "b": "headlamp_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -58.9,
+   -18.4,
+   -7.3
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "scan, manual 3366"
+ },
+ "headlamps.bolts.6": {
+  "a": "body",
+  "b": "headlamp_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   58.9,
+   -18.4,
+   -7.3
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "scan, manual 3366"
+ },
+ "headlamps.front_harness_left_fittings": {
+  "a": "headlamps",
+  "b": "front_harness_left_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   58.606,
+   -24.186,
+   -22.618
+  ],
+  "dir": [
+   -0.508,
+   0.861,
+   0.006
+  ],
+  "size": [
+   1.3,
+   2.1
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "headlamps.front_harness_right_fittings": {
+  "a": "headlamps",
+  "b": "front_harness_right_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -53.614,
+   -27.239,
+   -22.793
+  ],
+  "dir": [
+   0.527,
+   0.85,
+   -0.001
+  ],
+  "size": [
+   2.6,
+   2.0
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "headlamps.headlamp_relay_harness_fittings.1": {
+  "a": "headlamps",
+  "b": "headlamp_relay_harness_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -50.24,
+   -29.29,
+   -21.933
+  ],
+  "dir": [
+   0.507,
+   0.862,
+   0.004
+  ],
+  "size": [
+   1.7,
+   0.5
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "headlamps.headlamp_relay_harness_fittings.2": {
+  "a": "headlamps",
+  "b": "headlamp_relay_harness_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   50.83,
+   -28.944,
+   -21.72
+  ],
+  "dir": [
+   -0.521,
+   0.853,
+   -0.001
+  ],
+  "size": [
+   2.2,
+   0.8
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "headlamps.xenon_igniter_lead_1_fittings": {
+  "a": "headlamps",
+  "b": "xenon_igniter_lead_1_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   61.89,
+   -22.155,
+   -21.826
+  ],
+  "dir": [
+   -0.541,
+   0.841,
+   0.0
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "headlamps.xenon_igniter_lead_2_fittings": {
+  "a": "headlamps",
+  "b": "xenon_igniter_lead_2_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   62.921,
+   -21.62,
+   -21.818
+  ],
+  "dir": [
+   -0.306,
+   0.952,
+   -0.005
+  ],
+  "size": [
+   0.4,
+   1.2
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "headlamps.bolt_seat.3": {
+  "a": "headlamps",
+  "b": "headlamp_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -30.6,
+   -42,
+   -14.7
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.7,
+  "by": "itself",
+  "src": "scan, manual 3366"
+ },
+ "headlamps.bolt_seat.4": {
+  "a": "headlamps",
+  "b": "headlamp_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   30.6,
+   -42,
+   -14.7
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.7,
+  "by": "itself",
+  "src": "scan, manual 3366"
+ },
+ "headlamps.bolt_seat.5": {
+  "a": "headlamps",
+  "b": "headlamp_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -58.9,
+   -18.4,
+   -6.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.7,
+  "by": "itself",
+  "src": "scan, manual 3366"
+ },
+ "headlamps.bolt_seat.6": {
+  "a": "headlamps",
+  "b": "headlamp_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   58.9,
+   -18.4,
+   -6.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.7,
+  "by": "itself",
+  "src": "scan, manual 3366"
+ }
+}

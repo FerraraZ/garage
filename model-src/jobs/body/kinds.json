@@ -1,0 +1,14 @@
+{
+ "solid": [
+  "hood_latch", "steering_shaft_boot"
+ ],
+ "fastener": [
+  "lamp_ground_bolts", "lamp_ground_nut", "lamp_relay_bolt", "pcm_bolts", "under_line_clips"
+ ],
+ "soft": [
+  "wire_front_loom"
+ ],
+ "clamp": [
+  "lamp_loom_clips"
+ ]
+}

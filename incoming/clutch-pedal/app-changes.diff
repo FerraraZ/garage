@@ -1,0 +1,95 @@
+--- a/js/viewer.js	2026-12-26 07:39:21.546171940 +0000
++++ b/js/viewer.js	2026-12-26 07:39:43.389027000 +0000
+@@ -208,6 +208,18 @@
+   tip.position.set(Math.cos(Math.PI * 1.35), Math.sin(Math.PI * 1.35), 0); tip.rotation.z = Math.PI * 1.35 + .12; ring.renderOrder = tip.renderOrder = 9;
+   const flip = new THREE.Group(); flip.add(ring, tip); arrow.add(flip); arrow.visible = false; scene.add(arrow);
+ 
++  // ---- dimension line: lies along y, with an arrow and a tick at each end, and keeps its thickness on screen
++  const dim = new THREE.Group(), rod = new THREE.CylinderGeometry(1, 1, 1, 12), bar = new THREE.Mesh(rod, ink), ends = [0, Math.PI].map(z => { const e = new THREE.Group(), cone = new THREE.Mesh(new THREE.ConeGeometry(.38, 1, 20), ink), cut = new THREE.Mesh(rod, ink); cut.rotation.z = Math.PI / 2; e.rotation.z = z; e.add(cone, cut); return e; });
++  dim.add(bar, ...ends); dim.traverse(m => { m.renderOrder = 9; }); dim.visible = false; scene.add(dim);
++  const taken = new THREE.Matrix4(); // where the step's motion has taken its part
++  function gauge({ from, to, follow }) {
++    const a = W(from, step.part), b = W(to, step.part); if (follow) b.applyMatrix4(taken);
++    const y = b.clone().sub(a), L = y.length(), px = 2 * Math.tan(camera.fov * Math.PI / 360) * camera.position.distanceTo(dim.position.lerpVectors(a, b, .5)) / canvas.clientHeight, tip = Math.min(13 * px, L * .36);
++    if (L < 1e-4) y.set(0, 1, 0); y.normalize(); const x = y.clone().cross(o1.subVectors(dim.position, camera.position).normalize()); if (x.lengthSq() < 1e-4) x.set(1, 0, 0).applyQuaternion(camera.quaternion).addScaledVector(y, -x.dot(y)); x.normalize();
++    dim.quaternion.setFromRotationMatrix(M.makeBasis(x, y, a.crossVectors(x, y))); bar.scale.set(1.5 * px, Math.max(1e-5, L - 2 * tip), 1.5 * px);
++    ends.forEach((e, i) => { e.position.y = i ? -L / 2 : L / 2; e.children[0].scale.setScalar(Math.max(1e-5, tip)); e.children[0].position.y = -tip / 2; e.children[1].scale.set(1.2 * px, 18 * px, 1.2 * px); });
++  }
++
+   // ---- motion: move a part by a world transform applied on top of its home pose
+   const M = new THREE.Matrix4(), T = v => new THREE.Matrix4().makeTranslation(v.x, v.y, v.z), R = q => new THREE.Matrix4().makeRotationFromQuaternion(q);
+   const pose = (o, mat) => { const h = home[o.name]; M.compose(h.p, h.q, h.s).premultiply(mat); M.decompose(o.position, o.quaternion, o.scale); };
+@@ -216,8 +228,11 @@
+   // a held part moves from where it is held
+   const poseHeld = (id, mat) => { const h = held[id] && stance(held[id], id); for (const o of of(id)) pose(o, h ? mat.clone().multiply(h) : mat); };
+   const poseAll = mat => { for (const id of [step.part, ...(step.with || [])]) poseHeld(id, mat); };
++  const swung = (p, ax, rad, by) => T(by ? p.clone().add(by) : p).multiply(R(new THREE.Quaternion().setFromAxisAngle(ax, rad))).multiply(T(p.clone().negate())), sense = id => over(id) ? -1 : 1;
++  // other parts that move in step with the motion, each its own way; k is how far it has got
++  const along = (m, k) => { for (const a of m.also || []) for (const id of a.parts) poseHeld(id, a.out ? T(W(a.out, id).multiplyScalar(k)) : swung(W(a.pivot, id), W(a.axis, id).normalize(), sense(id) * a.deg * k * Math.PI / 180)); };
+   function animate(t) {
+-    const m = step?.motion, shift = new THREE.Vector3(), p0 = step?.pose; if (p0) hold(Object.fromEntries([p0].flat().flatMap(p => p.parts.map(id => [id, p]))), ease(span(t, .6, 2.6)), held); if (!m) return shift;
++    const m = step?.motion, shift = new THREE.Vector3(), p0 = step?.pose; taken.identity(); if (p0) hold(Object.fromEntries([p0].flat().flatMap(p => p.parts.map(id => [id, p]))), ease(span(t, .6, 2.6)), held); if (!m) return shift;
+     if (m.kind === 'slide') {
+       const l = lines[m.along], a = dist(m.from, l.L), b = dist(m.to, l.L), H = l.at(dist(m.home ?? m.from, l.L)), k = ease(span(t, .8, 2.2)) * (m.home == null ? 1 - ease(span(t, 4.4, 5)) : 1);
+       const B = l.at(a + (b - a) * k), q = new THREE.Quaternion().setFromUnitVectors(H.t, B.t), open = 1 + .2 * ease(span(t, .3, .8)) * (1 - ease(span(t, 2.3, 2.7))); // squeezed tabs open the clamp
+@@ -230,16 +245,19 @@
+       shift.copy(W(m.out[0], step.part).multiplyScalar(k1)).add(W(m.out[1], step.part).multiplyScalar(k2));
+       poseAll(T(p.clone().add(shift)).multiply(R(new THREE.Quaternion().setFromAxisAngle(ax, w))).multiply(T(p.clone().negate())));
+     } else if (m.kind === 'turn') {
+-      const p = middle[step.part], ax = W(parts[step.part].axis, step.part).normalize(), rad = m.deg * Math.PI / 180;
++      const p = m.center ? W(m.center, step.part) : middle[step.part], ax = W(parts[step.part].axis, step.part).normalize(), rad = m.deg * Math.PI / 180;
+       let k = ease(span(t, .4, 2.8)), up = 0;
+       if (m.lift) { up = m.fit ? 1 - ease(span(t, .3, 1.4)) : ease(span(t, 2.4, 3.6)); k = m.fit ? ease(span(t, 1.4, 3)) : ease(span(t, .4, 2.3)); }
+-      const turned = m.fit ? rad * (k - 1) : rad * k;
+-      shift.copy(ax).multiplyScalar((m.lift || 0) * up);
+-      poseAll(T(p.clone().add(shift)).multiply(R(new THREE.Quaternion().setFromAxisAngle(ax, turned))).multiply(T(p.clone().negate())));
+-      arrow.position.copy(p).addScaledVector(ax, size[step.part] * .2).add(shift); arrow.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), ax);
+-      arrow.rotateZ(rad * k * .6); arrow.scale.setScalar(size[step.part] * .72); flip.scale.y = rad < 0 ? -1 : 1;
++      const done = m.fit ? k - 1 : k; // `run` is the way along the thread
++      shift.copy(ax).multiplyScalar((m.lift || 0) * up + (m.run || 0) * done);
++      poseAll(swung(p, ax, rad * done, shift)); along(m, done);
++      arrow.position.copy(p).addScaledVector(ax, m.center ? 0 : size[step.part] * .2).add(shift); arrow.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), ax);
++      arrow.rotateZ(rad * k * .6); arrow.scale.setScalar((m.center ? Math.min(.5, size[step.part]) : size[step.part]) * .72); flip.scale.y = rad < 0 ? -1 : 1;
++    } else if (m.kind === 'swing') {
++      const k = ease(span(t, .5, 1.9)) * (m.stay ? 1 : 1 - ease(span(t, 3.4, 4.6))), id = step.part, l = step.label || parts[id].anchor, at = l ? W(l, id) : middle[id];
++      poseAll(taken.copy(swung(W(m.pivot, id), W(m.axis, id).normalize(), sense(id) * m.deg * k * Math.PI / 180))); along(m, k); return shift.copy(at).applyMatrix4(taken).sub(at); // the label goes round with the part
+     }
+-    return shift;
++    taken.makeTranslation(shift.x, shift.y, shift.z); return shift;
+   }
+ 
+   const carry = (id, t) => { const p = !sel && [step?.pose || []].flat().find(p => p.parts.includes(id)); return p ? stance(p, id, ease(span(t, .6, 2.6)), held[id]) : held[id] ? stance(held[id], id) : new THREE.Matrix4(); };
+@@ -256,8 +274,9 @@
+     const t = still ? 3 : Math.max(0, now - t0) % LOOP, shift = sel ? new THREE.Vector3() : animate(t), pulse = .32 + .2 * Math.sin(now * 4.2);
+     // a big part marks itself, then lets its own surface show again
+     const calm = sel && !pre && size[sel.id] > .9 && !lit[0]?.userData.base.userData.wide ? 1 - .82 * ease(span(now, sel.t + 1.8, sel.t + 3)) : 1;
+-    for (const m of lit) m.userData.skin.emissiveIntensity = pre ? still ? .7 : pulse + .3 : (still ? .4 : pulse) * calm;
+-    renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = force || stale || (!sel && (!!step?.pose || !!step?.motion && step.motion.kind !== 'turn') && tick % 2 === 0); stale = false;
++    for (const m of lit) m.userData.skin.emissiveIntensity = pre ? still ? .7 : pulse + .3 : (still ? .4 : pulse) * calm * (dim.visible ? .35 : 1); // a dimension line has to stand out from the glow
++    if (dim.visible) gauge(step.measure);
++    renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = force || stale || (!sel && (!!step?.pose || !!step?.motion && (step.motion.kind !== 'turn' || step.motion.also)) && tick % 2 === 0); stale = false;
+     lamp.position.copy(camera.position).add(lampOff.set(.5, .9, 0).applyQuaternion(camera.quaternion)); lamp.intensity += ((step ? 9 : sel && (sel.linked || roamed) ? iso ? 13 : 9 : trace ? 7 : focus || sel || roamed ? 5 : 0) - lamp.intensity) * (force ? 1 : .12);
+     // work light under the car: comes on as the view drops below the engine
+     const low = span(controls.target.y - camera.position.y, -.6, 2.5), drop = camera.position.y - controls.target.y;
+@@ -269,7 +288,7 @@
+     renderer.render(scene, camera);
+     const id = sel?.id || step?.part || focus?.id; let out = null;
+     if (pre) { const a = o1.copy(pre.at).project(camera); out = { x: (a.x + 1) / 2, y: (1 - a.y) / 2, seen: a.z < 1 }; }
+-    else if (id && of(id).some(o => o.visible)) { const a = (sel ? sel.spot.clone() : step?.label ? W(step.label, step.part) : (parts[id].anchor ? W(parts[id].anchor, id) : middle[id].clone())).applyMatrix4(sel?.at ? new THREE.Matrix4() : carry(id, t)).add(shift).project(camera); out = { x: (a.x + 1) / 2, y: (1 - a.y) / 2, seen: a.z < 1 && !sel?.lost }; }
++    else if (id && of(id).some(o => o.visible)) { const a = (sel ? sel.spot.clone() : dim.visible && !step.label ? dim.position.clone().sub(shift) : step?.label ? W(step.label, step.part) : (parts[id].anchor ? W(parts[id].anchor, id) : middle[id].clone())).applyMatrix4(sel?.at || dim.visible && !step.label ? new THREE.Matrix4() : carry(id, t)).add(shift).project(camera); out = { x: (a.x + 1) / 2, y: (1 - a.y) / 2, seen: a.z < 1 && !sel?.lost }; }
+     onFrame?.(out);
+   }
+   new ResizeObserver(() => { const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 40 : 32; camera.updateProjectionMatrix(); dirty = 3; if ((last?.wide || last?.fit) && !moved && !sel?.linked) { const [p, a] = place(last); if (fly) fly.p1 = p; else { camera.position.copy(p); controls.target.copy(a); } } draw(performance.now() / 1000, true); }).observe(canvas);
+@@ -299,10 +318,10 @@
+ 
+   // light whatever the screen is about: the selected part if there is one, otherwise the step's or job's part
+   function mark() {
+-    clearLight(); restPose(); arrow.visible = false; settle(); const lead = pre?.id || sel?.id || step?.part || focus?.id;
++    clearLight(); restPose(); arrow.visible = dim.visible = false; settle(); const lead = pre?.id || sel?.id || step?.part || focus?.id;
+     for (const id of ghosts) if (id !== lead && id !== sel?.id) ghost(id);
+     if (sel) { if (lead !== 'body' || pre) light(lead); if (pre) calmly(sel.id); return; }
+-    const id = step?.part || focus?.id; if (id) light(id); arrow.visible = step?.motion?.kind === 'turn'; t0 = performance.now() / 1000 + .5;
++    const id = step?.part || focus?.id; if (id) light(id); arrow.visible = step?.motion?.kind === 'turn'; dim.visible = !!step?.measure; t0 = performance.now() / 1000 + .5;
+   }
+ 
+   // ---- model files of the other areas

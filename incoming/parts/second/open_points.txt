@@ -1,0 +1,18 @@
+CUTTING IN | cooling_fans x fan_harness_fittings | 0.15 | fan_harness_fittings reaches in at (-20.6, -17.1, -27.2), away from their joint 
+NO JOINT | air_hose_1_clamp x wastegate_vent_hose_clamps | 0.00 | they touch at (9.2, -4.0, -4.9) 
+NO JOINT | brake_pipe_primary_fittings x brake_pipe_secondary_fittings | 0.00 | they touch at (25.9, 51.3, 3.7)
+NO JOINT | breather_hose_clamps x breather_pipe | 0.00 | they touch at (26.2, 19.1, 1.2)
+NO JOINT | idle_air_hose_clamps x vacuum_hose | 0.00 | they touch at (-16.5, -10.3, -5.6)
+NO JOINT | vtcs_check_valve_hose_clamps x vtcs_check_valve_hose_fittings | 0.00 | they touch at (-21.0, 38.6, -9.3)
+MISALIGNED | body.air_pipe_3.3 | 0.38 | the contact has moved 0.38 sideways
+MISALIGNED | body.air_pipe_3.2 | 0.35 | the contact has moved 0.35 sideways
+MISALIGNED | body.brake_pipe_primary_fittings.1 | 0.35 | the contact has moved 0.35 sideways
+MISALIGNED | body.brake_pipe_primary_fittings.2 | 0.30 | the contact has moved 0.30 sideways
+MISALIGNED | valve_cover.ignition_coils.4 | 0.25 | the contact has moved 0.25 sideways
+WRONG SIZE | air_pipe_1.wastegate_actuator_hose_fittings | 0.89 | contact is 0.4 wide, joint says 1.3
+FAIL LOOSE | ventilation_branch_hose end b | ventilation_branch_hose | at (24.2, 25.3, 3.0) | joint partner strut_bar is not at the end (path end 1.32 cm away, 0% of the rim within 0.35)
+FAIL LOOSE | vtcs_valves | open tube end | at (-16.9, 30.0, -16.2) | radius 0.80 touches nothing   (in the live state too)
+FAIL LOOSE | throttle_body | open tube end | at (-22.3, -1.5, -1.0) | radius 0.65 touches nothing   (in the live state too)
+FAIL LOOSE | thermostat_housing | open tube end | at (2.9, -5.0, -18.5) | radius 0.36 touches nothing
+FAIL LOOSE | intake_manifold | open tube end | at (-22.2, 4.8, -6.8) | radius 3.03 touches nothing
+FAIL LOOSE | ignition_coils | open tube end | at (0.8, 17.1, -9.9) | radius 0.52 touches nothing   (in the live state too)

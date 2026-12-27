@@ -1,0 +1,45 @@
+{
+ "note": "cm, car axes. Everything of this job hangs on these two frames. Change here only.",
+ "cluster": {
+  "origin": [
+   36.0,
+   97.5,
+   5.0
+  ],
+  "normal": [
+   0,
+   0.94,
+   0.3412
+  ],
+  "note": "origin = middle of the cluster outline in the plane of the dial faces. Local axes: u = to the right as the driver sees it (car -x), v = up along the face, n = towards the driver"
+ },
+ "column": {
+  "hub": [
+   35.5,
+   126.2,
+   1.2
+  ],
+  "angle": 22,
+  "note": "hub = middle of the steering wheel rim plane. The column falls forward by angle. Local axes: a = along the column toward the driver, r = right as the driver sees it (car -x), t = up square to the column"
+ },
+ "src": "center-trim/final-place/PLACE.md version 2",
+ "gear": {
+  "at": [
+   30.031,
+   6.292,
+   -44.532
+  ],
+  "dir": [
+   0.20071,
+   0.60214,
+   0.77275
+  ],
+  "note": "middle of the bolt groove on the splined input shaft of steering_gear, and its axis (body/steering_gear.py: P(15.1), D)"
+ },
+ "shaft": {
+  "joint_a": -63.0,
+  "coupling": 3.2,
+  "tube_dia": 2.2,
+  "note": "joint_a: middle of the upper universal joint on the column's axis; coupling: middle of the lower one, this far above the groove of the input shaft. jobs/pedals/model/place_pedals.json has the same two points as steering.shaft"
+ }
+}

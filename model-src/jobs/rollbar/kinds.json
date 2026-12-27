@@ -1,0 +1,28 @@
+{
+ "solid": [
+  "rollbar",
+  "rollbar_belt_bezel",
+  "rollbar_belt_guide",
+  "rollbar_belt_tongue",
+  "rollbar_belt_webbing",
+  "rollbar_front_backup",
+  "rollbar_guide_cap",
+  "rollbar_padding",
+  "rollbar_rear_backup",
+  "rollbar_rear_mat",
+  "rollbar_tank_cover",
+  "rollbar_tower_cap",
+  "rollbar_tower_spacer",
+  "rollbar_trim_front",
+  "rollbar_trim_rear"
+ ],
+ "fastener": [
+  "rollbar_front_bolts",
+  "rollbar_front_nuts",
+  "rollbar_guide_bolt",
+  "rollbar_rear_bolts",
+  "rollbar_rear_nuts",
+  "rollbar_reel_bolt",
+  "rollbar_tower_bolt"
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "radiator.cooling_fans.3": null,
+ "radiator.cooling_fans.7": null,
+ "radiator.cooling_fans.5": {
+  "a": "radiator",
+  "b": "cooling_fans",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -28.989,
+   -23.957,
+   -21.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   2.2,
+   1.7
+  ],
+  "by": [
+   "cooling_fans_bolts"
+  ],
+  "src": "manual 6219"
+ },
+ "radiator.cooling_fans.6": {
+  "a": "radiator",
+  "b": "cooling_fans",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -10.001,
+   -23.987,
+   -21.405
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   2.2,
+   1.7
+  ],
+  "by": [
+   "cooling_fans_bolts"
+  ],
+  "src": "manual 6219"
+ },
+ "radiator.cooling_fans.8": {
+  "a": "radiator",
+  "b": "cooling_fans",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   29.002,
+   -23.95,
+   -21.421
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   2.2,
+   1.6
+  ],
+  "by": [
+   "cooling_fans_bolts"
+  ],
+  "src": "manual 6219"
+ },
+ "radiator.cooling_fans.1": {
+  "a": "radiator",
+  "b": "cooling_fans",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -28.999,
+   -24.223,
+   -54.527
+  ],
+  "dir": [
+   0.002,
+   0.9143,
+   0.4051
+  ],
+  "size": [
+   2.2,
+   1.2
+  ],
+  "by": [
+   "cooling_fans_bolts"
+  ],
+  "src": "manual 6219"
+ },
+ "radiator.cooling_fans.2": {
+  "a": "radiator",
+  "b": "cooling_fans",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -9.999,
+   -24.209,
+   -54.515
+  ],
+  "dir": [
+   0.001,
+   0.907,
+   0.421
+  ],
+  "size": [
+   2.2,
+   1.2
+  ],
+  "by": [
+   "cooling_fans_bolts"
+  ],
+  "src": "manual 6219"
+ },
+ "radiator.cooling_fans.4": {
+  "a": "radiator",
+  "b": "cooling_fans",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   29.0,
+   -24.211,
+   -54.534
+  ],
+  "dir": [
+   -0.01,
+   0.907,
+   0.421
+  ],
+  "size": [
+   2.2,
+   1.2
+  ],
+  "by": "rests",
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolts.1": {
+  "a": "radiator",
+  "b": "cooling_fans_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -28.989,
+   -23.957,
+   -21.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolt_seat.1": {
+  "a": "cooling_fans",
+  "b": "cooling_fans_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -28.989,
+   -23.537,
+   -21.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.4,
+  "by": "itself",
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolts.2": {
+  "a": "radiator",
+  "b": "cooling_fans_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -10.001,
+   -23.987,
+   -21.405
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolt_seat.2": {
+  "a": "cooling_fans",
+  "b": "cooling_fans_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -10.001,
+   -23.567,
+   -21.405
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.4,
+  "by": "itself",
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolts.3": {
+  "a": "radiator",
+  "b": "cooling_fans_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   29.002,
+   -23.95,
+   -21.421
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolt_seat.3": {
+  "a": "cooling_fans",
+  "b": "cooling_fans_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   29.002,
+   -23.53,
+   -21.421
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.4,
+  "by": "itself",
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolts.4": {
+  "a": "radiator",
+  "b": "cooling_fans_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -28.999,
+   -24.223,
+   -54.527
+  ],
+  "dir": [
+   0.002,
+   0.9143,
+   0.4051
+  ],
+  "size": 0.6,
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolt_seat.4": {
+  "a": "cooling_fans",
+  "b": "cooling_fans_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -28.9982,
+   -23.839,
+   -54.3569
+  ],
+  "dir": [
+   0.002,
+   0.9143,
+   0.4051
+  ],
+  "size": 1.4,
+  "by": "itself",
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolts.5": {
+  "a": "radiator",
+  "b": "cooling_fans_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -9.999,
+   -24.209,
+   -54.515
+  ],
+  "dir": [
+   0.001,
+   0.907,
+   0.421
+  ],
+  "size": 0.6,
+  "src": "manual 6219"
+ },
+ "cooling_fans.bolt_seat.5": {
+  "a": "cooling_fans",
+  "b": "cooling_fans_bolts",
+  "type": "face",
+  "open": false,
+  "on": "",
+  "at": [
+   -9.9986,
+   -23.828,
+   -54.3382
+  ],
+  "dir": [
+   0.001,
+   0.907,
+   0.421
+  ],
+  "size": 1.4,
+  "by": "itself",
+  "src": "manual 6219"
+ }
+}

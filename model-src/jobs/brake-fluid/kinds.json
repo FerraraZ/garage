@@ -1,0 +1,9 @@
+{
+ "solid": [
+  "bleed_bottle_front", "bleed_bottle_rear", "bleed_fluid_low", "bleed_fluid_new", "bleed_fluid_old", "bleed_syringe", "bleed_wrench_front",
+  "bleed_wrench_rear"
+ ],
+ "soft": [
+  "bleed_hose_front", "bleed_hose_rear"
+ ]
+}

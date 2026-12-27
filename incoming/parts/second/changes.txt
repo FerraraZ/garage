@@ -1,0 +1,254 @@
+Second pass of the engine bay against live model-src (26 Dec 10:54 UTC)
+
+## Objects added (app: new node; name | what it does)
+brake_booster_nuts | Brake booster nuts | Four nuts in the cabin that hold the brake booster to the firewall.
+brake_pipe_mc_b | Brake pipe, master cylinder to brake pipe joint, no. 2 | 
+brake_pipe_mc_b_fittings | Brake pipe, master cylinder to brake pipe joint, no. 2, fittings | 
+clutch_master_cylinder_nuts | Clutch master cylinder nuts | Two nuts on studs that hold the clutch master cylinder to the firewall.
+oil_separator_bolts | Oil separator bolt | Holds the oil separator under the passenger's arm of the strut bar.
+strut_bar_nuts | Strut bar bolts | Hold the two feet of the strut bar on the strut brackets.
+valve_bracket_leg | Valve bracket leg | Stands on the floor of the engine bay and carries the bracket with the solenoid valves.
+valve_bracket_leg_bolt | Valve bracket leg bolt | Bolts the valve bracket to its leg.
+washer_tank_bracket | Washer tank bracket | Stay on the frame rail that carries the second ear of the washer tank.
+
+## Objects removed
+air_hose_1_clamp_maf
+
+## App data (next/data)
+air_hose_1_clamp_maf: used in parts.js:62, parts.js:64: take out
+part airClampMaf: used in parts.js:64, procedures.js:82, procedures.js:106: take out
+The clamp at the MAF sensor is in the model no more. The job steps with airClampMaf (loosen, tighten) go or point to air_hose_1.
+parts.js, new entries:
+  brakeBoosterNuts: { name: "Brake booster nuts", nodes: ['brake_booster_nuts'] },
+  clutchMasterCylinderNuts: { name: "Clutch master cylinder nuts", nodes: ['clutch_master_cylinder_nuts'] },
+  oilSeparatorBolts: { name: "Oil separator bolt", nodes: ['oil_separator_bolts'] },
+  strutBarNuts: { name: "Strut bar bolts", nodes: ['strut_bar_nuts'] },
+  valveBracketLeg: { name: "Valve bracket leg", nodes: ['valve_bracket_leg'] },
+  valveBracketLegBolt: { name: "Valve bracket leg bolt", nodes: ['valve_bracket_leg_bolt'] },
+  washerTankBracket: { name: "Washer tank bracket", nodes: ['washer_tank_bracket'] },
+lines.js: brakePipeMC gets nodes brake_pipe_mc_b, brake_pipe_mc_b_fittings (second pipe of the master cylinder), or its own entry brakePipeMC2
+details.js, texts:
+  brakeBoosterNuts: { does: "Four nuts in the cabin that hold the brake booster to the firewall." },
+  clutchMasterCylinderNuts: { does: "Two nuts on studs that hold the clutch master cylinder to the firewall." },
+  oilSeparatorBolts: { does: "Holds the oil separator under the passenger's arm of the strut bar." },
+  strutBarNuts: { does: "Hold the two feet of the strut bar on the strut brackets." },
+  valveBracketLeg: { does: "Stands on the floor of the engine bay and carries the bracket with the solenoid valves." },
+  valveBracketLegBolt: { does: "Bolts the valve bracket to its leg." },
+  washerTankBracket: { does: "Stay on the frame rail that carries the second ear of the washer tank." },
+
+## Joints added (42)
+brake_booster.brake_booster_nuts.1: brake_booster - brake_booster_nuts, thread
+brake_booster.brake_booster_nuts.2: brake_booster - brake_booster_nuts, thread
+brake_booster.brake_booster_nuts.3: brake_booster - brake_booster_nuts, thread
+brake_booster.brake_booster_nuts.4: brake_booster - brake_booster_nuts, thread
+clutch_master_cylinder.nuts.1: clutch_master_cylinder - clutch_master_cylinder_nuts, face
+clutch_master_cylinder.nuts.2: clutch_master_cylinder - clutch_master_cylinder_nuts, face
+strut_bar.nuts.1: strut_bracket_right - strut_bar_nuts, thread
+strut_bar.nut_seat.1: strut_bar - strut_bar_nuts, face
+strut_bar.nuts.2: strut_bracket_left - strut_bar_nuts, thread
+strut_bar.nut_seat.2: strut_bar - strut_bar_nuts, face
+strut_bar.nuts.3: strut_bracket_right - strut_bar_nuts, thread
+strut_bar.nut_seat.3: strut_bar - strut_bar_nuts, face
+strut_bar.nuts.4: strut_bracket_left - strut_bar_nuts, thread
+strut_bar.nut_seat.4: strut_bar - strut_bar_nuts, face
+strut_bar.oil_separator_bolts: strut_bar - oil_separator_bolts, face
+cowl.front_pillar_left: cowl - front_pillar_left, weld [body]
+body.front_pillar_left: body - front_pillar_left, weld [body]
+inner_fender_left.cowl: cowl - inner_fender_left, weld [body]
+cowl.front_pillar_right: cowl - front_pillar_right, weld [body]
+body.front_pillar_right: body - front_pillar_right, weld [body]
+inner_fender_right.cowl: cowl - inner_fender_right, weld [body]
+body.cowl: body - cowl, weld [body]
+frame_rail_left.strut_tower_left: frame_rail_left - strut_tower_left, weld [body]
+frame_rail_right.strut_tower_right: frame_rail_right - strut_tower_right, weld [body]
+body.fuse_box_bracket.2: inner_fender_right - fuse_box_bracket, face
+body.fuse_box_bracket_bolts.3: inner_fender_right - fuse_box_bracket_bolts, thread
+body.washer_tank_bracket: frame_rail_left - washer_tank_bracket, face
+brake_pipe_joint.mc_b: brake_pipe_joint - brake_pipe_mc_b, bore
+brake_pipe_joint.mc_b_fittings: brake_pipe_joint - brake_pipe_mc_b_fittings, thread
+fuse_box_bracket.bolts.3: fuse_box_bracket - fuse_box_bracket_bolts, thread
+intake_manifold.intake_bolts.7: intake_manifold - intake_bolts, thread
+valve_bracket_leg.bolts.1: valve_bracket_leg - valve_bracket_bolts, thread
+valve_bracket_leg.bolts.2: valve_bracket_leg - valve_bracket_bolts, thread
+valve_bracket_leg.valve_bracket: valve_bracket_leg - valve_bracket, face
+valve_bracket_leg.leg_bolt: valve_bracket_leg - valve_bracket_leg_bolt, thread
+valve_bracket.leg_bolt: valve_bracket - valve_bracket_leg_bolt, thread
+washer_tank_bracket.washer_tank: washer_tank_bracket - washer_tank, face
+washer_tank_bracket.washer_tank_bolt.1: washer_tank_bracket - washer_tank_bolt, thread
+washer_tank.bolt.2: washer_tank - washer_tank_bolt, thread
+brake_master_cylinder.brake_pipe_mc_b_fittings: brake_master_cylinder - brake_pipe_mc_b_fittings, thread
+brake_pipe_mc_b.fittings.1: brake_pipe_mc_b - brake_pipe_mc_b_fittings, weld
+brake_pipe_mc_b.fittings.2: brake_pipe_mc_b - brake_pipe_mc_b_fittings, weld
+
+## Joints removed (14)
+air_hose_1.clamp_maf: air_hose_1 - air_hose_1_clamp_maf
+body.headlamps.1: radiator_support - headlamps
+body.headlamps.2: radiator_support - headlamps
+body.hood_release_cable.1: inner_fender_left - hood_release_cable
+body.hood_release_cable.2: body - hood_release_cable
+radiator_support.bolts.3: radiator_support - radiator_support_bolts
+headlamps.bolts.1: radiator_support - headlamp_bolts
+headlamps.bolts.2: radiator_support - headlamp_bolts
+headlamps.bolt_seat.1: headlamps - headlamp_bolts
+headlamps.bolt_seat.2: headlamps - headlamp_bolts
+valve_bracket.bolts.1: valve_bracket - valve_bracket_bolts
+valve_bracket.bolts.2: valve_bracket - valve_bracket_bolts
+body.pedal_bracket_studs.1: body - pedal_bracket
+body.pedal_bracket_studs.2: body - pedal_bracket
+
+## Joints changed: 625, 583 of them on our parts, the others are the body's
+
+## Joints of the body with parts outside the bay, in no job file (139), see outside_joints.json
+body.pedal_bracket_studs.1: body - pedal_bracket
+body.pedal_bracket_studs.2: body - pedal_bracket
+beam.top.d: frame_rail_left - bumper_beam
+beam.bottom.d: frame_rail_left - bumper_beam
+beam_bolts.top.d: frame_rail_left - bumper_beam_bolts
+beam_bolts.bottom.d: frame_rail_left - bumper_beam_bolts
+bumper.ear.d: radiator_support - front_bumper_cover
+bumper_ear_bolts.d: radiator_support - bumper_ear_bolts
+beam.top.p: frame_rail_right - bumper_beam
+beam.bottom.p: frame_rail_right - bumper_beam
+beam_bolts.top.p: frame_rail_right - bumper_beam_bolts
+beam_bolts.bottom.p: frame_rail_right - bumper_beam_bolts
+bumper.ear.p: radiator_support - front_bumper_cover
+bumper_ear_bolts.p: radiator_support - bumper_ear_bolts
+beam_bolts.top.d.seat: bumper_beam - bumper_beam_bolts
+beam_bolts.top.p.seat: bumper_beam - bumper_beam_bolts
+beam_bolts.bottom.d.seat: bumper_beam - bumper_beam_bolts
+beam_bolts.bottom.p.seat: bumper_beam - bumper_beam_bolts
+bumper_ear_bolts.d.seat: front_bumper_cover - bumper_ear_bolts
+bumper_ear_bolts.p.seat: front_bumper_cover - bumper_ear_bolts
+hood_hinges.d: cowl - hood_hinges
+hood_hinges.p: cowl - hood_hinges
+hood_hinge_bolts.foot1.d: cowl - hood_hinge_bolts
+hood_hinge_bolts.foot1.p: cowl - hood_hinge_bolts
+hood_hinge_bolts.foot2.d: cowl - hood_hinge_bolts
+hood_hinge_bolts.foot2.p: cowl - hood_hinge_bolts
+hood_bumpers.rest.d: radiator_support - hood_bumpers
+hood_bumpers.rest.p: radiator_support - hood_bumpers
+front_fender.top.1: radiator_support - front_fender
+front_fender.top.1.passenger: radiator_support - front_fender_r
+front_fender_bolts.1: radiator_support - front_fender_bolts
+front_fender_bolts.1.passenger: radiator_support - front_fender_bolts_r
+front_fender.top.2: inner_fender_left - front_fender
+front_fender.top.2.passenger: inner_fender_right - front_fender_r
+front_fender_bolts.2: inner_fender_left - front_fender_bolts
+front_fender_bolts.2.passenger: inner_fender_right - front_fender_bolts_r
+front_fender.top.3: inner_fender_left - front_fender
+front_fender.top.3.passenger: inner_fender_right - front_fender_r
+front_fender_bolts.3: inner_fender_left - front_fender_bolts
+front_fender_bolts.3.passenger: inner_fender_right - front_fender_bolts_r
+front_fender.top.4: cowl - front_fender
+front_fender.top.4.passenger: cowl - front_fender_r
+front_fender_bolts.4: cowl - front_fender_bolts
+front_fender_bolts.4.passenger: cowl - front_fender_bolts_r
+front_fender.rear: front_pillar_left - front_fender
+front_fender.rear.passenger: front_pillar_right - front_fender_r
+front_fender_bolts.5: front_pillar_left - front_fender_bolts
+front_fender_bolts.5.passenger: front_pillar_right - front_fender_bolts_r
+front_fender.front.1: radiator_support - front_fender
+front_fender.front.1.passenger: radiator_support - front_fender_r
+front_fender_bolts.6: radiator_support - front_fender_bolts
+front_fender_bolts.6.passenger: radiator_support - front_fender_bolts_r
+front_fender.front.2: radiator_support - front_fender
+front_fender.front.2.passenger: radiator_support - front_fender_r
+front_fender_bolts.7: radiator_support - front_fender_bolts
+front_fender_bolts.7.passenger: radiator_support - front_fender_bolts_r
+front_fender.low.1: front_pillar_left - front_fender
+front_fender.low.1.passenger: front_pillar_right - front_fender_r
+front_fender_bolts.8: front_pillar_left - front_fender_bolts
+front_fender_bolts.8.passenger: front_pillar_right - front_fender_bolts_r
+front_fender.low.2: front_pillar_left - front_fender
+front_fender.low.2.passenger: front_pillar_right - front_fender_r
+front_fender_bolts.9: front_pillar_left - front_fender_bolts
+front_fender_bolts.9.passenger: front_pillar_right - front_fender_bolts_r
+front_fender.nut: front_pillar_left - front_fender
+front_fender.nut.passenger: front_pillar_right - front_fender_r
+front_fender_nut.1: front_pillar_left - front_fender_nut
+front_fender_nut.1.passenger: front_pillar_right - front_fender_nut_r
+side_step_clips.low1: front_pillar_left - side_step_clips
+side_step_clips.low1.passenger: front_pillar_right - side_step_clips_r
+side_step_fasteners.front: front_pillar_left - side_step_fasteners
+side_step_fasteners.front.passenger: front_pillar_right - side_step_fasteners_r
+windshield_frame.foot.d: cowl - windshield_frame
+windshield_frame.foot.p: cowl - windshield_frame
+windshield_spacers.d: cowl - windshield_spacers
+windshield_spacers.p: cowl - windshield_spacers
+cowl_grille.1: cowl - cowl_grille
+cowl_grille_screws.1: cowl - cowl_grille_screws
+cowl_grille.2: cowl - cowl_grille
+cowl_grille_screws.2: cowl - cowl_grille_screws
+cowl_grille.3: cowl - cowl_grille
+cowl_grille_screws.3: cowl - cowl_grille_screws
+cowl_grille.4: cowl - cowl_grille
+cowl_grille_screws.4: cowl - cowl_grille_screws
+cowl_grille.5: cowl - cowl_grille
+cowl_grille_screws.5: cowl - cowl_grille_screws
+cowl_grille.6: cowl - cowl_grille
+cowl_grille_screws.6: cowl - cowl_grille_screws
+cowl_grille.7: cowl - cowl_grille
+cowl_grille_screws.7: cowl - cowl_grille_screws
+wiper_arms.p: cowl - wiper_arms
+wiper_arms.d: cowl - wiper_arms
+shell_grommet_pillar_r: front_pillar_right - door_grommet_r
+shell_pillar_hinge_upper_r: front_pillar_right - door_hinge_upper_r
+shell_pillar_bolts_upper_r: front_pillar_right - door_hinge_bolts_r
+shell_pillar_hinge_lower_r: front_pillar_right - door_hinge_lower_r
+shell_pillar_bolts_lower_r: front_pillar_right - door_hinge_bolts_r
+shell_pillar_check_r: front_pillar_right - door_check_r
+shell_pillar_check_bolts_r: front_pillar_right - door_check_bolts_r
+bars.front_bracket_r: frame_rail_right - front_stabilizer_bracket_r
+front_shock_mount.tower_r: strut_tower_right - front_shock_mount_r
+front_abs_sensor_r.body: inner_fender_right - front_abs_sensor_r
+radiator_support.hood_latch: radiator_support - hood_latch
+under_lines.clip.toe: body - under_line_clips
+under_lines.clip.floor: body - under_line_clips
+body.pcm.1: body - pcm_bolts
+body.pcm.2: body - pcm_bolts
+body.pcm.3: body - pcm_bolts
+wire.door_plug_hole.left: front_pillar_left - wire_front_loom
+wire.door_plug_hole.right: front_pillar_right - wire_front_loom_r
+dash.crossbar_thread_l.1: front_pillar_left - dash_crossbar
+dash.crossbar_thread_l.2: front_pillar_left - dash_crossbar
+dash.crossbar_thread_r.1: front_pillar_right - dash_crossbar
+dash.crossbar_thread_r.2: front_pillar_right - dash_crossbar
+front_splash_shield.inner.1: radiator_support - front_splash_shield
+front_splash_shield_fasteners.inner.1: radiator_support - front_splash_shield_fasteners
+front_splash_shield.inner.2: frame_rail_left - front_splash_shield
+front_splash_shield_fasteners.inner.2: frame_rail_left - front_splash_shield_fasteners
+front_splash_shield.inner.3: frame_rail_left - front_splash_shield
+front_splash_shield_fasteners.inner.3: frame_rail_left - front_splash_shield_fasteners
+front_splash_shield.inner.1.passenger: radiator_support - front_splash_shield_r
+front_splash_shield_fasteners.inner.1.passenger: radiator_support - front_splash_shield_fasteners_r
+front_splash_shield.inner.2.passenger: frame_rail_right - front_splash_shield_r
+front_splash_shield_fasteners.inner.2.passenger: frame_rail_right - front_splash_shield_fasteners_r
+front_splash_shield.inner.3.passenger: frame_rail_right - front_splash_shield_r
+front_splash_shield_fasteners.inner.3.passenger: frame_rail_right - front_splash_shield_fasteners_r
+front_splash_shield.inner.4.passenger: radiator_support - front_splash_shield_r
+front_splash_shield_fasteners.inner.4.passenger: radiator_support - front_splash_shield_fasteners_r
+front_splash_shield.inner.5.passenger: frame_rail_right - front_splash_shield_r
+front_splash_shield_fasteners.inner.5.passenger: frame_rail_right - front_splash_shield_fasteners_r
+power.strut_tower_stud: strut_tower_right - lamp_ground_nut
+power.shelf_thread: inner_fender_right - lamp_relay_bolt
+power.wall_clip: inner_fender_right - lamp_loom_clips
+power.ground.left: frame_rail_left - lamp_ground_bolts
+power.rail_clip.left: frame_rail_left - lamp_loom_clips
+power.ground.right: frame_rail_right - lamp_ground_bolts
+power.rail_clip.right: frame_rail_right - lamp_loom_clips
+footwell.steering_shaft_boot: body - steering_shaft_boot
+brake_booster.pedal_brake_hardware: brake_booster - pedal_brake_hardware
+
+## Files
+remodel.blend -> parts/ (parts/remodel_src.blend and parts/move_brakes.py go)
+sys_*.py -> model/; changed: sys_air.py, sys_vacuum_fuel.py, sys_oil_ps_ac.py, sys_brake_clutch.py, sys_wiring.py
+spec/*.json -> spec/ (full files; anchors.json has the joints of the second body in it)
+
+## Notes
+nuts: brake_booster_nuts are in: the second pedals have none (their joints name ours), clutch_master_cylinder_nuts are in: the second pedals have none (their joints name ours)
+lines, not in remodel.blend: ps_reservoir_return_hose_clamps, ps_reservoir_return_hose_fittings, ps_suction_hose_clamps, ps_suction_hose_fittings
+moved without a group: radiator_cap
+12 old body joints in w2 that the body has dropped since, left out: radiator_support.bolts.11, front_lower_arm.front, front_lower_arm.rear, front_upper_arm.front, front_upper_arm.rear, front_pillar_left.sill_left, front_lower_arm.front_r, front_lower_arm.rear_r, front_upper_arm.front_r, front_upper_arm.rear_r, front_pillar_right.sill_right, body.floor_rear
+no `line` any more, the hose is a solid part now: air_box.fresh_air_duct
+`by` names our nuts now: body.pedal_bracket_studs.1, body.pedal_bracket_studs.2
+allowed contacts moved with their parts: crossmember_bolts x front_crossbar, crossmember_bolts x subframe, crossmember_nuts x subframe, steering_gear_bolts x steering_gear_clamps, steering_gear_clamps x subframe

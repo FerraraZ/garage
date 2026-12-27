@@ -1,0 +1,707 @@
+{
+ "about": "Every wire of the audio system, the windows, the locks and the mirrors, one entry per object. colors: base/stripe as on the manual's diagram; the first is the base. od in cm is drawn, not measured. `cut` = the end is a splice on another wire object.",
+ "codes": {
+  "B": "black",
+  "BR": "brown",
+  "G": "green",
+  "GY": "gray",
+  "L": "blue",
+  "LG": "light green",
+  "O": "orange",
+  "P": "pink",
+  "R": "red",
+  "V": "violet",
+  "W": "white",
+  "Y": "yellow"
+ },
+ "wires": {
+  "wire_f_feed": {
+   "harness": "front",
+   "colors": [
+    "R/G"
+   ],
+   "od": 0.32,
+   "from": "fuse_box",
+   "to": "wire_fuse_block",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_room_feed": {
+   "harness": "front",
+   "colors": [
+    "R/B"
+   ],
+   "od": 0.32,
+   "from": "fuse_box",
+   "to": "wire_fuse_block",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_key_feed": {
+   "harness": "front",
+   "colors": [
+    "W/R"
+   ],
+   "od": 0.32,
+   "from": "fuse_box",
+   "to": "cluster_switch",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_key": {
+   "harness": "front",
+   "colors": [
+    "B/W"
+   ],
+   "od": 0.26,
+   "from": "cluster_switch",
+   "to": "wire_fuse_block",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_audio": {
+   "harness": "front",
+   "colors": [
+    "R"
+   ],
+   "od": 0.28,
+   "from": "wire_fuse_block",
+   "to": "wire_x05_f",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_radio_battery": {
+   "harness": "front",
+   "colors": [
+    "L/R"
+   ],
+   "od": 0.22,
+   "from": "wire_fuse_block",
+   "to": "wire_x05_f",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_radio_key": {
+   "harness": "front",
+   "colors": [
+    "L/B"
+   ],
+   "od": 0.22,
+   "from": "wire_fuse_block",
+   "to": "wire_x05_f",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_f_rear_signal": {
+   "harness": "front",
+   "colors": [
+    "L/Y",
+    "Y",
+    "G/O",
+    "G/B"
+   ],
+   "shield": "B/R",
+   "od": 0.18,
+   "from": "wire_x05_f",
+   "to": "wire_x07_f",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_f_rear_power": {
+   "harness": "front",
+   "colors": [
+    "L/O"
+   ],
+   "od": 0.26,
+   "from": "wire_x05_f",
+   "to": "wire_x07_f",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_f_rear_ground": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.26,
+   "from": "wire_x05_f",
+   "to": "wire_x07_f",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_f_door_left": {
+   "harness": "front",
+   "colors": [
+    "Y/G",
+    "G"
+   ],
+   "shield": "B/O",
+   "od": 0.2,
+   "from": "wire_x05_f",
+   "to": "wire_x10",
+   "pages": [
+    3608
+   ]
+  },
+  "wire_f_door_right": {
+   "harness": "front",
+   "colors": [
+    "Y/R",
+    "Y/B"
+   ],
+   "shield": "B/O",
+   "od": 0.2,
+   "from": "wire_x06_f",
+   "to": "wire_x10_r",
+   "pages": [
+    3608
+   ]
+  },
+  "wire_i_relay_feed": {
+   "harness": "dash",
+   "colors": [
+    "R"
+   ],
+   "od": 0.28,
+   "from": "wire_x05_i",
+   "to": "wire_relay_plug",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_i_amp_power": {
+   "harness": "dash",
+   "colors": [
+    "L/O"
+   ],
+   "od": 0.28,
+   "from": "wire_relay_plug",
+   "to": "wire_amp_plug",
+   "pages": [
+    3607,
+    3608
+   ]
+  },
+  "wire_i_rear_power": {
+   "harness": "dash",
+   "colors": [
+    "L/O"
+   ],
+   "od": 0.26,
+   "from": "cut on wire_i_amp_power near the relay",
+   "to": "wire_x05_i",
+   "pages": [
+    3607,
+    3609
+   ]
+  },
+  "wire_i_turn_on": {
+   "harness": "dash",
+   "colors": [
+    "LG/B"
+   ],
+   "od": 0.2,
+   "from": "dash_radio_plug",
+   "to": "wire_relay_plug",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_i_relay_ground": {
+   "harness": "dash",
+   "colors": [
+    "B"
+   ],
+   "od": 0.24,
+   "from": "wire_relay_plug",
+   "to": "wire_ground_dash",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_i_radio_battery": {
+   "harness": "dash",
+   "colors": [
+    "L/R"
+   ],
+   "od": 0.22,
+   "from": "wire_x05_i",
+   "to": "dash_radio_plug",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_i_radio_key": {
+   "harness": "dash",
+   "colors": [
+    "L/B"
+   ],
+   "od": 0.22,
+   "from": "wire_x05_i",
+   "to": "dash_radio_plug",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_i_radio_ground": {
+   "harness": "dash",
+   "colors": [
+    "B"
+   ],
+   "od": 0.24,
+   "from": "dash_radio_plug",
+   "to": "wire_ground_console",
+   "pages": [
+    3607
+   ]
+  },
+  "wire_i_rear_ground": {
+   "harness": "dash",
+   "colors": [
+    "B"
+   ],
+   "od": 0.26,
+   "from": "wire_x05_i",
+   "to": "wire_ground_console",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_i_rear_signal": {
+   "harness": "dash",
+   "colors": [
+    "L/Y",
+    "Y",
+    "G/O",
+    "G/B"
+   ],
+   "shield": "B/R",
+   "od": 0.18,
+   "from": "dash_radio_plug",
+   "to": "wire_x05_i",
+   "pages": [
+    3608,
+    3609
+   ]
+  },
+  "wire_i_door_signal": {
+   "harness": "dash",
+   "colors": [
+    "B",
+    "G",
+    "R",
+    "W"
+   ],
+   "shield": "B/O",
+   "od": 0.18,
+   "from": "dash_radio_plug",
+   "to": "wire_amp_plug",
+   "pages": [
+    3608
+   ]
+  },
+  "wire_i_door_left": {
+   "harness": "dash",
+   "colors": [
+    "Y/G",
+    "G"
+   ],
+   "shield": "B/O",
+   "od": 0.2,
+   "from": "wire_amp_plug",
+   "to": "wire_x05_i",
+   "pages": [
+    3608
+   ]
+  },
+  "wire_i_door_right": {
+   "harness": "dash",
+   "colors": [
+    "Y/R",
+    "Y/B"
+   ],
+   "shield": "B/O",
+   "od": 0.2,
+   "from": "wire_amp_plug",
+   "to": "wire_x06_i",
+   "pages": [
+    3608
+   ]
+  },
+  "wire_r_signal": {
+   "harness": "rear",
+   "colors": [
+    "L/Y",
+    "Y",
+    "G/O",
+    "G/B"
+   ],
+   "shield": "bare",
+   "od": 0.18,
+   "from": "wire_x07_rear",
+   "to": "speaker_car_harness",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_r_power": {
+   "harness": "rear",
+   "colors": [
+    "L/O"
+   ],
+   "od": 0.26,
+   "from": "wire_x07_rear",
+   "to": "speaker_car_harness",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_r_ground": {
+   "harness": "rear",
+   "colors": [
+    "B"
+   ],
+   "od": 0.26,
+   "from": "wire_x07_rear",
+   "to": "speaker_car_harness",
+   "pages": [
+    3609
+   ]
+  },
+  "wire_d_speaker": {
+   "harness": "door",
+   "colors": [
+    "Y/G",
+    "G"
+   ],
+   "od": 0.2,
+   "from": "wire_x10 through door_grommet",
+   "to": "door_speaker_connector",
+   "mirrored": "wire_d_speaker_r, same colors",
+   "pages": [
+    3608
+   ]
+  },
+  "wire_f_window_feed": {
+   "harness": "front",
+   "colors": [
+    "B/R"
+   ],
+   "od": 0.32,
+   "from": "wire_x03",
+   "to": "wire_fuse_block",
+   "note": "30A P.WIND fuse, input side",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_power": {
+   "harness": "front",
+   "colors": [
+    "BR"
+   ],
+   "od": 0.32,
+   "from": "wire_fuse_block",
+   "to": "door_window_switch_connector",
+   "note": "30A P.WIND fuse, output side",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_ground": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.32,
+   "from": "door_window_switch_connector",
+   "to": "wire_ground_joint",
+   "note": "",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_left": {
+   "harness": "front",
+   "colors": [
+    "W/R",
+    "G/R"
+   ],
+   "od": 0.26,
+   "from": "door_window_switch_connector",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_right": {
+   "harness": "front",
+   "colors": [
+    "R/G",
+    "R/B"
+   ],
+   "od": 0.26,
+   "from": "door_window_switch_connector",
+   "to": "wire_x10_r",
+   "note": "",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_lock_power": {
+   "harness": "front",
+   "colors": [
+    "O"
+   ],
+   "od": 0.22,
+   "from": "wire_fuse_block",
+   "to": "lock_module_plug",
+   "note": "10A D.LOCK fuse, output side. Fed inside the fuse block by the same R/G wire as AUDIO (wire_f_feed)",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_left": {
+   "harness": "front",
+   "colors": [
+    "LG",
+    "R/Y"
+   ],
+   "od": 0.22,
+   "from": "lock_module_plug",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_right": {
+   "harness": "front",
+   "colors": [
+    "L/Y",
+    "R/Y"
+   ],
+   "od": 0.22,
+   "from": "lock_module_plug",
+   "to": "wire_x10_r",
+   "note": "R/Y is a splice on the R/Y of wire_f_lock_left in the diagram; drawn as its own strand from the plug tail",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_signal": {
+   "harness": "front",
+   "colors": [
+    "V",
+    "R/L"
+   ],
+   "od": 0.18,
+   "from": "lock_module_plug",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_signal_right": {
+   "harness": "front",
+   "colors": [
+    "V"
+   ],
+   "od": 0.18,
+   "from": "lock_module_plug",
+   "to": "wire_x10_r",
+   "note": "V splice, drawn from the plug tail",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_ground": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.22,
+   "from": "lock_module_plug",
+   "to": "wire_ground_joint",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_key_ground_right": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.18,
+   "from": "wire_x10_r",
+   "to": "wire_ground_joint",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_mirror_left": {
+   "harness": "front",
+   "colors": [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   "od": 0.18,
+   "from": "wire_x05_f",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_f_mirror_right": {
+   "harness": "front",
+   "colors": [
+    "LG/R",
+    "BR/B"
+   ],
+   "od": 0.18,
+   "from": "wire_x06_f",
+   "to": "wire_x10_r",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_f_mirror_common": {
+   "harness": "front",
+   "colors": [
+    "BR"
+   ],
+   "od": 0.18,
+   "from": "wire_x05_f",
+   "to": "wire_x10_r",
+   "note": "splice on the BR of wire_f_mirror_left; may start as a splice close to X-05",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_power": {
+   "harness": "dash",
+   "colors": [
+    "L/B"
+   ],
+   "od": 0.18,
+   "from": "wire_i_radio_key",
+   "to": "mirror_switch_connector",
+   "note": "starts as a splice (SPL) on wire_i_radio_key",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_ground": {
+   "harness": "dash",
+   "colors": [
+    "B"
+   ],
+   "od": 0.18,
+   "from": "mirror_switch_connector",
+   "to": "wire_ground_dash",
+   "note": "ground 7, second ring wire into the same lug or a splice on wire_i_relay_ground near it",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_left": {
+   "harness": "dash",
+   "colors": [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   "od": 0.18,
+   "from": "mirror_switch_connector",
+   "to": "wire_x05_i",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_right": {
+   "harness": "dash",
+   "colors": [
+    "LG/R",
+    "BR/B"
+   ],
+   "od": 0.18,
+   "from": "mirror_switch_connector",
+   "to": "wire_x06_i",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_d_lock": {
+   "harness": "door, both sides",
+   "colors": [
+    "LG",
+    "R/Y"
+   ],
+   "od": 0.22,
+   "from": "door_grommet",
+   "to": "lock_actuator_plug",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_d_key": {
+   "harness": "door, driver's side R/L and B; wire_d_key_r is its own mesh with V and B",
+   "colors": [
+    "R/L",
+    "B"
+   ],
+   "od": 0.18,
+   "from": "door_grommet",
+   "to": "lock_key_switch_plug",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_d_lock_switch": {
+   "harness": "door, driver's side only",
+   "colors": [
+    "V",
+    "B"
+   ],
+   "od": 0.18,
+   "from": "door_grommet",
+   "to": "lock_switch",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  }
+ },
+ "looms": {
+  "wire_loom_front": "tape around the front harness where 2 or more of its wires run together",
+  "wire_loom_dash": "same for the dash harness",
+  "wire_loom_rear": "same for the rear harness"
+ },
+ "clips": "wire_loom_clips: plastic strap clips that hold the looms to the body or the dash frame, about every 25 cm (h1.png)",
+ "not_modeled": {
+  "B/Y lock module to ground 1 (front right)": 3613,
+  "B driver's door connector to ground 3 (front left)": 3613,
+  "V and R/L to the keyless control module": 3606
+ }
+}

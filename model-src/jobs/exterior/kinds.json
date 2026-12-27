@@ -1,0 +1,21 @@
+{
+ "solid": [
+  "antenna", "badge_mazdaspeed", "badge_mx5", "bumper_beam", "cowl_grille", "fog_lamp", "front_bumper_cover", "front_emblem", "front_fender",
+  "front_lower_lip", "front_splash_shield", "fuel_lid", "grille_mesh", "high_brake_lamp", "hood", "hood_striker", "rain_rail", "rear_bumper_cover",
+  "rear_bumper_reinforcement", "rear_deck", "rear_fender", "rear_lip", "rear_spoiler", "rear_valance", "side_marker", "side_marker_rear",
+  "side_step_molding", "soft_top", "soft_top_window", "tail_lamp", "tail_lamp_aftermarket", "trunk_emblem", "trunk_lid", "windshield_frame",
+  "windshield_glass", "windshield_molding", "windshield_side_seal"
+ ],
+ "set": [
+  "aftermarket_headlamps", "beltline_covers", "cowl_caps", "hood_bumpers", "hood_hinges", "hood_washer_nozzles", "rain_rail_plates",
+  "rear_bumper_snaps", "trunk_hinges", "windshield_spacers", "wiper_arms"
+ ],
+ "fastener": [
+  "beltline_cover_screws", "bumper_arch_clips", "bumper_beam_bolts", "bumper_ear_bolts", "bumper_grille_bolts", "bumper_grille_clips",
+  "bumper_lip_screws", "bumper_side_screws", "bumper_under_screws", "cowl_grille_screws", "front_fender_bolts", "front_fender_clip", "front_fender_nut",
+  "front_splash_shield_fasteners", "fuel_lid_bolts", "hood_hinge_bolts", "hood_striker_bolts", "rain_rail_nuts", "rear_bumper_arch_bolts",
+  "rear_bumper_beam_clips", "rear_bumper_corner_clips", "rear_bumper_lower_bolts", "rear_bumper_plate_screws", "rear_bumper_reinforcement_nuts",
+  "rear_lip_nuts", "rear_lip_screws", "side_marker_rear_screws", "side_step_clips", "side_step_fasteners", "spoiler_nuts", "tail_lamp_nuts",
+  "tail_lamp_screw", "trunk_hinge_nuts"
+ ]
+}

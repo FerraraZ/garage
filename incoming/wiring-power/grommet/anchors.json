@@ -1,0 +1,20 @@
+{
+ "wire.firewall_grommet": {
+  "a": "body",
+  "b": "wire_firewall_grommet",
+  "type": "bore",
+  "at": [
+   -62.0,
+   54.0,
+   -18.0
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 4.2,
+  "src": "estimate",
+  "by": "itself"
+ }
+}

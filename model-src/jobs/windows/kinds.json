@@ -1,0 +1,26 @@
+{
+ "solid": [
+  "door_belt_molding", "door_check", "door_front_guide", "door_front_guide_run", "door_glass", "door_glass_guide_bushing", "door_glass_pad_front",
+  "door_glass_pad_rear", "door_glass_stopper_front", "door_glass_stopper_rear", "door_grease", "door_grease_carrier", "door_hinge_lower",
+  "door_hinge_upper", "door_inner_handle", "door_inner_handle_cover", "door_inner_handle_lever", "door_inner_lock_knob", "door_outer_handle",
+  "door_outer_handle_lever", "door_pad_a", "door_pad_b", "door_pillar", "door_quarter_glass", "door_quarter_glass_weatherstrip", "door_rear_guide",
+  "door_regulator_adjuster_down", "door_regulator_adjuster_up", "door_regulator_carrier", "door_regulator_drum", "door_regulator_drum_cover",
+  "door_regulator_lower_guide", "door_regulator_pulley", "door_regulator_rail", "door_regulator_upper_guide", "door_screen", "door_shell",
+  "door_speaker", "door_speaker_grille", "door_trim", "door_trim_armrest", "door_trim_cup_holder", "door_trim_handle_pull",
+  "door_trim_handle_screw_cover", "door_trim_pull_cover", "door_trim_switch_panel", "door_weatherstrip", "door_window_motor", "door_window_switch"
+ ],
+ "fastener": [
+  "door_check_bolts", "door_front_guide_bolt", "door_front_guide_screw", "door_glass_bolt_1", "door_glass_bolt_2", "door_glass_bolt_3",
+  "door_glass_guide_bushing_bolt", "door_glass_stopper_bolt_front", "door_glass_stopper_bolt_rear", "door_hinge_bolts", "door_inner_handle_screw",
+  "door_motor_nut_1", "door_motor_nut_2", "door_motor_nut_3", "door_outer_handle_nut_1", "door_outer_handle_nut_2", "door_pad_a_bolt_1",
+  "door_pad_a_bolt_2", "door_pad_b_bolt_1", "door_pad_b_bolt_2", "door_rear_guide_nut_lower", "door_rear_guide_nut_upper", "door_regulator_nut_1",
+  "door_regulator_nut_2", "door_regulator_nut_3", "door_regulator_nut_4", "door_speaker_screw_1", "door_speaker_screw_2", "door_speaker_screw_3",
+  "door_speaker_screw_4", "door_trim_clip_1", "door_trim_clip_2", "door_trim_clip_3", "door_trim_clip_4", "door_trim_clip_5", "door_trim_clip_6",
+  "door_trim_clip_7", "door_trim_clip_8", "door_trim_screw_handle", "door_trim_screw_holder", "door_trim_screw_inner_1", "door_trim_screw_inner_2",
+  "door_trim_screw_inner_3", "door_trim_screw_pull", "door_weatherstrip_clip", "door_weatherstrip_screw"
+ ],
+ "soft": [
+  "door_grommet", "door_harness", "door_regulator_cable_down", "door_regulator_cable_end_down", "door_regulator_cable_end_up",
+  "door_regulator_cable_up", "door_speaker_connector", "door_window_motor_connector", "door_window_switch_connector"
+ ]
+}

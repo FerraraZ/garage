@@ -1,0 +1,28 @@
+node_modules/
+__pycache__/
+*.pyc
+*.blend[0-9]
+.DS_Store
+.env*
+
+# made by the build and the checks
+dist/
+model-src/work/
+model-src/out/
+model-src/built/
+
+# not for this repo: car scans, photos, manual pages, check pictures
+/car-scans/
+/scans/
+*.pdf
+*.heic
+*.jpg
+*.jpeg
+/incoming/**/*.png
+
+# work in progress: scripts and notes only, models go to model-src/ once merged
+/incoming/**/*.blend
+/incoming/**/*.glb
+/incoming/**/*.glb.txt
+/incoming/**/*.tgz
+/incoming/**/*.xz

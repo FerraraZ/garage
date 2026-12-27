@@ -1,0 +1,13 @@
+{
+ "solid": [
+  "vent_cl_ball", "vent_cl_duct", "vent_cl_housing", "vent_cl_pad_bottom", "vent_cl_pad_top", "vent_cl_ring", "vent_cr_ball", "vent_cr_duct",
+  "vent_cr_housing", "vent_cr_ring", "vent_l_ball", "vent_l_duct", "vent_l_housing", "vent_l_ring", "vent_r_ball", "vent_r_duct", "vent_r_housing",
+  "vent_r_ring"
+ ],
+ "fastener": [
+  "vent_cl_clips", "vent_cr_clips", "vent_l_clips", "vent_r_clips"
+ ],
+ "soft": [
+  "vent_cl_felt", "vent_cr_felt", "vent_l_felt", "vent_r_felt"
+ ]
+}

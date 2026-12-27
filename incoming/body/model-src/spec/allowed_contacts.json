@@ -1,0 +1,361 @@
+{
+ "note": "Places where two parts touch or pass without being fastened. a, b, at (cm, car axes), r, why. hangs: solid parts that are held by their hoses.",
+ "contacts": [
+  {
+   "a": "engine_block",
+   "b": "turbo_oil_drain_pipe",
+   "at": [
+    12.9,
+    18.2,
+    -42.6
+   ],
+   "r": 1.3,
+   "why": "touches, same place as block.turbo_oil_drain"
+  },
+  {
+   "a": "power_steering_pump",
+   "b": "ps_nut_c",
+   "at": [
+    21.4,
+    -3.0,
+    -25.8
+   ],
+   "r": 1.2,
+   "why": "end of the lock bolt lies against the pump"
+  },
+  {
+   "a": "dipstick",
+   "b": "dipstick_tube",
+   "at": [
+    16.3,
+    37.2,
+    -6.5
+   ],
+   "r": 2.6,
+   "why": "the blade of the dipstick runs down inside its tube"
+  },
+  {
+   "a": "crank_pulley_bolts",
+   "b": "crank_sensor_plate",
+   "at": [
+    0.7,
+    -3.1,
+    -44.5
+   ],
+   "r": 5,
+   "why": "the four bolts pass through the holes of the plate into the boss, page 1922"
+  },
+  {
+   "a": "crank_pulley_boss",
+   "b": "crank_sprocket_key",
+   "at": [
+    0.7,
+    0.36,
+    -43
+   ],
+   "r": 0.6,
+   "why": "the boss is clamped against the sprocket, the end of the key lies in the same plane"
+  },
+  {
+   "a": "water_inlet_gasket",
+   "b": "water_inlet_pipe_bolts",
+   "at": [
+    8.2,
+    -0.7,
+    -34.8
+   ],
+   "r": 4.6,
+   "why": "the two bolts pass through the holes of the gasket, page 6204"
+  },
+  {
+   "a": "water_pump_bolts",
+   "b": "water_pump_gasket",
+   "at": [
+    0.1,
+    1.4,
+    -29.7
+   ],
+   "r": 5,
+   "why": "the shanks pass the rim of the gasket on their way into the block, page 6204"
+  },
+  {
+   "a": "oil_pan",
+   "b": "timing_cover_lower",
+   "at": [
+    0.7,
+    3.0,
+    -46.9
+   ],
+   "r": 6.5,
+   "why": "front of the pan lies against the back of it, both bolted to the block"
+  },
+  {
+   "a": "oil_pan",
+   "b": "timing_backplate",
+   "at": [
+    0.7,
+    3.0,
+    -46.9
+   ],
+   "r": 6.5,
+   "why": "front of the pan lies against the back of it, both bolted to the block"
+  },
+  {
+   "a": "crossmember_bolts",
+   "b": "front_crossbar",
+   "at": [
+    30.0,
+    67.56,
+    -60.74
+   ],
+   "r": 4.3,
+   "why": "head and shank of the bolt in the crossbar"
+  },
+  {
+   "a": "crossmember_bolts",
+   "b": "front_crossbar",
+   "at": [
+    30.0,
+    63.0,
+    -60.74
+   ],
+   "r": 1.7,
+   "why": "head and shank of the bolt in the crossbar"
+  },
+  {
+   "a": "crossmember_bolts",
+   "b": "front_crossbar",
+   "at": [
+    -30.0,
+    67.87,
+    -60.74
+   ],
+   "r": 4.0,
+   "why": "head and shank of the bolt in the crossbar"
+  },
+  {
+   "a": "crossmember_bolts",
+   "b": "front_crossbar",
+   "at": [
+    -30.0,
+    63.32,
+    -60.74
+   ],
+   "r": 1.9,
+   "why": "head and shank of the bolt in the crossbar"
+  },
+  {
+   "a": "crossmember_bolts",
+   "b": "subframe",
+   "at": [
+    30.0,
+    50.7,
+    -54.44
+   ],
+   "r": 1.8,
+   "why": "shank of the bolt in the crossmember"
+  },
+  {
+   "a": "crossmember_bolts",
+   "b": "subframe",
+   "at": [
+    -30.0,
+    50.7,
+    -54.44
+   ],
+   "r": 1.8,
+   "why": "shank of the bolt in the crossmember"
+  },
+  {
+   "a": "crossmember_nuts",
+   "b": "subframe",
+   "at": [
+    -40.6,
+    26.5,
+    -37.39
+   ],
+   "r": 1.8,
+   "why": "flange of the nut on the crossmember"
+  },
+  {
+   "a": "crossmember_nuts",
+   "b": "subframe",
+   "at": [
+    40.6,
+    26.5,
+    -37.39
+   ],
+   "r": 1.8,
+   "why": "flange of the nut on the crossmember"
+  },
+  {
+   "a": "crossmember_nuts",
+   "b": "subframe",
+   "at": [
+    40.6,
+    18.8,
+    -37.39
+   ],
+   "r": 1.8,
+   "why": "flange of the nut on the crossmember"
+  },
+  {
+   "a": "crossmember_nuts",
+   "b": "subframe",
+   "at": [
+    -40.6,
+    18.8,
+    -37.39
+   ],
+   "r": 1.8,
+   "why": "flange of the nut on the crossmember"
+  },
+  {
+   "a": "engine_mount_bolts",
+   "b": "engine_mount_left",
+   "at": [
+    14.36,
+    22.55,
+    -42.85
+   ],
+   "r": 3.3,
+   "why": "shank of the bolt in the bracket"
+  },
+  {
+   "a": "engine_mount_bolts",
+   "b": "engine_mount_right",
+   "at": [
+    -12.34,
+    22.55,
+    -44.25
+   ],
+   "r": 2.8,
+   "why": "shank of the bolt in the bracket"
+  },
+  {
+   "a": "engine_mount_bolts",
+   "b": "engine_mount_right",
+   "at": [
+    -12.34,
+    21.0,
+    -38.0
+   ],
+   "r": 1.3,
+   "why": "shank of the bolt in the bracket"
+  },
+  {
+   "a": "engine_mount_nuts",
+   "b": "subframe",
+   "at": [
+    -27.0,
+    22.39,
+    -53.41
+   ],
+   "r": 2.4,
+   "why": "flange of the nut under the mount seat"
+  },
+  {
+   "a": "engine_mount_nuts",
+   "b": "subframe",
+   "at": [
+    27.0,
+    22.39,
+    -53.41
+   ],
+   "r": 2.4,
+   "why": "flange of the nut under the mount seat"
+  },
+  {
+   "a": "steering_gear_bolts",
+   "b": "steering_gear_clamps",
+   "at": [
+    -19.0,
+    4.1,
+    -57.2
+   ],
+   "r": 1.4,
+   "why": "flange of the bolt on the clamp"
+  },
+  {
+   "a": "steering_gear_bolts",
+   "b": "steering_gear_clamps",
+   "at": [
+    13.5,
+    4.1,
+    -57.2
+   ],
+   "r": 1.4,
+   "why": "flange of the bolt on the clamp"
+  },
+  {
+   "a": "steering_gear_bolts",
+   "b": "steering_gear_clamps",
+   "at": [
+    -19.0,
+    -4.1,
+    -57.2
+   ],
+   "r": 1.4,
+   "why": "flange of the bolt on the clamp"
+  },
+  {
+   "a": "steering_gear_bolts",
+   "b": "steering_gear_clamps",
+   "at": [
+    13.5,
+    -4.1,
+    -57.2
+   ],
+   "r": 1.4,
+   "why": "flange of the bolt on the clamp"
+  },
+  {
+   "a": "steering_gear_clamps",
+   "b": "subframe",
+   "at": [
+    -19.0,
+    3.94,
+    -57.37
+   ],
+   "r": 2.1,
+   "why": "feet of the clamp on the seat"
+  },
+  {
+   "a": "steering_gear_clamps",
+   "b": "subframe",
+   "at": [
+    -19.0,
+    -3.94,
+    -57.37
+   ],
+   "r": 2.1,
+   "why": "feet of the clamp on the seat"
+  },
+  {
+   "a": "steering_gear_clamps",
+   "b": "subframe",
+   "at": [
+    13.5,
+    -3.94,
+    -57.37
+   ],
+   "r": 2.1,
+   "why": "feet of the clamp on the seat"
+  },
+  {
+   "a": "steering_gear_clamps",
+   "b": "subframe",
+   "at": [
+    13.5,
+    3.94,
+    -57.37
+   ],
+   "r": 2.1,
+   "why": "feet of the clamp on the seat"
+  }
+ ],
+ "hangs": {
+  "wastegate_tee": "plastic tee, held only by its three hoses",
+  "evap_check_valve": "check valve in the purge hose, held only by its two hoses"
+ }
+}

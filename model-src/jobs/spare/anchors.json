@@ -1,0 +1,884 @@
+{
+ "spare_tire.wheel": {
+  "a": "spare_wheel",
+  "b": "spare_tire",
+  "type": "plug",
+  "at": [
+   -17.98,
+   288.94,
+   -27.13
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.01
+  ],
+  "size": 2,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "itself"
+ },
+ "spare_tire.floor": {
+  "a": "trunk_floor",
+  "b": "spare_tire",
+  "type": "rest",
+  "at": [
+   18.6,
+   273.4,
+   -35.3
+  ],
+  "dir": [
+   0.009,
+   0.129,
+   0.992
+  ],
+  "size": 2,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "rests",
+  "open": false
+ },
+ "spare_wheel.floor": {
+  "a": "trunk_floor",
+  "b": "spare_wheel",
+  "type": "face",
+  "at": [
+   -17.87,
+   287.65,
+   -36.98
+  ],
+  "dir": [
+   0.009,
+   0.129,
+   0.992
+  ],
+  "size": 2,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": [
+   "spare_hold_down"
+  ]
+ },
+ "spare_hold_down.wheel": {
+  "a": "spare_wheel",
+  "b": "spare_hold_down",
+  "type": "rest",
+  "at": [
+   -0.11,
+   288.52,
+   -30.52
+  ],
+  "dir": [
+   0.009,
+   0.129,
+   0.992
+  ],
+  "size": 2,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "rests",
+  "open": false
+ },
+ "spare_hold_down.floor": {
+  "a": "trunk_floor",
+  "b": "spare_hold_down",
+  "type": "thread",
+  "at": [
+   2.54,
+   287.79,
+   -36.15
+  ],
+  "dir": [
+   0.009,
+   0.129,
+   0.992
+  ],
+  "size": 0.8,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "itself"
+ },
+ "spare_jack_bracket.floor": {
+  "a": "trunk_floor",
+  "b": "spare_jack_bracket",
+  "type": "weld",
+  "at": [
+   -25.3,
+   285.2,
+   -37.62
+  ],
+  "dir": [
+   0.0,
+   0.13,
+   0.99
+  ],
+  "size": 2,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "weld"
+ },
+ "spare_jack.bracket": {
+  "a": "spare_jack_bracket",
+  "b": "spare_jack",
+  "type": "face",
+  "at": [
+   -25.26,
+   289.87,
+   -33.39
+  ],
+  "dir": [
+   -0.016,
+   0.208,
+   0.978
+  ],
+  "size": 1.5,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": [
+   "spare_jack_wing_bolt"
+  ]
+ },
+ "spare_jack_wing_bolt.bracket": {
+  "a": "spare_jack_bracket",
+  "b": "spare_jack_wing_bolt",
+  "type": "thread",
+  "at": [
+   -25.25,
+   289.73,
+   -34.07
+  ],
+  "dir": [
+   0.016,
+   -0.208,
+   -0.978
+  ],
+  "size": 0.8,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "itself"
+ },
+ "spare_jack_wing_bolt.jack": {
+  "a": "spare_jack",
+  "b": "spare_jack_wing_bolt",
+  "type": "rest",
+  "at": [
+   -25.35,
+   291.0,
+   -28.0
+  ],
+  "dir": [
+   -0.016,
+   0.208,
+   0.978
+  ],
+  "size": 1.2,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "rests",
+  "open": false
+ },
+ "spare_jack_handle.tire": {
+  "a": "spare_tire",
+  "b": "spare_jack_handle",
+  "type": "rest",
+  "at": [
+   -21.24,
+   285.4,
+   -26.8
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.3
+  ],
+  "size": 1,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "rests",
+  "open": false
+ },
+ "spare_lug_wrench.floor": {
+  "a": "trunk_floor",
+  "b": "spare_lug_wrench",
+  "type": "rest",
+  "at": [
+   62.7,
+   284.2,
+   -32.9
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2,
+  "src": "estimate",
+  "by": "rests",
+  "open": false
+ },
+ "spare_trunk_mat.floor": {
+  "a": "trunk_floor",
+  "b": "spare_trunk_mat",
+  "type": "rest",
+  "at": [
+   20.0,
+   240.5,
+   -21.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 10,
+  "src": "estimate",
+  "by": "rests",
+  "open": false
+ },
+ "spare_hold_wrench.bolt": {
+  "a": "spare_hold_down",
+  "b": "spare_hold_wrench",
+  "type": "bore",
+  "at": [
+   2.6,
+   288.6,
+   -29.9
+  ],
+  "dir": [
+   0.009,
+   0.129,
+   0.992
+  ],
+  "size": 2.1,
+  "src": "manual owner 7-3, 7-4, 7-5; place from the scan",
+  "by": "itself"
+ },
+ "spare_valve.wheel": {
+  "a": "spare_wheel",
+  "b": "spare_valve",
+  "type": "plug",
+  "at": [
+   15.02,
+   301.81,
+   -31.47
+  ],
+  "dir": [
+   -0.251,
+   -0.156,
+   0.955
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "spare_mounted_front.hub": {
+  "a": "front_brake_disc",
+  "b": "spare_mounted_front",
+  "type": "face",
+  "at": [
+   74.75,
+   17.7,
+   -45.3
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 8,
+  "src": "manual owner 7-8, 7-9",
+  "by": [
+   "lug_nuts_front"
+  ]
+ },
+ "spare_mounted_front_tire.wheel": {
+  "a": "spare_mounted_front",
+  "b": "spare_mounted_front_tire",
+  "type": "plug",
+  "at": [
+   78.35,
+   17.7,
+   -24.7
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2,
+  "src": "manual owner 7-8",
+  "by": "itself"
+ },
+ "spare_mounted_front_valve.wheel": {
+  "a": "spare_mounted_front",
+  "b": "spare_mounted_front_valve",
+  "type": "plug",
+  "at": [
+   76.01,
+   17.7,
+   -27.1
+  ],
+  "dir": [
+   0.925,
+   0.0,
+   -0.38
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "lug_wrench_front.nut": {
+  "a": "lug_nuts_front",
+  "b": "lug_wrench_front",
+  "type": "bore",
+  "at": [
+   77.1,
+   21.24,
+   -41.76
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.1,
+  "src": "manual owner 7-6",
+  "by": "itself"
+ },
+ "spare_mounted_rear.hub": {
+  "a": "rear_brake_disc",
+  "b": "spare_mounted_rear",
+  "type": "face",
+  "at": [
+   76.0,
+   244.2,
+   -45.3
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 8,
+  "src": "manual owner 7-8, 7-9",
+  "by": [
+   "lug_nuts_rear"
+  ]
+ },
+ "spare_mounted_rear_tire.wheel": {
+  "a": "spare_mounted_rear",
+  "b": "spare_mounted_rear_tire",
+  "type": "plug",
+  "at": [
+   79.6,
+   244.2,
+   -24.7
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2,
+  "src": "manual owner 7-8",
+  "by": "itself"
+ },
+ "spare_mounted_rear_valve.wheel": {
+  "a": "spare_mounted_rear",
+  "b": "spare_mounted_rear_valve",
+  "type": "plug",
+  "at": [
+   77.26,
+   244.2,
+   -27.1
+  ],
+  "dir": [
+   0.925,
+   0.0,
+   -0.38
+  ],
+  "size": 1.1,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "lug_wrench_rear.nut": {
+  "a": "lug_nuts_rear",
+  "b": "lug_wrench_rear",
+  "type": "bore",
+  "at": [
+   78.35,
+   247.74,
+   -41.76
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.1,
+  "src": "manual owner 7-6",
+  "by": "itself"
+ },
+ "sill_jack_front_saddle.sill": {
+  "a": "sill_left",
+  "b": "sill_jack_front_saddle",
+  "type": "rest",
+  "at": [
+   70.3,
+   95.0,
+   -61.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 3,
+  "src": "manual owner 7-6, 7-7",
+  "by": "rests",
+  "open": false
+ },
+ "sill_jack_front_upper_a.saddle": {
+  "a": "sill_jack_front_saddle",
+  "b": "sill_jack_front_upper_a",
+  "type": "bore",
+  "at": [
+   67.7,
+   96.98,
+   -63.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_lower_a.base": {
+  "a": "sill_jack_front_base",
+  "b": "sill_jack_front_lower_a",
+  "type": "bore",
+  "at": [
+   67.7,
+   97.24,
+   -72.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_upper_b.saddle": {
+  "a": "sill_jack_front_saddle",
+  "b": "sill_jack_front_upper_b",
+  "type": "bore",
+  "at": [
+   70.5,
+   96.98,
+   -63.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_lower_b.base": {
+  "a": "sill_jack_front_base",
+  "b": "sill_jack_front_lower_b",
+  "type": "bore",
+  "at": [
+   70.5,
+   97.24,
+   -72.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_nut_a.upper": {
+  "a": "sill_jack_front_upper_a",
+  "b": "sill_jack_front_nut_a",
+  "type": "bore",
+  "at": [
+   55.72,
+   96.98,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_nut_a.lower": {
+  "a": "sill_jack_front_lower_a",
+  "b": "sill_jack_front_nut_a",
+  "type": "bore",
+  "at": [
+   55.72,
+   97.24,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_screw.nut_a": {
+  "a": "sill_jack_front_nut_a",
+  "b": "sill_jack_front_screw",
+  "type": "thread",
+  "at": [
+   55.72,
+   95.0,
+   -67.65
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_nut_b.upper": {
+  "a": "sill_jack_front_upper_b",
+  "b": "sill_jack_front_nut_b",
+  "type": "bore",
+  "at": [
+   82.48,
+   96.98,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_nut_b.lower": {
+  "a": "sill_jack_front_lower_b",
+  "b": "sill_jack_front_nut_b",
+  "type": "bore",
+  "at": [
+   82.48,
+   97.24,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_screw.nut_b": {
+  "a": "sill_jack_front_nut_b",
+  "b": "sill_jack_front_screw",
+  "type": "bore",
+  "at": [
+   82.48,
+   95.0,
+   -67.65
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_front_handle.screw": {
+  "a": "sill_jack_front_screw",
+  "b": "sill_jack_front_handle",
+  "type": "bore",
+  "at": [
+   85.21,
+   95.0,
+   -67.65
+  ],
+  "dir": [
+   0.87,
+   0.0,
+   0.5
+  ],
+  "size": 0.94,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_saddle.sill": {
+  "a": "sill_left",
+  "b": "sill_jack_rear_saddle",
+  "type": "rest",
+  "at": [
+   70.3,
+   193.9,
+   -61.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 3,
+  "src": "manual owner 7-6, 7-7",
+  "by": "rests",
+  "open": false
+ },
+ "sill_jack_rear_upper_a.saddle": {
+  "a": "sill_jack_rear_saddle",
+  "b": "sill_jack_rear_upper_a",
+  "type": "bore",
+  "at": [
+   67.7,
+   195.88,
+   -63.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_lower_a.base": {
+  "a": "sill_jack_rear_base",
+  "b": "sill_jack_rear_lower_a",
+  "type": "bore",
+  "at": [
+   67.7,
+   196.14,
+   -72.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_upper_b.saddle": {
+  "a": "sill_jack_rear_saddle",
+  "b": "sill_jack_rear_upper_b",
+  "type": "bore",
+  "at": [
+   70.5,
+   195.88,
+   -63.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_lower_b.base": {
+  "a": "sill_jack_rear_base",
+  "b": "sill_jack_rear_lower_b",
+  "type": "bore",
+  "at": [
+   70.5,
+   196.14,
+   -72.15
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_nut_a.upper": {
+  "a": "sill_jack_rear_upper_a",
+  "b": "sill_jack_rear_nut_a",
+  "type": "bore",
+  "at": [
+   55.72,
+   195.88,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_nut_a.lower": {
+  "a": "sill_jack_rear_lower_a",
+  "b": "sill_jack_rear_nut_a",
+  "type": "bore",
+  "at": [
+   55.72,
+   196.14,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_screw.nut_a": {
+  "a": "sill_jack_rear_nut_a",
+  "b": "sill_jack_rear_screw",
+  "type": "thread",
+  "at": [
+   55.72,
+   193.9,
+   -67.65
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_nut_b.upper": {
+  "a": "sill_jack_rear_upper_b",
+  "b": "sill_jack_rear_nut_b",
+  "type": "bore",
+  "at": [
+   82.48,
+   195.88,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_nut_b.lower": {
+  "a": "sill_jack_rear_lower_b",
+  "b": "sill_jack_rear_nut_b",
+  "type": "bore",
+  "at": [
+   82.48,
+   196.14,
+   -67.65
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_screw.nut_b": {
+  "a": "sill_jack_rear_nut_b",
+  "b": "sill_jack_rear_screw",
+  "type": "bore",
+  "at": [
+   82.48,
+   193.9,
+   -67.65
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "sill_jack_rear_handle.screw": {
+  "a": "sill_jack_rear_screw",
+  "b": "sill_jack_rear_handle",
+  "type": "bore",
+  "at": [
+   85.21,
+   193.9,
+   -67.65
+  ],
+  "dir": [
+   0.87,
+   0.0,
+   0.5
+  ],
+  "size": 0.94,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "diagonal_chocks_front.tire": {
+  "a": "tire_front_r",
+  "b": "diagonal_chocks_front",
+  "type": "rest",
+  "at": [
+   -71.5,
+   17.7,
+   -74.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 20,
+  "src": "manual owner 7-6",
+  "by": "rests",
+  "open": false
+ },
+ "diagonal_chocks_rear.tire": {
+  "a": "tire_rear_r",
+  "b": "diagonal_chocks_rear",
+  "type": "rest",
+  "at": [
+   -71.5,
+   244.2,
+   -74.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 20,
+  "src": "manual owner 7-6",
+  "by": "rests",
+  "open": false
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "belt.tongue": {
+  "a": "belt_webbing",
+  "b": "belt_tongue",
+  "type": "bore",
+  "at": [
+   59.3,
+   196.9,
+   -8
+  ],
+  "dir": [
+   -0.33,
+   0,
+   0.944
+  ],
+  "size": 4.8,
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "the belt runs aslant through the slot and lies on its two long edges (pads); the belt hangs past the inner side of the belt line ledge (trim x 56.6); at x 61, y 199.9 it would run through the ledge",
+  "pads": [
+   [
+    0.28,
+    -2.0,
+    -0.42
+   ],
+   [
+    0.28,
+    0,
+    -0.42
+   ],
+   [
+    0.28,
+    2.0,
+    -0.42
+   ],
+   [
+    -0.26,
+    -2.0,
+    0.39
+   ],
+   [
+    -0.26,
+    0,
+    0.39
+   ],
+   [
+    -0.26,
+    2.0,
+    0.39
+   ]
+  ]
+ },
+ "belt.webbing.guide": {
+  "a": "belt_guide",
+  "b": "belt_webbing",
+  "type": "rest",
+  "at": [
+   60.5,
+   204.415,
+   11.17
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   4.4,
+   0.4
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "the flat belt lies on the top of the bar, straight above the reel"
+ },
+ "belt.webbing.reel": {
+  "a": "belt_retractor",
+  "b": "belt_webbing",
+  "type": "bore",
+  "at": [
+   60.5,
+   204.9,
+   -10
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   4.8,
+   0.12
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "mouth of the belt guide on the reel: slot 5.1 x .3 round the belt 4.8 x .12; the belt goes straight up"
+ },
+ "belt.bezel": {
+  "a": "trim_quarter",
+  "b": "belt_bezel",
+  "type": "face",
+  "at": [
+   60.5,
+   204.9,
+   6.9
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   8,
+   4
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "8 along x, 4 along y (the belt lies across the car here); hole in the trim x +-3.35, y +-1.4"
+ }
+}

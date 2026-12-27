@@ -1,0 +1,1 @@
+{"name":"garage-app-3d","private":true,"type":"module","description":"tools to optimise and test the engine bay model","dependencies":{"@gltf-transform/cli":"^4.5.1","puppeteer-core":"^26.3.0","three":"^0.180.0"}}

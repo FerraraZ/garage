@@ -1,0 +1,226 @@
+{
+ "body.fuse_box": null,
+ "body.fuse_box_bracket": {
+  "a": "body",
+  "b": "fuse_box_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   -64.0,
+   55.4,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": [
+   8.0,
+   2.0
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "fuse_box_bracket_bolts"
+  ]
+ },
+ "body.fuse_box_bracket_bolts.1": {
+  "a": "body",
+  "b": "fuse_box_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -66.9,
+   55.4,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "fuse_box_bracket.bolts.1": {
+  "a": "fuse_box_bracket",
+  "b": "fuse_box_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -66.9,
+   55.2,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1.3,
+  "src": "estimate"
+ },
+ "body.fuse_box_bracket_bolts.2": {
+  "a": "body",
+  "b": "fuse_box_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -61.1,
+   55.4,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "fuse_box_bracket.bolts.2": {
+  "a": "fuse_box_bracket",
+  "b": "fuse_box_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -61.1,
+   55.2,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1.3,
+  "src": "estimate"
+ },
+ "fuse_box_bracket.fuse_box.1": {
+  "a": "fuse_box_bracket",
+  "b": "fuse_box",
+  "type": "face",
+  "on": "",
+  "at": [
+   -69.35,
+   40.0,
+   -10.35
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   1.1,
+   1.1
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "fuse_box_nut"
+  ]
+ },
+ "fuse_box_bracket.fuse_box.2": {
+  "a": "fuse_box_bracket",
+  "b": "fuse_box",
+  "type": "face",
+  "on": "",
+  "at": [
+   -65.7,
+   51.35,
+   -13.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   5.6,
+   3.0
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": "itself"
+ },
+ "fuse_box_bracket.fuse_box_nut": {
+  "a": "fuse_box_bracket",
+  "b": "fuse_box_nut",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -69.35,
+   40.0,
+   -9.8
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "fuse_box.fuse_box_nut": {
+  "a": "fuse_box",
+  "b": "fuse_box_nut",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -69.35,
+   40.0,
+   -10.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.4,
+  "src": "estimate"
+ },
+ "fuse_box.front_harness_right": {
+  "a": "fuse_box",
+  "b": "front_harness_right",
+  "type": "weld",
+  "on": "",
+  "at": [
+   -65.5,
+   46.5,
+   -15.2
+  ],
+  "dir": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "size": [
+   1.5,
+   0.8
+  ],
+  "line": "front_harness_right:a",
+  "src": "estimate",
+  "by": "itself"
+ },
+ "fuse_box.front_harness_right_fittings": {
+  "a": "fuse_box",
+  "b": "front_harness_right_fittings",
+  "type": "weld",
+  "on": "",
+  "at": [
+   -65.526,
+   46.486,
+   -15.0
+  ],
+  "dir": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "size": 3.5,
+  "src": "estimate",
+  "by": "itself"
+ }
+}

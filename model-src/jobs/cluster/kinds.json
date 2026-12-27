@@ -1,0 +1,17 @@
+{
+ "solid": [
+  "cluster_column", "cluster_cover_lower", "cluster_cover_upper", "cluster_hood", "cluster_new_case", "cluster_new_circuit", "cluster_new_glass",
+  "cluster_new_odometer", "cluster_new_plate", "cluster_old_case", "cluster_old_circuit", "cluster_old_glass", "cluster_old_odometer",
+  "cluster_old_plate", "cluster_stalk_wiper", "cluster_steering_wheel", "cluster_switch", "steering_intermediate_shaft", "steering_shaft_coupling"
+ ],
+ "set": [
+  "cluster_new_faces", "cluster_new_needles", "cluster_old_faces", "cluster_old_needles", "cluster_stalk_lights"
+ ],
+ "fastener": [
+  "cluster_cover_screw_1", "cluster_cover_screw_2", "cluster_cover_screw_3", "cluster_hood_clips", "cluster_screw_1", "cluster_screw_2",
+  "cluster_screw_3", "cluster_screw_4", "steering_shaft_bolts"
+ ],
+ "soft": [
+  "cluster_harness", "cluster_plug_1", "cluster_plug_2", "cluster_plug_3"
+ ]
+}

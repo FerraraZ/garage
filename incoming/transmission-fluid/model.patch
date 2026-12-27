@@ -1,0 +1,65 @@
+diff -u -r a/model/bosses.py b/model/bosses.py
+--- a/model/bosses.py	2026-12-24 20:59:49.060068569 +0000
++++ b/model/bosses.py	2026-12-24 21:08:47.558331863 +0000
+@@ -31,3 +31,8 @@
+ def cam_sensor(gap=0):
+     """body of the cam position sensor and its foot in the head; gap = that much wider all round, as the hole for it"""
+     return union([pipe(p,r+gap,24) for p,r in CAMS]+([rod(p[-1]-(p[-1]-p[-2])*.05,p[-1]+(p[-1]-p[-2])*.03,r+gap,24) for p,r in CAMS[1:]] if gap else []))
++
++def gear_plug(i,back=3.0,deep=1.9):
++    """boss round the threaded hole of a transmission plug, page 2533: its flat face is on joint i"""
++    p=P(at(i));d=P(axis(i));r=size(i)/2;q=lambda h:p+d*h
++    return [rod(q(-back),q(0),2.15,48,1.78)],[rod(q(-deep),q(.6),r,40),rod(q(-.1),q(.6),r+.1,40,r+.1)],[csg.paint(rod(q(-deep-.02),q(-deep+.06),r+.02,40),'bore')]
+diff -u -r a/model/solids.py b/model/solids.py
+--- a/model/solids.py	2026-12-24 20:59:48.951435924 +0000
++++ b/model/solids.py	2026-12-24 21:08:47.555270085 +0000
+@@ -92,8 +92,16 @@
+ def gbox():
+     a=[lathe('g',[(0,-1),(12.4,-1),(12.4,1.4),(11.4,2.2),(10.6,8),(8.6,14.6),(8.2,16),(0,16)],(.7,40,-45),(0,1,0),'cast'),tube('g',[(.7,52,-48.5),(.7,64,-50.4),(.7,84,-53)],7.4,'cast',28)]
+     a+=[tube('g',[(.7+12*math.cos(t),41,-45+12*math.sin(t)),(.7+8.6*math.cos(t),54,-45+8.6*math.sin(t))],.5,'cast',10) for t in np.linspace(-2.7,-.44,5)]
+-    cast('g',a,'cast',.45,3,.5)
++    o=cast('g',a,'cast',.45,3,.5);B=[bosses.gear_plug('gearbox.fill_plug'),bosses.gear_plug('gearbox.drain_plug')];cuts=[c for _,c,_ in B for c in c]
++    csg.carve(o,cuts);csg.make('g',csg.union([csg.cut(csg.union([a for A,_,_ in B for a in A]),cuts)]+[k for _,_,K in B for k in K]),'cast',lib.col,MATS)
+ group('gearbox',gbox)
++def gplug(n,i):
++    """fill or drain plug of the transmission, page 2533: hexagon head, gasket, 18 mm thread"""
++    p=bosses.P(at(i));d=bosses.P(bosses.axis(i));r=bosses.size(i)/2-.03;q=lambda h:p+d*h
++    g=[csg.paint(csg.cut(csg.rod(q(0),q(.17),1.4,48),[csg.rod(q(-1),q(1),r+.01,40)]),'alu'),csg.bolt(q(.18),d,1.386,washer=1.0),csg.paint(csg.rod(q(-1.35),q(.3),r,40,r),'zinc')]
++    csg.make(n,csg.union(g),'zinc',lib.col,MATS)
++gplug('gearbox_fill_plug','gearbox.fill_plug')
++gplug('gearbox_drain_plug','gearbox.drain_plug')
+ def crc():
+     p=V((-20,47,-46));q=p+V((1.2,0,-2.0));o=cast('c',[tube('c',[q+V((0,-3.2,0)),q+V((0,3.6,0))],1.7,'castdk',22),box('c',(-14.4,46.6,-47.6),(10.8,2.2,2.2),'castdk',0),lathe('c',[(0,-2),(.95,-2),(.95,1.2),(0,1.2)],p+V((.2,0,-1.0)),(0,0,1),'castdk')],'castdk',.25,3,.6)
+     lathe('c',[(1.5,0),(1.7,.4),(1.4,.8),(1.6,1.2),(1.1,1.7),(.4,1.9),(.4,3.4),(0,3.4)],q+V((0,3.5,0)),(0,1,0),'dark',24)
+diff -u -r a/spec/anchors.json b/spec/anchors.json
+--- a/spec/anchors.json	2026-12-24 20:59:49.068774325 +0000
++++ b/spec/anchors.json	2026-12-24 21:08:47.561370424 +0000
+@@ -374,6 +374,8 @@
+ "fuse_box.front_harness_right_fittings": {"a":"fuse_box","b":"front_harness_right_fittings","type":"weld","on":"body.fuse_box","at":[-1.526,-8.914,-2.6],"dir":[-0.0,-0.0,-1.0],"size":3.5,"pads":[[0.69,1.68,0.0],[-0.69,-1.62,0.01],[1.63,-0.66,0.0],[-1.58,0.68,0.0],[1.57,0.68,-0.01],[0.59,-1.64,0.0]],"src":"estimate"},
+ "gearbox.catalytic_converter": {"a":"gearbox","b":"catalytic_converter","type":"thread","on":"engine_block.gearbox","at":[7.229,20.619,-10.28],"dir":[1.0,0.0,0.0],"size":2.2,"pads":[[-0.1,-0.29,-1.12],[-0.03,-0.01,1.12],[0.03,1.02,-0.13],[0.02,-1.05,0.09],[0.0,0.01,-0.21],[-0.03,0.54,-0.92]],"src":"estimate"},
+ "gearbox.clutch_release_cylinder": {"a":"gearbox","b":"clutch_release_cylinder","type":"face","on":"engine_block.gearbox","at":[-10.494,7.619,-7.935],"dir":[-0.962,0.136,-0.235],"size":2.4,"pads":[[-0.42,-1.09,1.14],[0.37,0.95,-0.93],[0.05,-1.09,-0.88],[-0.13,0.92,1.04],[0.1,1.08,0.07],[0.27,-0.04,-1.08],[-0.24,-1.12,0.18],[-0.26,-0.0,1.07]],"sink":1.1,"src":"estimate"},
++"gearbox.fill_plug": {"a":"gearbox","b":"gearbox_fill_plug","type":"thread","on":"engine_block.gearbox","at":[7.699,20.68,-6.858],"dir":[1.0,0.0,0.0],"size":1.8,"open":true,"src":"manual 2533"},
++"gearbox.drain_plug": {"a":"gearbox","b":"gearbox_drain_plug","type":"thread","on":"engine_block.gearbox","at":[7.399,28.25,-12.498],"dir":[1.0,0.0,0.0],"size":1.8,"open":true,"src":"manual 2533"},
+ "gearbox.oil_pan": {"a":"gearbox","b":"oil_pan","type":"face","on":"engine_block.gearbox","at":[-0.002,-0.001,-7.912],"dir":[-0.0,-1.0,-0.0],"size":[23.1,2.2],"pads":[[11.56,0.01,1.21],[-11.57,0.01,0.35],[-3.08,0.0,0.04],[4.13,0.0,0.99],[-7.34,-0.01,1.27],[8.11,-0.02,-0.02],[-9.42,0.0,-0.88],[10.32,0.0,-0.67]],"src":"estimate"},
+ "gearbox.oxygen_sensor_front": {"a":"gearbox","b":"oxygen_sensor_front","type":"face","on":"engine_block.gearbox","at":[5.576,10.546,2.794],"dir":[0.554,0.286,0.782],"size":1.7,"pads":[[-0.002,0.656,-0.244],[-0.42,0.555,0.077],[-0.599,0.125,0.341],[-0.424,-0.377,0.411],[0.001,-0.657,0.242],[0.407,-0.562,-0.095],[0.565,-0.142,-0.389],[0.398,0.363,-0.448]],"src":"estimate"},
+ "gearbox.oxygen_sensor_rear": {"a":"gearbox","b":"oxygen_sensor_rear","type":"plug","on":"engine_block.gearbox","at":[4.912,32.048,-6.235],"dir":[0.711,0.087,0.698],"size":[3.5,1.3],"pads":[[-0.18,-1.76,0.4],[-0.42,1.75,0.15],[-0.03,-0.04,0.03],[0.45,0.99,-0.53],[-0.49,0.73,0.34],[0.09,-0.93,0.03]],"src":"estimate"},
+diff -u -r a/spec/solids.json b/spec/solids.json
+--- a/spec/solids.json	2026-12-24 20:59:49.127029567 +0000
++++ b/spec/solids.json	2026-12-24 21:08:47.564055797 +0000
+@@ -389,6 +389,16 @@
+   "page": null,
+   "confidence": "estimate"
+  },
++ "gearbox_fill_plug": {
++  "name": "Transmission fill plug",
++  "page": 2533,
++  "confidence": "estimate"
++ },
++ "gearbox_drain_plug": {
++  "name": "Transmission drain plug",
++  "page": 2533,
++  "confidence": "estimate"
++ },
+  "clutch_release_cylinder": {
+   "name": "Clutch release cylinder",
+   "page": null,

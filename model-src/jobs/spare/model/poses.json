@@ -1,0 +1,1308 @@
+{
+ "_note": "App units [x/10, z/10, -y/10] of car cm. From the home place: turn about pivot by deg (right-handed about axis), then add move. Driver's side; mirror it for the parts with _r. home = car on its wheels, saddle at the seam; low = slides in and out; up = ground and base LIFT lower.",
+ "lift_cm": 11.0,
+ "arm_angle": {
+  "closed": 6.958,
+  "low": 17.044,
+  "home": 20.593,
+  "up": 51.407
+ },
+ "ground_move": {
+  "home": [
+   0,
+   0,
+   0
+  ],
+  "low": [
+   0,
+   0,
+   0
+  ],
+  "up": [
+   0,
+   -1.1,
+   0
+  ]
+ },
+ "crank": {
+  "note": "Turning the screw: axis x through the pivot of the screw, clockwise seen from outside raises.",
+  "turns_low_to_home": 1.1,
+  "turns_home_to_up": 16.6
+ },
+ "front": {
+  "home": [
+   {
+    "parts": [
+     "sill_jack_front_base"
+    ],
+    "pivot": [
+     6.91,
+     -7.45,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_lower_a"
+    ],
+    "pivot": [
+     6.77,
+     -7.215,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_lower_b"
+    ],
+    "pivot": [
+     7.05,
+     -7.215,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_upper_a"
+    ],
+    "pivot": [
+     6.77,
+     -6.315,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_upper_b"
+    ],
+    "pivot": [
+     7.05,
+     -6.315,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_saddle"
+    ],
+    "pivot": [
+     7.03,
+     -6.1,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_nut_a"
+    ],
+    "pivot": [
+     5.57233,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_nut_b"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_screw"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_handle"
+    ],
+    "pivot": [
+     8.52067,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "low": [
+   {
+    "parts": [
+     "sill_jack_front_base"
+    ],
+    "pivot": [
+     6.91,
+     -7.45,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_lower_a"
+    ],
+    "pivot": [
+     6.77,
+     -7.215,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -3.5489,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_lower_b"
+    ],
+    "pivot": [
+     7.05,
+     -7.215,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 3.5489,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_upper_a"
+    ],
+    "pivot": [
+     6.77,
+     -6.315,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 3.5489,
+    "move": [
+     0.0,
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_upper_b"
+    ],
+    "pivot": [
+     7.05,
+     -6.315,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -3.5489,
+    "move": [
+     0.0,
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_saddle"
+    ],
+    "pivot": [
+     7.03,
+     -6.1,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_nut_a"
+    ],
+    "pivot": [
+     5.57233,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.02556,
+     -0.075,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_nut_b"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.02556,
+     -0.075,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_screw"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.02556,
+     -0.075,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_handle"
+    ],
+    "pivot": [
+     8.52067,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.02556,
+     -0.075,
+     0.0
+    ]
+   }
+  ],
+  "up": [
+   {
+    "parts": [
+     "sill_jack_front_base"
+    ],
+    "pivot": [
+     6.91,
+     -7.45,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     -1.1,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_lower_a"
+    ],
+    "pivot": [
+     6.77,
+     -7.215,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 30.8149,
+    "move": [
+     0.0,
+     -1.1,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_lower_b"
+    ],
+    "pivot": [
+     7.05,
+     -7.215,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -30.8149,
+    "move": [
+     0.0,
+     -1.1,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_upper_a"
+    ],
+    "pivot": [
+     6.77,
+     -6.315,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -30.8149,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_upper_b"
+    ],
+    "pivot": [
+     7.05,
+     -6.315,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 30.8149,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_saddle"
+    ],
+    "pivot": [
+     7.03,
+     -6.1,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_nut_a"
+    ],
+    "pivot": [
+     5.57233,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.3996,
+     -0.55,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_nut_b"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.3996,
+     -0.55,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_screw"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.3996,
+     -0.55,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_front_handle"
+    ],
+    "pivot": [
+     8.52067,
+     -6.765,
+     -9.5
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.3996,
+     -0.55,
+     0.0
+    ]
+   }
+  ]
+ },
+ "rear": {
+  "home": [
+   {
+    "parts": [
+     "sill_jack_rear_base"
+    ],
+    "pivot": [
+     6.91,
+     -7.45,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_lower_a"
+    ],
+    "pivot": [
+     6.77,
+     -7.215,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_lower_b"
+    ],
+    "pivot": [
+     7.05,
+     -7.215,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_upper_a"
+    ],
+    "pivot": [
+     6.77,
+     -6.315,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_upper_b"
+    ],
+    "pivot": [
+     7.05,
+     -6.315,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_saddle"
+    ],
+    "pivot": [
+     7.03,
+     -6.1,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_nut_a"
+    ],
+    "pivot": [
+     5.57233,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_nut_b"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_screw"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_handle"
+    ],
+    "pivot": [
+     8.52067,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "low": [
+   {
+    "parts": [
+     "sill_jack_rear_base"
+    ],
+    "pivot": [
+     6.91,
+     -7.45,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_lower_a"
+    ],
+    "pivot": [
+     6.77,
+     -7.215,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -3.5489,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_lower_b"
+    ],
+    "pivot": [
+     7.05,
+     -7.215,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 3.5489,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_upper_a"
+    ],
+    "pivot": [
+     6.77,
+     -6.315,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 3.5489,
+    "move": [
+     0.0,
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_upper_b"
+    ],
+    "pivot": [
+     7.05,
+     -6.315,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -3.5489,
+    "move": [
+     0.0,
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_saddle"
+    ],
+    "pivot": [
+     7.03,
+     -6.1,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_nut_a"
+    ],
+    "pivot": [
+     5.57233,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.02556,
+     -0.075,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_nut_b"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.02556,
+     -0.075,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_screw"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.02556,
+     -0.075,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_handle"
+    ],
+    "pivot": [
+     8.52067,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.02556,
+     -0.075,
+     0.0
+    ]
+   }
+  ],
+  "up": [
+   {
+    "parts": [
+     "sill_jack_rear_base"
+    ],
+    "pivot": [
+     6.91,
+     -7.45,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     -1.1,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_lower_a"
+    ],
+    "pivot": [
+     6.77,
+     -7.215,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 30.8149,
+    "move": [
+     0.0,
+     -1.1,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_lower_b"
+    ],
+    "pivot": [
+     7.05,
+     -7.215,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -30.8149,
+    "move": [
+     0.0,
+     -1.1,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_upper_a"
+    ],
+    "pivot": [
+     6.77,
+     -6.315,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": -30.8149,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_upper_b"
+    ],
+    "pivot": [
+     7.05,
+     -6.315,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 30.8149,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_saddle"
+    ],
+    "pivot": [
+     7.03,
+     -6.1,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_nut_a"
+    ],
+    "pivot": [
+     5.57233,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     0.3996,
+     -0.55,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_nut_b"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.3996,
+     -0.55,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_screw"
+    ],
+    "pivot": [
+     8.24767,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.3996,
+     -0.55,
+     0.0
+    ]
+   },
+   {
+    "parts": [
+     "sill_jack_rear_handle"
+    ],
+    "pivot": [
+     8.52067,
+     -6.765,
+     -19.39
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "deg": 0.0,
+    "move": [
+     -0.3996,
+     -0.55,
+     0.0
+    ]
+   }
+  ]
+ }
+}

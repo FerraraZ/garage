@@ -1,0 +1,154 @@
+{
+ "rear_lower_arm.front": {
+  "a": "rear_subframe",
+  "b": "rear_lower_arm",
+  "type": "bore",
+  "at": [
+   30.5,
+   229.0,
+   -57.5
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580736093",
+  "by": [
+   "rear_lower_arm_bolts"
+  ]
+ },
+ "rear_lower_arm.rear": {
+  "a": "rear_subframe",
+  "b": "rear_lower_arm",
+  "type": "bore",
+  "at": [
+   30.5,
+   261.0,
+   -57.5
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580736093",
+  "by": [
+   "rear_lower_arm_bolts"
+  ]
+ },
+ "rear_upper_arm.front": {
+  "a": "rear_subframe",
+  "b": "rear_upper_arm",
+  "type": "bore",
+  "at": [
+   38.7,
+   232.3,
+   -38.3
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580820987",
+  "by": [
+   "rear_upper_arm_bolts"
+  ]
+ },
+ "rear_upper_arm.rear": {
+  "a": "rear_subframe",
+  "b": "rear_upper_arm",
+  "type": "bore",
+  "at": [
+   38.7,
+   248.7,
+   -38.3
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580820987",
+  "by": [
+   "rear_upper_arm_bolts"
+  ]
+ },
+ "rear_lower_arm_bolts.subframe": {
+  "a": "rear_subframe",
+  "b": "rear_lower_arm_bolts",
+  "type": "clamp",
+  "at": [
+   30.5,
+   232.4,
+   -57.5
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580736093",
+  "by": "itself"
+ },
+ "rear_upper_arm_bolts.subframe": {
+  "a": "rear_subframe",
+  "b": "rear_upper_arm_bolts",
+  "type": "clamp",
+  "at": [
+   38.7,
+   235.3,
+   -38.3
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580820987",
+  "by": "itself"
+ },
+ "rear_lower_arm_outer_bolt.arm": {
+  "a": "rear_lower_arm",
+  "b": "rear_lower_arm_outer_bolt",
+  "type": "clamp",
+  "at": [
+   66.0,
+   233.6,
+   -58.5
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580736093",
+  "by": "itself"
+ },
+ "rear_upper_arm_outer_bolt.arm": {
+  "a": "rear_upper_arm",
+  "b": "rear_upper_arm_outer_bolt",
+  "type": "clamp",
+  "at": [
+   63.5,
+   243.8,
+   -32.5
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 580820987",
+  "by": "itself"
+ }
+}

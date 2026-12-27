@@ -1,0 +1,204 @@
+{
+ "gearbox.clutch_release_cylinder": null,
+ "clutch_release_cylinder.clutch_hose_fittings": {
+  "a": "clutch_release_cylinder",
+  "b": "clutch_hose_fittings",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -19.8,
+   47.0,
+   -45.8
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.0,
+  "src": "manual 5432"
+ },
+ "gearbox.clutch_release_lugs": {
+  "a": "gearbox",
+  "b": "clutch_release_lugs",
+  "type": "weld",
+  "on": "",
+  "at": [
+   -8.4,
+   50.6,
+   -47.9
+  ],
+  "dir": [
+   -0.96,
+   0.14,
+   -0.24
+  ],
+  "size": [
+   5.4,
+   9.6
+  ],
+  "by": "weld",
+  "src": "estimate"
+ },
+ "clutch_release_lugs.clutch_release_cylinder": {
+  "a": "clutch_release_lugs",
+  "b": "clutch_release_cylinder",
+  "type": "face",
+  "on": "",
+  "at": [
+   -16.965,
+   49.1,
+   -45.779
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "clutch_release_cylinder_bolts"
+  ],
+  "src": "manual 5432"
+ },
+ "clutch_release_lugs.clutch_release_cylinder.2": {
+  "a": "clutch_release_lugs",
+  "b": "clutch_release_cylinder",
+  "type": "face",
+  "on": "",
+  "at": [
+   -20.635,
+   49.1,
+   -51.021
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "clutch_release_cylinder_bolts"
+  ],
+  "src": "manual 5432"
+ },
+ "clutch_release_lugs.clutch_release_cylinder_bolts.1": {
+  "a": "clutch_release_lugs",
+  "b": "clutch_release_cylinder_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -16.965,
+   49.1,
+   -45.779
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 5432"
+ },
+ "clutch_release_cylinder.bolts.1": {
+  "a": "clutch_release_cylinder",
+  "b": "clutch_release_cylinder_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -16.965,
+   48.25,
+   -45.779
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1.5,
+  "open": false,
+  "by": "itself",
+  "src": "manual 5432"
+ },
+ "clutch_release_lugs.clutch_release_cylinder_bolts.2": {
+  "a": "clutch_release_lugs",
+  "b": "clutch_release_cylinder_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -20.635,
+   49.1,
+   -51.021
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 5432"
+ },
+ "clutch_release_cylinder.bolts.2": {
+  "a": "clutch_release_cylinder",
+  "b": "clutch_release_cylinder_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -20.635,
+   48.25,
+   -51.021
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1.5,
+  "open": false,
+  "by": "itself",
+  "src": "manual 5432"
+ },
+ "clutch_release_cylinder.clutch_release_fork": {
+  "a": "clutch_release_cylinder",
+  "b": "clutch_release_fork",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -18.8,
+   55.0,
+   -48.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.3,
+  "by": "rests",
+  "src": "manual 5432"
+ },
+ "gearbox.clutch_release_fork": {
+  "a": "gearbox",
+  "b": "clutch_release_fork",
+  "type": "weld",
+  "on": "",
+  "at": [
+   -7.85,
+   52.75,
+   -48.0
+  ],
+  "dir": [
+   -0.99,
+   0.1,
+   -0.1
+  ],
+  "size": [
+   3.5,
+   4.3
+  ],
+  "by": "itself",
+  "src": "manual 5432"
+ }
+}

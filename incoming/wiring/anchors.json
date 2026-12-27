@@ -1,0 +1,5914 @@
+{
+ "wire.x05_f.clip": {
+  "a": "wire_dash_bracket",
+  "b": "wire_x05_f",
+  "type": "face",
+  "at": [
+   49.1,
+   78.95,
+   -10.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": [
+   1.2,
+   1.1
+  ],
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.x06_f.clip": {
+  "a": "body",
+  "b": "wire_x06_f",
+  "type": "plug",
+  "at": [
+   -69.3,
+   75.9,
+   -20.0
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.x07_f.clip": {
+  "a": "body",
+  "b": "wire_x07_f",
+  "type": "plug",
+  "at": [
+   66.05,
+   193.4,
+   -23.9
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.x05.plug": {
+  "a": "wire_x05_f",
+  "b": "wire_x05_i",
+  "type": "plug",
+  "at": [
+   47.2,
+   81.3,
+   -13.21
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 4.6,
+  "src": "manual X-2",
+  "by": "itself"
+ },
+ "wire.x06.plug": {
+  "a": "wire_x06_f",
+  "b": "wire_x06_i",
+  "type": "plug",
+  "at": [
+   -66.6,
+   77.5,
+   -20.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 4.3,
+  "src": "manual X-2",
+  "by": "itself"
+ },
+ "wire.x07.plug": {
+  "a": "wire_x07_f",
+  "b": "wire_x07_rear",
+  "type": "plug",
+  "at": [
+   63.25,
+   193.4,
+   -22.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 4.6,
+  "src": "manual X-2",
+  "by": "itself"
+ },
+ "wire.x10.plug": {
+  "a": "door_grommet",
+  "b": "wire_x10",
+  "type": "plug",
+  "at": [
+   77.4,
+   73.3,
+   -17.25
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.dash_bracket.bar": {
+  "a": "dash_crossbar",
+  "b": "wire_dash_bracket",
+  "type": "weld",
+  "at": [
+   52.8,
+   84.75,
+   -10.34
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": [
+   15.8,
+   0.12
+  ],
+  "src": "estimate",
+  "by": "weld"
+ },
+ "wire.relay_bracket.bar": {
+  "a": "wire_dash_bracket",
+  "b": "wire_relay_bracket",
+  "type": "face",
+  "at": [
+   56.65,
+   78.6,
+   -10.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": [
+   6.8,
+   1.4
+  ],
+  "src": "manual 6838 inset 3, place estimate",
+  "by": [
+   "wire_relay_bracket_screws"
+  ]
+ },
+ "wire.relay_bracket.screw.1": {
+  "a": "wire_dash_bracket",
+  "b": "wire_relay_bracket_screws",
+  "type": "thread",
+  "at": [
+   54.5,
+   78.6,
+   -10.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.58,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.relay_bracket.head.1": {
+  "a": "wire_relay_bracket",
+  "b": "wire_relay_bracket_screws",
+  "type": "rest",
+  "at": [
+   54.5,
+   78.6,
+   -10.52
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.relay_bracket.screw.2": {
+  "a": "wire_dash_bracket",
+  "b": "wire_relay_bracket_screws",
+  "type": "thread",
+  "at": [
+   58.8,
+   78.6,
+   -10.4
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.58,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.relay_bracket.head.2": {
+  "a": "wire_relay_bracket",
+  "b": "wire_relay_bracket_screws",
+  "type": "rest",
+  "at": [
+   58.8,
+   78.6,
+   -10.52
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.relay.mount": {
+  "a": "wire_relay_bracket",
+  "b": "wire_relay",
+  "type": "plug",
+  "at": [
+   54.5,
+   83.3,
+   -19.21
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.45,
+  "src": "manual index inset 3",
+  "by": "itself"
+ },
+ "wire.relay.plug": {
+  "a": "wire_relay",
+  "b": "wire_relay_plug",
+  "type": "plug",
+  "at": [
+   54.5,
+   82.0,
+   -20.81
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.5,
+  "src": "manual J-2a",
+  "by": "itself"
+ },
+ "wire.amp_hanger.left": {
+  "a": "dash_center_frame",
+  "b": "wire_amp_hanger",
+  "type": "weld",
+  "at": [
+   10.65,
+   94.169,
+   -14.029
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": [
+   8.2,
+   2.6
+  ],
+  "src": "manual amp drawing, place estimate",
+  "by": "weld"
+ },
+ "wire.amp_hanger.right": {
+  "a": "dash_center_frame",
+  "b": "wire_amp_hanger",
+  "type": "weld",
+  "at": [
+   -10.65,
+   94.169,
+   -14.029
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": [
+   8.2,
+   2.6
+  ],
+  "src": "manual amp drawing, place estimate",
+  "by": "weld"
+ },
+ "wire.amp.stud.1": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp",
+  "type": "face",
+  "at": [
+   -7.4,
+   88.607,
+   -16.63
+  ],
+  "dir": [
+   0.0,
+   -0.208,
+   -0.978
+  ],
+  "size": 1.6,
+  "src": "manual amp drawing",
+  "by": [
+   "wire_amp_nuts"
+  ]
+ },
+ "wire.amp.nut.1": {
+  "a": "wire_amp",
+  "b": "wire_amp_nuts",
+  "type": "thread",
+  "at": [
+   -7.4,
+   88.7,
+   -16.189
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 0.6,
+  "src": "manual amp drawing",
+  "by": "itself"
+ },
+ "wire.amp.nut_seat.1": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp_nuts",
+  "type": "rest",
+  "at": [
+   -7.4,
+   88.638,
+   -16.483
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 1.55,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.amp.stud.2": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp",
+  "type": "face",
+  "at": [
+   -7.4,
+   94.182,
+   -17.815
+  ],
+  "dir": [
+   0.0,
+   -0.208,
+   -0.978
+  ],
+  "size": 1.6,
+  "src": "manual amp drawing",
+  "by": [
+   "wire_amp_nuts"
+  ]
+ },
+ "wire.amp.nut.2": {
+  "a": "wire_amp",
+  "b": "wire_amp_nuts",
+  "type": "thread",
+  "at": [
+   -7.4,
+   94.276,
+   -17.374
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 0.6,
+  "src": "manual amp drawing",
+  "by": "itself"
+ },
+ "wire.amp.nut_seat.2": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp_nuts",
+  "type": "rest",
+  "at": [
+   -7.4,
+   94.213,
+   -17.668
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 1.55,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.amp.stud.3": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp",
+  "type": "face",
+  "at": [
+   7.4,
+   88.607,
+   -16.63
+  ],
+  "dir": [
+   0.0,
+   -0.208,
+   -0.978
+  ],
+  "size": 1.6,
+  "src": "manual amp drawing",
+  "by": [
+   "wire_amp_nuts"
+  ]
+ },
+ "wire.amp.nut.3": {
+  "a": "wire_amp",
+  "b": "wire_amp_nuts",
+  "type": "thread",
+  "at": [
+   7.4,
+   88.7,
+   -16.189
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 0.6,
+  "src": "manual amp drawing",
+  "by": "itself"
+ },
+ "wire.amp.nut_seat.3": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp_nuts",
+  "type": "rest",
+  "at": [
+   7.4,
+   88.638,
+   -16.483
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 1.55,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.amp.stud.4": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp",
+  "type": "face",
+  "at": [
+   7.4,
+   94.182,
+   -17.815
+  ],
+  "dir": [
+   0.0,
+   -0.208,
+   -0.978
+  ],
+  "size": 1.6,
+  "src": "manual amp drawing",
+  "by": [
+   "wire_amp_nuts"
+  ]
+ },
+ "wire.amp.nut.4": {
+  "a": "wire_amp",
+  "b": "wire_amp_nuts",
+  "type": "thread",
+  "at": [
+   7.4,
+   94.276,
+   -17.374
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 0.6,
+  "src": "manual amp drawing",
+  "by": "itself"
+ },
+ "wire.amp.nut_seat.4": {
+  "a": "wire_amp_hanger",
+  "b": "wire_amp_nuts",
+  "type": "rest",
+  "at": [
+   7.4,
+   94.213,
+   -17.668
+  ],
+  "dir": [
+   0.0,
+   0.208,
+   0.978
+  ],
+  "size": 1.55,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.amp.plug": {
+  "a": "wire_amp",
+  "b": "wire_amp_plug",
+  "type": "plug",
+  "at": [
+   6.5,
+   85.173,
+   -18.353
+  ],
+  "dir": [
+   0.0,
+   -0.978,
+   0.208
+  ],
+  "size": 3.7,
+  "src": "manual J-2b",
+  "by": "itself"
+ },
+ "wire.fuse_block.clip.upper": {
+  "a": "body",
+  "b": "wire_fuse_block",
+  "type": "plug",
+  "at": [
+   69.3,
+   73.4,
+   -22.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.fuse_block.clip.lower": {
+  "a": "body",
+  "b": "wire_fuse_block",
+  "type": "plug",
+  "at": [
+   69.3,
+   73.4,
+   -29.8
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.fuse.2": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   67.22,
+   75.29,
+   -23.98
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.3": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   67.22,
+   75.29,
+   -25.46
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.5": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   67.22,
+   75.29,
+   -28.42
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.7": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -21.02
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse_radio.socket": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuse_radio",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -22.5
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.9": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -23.98
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.10": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -25.46
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.11": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -26.94
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.12": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -28.42
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.13": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -29.9
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.14": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   64.58,
+   75.29,
+   -31.38
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.15": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -21.02
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse_window.socket": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuse_window",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -22.5
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.17": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -23.98
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.18": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -25.46
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse_lock.socket": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuse_lock",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -26.94
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse_audio.socket": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuse_audio",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -28.42
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.21": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -29.9
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse_room.socket": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuse_room",
+  "type": "plug",
+  "at": [
+   61.92,
+   75.29,
+   -31.38
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.96,
+   0.58
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.fuse.6": {
+  "a": "wire_fuse_block",
+  "b": "wire_fuses",
+  "type": "plug",
+  "at": [
+   67.24,
+   75.29,
+   -30.62
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   2.1,
+   2.56
+  ],
+  "src": "manual fb3 fuse panel",
+  "by": "itself"
+ },
+ "wire.ground_dash.seat": {
+  "a": "dash_crossbar",
+  "b": "wire_ground_dash",
+  "type": "face",
+  "at": [
+   50.0,
+   87.9,
+   -9.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.3,
+  "src": "manual 6838 ground 7, place estimate",
+  "by": [
+   "wire_ground_dash_bolt"
+  ]
+ },
+ "wire.ground_dash.thread": {
+  "a": "dash_crossbar",
+  "b": "wire_ground_dash_bolt",
+  "type": "thread",
+  "at": [
+   50.0,
+   87.9,
+   -9.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "manual 6838 ground 7, place estimate",
+  "by": "itself"
+ },
+ "wire.ground_dash.head": {
+  "a": "wire_ground_dash",
+  "b": "wire_ground_dash_bolt",
+  "type": "rest",
+  "at": [
+   50.0,
+   88.0,
+   -9.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.45,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.ground_console.seat": {
+  "a": "body",
+  "b": "wire_ground_console",
+  "type": "face",
+  "at": [
+   -6.887,
+   78.0,
+   -38.792
+  ],
+  "dir": [
+   -0.643,
+   0.0,
+   0.766
+  ],
+  "size": 1.3,
+  "src": "manual 6838 ground 6, place estimate",
+  "by": [
+   "wire_ground_console_bolt"
+  ]
+ },
+ "wire.ground_console.thread": {
+  "a": "body",
+  "b": "wire_ground_console_bolt",
+  "type": "thread",
+  "at": [
+   -6.887,
+   78.0,
+   -38.792
+  ],
+  "dir": [
+   -0.643,
+   0.0,
+   0.766
+  ],
+  "size": 0.6,
+  "src": "manual 6838 ground 6, place estimate",
+  "by": "itself"
+ },
+ "wire.ground_console.head": {
+  "a": "wire_ground_console",
+  "b": "wire_ground_console_bolt",
+  "type": "rest",
+  "at": [
+   -6.951,
+   78.0,
+   -38.715
+  ],
+  "dir": [
+   -0.643,
+   0.0,
+   0.766
+  ],
+  "size": 1.45,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.ground_joint.seat": {
+  "a": "dash_crossbar",
+  "b": "wire_ground_joint",
+  "type": "face",
+  "at": [
+   20.0,
+   87.9,
+   -9.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.3,
+  "src": "manual page Y ground 2 and JC-02, place estimate",
+  "by": [
+   "wire_ground_joint_bolt"
+  ]
+ },
+ "wire.ground_joint.thread": {
+  "a": "dash_crossbar",
+  "b": "wire_ground_joint_bolt",
+  "type": "thread",
+  "at": [
+   20.0,
+   87.9,
+   -9.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "manual page Y ground 2 and JC-02, place estimate",
+  "by": "itself"
+ },
+ "wire.ground_joint.head": {
+  "a": "wire_ground_joint",
+  "b": "wire_ground_joint_bolt",
+  "type": "rest",
+  "at": [
+   20.0,
+   88.0,
+   -9.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.45,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.d_speaker.x10": {
+  "a": "wire_x10",
+  "b": "wire_d_speaker",
+  "type": "plug",
+  "at": [
+   77.53,
+   73.534,
+   -17.252
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, through the door wiring boot",
+  "by": "itself"
+ },
+ "wire.firewall_grommet.loom_front": {
+  "a": "wire_firewall_grommet",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -62,
+   55.3,
+   -18
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.08,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.firewall_grommet.f_feed": {
+  "a": "wire_firewall_grommet",
+  "b": "wire_f_feed",
+  "type": "plug",
+  "at": [
+   -62.2,
+   55.4,
+   -17.6
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.firewall_grommet.f_key_feed": {
+  "a": "wire_firewall_grommet",
+  "b": "wire_f_key_feed",
+  "type": "plug",
+  "at": [
+   -62.4,
+   55.3,
+   -18.2
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.firewall_grommet.f_room_feed": {
+  "a": "wire_firewall_grommet",
+  "b": "wire_f_room_feed",
+  "type": "plug",
+  "at": [
+   -62,
+   54.8,
+   -18.2
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.clip.1.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   -43.951,
+   84.109,
+   -8.814
+  ],
+  "dir": [
+   0.0,
+   -0.995,
+   0.098
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.1.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   -43.951,
+   80.054,
+   -8.415
+  ],
+  "dir": [
+   0.997,
+   0.078,
+   0.026
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.2.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   -25.988,
+   84.115,
+   -8.758
+  ],
+  "dir": [
+   0.0,
+   -0.992,
+   0.127
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.2.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   -25.988,
+   80.426,
+   -8.284
+  ],
+  "dir": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.3.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   -6.989,
+   84.116,
+   -8.757
+  ],
+  "dir": [
+   0.0,
+   -0.992,
+   0.128
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.3.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   -6.989,
+   80.435,
+   -8.283
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.61,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.4.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   9.014,
+   84.114,
+   -8.767
+  ],
+  "dir": [
+   0.0,
+   -0.992,
+   0.123
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.4.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   9.014,
+   80.431,
+   -8.311
+  ],
+  "dir": [
+   1.0,
+   0.007,
+   0.003
+  ],
+  "size": 1.67,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.5.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   27.004,
+   84.133,
+   -8.645
+  ],
+  "dir": [
+   0.0,
+   -0.982,
+   0.187
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.5.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   27.004,
+   80.297,
+   -7.916
+  ],
+  "dir": [
+   0.998,
+   -0.022,
+   0.062
+  ],
+  "size": 1.78,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.6.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   45.002,
+   84.133,
+   -8.645
+  ],
+  "dir": [
+   0.0,
+   -0.982,
+   0.187
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.6.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   45.002,
+   80.248,
+   -7.905
+  ],
+  "dir": [
+   0.995,
+   0.069,
+   -0.072
+  ],
+  "size": 2.04,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.7.panel": {
+  "a": "rear_floor",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   8.83,
+   88.106,
+   -38.4
+  ],
+  "dir": [
+   0.142,
+   -0.0,
+   0.99
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.7.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   8.83,
+   88.106,
+   -35.95
+  ],
+  "dir": [
+   0.138,
+   -0.983,
+   0.123
+  ],
+  "size": 1.42,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.8.panel": {
+  "a": "rear_floor",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   6.329,
+   104.102,
+   -38.185
+  ],
+  "dir": [
+   0.013,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.8.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   6.329,
+   104.102,
+   -36.389
+  ],
+  "dir": [
+   0.149,
+   -0.989,
+   -0.007
+  ],
+  "size": 1.41,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.9.panel": {
+  "a": "rear_floor",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   5.308,
+   118.044,
+   -38.171
+  ],
+  "dir": [
+   0.013,
+   -0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.9.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   5.308,
+   118.044,
+   -36.304
+  ],
+  "dir": [
+   0.037,
+   -0.999,
+   -0.007
+  ],
+  "size": 1.41,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.10.panel": {
+  "a": "sill_left",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   66.716,
+   85.892,
+   -47.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.10.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   66.716,
+   85.892,
+   -46.167
+  ],
+  "dir": [
+   0.022,
+   1.0,
+   -0.011
+  ],
+  "size": 1.32,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.11.panel": {
+  "a": "sill_left",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   66.072,
+   104.105,
+   -47.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.11.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   66.072,
+   104.105,
+   -46.356
+  ],
+  "dir": [
+   0.822,
+   0.554,
+   0.131
+  ],
+  "size": 1.48,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.12.panel": {
+  "a": "sill_left",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   65.062,
+   122.096,
+   -47.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.12.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   65.062,
+   122.096,
+   -46.412
+  ],
+  "dir": [
+   -0.008,
+   1.0,
+   -0.001
+  ],
+  "size": 1.07,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.13.panel": {
+  "a": "sill_left",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   66.66,
+   139.89,
+   -47.5
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.13.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   66.66,
+   139.89,
+   -46.348
+  ],
+  "dir": [
+   0.0,
+   0.999,
+   -0.043
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.14.panel": {
+  "a": "sill_left",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   66.698,
+   158.032,
+   -47.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.14.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   66.698,
+   158.032,
+   -46.086
+  ],
+  "dir": [
+   0.017,
+   1.0,
+   0.023
+  ],
+  "size": 1.3,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.15.panel": {
+  "a": "rear_floor",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   62.447,
+   179.043,
+   -42.8
+  ],
+  "dir": [
+   0.004,
+   -0.735,
+   0.678
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.15.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_front",
+  "type": "clamp",
+  "at": [
+   62.447,
+   179.043,
+   -39.106
+  ],
+  "dir": [
+   -0.057,
+   0.743,
+   0.667
+  ],
+  "size": 1.26,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.16.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   26.947,
+   84.207,
+   -9.629
+  ],
+  "dir": [
+   0.0,
+   -0.944,
+   -0.331
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.16.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_dash",
+  "type": "clamp",
+  "at": [
+   26.947,
+   80.583,
+   -10.9
+  ],
+  "dir": [
+   -0.995,
+   0.018,
+   -0.095
+  ],
+  "size": 1.95,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.17.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   10.481,
+   84.298,
+   -9.844
+  ],
+  "dir": [
+   0.0,
+   -0.896,
+   -0.444
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.17.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_dash",
+  "type": "clamp",
+  "at": [
+   10.481,
+   80.668,
+   -11.643
+  ],
+  "dir": [
+   -1.0,
+   -0.027,
+   0.005
+  ],
+  "size": 2.14,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.18.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   -14.093,
+   84.311,
+   -9.871
+  ],
+  "dir": [
+   0.0,
+   -0.889,
+   -0.458
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.18.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_dash",
+  "type": "clamp",
+  "at": [
+   -14.093,
+   80.724,
+   -11.721
+  ],
+  "dir": [
+   -1.0,
+   -0.007,
+   0.004
+  ],
+  "size": 1.07,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.19.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   -34.117,
+   84.308,
+   -9.865
+  ],
+  "dir": [
+   0.0,
+   -0.89,
+   -0.455
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.19.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_dash",
+  "type": "clamp",
+  "at": [
+   -34.117,
+   80.706,
+   -11.707
+  ],
+  "dir": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "size": 1.06,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.20.panel": {
+  "a": "dash_crossbar",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   -46.883,
+   84.317,
+   -9.881
+  ],
+  "dir": [
+   0.0,
+   -0.886,
+   -0.464
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.20.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_dash",
+  "type": "clamp",
+  "at": [
+   -46.883,
+   80.728,
+   -11.76
+  ],
+  "dir": [
+   -0.999,
+   0.017,
+   -0.042
+  ],
+  "size": 1.07,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.21.panel": {
+  "a": "rear_bulkhead",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   46.121,
+   206.583,
+   -14.6
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.21.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_rear",
+  "type": "clamp",
+  "at": [
+   46.121,
+   206.583,
+   -18.015
+  ],
+  "dir": [
+   -0.999,
+   0.05,
+   0.018
+  ],
+  "size": 1.26,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.22.panel": {
+  "a": "rear_bulkhead",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   32.122,
+   206.8,
+   -14.6
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.22.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_rear",
+  "type": "clamp",
+  "at": [
+   32.122,
+   206.8,
+   -17.872
+  ],
+  "dir": [
+   -1.0,
+   0.009,
+   0.009
+  ],
+  "size": 1.26,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.23.panel": {
+  "a": "rear_bulkhead",
+  "b": "wire_loom_clips",
+  "type": "plug",
+  "at": [
+   19.876,
+   206.906,
+   -14.6
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.clip.23.strap": {
+  "a": "wire_loom_clips",
+  "b": "wire_loom_rear",
+  "type": "clamp",
+  "at": [
+   19.876,
+   206.906,
+   -17.765
+  ],
+  "dir": [
+   -1.0,
+   0.009,
+   0.009
+  ],
+  "size": 1.26,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.firewall_grommet": {
+  "a": "body",
+  "b": "wire_firewall_grommet",
+  "type": "face",
+  "at": [
+   -62.0,
+   54.0,
+   -18.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 4.2,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.x03.plug": {
+  "a": "cluster_switch",
+  "b": "wire_x03",
+  "type": "plug",
+  "at": [
+   35.4,
+   92.4,
+   -15.77
+  ],
+  "dir": [
+   -0.882,
+   -0.471,
+   -0.03
+  ],
+  "size": [
+   1.6,
+   0.9
+  ],
+  "src": "manual X-03 ignition switch, place estimate",
+  "by": "itself"
+ },
+ "wire.f_feed.a": {
+  "a": "fuse_box",
+  "b": "wire_f_feed",
+  "type": "plug",
+  "at": [
+   -58.55,
+   36.0,
+   -7.1
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.32,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_feed.b": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_feed",
+  "type": "plug",
+  "at": [
+   61.24,
+   71.8,
+   -28.42
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.32,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_room_feed.a": {
+  "a": "fuse_box",
+  "b": "wire_f_room_feed",
+  "type": "plug",
+  "at": [
+   -58.0,
+   36.0,
+   -7.1
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.32,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_room_feed.b": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_room_feed",
+  "type": "plug",
+  "at": [
+   61.24,
+   71.8,
+   -31.38
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.32,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_key_feed.a": {
+  "a": "fuse_box",
+  "b": "wire_f_key_feed",
+  "type": "plug",
+  "at": [
+   -57.45,
+   36.0,
+   -7.1
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.32,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_key_feed.b": {
+  "a": "wire_x03",
+  "b": "wire_f_key_feed",
+  "type": "plug",
+  "at": [
+   33.397,
+   91.33,
+   -16.769
+  ],
+  "dir": [
+   -0.882,
+   -0.471,
+   -0.03
+  ],
+  "size": 0.32,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_key.a": {
+  "a": "wire_x03",
+  "b": "wire_f_key",
+  "type": "plug",
+  "at": [
+   33.671,
+   90.774,
+   -16.109
+  ],
+  "dir": [
+   -0.882,
+   -0.471,
+   -0.03
+  ],
+  "size": 0.26,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_key.b": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_key",
+  "type": "plug",
+  "at": [
+   63.9,
+   71.8,
+   -22.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_audio.a": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_audio",
+  "type": "plug",
+  "at": [
+   62.6,
+   71.8,
+   -28.42
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.28,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_audio.b": {
+  "a": "wire_x05_f",
+  "b": "wire_f_audio",
+  "type": "plug",
+  "at": [
+   49.4,
+   79.8,
+   -12.285
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.28,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_radio_battery.a": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_radio_battery",
+  "type": "plug",
+  "at": [
+   62.6,
+   71.8,
+   -31.38
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_radio_battery.b": {
+  "a": "wire_x05_f",
+  "b": "wire_f_radio_battery",
+  "type": "plug",
+  "at": [
+   49.4,
+   81.3,
+   -12.835
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_radio_key.a": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_radio_key",
+  "type": "plug",
+  "at": [
+   65.26,
+   71.8,
+   -22.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_radio_key.b": {
+  "a": "wire_x05_f",
+  "b": "wire_f_radio_key",
+  "type": "plug",
+  "at": [
+   49.4,
+   82.8,
+   -14.135
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.f_rear_signal.a": {
+  "a": "wire_x05_f",
+  "b": "wire_f_rear_signal",
+  "type": "plug",
+  "at": [
+   49.4,
+   81.3,
+   -13.585
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3609, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.55
+   ],
+   [
+    0.0,
+    -1.5,
+    0.0
+   ],
+   [
+    0.0,
+    -2.0,
+    -0.55
+   ],
+   [
+    0.0,
+    1.5,
+    1.3
+   ]
+  ]
+ },
+ "wire.f_rear_signal.b": {
+  "a": "wire_x07_f",
+  "b": "wire_f_rear_signal",
+  "type": "plug",
+  "at": [
+   63.75,
+   194.325,
+   -24.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.18,
+  "src": "manual 3609, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.5,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.5,
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_rear_power.a": {
+  "a": "wire_x05_f",
+  "b": "wire_f_rear_power",
+  "type": "plug",
+  "at": [
+   49.4,
+   80.3,
+   -12.285
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.f_rear_power.b": {
+  "a": "wire_x07_f",
+  "b": "wire_f_rear_power",
+  "type": "plug",
+  "at": [
+   62.75,
+   193.775,
+   -24.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.f_rear_ground.a": {
+  "a": "wire_x05_f",
+  "b": "wire_f_rear_ground",
+  "type": "plug",
+  "at": [
+   49.4,
+   80.8,
+   -12.285
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.f_rear_ground.b": {
+  "a": "wire_x07_f",
+  "b": "wire_f_rear_ground",
+  "type": "plug",
+  "at": [
+   62.25,
+   193.775,
+   -24.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.f_door_left.a": {
+  "a": "wire_x05_f",
+  "b": "wire_f_door_left",
+  "type": "plug",
+  "at": [
+   49.4,
+   79.8,
+   -12.835
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.5,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.5,
+    0.55
+   ]
+  ]
+ },
+ "wire.f_door_left.b": {
+  "a": "wire_x10",
+  "b": "wire_f_door_left",
+  "type": "plug",
+  "at": [
+   77.65,
+   71.42,
+   -15.8
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.5,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_door_right.a": {
+  "a": "wire_x06_f",
+  "b": "wire_f_door_right",
+  "type": "plug",
+  "at": [
+   -64.665,
+   75.6,
+   -19.725
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.43,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -0.55
+   ]
+  ]
+ },
+ "wire.f_door_right.b": {
+  "a": "wire_x10_r",
+  "b": "wire_f_door_right",
+  "type": "plug",
+  "at": [
+   -77.15,
+   71.42,
+   -15.8
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.5,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_relay_feed.a": {
+  "a": "wire_x05_i",
+  "b": "wire_i_relay_feed",
+  "type": "plug",
+  "at": [
+   45.0,
+   79.8,
+   -12.285
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.28,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_relay_feed.b": {
+  "a": "wire_relay_plug",
+  "b": "wire_i_relay_feed",
+  "type": "plug",
+  "at": [
+   54.5,
+   81.9,
+   -22.51
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.28,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_amp_power.a": {
+  "a": "wire_relay_plug",
+  "b": "wire_i_amp_power",
+  "type": "plug",
+  "at": [
+   54.5,
+   81.25,
+   -22.51
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.28,
+  "src": "manual 3607 3608, place estimate",
+  "by": "itself"
+ },
+ "wire.i_amp_power.b": {
+  "a": "wire_amp_plug",
+  "b": "wire_i_amp_power",
+  "type": "plug",
+  "at": [
+   8.06,
+   83.573,
+   -17.706
+  ],
+  "dir": [
+   0.0,
+   -0.978,
+   0.208
+  ],
+  "size": 0.28,
+  "src": "manual 3607 3608, place estimate",
+  "by": "itself"
+ },
+ "wire.i_rear_power.a": {
+  "a": "wire_i_amp_power",
+  "b": "wire_i_rear_power",
+  "type": "weld",
+  "at": [
+   50.713,
+   81.243,
+   -22.685
+  ],
+  "dir": [
+   0.802,
+   0.123,
+   -0.585
+  ],
+  "size": 0.9,
+  "src": "manual 3607 3609 joint, place estimate",
+  "by": "weld"
+ },
+ "wire.i_rear_power.b": {
+  "a": "wire_x05_i",
+  "b": "wire_i_rear_power",
+  "type": "plug",
+  "at": [
+   45.0,
+   80.3,
+   -12.285
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3607 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.i_turn_on.a": {
+  "a": "dash_radio_plug",
+  "b": "wire_i_turn_on",
+  "type": "plug",
+  "at": [
+   3.905,
+   104.89,
+   -9.54
+  ],
+  "dir": [
+   0.0,
+   -0.985,
+   -0.174
+  ],
+  "size": 0.2,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_turn_on.b": {
+  "a": "wire_relay_plug",
+  "b": "wire_i_turn_on",
+  "type": "plug",
+  "at": [
+   55.15,
+   82.55,
+   -22.51
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.2,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_relay_ground.a": {
+  "a": "wire_relay_plug",
+  "b": "wire_i_relay_ground",
+  "type": "plug",
+  "at": [
+   53.85,
+   82.55,
+   -22.51
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.24,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_relay_ground.b": {
+  "a": "wire_ground_dash",
+  "b": "wire_i_relay_ground",
+  "type": "plug",
+  "at": [
+   50.0,
+   88.17,
+   -10.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.24,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_radio_battery.a": {
+  "a": "wire_x05_i",
+  "b": "wire_i_radio_battery",
+  "type": "plug",
+  "at": [
+   45.0,
+   81.3,
+   -12.835
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_radio_battery.b": {
+  "a": "dash_radio_plug",
+  "b": "wire_i_radio_battery",
+  "type": "plug",
+  "at": [
+   5.015,
+   104.786,
+   -8.95
+  ],
+  "dir": [
+   0.0,
+   -0.985,
+   -0.174
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_radio_key.a": {
+  "a": "wire_x05_i",
+  "b": "wire_i_radio_key",
+  "type": "plug",
+  "at": [
+   45.0,
+   82.8,
+   -14.135
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_radio_key.b": {
+  "a": "dash_radio_plug",
+  "b": "wire_i_radio_key",
+  "type": "plug",
+  "at": [
+   4.275,
+   104.786,
+   -8.95
+  ],
+  "dir": [
+   0.0,
+   -0.985,
+   -0.174
+  ],
+  "size": 0.22,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_radio_ground.a": {
+  "a": "dash_radio_plug",
+  "b": "wire_i_radio_ground",
+  "type": "plug",
+  "at": [
+   3.165,
+   104.786,
+   -8.95
+  ],
+  "dir": [
+   0.0,
+   -0.985,
+   -0.174
+  ],
+  "size": 0.24,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_radio_ground.b": {
+  "a": "wire_ground_console",
+  "b": "wire_i_radio_ground",
+  "type": "plug",
+  "at": [
+   -7.164,
+   76.5,
+   -38.672
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.24,
+  "src": "manual 3607, place estimate",
+  "by": "itself"
+ },
+ "wire.i_rear_ground.a": {
+  "a": "wire_x05_i",
+  "b": "wire_i_rear_ground",
+  "type": "plug",
+  "at": [
+   45.0,
+   80.8,
+   -12.285
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.i_rear_ground.b": {
+  "a": "wire_ground_console",
+  "b": "wire_i_rear_ground",
+  "type": "plug",
+  "at": [
+   -6.957,
+   76.5,
+   -38.498
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.i_rear_signal.a": {
+  "a": "dash_radio_plug",
+  "b": "wire_i_rear_signal",
+  "type": "plug",
+  "at": [
+   1.545,
+   104.786,
+   -8.95
+  ],
+  "dir": [
+   0.0,
+   -0.985,
+   -0.174
+  ],
+  "size": 0.18,
+  "src": "manual 3608 3609, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.66,
+    0.0,
+    0.0
+   ],
+   [
+    -0.33,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.33,
+    0.0,
+    0.0
+   ],
+   [
+    0.88,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_rear_signal.b": {
+  "a": "wire_x05_i",
+  "b": "wire_i_rear_signal",
+  "type": "plug",
+  "at": [
+   45.0,
+   81.3,
+   -13.585
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3608 3609, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -1.0,
+    -0.55
+   ],
+   [
+    0.0,
+    -1.5,
+    0.0
+   ],
+   [
+    0.0,
+    -2.0,
+    -0.55
+   ],
+   [
+    0.0,
+    1.5,
+    1.3
+   ]
+  ]
+ },
+ "wire.i_door_signal.a": {
+  "a": "dash_radio_plug",
+  "b": "wire_i_door_signal",
+  "type": "plug",
+  "at": [
+   1.545,
+   104.89,
+   -9.54
+  ],
+  "dir": [
+   0.0,
+   -0.985,
+   -0.174
+  ],
+  "size": 0.18,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.66,
+    0.0,
+    0.0
+   ],
+   [
+    -0.33,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.33,
+    0.0,
+    0.0
+   ],
+   [
+    0.88,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_door_signal.b": {
+  "a": "wire_amp_plug",
+  "b": "wire_i_door_signal",
+  "type": "plug",
+  "at": [
+   5.46,
+   83.448,
+   -18.293
+  ],
+  "dir": [
+   0.0,
+   -0.978,
+   0.208
+  ],
+  "size": 0.18,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.52,
+    0.125,
+    0.587
+   ],
+   [
+    -0.52,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.125,
+    0.587
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.52,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_door_left.a": {
+  "a": "wire_amp_plug",
+  "b": "wire_i_door_left",
+  "type": "plug",
+  "at": [
+   7.02,
+   83.448,
+   -18.293
+  ],
+  "dir": [
+   0.0,
+   -0.978,
+   0.208
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.52,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_door_left.b": {
+  "a": "wire_x05_i",
+  "b": "wire_i_door_left",
+  "type": "plug",
+  "at": [
+   45.0,
+   79.8,
+   -12.835
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.5,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.5,
+    0.55
+   ]
+  ]
+ },
+ "wire.i_door_right.a": {
+  "a": "wire_amp_plug",
+  "b": "wire_i_door_right",
+  "type": "plug",
+  "at": [
+   7.54,
+   83.573,
+   -17.706
+  ],
+  "dir": [
+   0.0,
+   -0.978,
+   0.208
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.125,
+    -0.587
+   ],
+   [
+    -1.56,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_door_right.b": {
+  "a": "wire_x06_i",
+  "b": "wire_i_door_right",
+  "type": "plug",
+  "at": [
+   -64.665,
+   79.4,
+   -19.725
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.43,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -0.55
+   ]
+  ]
+ },
+ "wire.r_signal.a": {
+  "a": "wire_x07_rear",
+  "b": "wire_r_signal",
+  "type": "plug",
+  "at": [
+   63.75,
+   194.325,
+   -19.8
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.18,
+  "src": "manual 3609, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.5,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.5,
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    -1.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.r_signal.b": {
+  "a": "speaker_car_harness",
+  "b": "wire_r_signal",
+  "type": "plug",
+  "at": [
+   -5.488,
+   206.89,
+   -15.9
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.18,
+  "src": "manual 3609, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.213,
+    0.05,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.224,
+    0.0,
+    0.0
+   ],
+   [
+    -0.437,
+    0.05,
+    0.0
+   ]
+  ]
+ },
+ "wire.r_power.a": {
+  "a": "wire_x07_rear",
+  "b": "wire_r_power",
+  "type": "plug",
+  "at": [
+   62.75,
+   193.775,
+   -19.8
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.r_power.b": {
+  "a": "speaker_car_harness",
+  "b": "wire_r_power",
+  "type": "plug",
+  "at": [
+   -5.75,
+   207.19,
+   -15.9
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.r_ground.a": {
+  "a": "wire_x07_rear",
+  "b": "wire_r_ground",
+  "type": "plug",
+  "at": [
+   62.25,
+   193.775,
+   -19.8
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.r_ground.b": {
+  "a": "speaker_car_harness",
+  "b": "wire_r_ground",
+  "type": "plug",
+  "at": [
+   -5.43,
+   207.19,
+   -15.9
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.26,
+  "src": "manual 3609, place estimate",
+  "by": "itself"
+ },
+ "wire.d_speaker.a": {
+  "a": "door_grommet",
+  "b": "wire_d_speaker",
+  "type": "plug",
+  "at": [
+   77.53,
+   73.319,
+   -17.255
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.26,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.d_speaker.b": {
+  "a": "door_speaker_connector",
+  "b": "wire_d_speaker",
+  "type": "plug",
+  "at": [
+   69.74,
+   93.95,
+   -38.695
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.2,
+  "src": "manual 3608, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -0.28
+   ]
+  ]
+ },
+ "wire.f_window_feed.a": {
+  "a": "wire_x03",
+  "b": "wire_f_window_feed",
+  "type": "plug",
+  "at": [
+   33.105,
+   91.877,
+   -16.769
+  ],
+  "dir": [
+   -0.882,
+   -0.471,
+   -0.03
+  ],
+  "size": 0.32,
+  "src": "manual 3612, place estimate",
+  "by": "itself"
+ },
+ "wire.f_window_feed.b": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_window_feed",
+  "type": "plug",
+  "at": [
+   61.24,
+   71.8,
+   -22.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.32,
+  "src": "manual 3612, place estimate",
+  "by": "itself"
+ },
+ "wire.f_window_power.a": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_window_power",
+  "type": "plug",
+  "at": [
+   62.6,
+   71.8,
+   -22.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.32,
+  "src": "manual 3612, place estimate",
+  "by": "itself"
+ },
+ "wire.f_window_power.b": {
+  "a": "door_window_switch_connector",
+  "b": "wire_f_window_power",
+  "type": "plug",
+  "at": [
+   0.164,
+   141.254,
+   -31.506
+  ],
+  "dir": [
+   0.0,
+   0.871,
+   -0.491
+  ],
+  "size": 0.32,
+  "src": "manual 3612, place estimate",
+  "by": "itself"
+ },
+ "wire.f_window_ground.a": {
+  "a": "door_window_switch_connector",
+  "b": "wire_f_window_ground",
+  "type": "plug",
+  "at": [
+   0.129,
+   141.092,
+   -31.794
+  ],
+  "dir": [
+   0.0,
+   0.871,
+   -0.491
+  ],
+  "size": 0.32,
+  "src": "manual 3612, place estimate",
+  "by": "itself"
+ },
+ "wire.f_window_ground.b": {
+  "a": "wire_ground_joint",
+  "b": "wire_f_window_ground",
+  "type": "plug",
+  "at": [
+   19.5,
+   89.9,
+   -15.6
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.32,
+  "src": "manual 3612, place estimate",
+  "by": "itself"
+ },
+ "wire.f_window_left.a": {
+  "a": "door_window_switch_connector",
+  "b": "wire_f_window_left",
+  "type": "plug",
+  "at": [
+   -0.341,
+   141.251,
+   -31.511
+  ],
+  "dir": [
+   0.0,
+   0.871,
+   -0.491
+  ],
+  "size": 0.26,
+  "src": "manual 3612, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.237,
+    -0.066,
+    -0.116
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_window_left.b": {
+  "a": "wire_x10",
+  "b": "wire_f_window_left",
+  "type": "plug",
+  "at": [
+   78.15,
+   71.42,
+   -17.74
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3612, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -0.96
+   ]
+  ]
+ },
+ "wire.f_window_right.a": {
+  "a": "door_window_switch_connector",
+  "b": "wire_f_window_right",
+  "type": "plug",
+  "at": [
+   -0.107,
+   141.319,
+   -31.39
+  ],
+  "dir": [
+   0.0,
+   0.871,
+   -0.491
+  ],
+  "size": 0.26,
+  "src": "manual 3612, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.217,
+    0.08,
+    0.143
+   ]
+  ]
+ },
+ "wire.f_window_right.b": {
+  "a": "wire_x10_r",
+  "b": "wire_f_window_right",
+  "type": "plug",
+  "at": [
+   -76.65,
+   71.42,
+   -17.74
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.26,
+  "src": "manual 3612, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -0.96
+   ]
+  ]
+ },
+ "wire.f_lock_power.a": {
+  "a": "wire_fuse_block",
+  "b": "wire_f_lock_power",
+  "type": "plug",
+  "at": [
+   62.6,
+   71.8,
+   -26.94
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_lock_power.b": {
+  "a": "lock_module_plug",
+  "b": "wire_f_lock_power",
+  "type": "plug",
+  "at": [
+   50.218,
+   60.703,
+   -14.75
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_lock_left.a": {
+  "a": "lock_module_plug",
+  "b": "wire_f_lock_left",
+  "type": "plug",
+  "at": [
+   49.989,
+   60.745,
+   -14.75
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.022,
+    0.231,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_lock_left.b": {
+  "a": "wire_x10",
+  "b": "wire_f_lock_left",
+  "type": "plug",
+  "at": [
+   76.65,
+   71.42,
+   -18.7
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.48
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_lock_right.a": {
+  "a": "lock_module_plug",
+  "b": "wire_f_lock_right",
+  "type": "plug",
+  "at": [
+   49.606,
+   60.686,
+   -14.75
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.172,
+    0.155,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_lock_right.b": {
+  "a": "wire_x10_r",
+  "b": "wire_f_lock_right",
+  "type": "plug",
+  "at": [
+   -78.15,
+   71.42,
+   -18.7
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.48
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_lock_signal.a": {
+  "a": "lock_module_plug",
+  "b": "wire_f_lock_signal",
+  "type": "plug",
+  "at": [
+   49.81,
+   60.631,
+   -14.75
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.128,
+    -0.143,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_lock_signal.b": {
+  "a": "wire_x10",
+  "b": "wire_f_lock_signal",
+  "type": "plug",
+  "at": [
+   77.15,
+   71.42,
+   -18.7
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.48
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_lock_signal_right.a": {
+  "a": "lock_module_plug",
+  "b": "wire_f_lock_signal_right",
+  "type": "plug",
+  "at": [
+   49.87,
+   60.449,
+   -14.75
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_lock_signal_right.b": {
+  "a": "wire_x10_r",
+  "b": "wire_f_lock_signal_right",
+  "type": "plug",
+  "at": [
+   -77.65,
+   71.42,
+   -18.22
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_lock_ground.a": {
+  "a": "lock_module_plug",
+  "b": "wire_f_lock_ground",
+  "type": "plug",
+  "at": [
+   50.068,
+   60.526,
+   -14.75
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_lock_ground.b": {
+  "a": "wire_ground_joint",
+  "b": "wire_f_lock_ground",
+  "type": "plug",
+  "at": [
+   21.0,
+   89.9,
+   -15.6
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_key_ground_right.a": {
+  "a": "wire_x10_r",
+  "b": "wire_f_key_ground_right",
+  "type": "plug",
+  "at": [
+   -78.15,
+   71.42,
+   -17.74
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_key_ground_right.b": {
+  "a": "wire_ground_joint",
+  "b": "wire_f_key_ground_right",
+  "type": "plug",
+  "at": [
+   19.0,
+   89.9,
+   -15.6
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself"
+ },
+ "wire.f_mirror_left.a": {
+  "a": "wire_x05_f",
+  "b": "wire_f_mirror_left",
+  "type": "plug",
+  "at": [
+   49.4,
+   81.8,
+   -14.135
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.5,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.5,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_mirror_left.b": {
+  "a": "wire_x10",
+  "b": "wire_f_mirror_left",
+  "type": "plug",
+  "at": [
+   77.65,
+   71.42,
+   -16.28
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.5,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.5,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_mirror_right.a": {
+  "a": "wire_x06_f",
+  "b": "wire_f_mirror_right",
+  "type": "plug",
+  "at": [
+   -68.105,
+   75.6,
+   -19.725
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.43,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_mirror_right.b": {
+  "a": "wire_x10_r",
+  "b": "wire_f_mirror_right",
+  "type": "plug",
+  "at": [
+   -76.65,
+   71.42,
+   -16.28
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    -0.5,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.f_mirror_common.a": {
+  "a": "wire_f_mirror_left",
+  "b": "wire_f_mirror_common",
+  "type": "weld",
+  "at": [
+   51.321,
+   81.539,
+   -12.988
+  ],
+  "dir": [
+   -0.206,
+   0.066,
+   -0.976
+  ],
+  "size": 0.3,
+  "src": "manual 3614 joint, place estimate",
+  "by": "weld"
+ },
+ "wire.f_mirror_common.b": {
+  "a": "wire_x10_r",
+  "b": "wire_f_mirror_common",
+  "type": "plug",
+  "at": [
+   -77.65,
+   71.42,
+   -16.28
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself"
+ },
+ "wire.i_mirror_power.a": {
+  "a": "wire_i_radio_key",
+  "b": "wire_i_mirror_power",
+  "type": "weld",
+  "at": [
+   23.054,
+   80.237,
+   -11.816
+  ],
+  "dir": [
+   0.994,
+   0.009,
+   0.107
+  ],
+  "size": 0.3,
+  "src": "manual 3614 joint, place estimate",
+  "by": "weld"
+ },
+ "wire.i_mirror_power.b": {
+  "a": "mirror_switch_connector",
+  "b": "wire_i_mirror_power",
+  "type": "plug",
+  "at": [
+   15.054,
+   98.327,
+   -13.22
+  ],
+  "dir": [
+   0.0,
+   0.06,
+   -0.998
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself"
+ },
+ "wire.i_mirror_ground.b": {
+  "a": "wire_i_relay_ground",
+  "b": "wire_i_mirror_ground",
+  "type": "weld",
+  "at": [
+   50.179,
+   88.032,
+   -15.511
+  ],
+  "dir": [
+   -0.09,
+   0.175,
+   0.98
+  ],
+  "size": 0.3,
+  "src": "manual 3614 joint, place estimate",
+  "by": "weld"
+ },
+ "wire.i_mirror_ground.a": {
+  "a": "mirror_switch_connector",
+  "b": "wire_i_mirror_ground",
+  "type": "plug",
+  "at": [
+   14.968,
+   98.155,
+   -13.23
+  ],
+  "dir": [
+   0.0,
+   0.06,
+   -0.998
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself"
+ },
+ "wire.i_mirror_left.a": {
+  "a": "mirror_switch_connector",
+  "b": "wire_i_mirror_left",
+  "type": "plug",
+  "at": [
+   14.862,
+   98.315,
+   -13.221
+  ],
+  "dir": [
+   0.0,
+   0.06,
+   -0.998
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.085,
+    -0.172,
+    -0.01
+   ],
+   [
+    -0.192,
+    -0.012,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_mirror_left.b": {
+  "a": "wire_x05_i",
+  "b": "wire_i_mirror_left",
+  "type": "plug",
+  "at": [
+   45.0,
+   81.8,
+   -14.135
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.5,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -0.5,
+    0.0
+   ]
+  ]
+ },
+ "wire.i_mirror_right.a": {
+  "a": "mirror_switch_connector",
+  "b": "wire_i_mirror_right",
+  "type": "plug",
+  "at": [
+   14.756,
+   98.474,
+   -13.211
+  ],
+  "dir": [
+   0.0,
+   0.06,
+   -0.998
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.191,
+    0.013,
+    0.001
+   ]
+  ]
+ },
+ "wire.i_mirror_right.b": {
+  "a": "wire_x06_i",
+  "b": "wire_i_mirror_right",
+  "type": "plug",
+  "at": [
+   -68.105,
+   79.4,
+   -19.725
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3614, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.43,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.loom_front.on.f_audio": {
+  "a": "wire_f_audio",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   52.455,
+   80.474,
+   -7.953
+  ],
+  "dir": [
+   0.997,
+   -0.033,
+   0.073
+  ],
+  "size": 0.28,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_door_left": {
+  "a": "wire_f_door_left",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   52.951,
+   80.458,
+   -7.93
+  ],
+  "dir": [
+   0.997,
+   -0.037,
+   0.066
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_door_right": {
+  "a": "wire_f_door_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -66.258,
+   70.618,
+   -18.537
+  ],
+  "dir": [
+   -0.327,
+   -0.866,
+   0.379
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_feed": {
+  "a": "wire_f_feed",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -58.113,
+   36.224,
+   -9.104
+  ],
+  "dir": [
+   -0.111,
+   0.545,
+   -0.831
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_key": {
+  "a": "wire_f_key",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   22.26,
+   80.32,
+   -8.232
+  ],
+  "dir": [
+   1.0,
+   -0.004,
+   0.007
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_key_feed": {
+  "a": "wire_f_key_feed",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -58.113,
+   36.224,
+   -9.104
+  ],
+  "dir": [
+   -0.111,
+   0.545,
+   -0.831
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_key_ground_right": {
+  "a": "wire_f_key_ground_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -57.167,
+   76.323,
+   -9.898
+  ],
+  "dir": [
+   0.502,
+   0.798,
+   0.333
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_lock_ground": {
+  "a": "wire_f_lock_ground",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   21.76,
+   80.329,
+   -8.248
+  ],
+  "dir": [
+   1.0,
+   -0.001,
+   -0.001
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_lock_left": {
+  "a": "wire_f_lock_left",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   48.009,
+   80.359,
+   -7.994
+  ],
+  "dir": [
+   0.998,
+   0.07,
+   -0.007
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_lock_power": {
+  "a": "wire_f_lock_power",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   48.009,
+   80.359,
+   -7.994
+  ],
+  "dir": [
+   0.998,
+   0.07,
+   -0.007
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_lock_right": {
+  "a": "wire_f_lock_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -57.167,
+   76.323,
+   -9.898
+  ],
+  "dir": [
+   0.502,
+   0.798,
+   0.333
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_lock_signal": {
+  "a": "wire_f_lock_signal",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   48.009,
+   80.359,
+   -7.994
+  ],
+  "dir": [
+   0.998,
+   0.07,
+   -0.007
+  ],
+  "size": 0.42,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_lock_signal_right": {
+  "a": "wire_f_lock_signal_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -57.167,
+   76.323,
+   -9.898
+  ],
+  "dir": [
+   0.502,
+   0.798,
+   0.333
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_mirror_common": {
+  "a": "wire_f_mirror_common",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -57.167,
+   76.323,
+   -9.898
+  ],
+  "dir": [
+   0.502,
+   0.798,
+   0.333
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_mirror_left": {
+  "a": "wire_f_mirror_left",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   51.957,
+   80.475,
+   -7.967
+  ],
+  "dir": [
+   0.997,
+   -0.029,
+   0.076
+  ],
+  "size": 0.46,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_mirror_right": {
+  "a": "wire_f_mirror_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -67.408,
+   68.737,
+   -17.892
+  ],
+  "dir": [
+   -0.488,
+   -0.831,
+   0.268
+  ],
+  "size": 0.42,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_radio_battery": {
+  "a": "wire_f_radio_battery",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   52.455,
+   80.474,
+   -7.953
+  ],
+  "dir": [
+   0.997,
+   -0.033,
+   0.073
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_radio_key": {
+  "a": "wire_f_radio_key",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   52.206,
+   80.476,
+   -7.961
+  ],
+  "dir": [
+   0.997,
+   -0.031,
+   0.075
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_rear_ground": {
+  "a": "wire_f_rear_ground",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   52.206,
+   80.476,
+   -7.961
+  ],
+  "dir": [
+   0.997,
+   -0.031,
+   0.075
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_rear_power": {
+  "a": "wire_f_rear_power",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   52.206,
+   80.476,
+   -7.961
+  ],
+  "dir": [
+   0.997,
+   -0.031,
+   0.075
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_rear_signal": {
+  "a": "wire_f_rear_signal",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   53.198,
+   80.446,
+   -7.915
+  ],
+  "dir": [
+   0.997,
+   -0.039,
+   0.062
+  ],
+  "size": 0.64,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_room_feed": {
+  "a": "wire_f_room_feed",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -58.113,
+   36.224,
+   -9.104
+  ],
+  "dir": [
+   -0.111,
+   0.545,
+   -0.831
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_window_feed": {
+  "a": "wire_f_window_feed",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   21.76,
+   80.329,
+   -8.248
+  ],
+  "dir": [
+   1.0,
+   -0.001,
+   -0.001
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_window_ground": {
+  "a": "wire_f_window_ground",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   14.266,
+   80.461,
+   -8.402
+  ],
+  "dir": [
+   1.0,
+   0.012,
+   0.003
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_window_left": {
+  "a": "wire_f_window_left",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   14.765,
+   80.436,
+   -8.416
+  ],
+  "dir": [
+   1.0,
+   0.011,
+   0.002
+  ],
+  "size": 0.58,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_window_power": {
+  "a": "wire_f_window_power",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   15.015,
+   80.424,
+   -8.42
+  ],
+  "dir": [
+   1.0,
+   0.011,
+   0.002
+  ],
+  "size": 0.32,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.on.f_window_right": {
+  "a": "wire_f_window_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -57.167,
+   76.323,
+   -9.898
+  ],
+  "dir": [
+   0.502,
+   0.798,
+   0.333
+  ],
+  "size": 0.58,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_amp_power": {
+  "a": "wire_i_amp_power",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.28,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_door_left": {
+  "a": "wire_i_door_left",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_door_right": {
+  "a": "wire_i_door_right",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   4.972,
+   80.784,
+   -11.883
+  ],
+  "dir": [
+   -0.993,
+   0.007,
+   0.119
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_door_signal": {
+  "a": "wire_i_door_signal",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   3.239,
+   100.168,
+   -9.109
+  ],
+  "dir": [
+   -0.053,
+   -0.997,
+   -0.057
+  ],
+  "size": 0.64,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_mirror_ground": {
+  "a": "wire_i_mirror_ground",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_mirror_left": {
+  "a": "wire_i_mirror_left",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.46,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_mirror_power": {
+  "a": "wire_i_mirror_power",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   22.972,
+   80.644,
+   -11.271
+  ],
+  "dir": [
+   -0.997,
+   -0.001,
+   -0.077
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_mirror_right": {
+  "a": "wire_i_mirror_right",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   14.236,
+   80.745,
+   -11.673
+  ],
+  "dir": [
+   -0.999,
+   -0.051,
+   -0.018
+  ],
+  "size": 0.42,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_radio_battery": {
+  "a": "wire_i_radio_battery",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_radio_ground": {
+  "a": "wire_i_radio_ground",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   3.971,
+   80.723,
+   -11.852
+  ],
+  "dir": [
+   -0.994,
+   0.008,
+   0.111
+  ],
+  "size": 0.24,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_radio_key": {
+  "a": "wire_i_radio_key",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_rear_ground": {
+  "a": "wire_i_rear_ground",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_rear_power": {
+  "a": "wire_i_rear_power",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   46.25,
+   80.667,
+   -19.566
+  ],
+  "dir": [
+   0.81,
+   0.198,
+   -0.552
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_rear_signal": {
+  "a": "wire_i_rear_signal",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.64,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_relay_feed": {
+  "a": "wire_i_relay_feed",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   46.658,
+   80.778,
+   -19.832
+  ],
+  "dir": [
+   0.818,
+   0.2,
+   -0.54
+  ],
+  "size": 0.28,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_relay_ground": {
+  "a": "wire_i_relay_ground",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   52.21,
+   81.8,
+   -23.454
+  ],
+  "dir": [
+   0.929,
+   0.092,
+   -0.359
+  ],
+  "size": 0.24,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_dash.on.i_turn_on": {
+  "a": "wire_i_turn_on",
+  "b": "wire_loom_dash",
+  "type": "plug",
+  "at": [
+   41.454,
+   80.63,
+   -11.38
+  ],
+  "dir": [
+   -0.952,
+   0.031,
+   0.306
+  ],
+  "size": 0.2,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_rear.on.r_ground": {
+  "a": "wire_r_ground",
+  "b": "wire_loom_rear",
+  "type": "plug",
+  "at": [
+   61.936,
+   196.636,
+   -15.786
+  ],
+  "dir": [
+   -0.569,
+   0.68,
+   0.462
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_rear.on.r_power": {
+  "a": "wire_r_power",
+  "b": "wire_loom_rear",
+  "type": "plug",
+  "at": [
+   61.936,
+   196.636,
+   -15.786
+  ],
+  "dir": [
+   -0.569,
+   0.68,
+   0.462
+  ],
+  "size": 0.26,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_rear.on.r_signal": {
+  "a": "wire_r_signal",
+  "b": "wire_loom_rear",
+  "type": "plug",
+  "at": [
+   61.936,
+   196.636,
+   -15.786
+  ],
+  "dir": [
+   -0.569,
+   0.68,
+   0.462
+  ],
+  "size": 0.64,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_front.wrap.window_tail": {
+  "a": "wire_f_window_power",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   0.02,
+   141.22,
+   -31.57
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.5,
+  "src": "estimate, tape wound round the wires",
+  "by": "itself"
+ },
+ "wire.loom_front.wrap.lock_tail": {
+  "a": "wire_f_lock_power",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   50.05,
+   60.72,
+   -14.38
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.5,
+  "src": "estimate, tape wound round the wires",
+  "by": "itself"
+ },
+ "wire.loom_front.wrap.door_right": {
+  "a": "wire_f_door_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -66.32,
+   70.62,
+   -18.5
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.5,
+  "src": "estimate, tape wound round the wires",
+  "by": "itself"
+ },
+ "wire.loom_front.wrap.mirror_right": {
+  "a": "wire_f_mirror_right",
+  "b": "wire_loom_front",
+  "type": "plug",
+  "at": [
+   -67.408,
+   68.737,
+   -17.892
+  ],
+  "dir": [
+   -0.488,
+   -0.831,
+   0.268
+  ],
+  "size": 0.5,
+  "src": "estimate, tape wound round the wires",
+  "by": "itself"
+ },
+ "wire.door_clip.1.panel": {
+  "a": "door_shell",
+  "b": "wire_loom_door_clips",
+  "type": "plug",
+  "at": [
+   69.14,
+   102.606,
+   -8.776
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.1.strap": {
+  "a": "wire_loom_door_clips",
+  "b": "wire_loom_door",
+  "type": "clamp",
+  "at": [
+   70.318,
+   102.606,
+   -8.776
+  ],
+  "dir": [
+   -0.032,
+   0.998,
+   -0.055
+  ],
+  "size": 0.98,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.2.panel": {
+  "a": "door_shell",
+  "b": "wire_loom_door_clips",
+  "type": "plug",
+  "at": [
+   69.14,
+   124.142,
+   -15.071
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.2.strap": {
+  "a": "wire_loom_door_clips",
+  "b": "wire_loom_door",
+  "type": "clamp",
+  "at": [
+   70.249,
+   124.142,
+   -15.071
+  ],
+  "dir": [
+   0.0,
+   0.999,
+   -0.04
+  ],
+  "size": 0.89,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.3.panel": {
+  "a": "door_shell",
+  "b": "wire_loom_door_clips",
+  "type": "plug",
+  "at": [
+   69.14,
+   139.143,
+   -14.879
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.3.strap": {
+  "a": "wire_loom_door_clips",
+  "b": "wire_loom_door",
+  "type": "clamp",
+  "at": [
+   70.233,
+   139.143,
+   -14.879
+  ],
+  "dir": [
+   -0.0,
+   0.999,
+   -0.05
+  ],
+  "size": 1.16,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.4.panel": {
+  "a": "door_shell",
+  "b": "wire_loom_door_clips",
+  "type": "plug",
+  "at": [
+   69.14,
+   160.093,
+   -27.746
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.4.strap": {
+  "a": "wire_loom_door_clips",
+  "b": "wire_loom_door",
+  "type": "clamp",
+  "at": [
+   70.226,
+   160.093,
+   -27.746
+  ],
+  "dir": [
+   0.007,
+   1.0,
+   -0.008
+  ],
+  "size": 0.71,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.5.panel": {
+  "a": "door_shell",
+  "b": "wire_loom_door_clips",
+  "type": "plug",
+  "at": [
+   69.14,
+   153.287,
+   -8.079
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_clip.5.strap": {
+  "a": "wire_loom_door_clips",
+  "b": "wire_loom_door",
+  "type": "clamp",
+  "at": [
+   70.073,
+   153.287,
+   -8.079
+  ],
+  "dir": [
+   -0.03,
+   0.979,
+   0.201
+  ],
+  "size": 0.64,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.d_lock.a": {
+  "a": "door_grommet",
+  "b": "wire_d_lock",
+  "type": "plug",
+  "at": [
+   77.525,
+   73.319,
+   -17.047
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.25,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.d_lock.b": {
+  "a": "lock_actuator_plug",
+  "b": "wire_d_lock",
+  "type": "plug",
+  "at": [
+   71.085,
+   174.4,
+   -26.91
+  ],
+  "dir": [
+   -0.02,
+   -0.94,
+   -0.34
+  ],
+  "size": 0.22,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.23,
+    0.016,
+    -0.03
+   ]
+  ]
+ },
+ "wire.d_lock.x10": {
+  "a": "wire_x10",
+  "b": "wire_d_lock",
+  "type": "plug",
+  "at": [
+   77.525,
+   73.534,
+   -17.044
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.22,
+  "src": "manual 3613, through the door wiring boot",
+  "by": "itself"
+ },
+ "wire.loom_door.on.d_lock": {
+  "a": "wire_d_lock",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   70.554,
+   100.48,
+   -8.645
+  ],
+  "dir": [
+   -0.12,
+   0.992,
+   0.03
+  ],
+  "size": 0.22,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_door.tail.lock": {
+  "a": "lock_actuator_plug",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   70.97,
+   174.409,
+   -26.924
+  ],
+  "dir": [
+   -0.02,
+   -0.94,
+   -0.34
+  ],
+  "size": 0.66,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.d_key.a": {
+  "a": "door_grommet",
+  "b": "wire_d_key",
+  "type": "plug",
+  "at": [
+   77.05,
+   73.319,
+   -17.235
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.7,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.d_key.b": {
+  "a": "lock_key_switch_plug",
+  "b": "wire_d_key",
+  "type": "plug",
+  "at": [
+   69.545,
+   173.016,
+   1.089
+  ],
+  "dir": [
+   -0.0,
+   -0.994,
+   -0.11
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.19,
+    -0.003,
+    0.027
+   ]
+  ]
+ },
+ "wire.d_key.x10": {
+  "a": "wire_x10",
+  "b": "wire_d_key",
+  "type": "plug",
+  "at": [
+   77.05,
+   73.534,
+   -17.232
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, through the door wiring boot",
+  "by": "itself"
+ },
+ "wire.loom_door.on.d_key": {
+  "a": "wire_d_key",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   70.174,
+   100.473,
+   -8.835
+  ],
+  "dir": [
+   -0.12,
+   0.992,
+   0.03
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_door.tail.key": {
+  "a": "lock_key_switch_plug",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   69.64,
+   173.015,
+   1.102
+  ],
+  "dir": [
+   -0.0,
+   -0.994,
+   -0.11
+  ],
+  "size": 0.54,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.d_lock_switch.a": {
+  "a": "door_grommet",
+  "b": "wire_d_lock_switch",
+  "type": "plug",
+  "at": [
+   77.1,
+   73.319,
+   -17.445
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    0.6,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ "wire.d_lock_switch.b": {
+  "a": "lock_switch",
+  "b": "wire_d_lock_switch",
+  "type": "plug",
+  "at": [
+   67.836,
+   99.038,
+   -11.474
+  ],
+  "dir": [
+   0.269,
+   -0.618,
+   0.738
+  ],
+  "size": 0.18,
+  "src": "manual 3613, place estimate",
+  "by": "itself",
+  "bolts": [
+   [
+    -0.152,
+    0.018,
+    0.071
+   ]
+  ]
+ },
+ "wire.d_lock_switch.x10": {
+  "a": "wire_x10",
+  "b": "wire_d_lock_switch",
+  "type": "plug",
+  "at": [
+   77.1,
+   73.534,
+   -17.442
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "manual 3613, through the door wiring boot",
+  "by": "itself"
+ },
+ "wire.loom_door.on.d_lock_switch": {
+  "a": "wire_d_lock_switch",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   70.369,
+   100.44,
+   -8.882
+  ],
+  "dir": [
+   -0.12,
+   0.992,
+   0.03
+  ],
+  "size": 0.18,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.loom_door.tail.switch": {
+  "a": "lock_switch",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   67.76,
+   99.047,
+   -11.439
+  ],
+  "dir": [
+   0.269,
+   -0.618,
+   0.738
+  ],
+  "size": 0.46,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "wire.door_screen.d_lock_switch": {
+  "a": "door_screen",
+  "b": "wire_d_lock_switch",
+  "type": "plug",
+  "at": [
+   68.754,
+   107.055,
+   -14.81
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.18,
+  "src": "estimate, slit in the screen",
+  "by": "rests"
+ },
+ "wire.door_screen.loom_door": {
+  "a": "door_screen",
+  "b": "wire_loom_door",
+  "type": "plug",
+  "at": [
+   68.754,
+   107.055,
+   -14.81
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.4,
+  "src": "estimate, slit in the screen",
+  "by": "rests"
+ }
+}

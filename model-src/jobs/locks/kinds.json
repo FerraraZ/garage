@@ -1,0 +1,15 @@
+{
+ "solid": [
+  "lock_actuator", "lock_actuator_plug", "lock_bellcrank", "lock_fuel_opener", "lock_key_cylinder", "lock_key_switch", "lock_key_switch_plug", "lock_latch",
+  "lock_latch_claw", "lock_latch_pawl", "lock_module", "lock_module_bracket", "lock_module_plug", "lock_rod_bellcrank", "lock_rod_handle",
+  "lock_rod_key", "lock_striker", "lock_switch", "lock_trunk_actuator", "lock_trunk_actuator_plug", "lock_trunk_claw", "lock_trunk_key_cylinder",
+  "lock_trunk_latch", "lock_trunk_relay", "lock_trunk_relay_plug", "lock_trunk_rod", "lock_trunk_striker", "lock_trunk_trim"
+ ],
+ "fastener": [
+  "lock_bellcrank_nut", "lock_fuel_opener_nut", "lock_latch_screws", "lock_module_bracket_bolt", "lock_striker_screws", "lock_trunk_bolts", "lock_trunk_key_bolts",
+  "lock_trunk_striker_bolts", "lock_trunk_trim_fasteners"
+ ],
+ "soft": [
+  "lock_cable_lock", "lock_cable_open", "lock_fuel_cable", "lock_trunk_cable"
+ ]
+}

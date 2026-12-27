@@ -1,0 +1,9 @@
+{
+ "fresh_air_duct end b": "open mouth: this is where outside air enters",
+ "fresh_air_duct_resonator end b": "closed end of the resonator arm",
+ "oil_cooler tube end": "lower nipple of the oil cooler: its hose is left out, see left_out.json",
+ "catalytic_converter tube end": "rear flange: the exhaust goes on under the floor, outside this model",
+ "body tube end": "pressed holes and grommet seats of the firewall and cowl",
+ "frame_rail_left tube end": "pressed access holes and drain holes of the rail",
+ "frame_rail_right tube end": "pressed access holes and drain holes of the rail"
+}

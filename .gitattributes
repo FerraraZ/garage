@@ -1,0 +1,10 @@
+# 3D files are stored with Git LFS. Clones get small pointers; ./update.py models gets the real files (AGENTS.md)
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.glb.txt filter=lfs diff=lfs merge=lfs -text
+*.xz filter=lfs diff=lfs merge=lfs -text
+
+# written by a script
+data/joins.js linguist-generated
+
+# notes of the checks, one a line: two branches may both add some
+checks/known.json merge=union

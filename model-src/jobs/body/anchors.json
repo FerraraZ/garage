@@ -1,0 +1,2679 @@
+{
+ "body.pedal_bracket_studs.1": {
+  "a": "body",
+  "b": "pedal_bracket",
+  "type": "bore",
+  "on": "",
+  "at": [
+   59.57,
+   52.0,
+   -10.35
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 5434",
+  "by": [
+   "clutch_master_cylinder_nuts"
+  ]
+ },
+ "body.pedal_bracket_studs.2": {
+  "a": "body",
+  "b": "pedal_bracket",
+  "type": "bore",
+  "on": "",
+  "at": [
+   55.23,
+   52.0,
+   -14.05
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 5434",
+  "by": [
+   "clutch_master_cylinder_nuts"
+  ]
+ },
+ "beam.top.d": {
+  "a": "frame_rail_left",
+  "b": "bumper_beam",
+  "type": "face",
+  "at": [
+   43.31,
+   -51.73,
+   -26.93
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 4.13,
+  "src": "manual 3058",
+  "by": [
+   "bumper_beam_bolts"
+  ],
+  "on": ""
+ },
+ "beam.bottom.d": {
+  "a": "frame_rail_left",
+  "b": "bumper_beam",
+  "type": "face",
+  "at": [
+   43.31,
+   -51.73,
+   -34.15
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 4.13,
+  "src": "manual 3058",
+  "by": [
+   "bumper_beam_bolts"
+  ],
+  "on": ""
+ },
+ "beam_bolts.top.d": {
+  "a": "frame_rail_left",
+  "b": "bumper_beam_bolts",
+  "type": "thread",
+  "at": [
+   43.31,
+   -51.73,
+   -26.93
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.83,
+  "src": "manual 3058",
+  "by": "itself",
+  "on": ""
+ },
+ "beam_bolts.bottom.d": {
+  "a": "frame_rail_left",
+  "b": "bumper_beam_bolts",
+  "type": "thread",
+  "at": [
+   43.31,
+   -51.73,
+   -34.15
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.83,
+  "src": "manual 3058",
+  "by": "itself",
+  "on": ""
+ },
+ "bumper.ear.d": {
+  "a": "radiator_support",
+  "b": "front_bumper_cover",
+  "type": "face",
+  "at": [
+   32.12,
+   -46.58,
+   -17.65
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.27,
+  "src": "manual 3058",
+  "by": [
+   "bumper_ear_bolts"
+  ],
+  "on": ""
+ },
+ "bumper_ear_bolts.d": {
+  "a": "radiator_support",
+  "b": "bumper_ear_bolts",
+  "type": "thread",
+  "at": [
+   32.12,
+   -46.58,
+   -17.65
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.62,
+  "src": "manual 3058",
+  "by": "itself",
+  "on": ""
+ },
+ "beam.top.p": {
+  "a": "frame_rail_right",
+  "b": "bumper_beam",
+  "type": "face",
+  "at": [
+   -43.31,
+   -51.73,
+   -26.93
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 4.13,
+  "src": "manual 3058",
+  "by": [
+   "bumper_beam_bolts"
+  ],
+  "on": ""
+ },
+ "beam.bottom.p": {
+  "a": "frame_rail_right",
+  "b": "bumper_beam",
+  "type": "face",
+  "at": [
+   -43.31,
+   -51.73,
+   -34.15
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 4.13,
+  "src": "manual 3058",
+  "by": [
+   "bumper_beam_bolts"
+  ],
+  "on": ""
+ },
+ "beam_bolts.top.p": {
+  "a": "frame_rail_right",
+  "b": "bumper_beam_bolts",
+  "type": "thread",
+  "at": [
+   -43.31,
+   -51.73,
+   -26.93
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.83,
+  "src": "manual 3058",
+  "by": "itself",
+  "on": ""
+ },
+ "beam_bolts.bottom.p": {
+  "a": "frame_rail_right",
+  "b": "bumper_beam_bolts",
+  "type": "thread",
+  "at": [
+   -43.31,
+   -51.73,
+   -34.15
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.83,
+  "src": "manual 3058",
+  "by": "itself",
+  "on": ""
+ },
+ "bumper.ear.p": {
+  "a": "radiator_support",
+  "b": "front_bumper_cover",
+  "type": "face",
+  "at": [
+   -32.12,
+   -46.58,
+   -17.65
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.27,
+  "src": "manual 3058",
+  "by": [
+   "bumper_ear_bolts"
+  ],
+  "on": ""
+ },
+ "bumper_ear_bolts.p": {
+  "a": "radiator_support",
+  "b": "bumper_ear_bolts",
+  "type": "thread",
+  "at": [
+   -32.12,
+   -46.58,
+   -17.65
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.62,
+  "src": "manual 3058",
+  "by": "itself",
+  "on": ""
+ },
+ "beam_bolts.top.d.seat": {
+  "a": "bumper_beam",
+  "b": "bumper_beam_bolts",
+  "type": "rest",
+  "at": [
+   43.31,
+   -51.73,
+   -26.52
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.24,
+  "src": "manual 3058",
+  "by": "rests",
+  "on": ""
+ },
+ "beam_bolts.top.p.seat": {
+  "a": "bumper_beam",
+  "b": "bumper_beam_bolts",
+  "type": "rest",
+  "at": [
+   -43.31,
+   -51.73,
+   -26.52
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.24,
+  "src": "manual 3058",
+  "by": "rests",
+  "on": ""
+ },
+ "beam_bolts.bottom.d.seat": {
+  "a": "bumper_beam",
+  "b": "bumper_beam_bolts",
+  "type": "rest",
+  "at": [
+   43.31,
+   -51.73,
+   -34.57
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.24,
+  "src": "manual 3058",
+  "by": "rests",
+  "on": ""
+ },
+ "beam_bolts.bottom.p.seat": {
+  "a": "bumper_beam",
+  "b": "bumper_beam_bolts",
+  "type": "rest",
+  "at": [
+   -43.31,
+   -51.73,
+   -34.57
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.24,
+  "src": "manual 3058",
+  "by": "rests",
+  "on": ""
+ },
+ "bumper_ear_bolts.d.seat": {
+  "a": "front_bumper_cover",
+  "b": "bumper_ear_bolts",
+  "type": "rest",
+  "at": [
+   32.12,
+   -46.58,
+   -17.34
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.24,
+  "src": "manual 3058",
+  "by": "rests",
+  "on": ""
+ },
+ "bumper_ear_bolts.p.seat": {
+  "a": "front_bumper_cover",
+  "b": "bumper_ear_bolts",
+  "type": "rest",
+  "at": [
+   -32.12,
+   -46.58,
+   -17.34
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.24,
+  "src": "manual 3058",
+  "by": "rests",
+  "on": ""
+ },
+ "hood_hinges.d": {
+  "a": "cowl",
+  "b": "hood_hinges",
+  "type": "face",
+  "at": [
+   58.0,
+   74.7,
+   0.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 6.6,
+  "src": "estimate",
+  "by": [
+   "hood_hinge_bolts"
+  ],
+  "on": ""
+ },
+ "hood_hinges.p": {
+  "a": "cowl",
+  "b": "hood_hinges",
+  "type": "face",
+  "at": [
+   -58.0,
+   74.7,
+   0.0
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 6.6,
+  "src": "estimate",
+  "by": [
+   "hood_hinge_bolts"
+  ],
+  "on": ""
+ },
+ "hood_hinge_bolts.foot1.d": {
+  "a": "cowl",
+  "b": "hood_hinge_bolts",
+  "type": "thread",
+  "at": [
+   58.0,
+   71.7,
+   0.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.84,
+  "src": "manual 681126041",
+  "by": "itself",
+  "on": ""
+ },
+ "hood_hinge_bolts.foot1.p": {
+  "a": "cowl",
+  "b": "hood_hinge_bolts",
+  "type": "thread",
+  "at": [
+   -58.0,
+   71.7,
+   0.0
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.84,
+  "src": "manual 681126041",
+  "by": "itself",
+  "on": ""
+ },
+ "hood_hinge_bolts.foot2.d": {
+  "a": "cowl",
+  "b": "hood_hinge_bolts",
+  "type": "thread",
+  "at": [
+   58.0,
+   77.7,
+   0.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.84,
+  "src": "manual 681126041",
+  "by": "itself",
+  "on": ""
+ },
+ "hood_hinge_bolts.foot2.p": {
+  "a": "cowl",
+  "b": "hood_hinge_bolts",
+  "type": "thread",
+  "at": [
+   -58.0,
+   77.7,
+   0.0
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.84,
+  "src": "manual 681126041",
+  "by": "itself",
+  "on": ""
+ },
+ "hood_bumpers.rest.d": {
+  "a": "radiator_support",
+  "b": "hood_bumpers",
+  "type": "rest",
+  "at": [
+   54.5,
+   -20.8,
+   -6.3
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.7,
+  "src": "estimate",
+  "by": "rests",
+  "on": ""
+ },
+ "hood_bumpers.rest.p": {
+  "a": "radiator_support",
+  "b": "hood_bumpers",
+  "type": "rest",
+  "at": [
+   -54.5,
+   -20.8,
+   -6.3
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.7,
+  "src": "estimate",
+  "by": "rests",
+  "on": ""
+ },
+ "front_fender.top.1": {
+  "a": "radiator_support",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   61.927,
+   -21.9,
+   -9.855
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.top.1.passenger": {
+  "a": "radiator_support",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -61.927,
+   -21.9,
+   -9.855
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.1": {
+  "a": "radiator_support",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   61.927,
+   -21.9,
+   -9.855
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.1.passenger": {
+  "a": "radiator_support",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -61.927,
+   -21.9,
+   -9.855
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.top.2": {
+  "a": "inner_fender_left",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   63.55,
+   12.3,
+   0.95
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.top.2.passenger": {
+  "a": "inner_fender_right",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -63.55,
+   12.3,
+   0.95
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.2": {
+  "a": "inner_fender_left",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   63.55,
+   12.3,
+   0.95
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.2.passenger": {
+  "a": "inner_fender_right",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -63.55,
+   12.3,
+   0.95
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.top.3": {
+  "a": "inner_fender_left",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   64.03,
+   40.0,
+   2.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.top.3.passenger": {
+  "a": "inner_fender_right",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -64.03,
+   40.0,
+   2.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.3": {
+  "a": "inner_fender_left",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   64.03,
+   40.0,
+   2.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.3.passenger": {
+  "a": "inner_fender_right",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -64.03,
+   40.0,
+   2.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.top.4": {
+  "a": "cowl",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   65.252,
+   76.86,
+   1.8
+  ],
+  "dir": [
+   -0.0,
+   -0.0,
+   1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.top.4.passenger": {
+  "a": "cowl",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -65.252,
+   76.86,
+   1.8
+  ],
+  "dir": [
+   0.0,
+   -0.0,
+   1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.4": {
+  "a": "cowl",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   65.252,
+   76.86,
+   1.8
+  ],
+  "dir": [
+   -0.0,
+   -0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.4.passenger": {
+  "a": "cowl",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -65.252,
+   76.86,
+   1.8
+  ],
+  "dir": [
+   0.0,
+   -0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.rear": {
+  "a": "front_pillar_left",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   77.041,
+   79.05,
+   -3.942
+  ],
+  "dir": [
+   0.265,
+   0.949,
+   -0.171
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.rear.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -77.041,
+   79.05,
+   -3.942
+  ],
+  "dir": [
+   -0.265,
+   0.949,
+   -0.171
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.5": {
+  "a": "front_pillar_left",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   77.041,
+   79.05,
+   -3.942
+  ],
+  "dir": [
+   0.265,
+   0.949,
+   -0.171
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.5.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -77.041,
+   79.05,
+   -3.942
+  ],
+  "dir": [
+   -0.265,
+   0.949,
+   -0.171
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.front.1": {
+  "a": "radiator_support",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   69.473,
+   -22.71,
+   -20.012
+  ],
+  "dir": [
+   0.852,
+   -0.524,
+   -0.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.front.1.passenger": {
+  "a": "radiator_support",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -69.473,
+   -22.71,
+   -20.012
+  ],
+  "dir": [
+   -0.852,
+   -0.524,
+   -0.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.6": {
+  "a": "radiator_support",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   69.473,
+   -22.71,
+   -20.012
+  ],
+  "dir": [
+   0.852,
+   -0.524,
+   -0.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.6.passenger": {
+  "a": "radiator_support",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -69.473,
+   -22.71,
+   -20.012
+  ],
+  "dir": [
+   -0.852,
+   -0.524,
+   -0.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.front.2": {
+  "a": "radiator_support",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   73.045,
+   -13.05,
+   -19.842
+  ],
+  "dir": [
+   0.909,
+   -0.418,
+   -0.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.front.2.passenger": {
+  "a": "radiator_support",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -73.045,
+   -13.05,
+   -19.842
+  ],
+  "dir": [
+   -0.909,
+   -0.418,
+   -0.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.7": {
+  "a": "radiator_support",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   73.045,
+   -13.05,
+   -19.842
+  ],
+  "dir": [
+   0.909,
+   -0.418,
+   -0.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.7.passenger": {
+  "a": "radiator_support",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -73.045,
+   -13.05,
+   -19.842
+  ],
+  "dir": [
+   -0.909,
+   -0.418,
+   -0.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.low.1": {
+  "a": "front_pillar_left",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   72.036,
+   63.9,
+   -56.219
+  ],
+  "dir": [
+   0.0,
+   0.016,
+   -1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.low.1.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -72.036,
+   63.9,
+   -56.219
+  ],
+  "dir": [
+   -0.0,
+   0.016,
+   -1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.8": {
+  "a": "front_pillar_left",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   72.036,
+   63.9,
+   -56.219
+  ],
+  "dir": [
+   0.0,
+   0.016,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.8.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -72.036,
+   63.9,
+   -56.219
+  ],
+  "dir": [
+   -0.0,
+   0.016,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.low.2": {
+  "a": "front_pillar_left",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   72.778,
+   80.39,
+   -56.021
+  ],
+  "dir": [
+   0.0,
+   0.014,
+   -1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender.low.2.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -72.778,
+   80.39,
+   -56.021
+  ],
+  "dir": [
+   -0.0,
+   0.014,
+   -1.0
+  ],
+  "size": 1.6,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_bolts"
+  ],
+  "on": ""
+ },
+ "front_fender_bolts.9": {
+  "a": "front_pillar_left",
+  "b": "front_fender_bolts",
+  "type": "thread",
+  "at": [
+   72.778,
+   80.39,
+   -56.021
+  ],
+  "dir": [
+   0.0,
+   0.014,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_bolts.9.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_bolts_r",
+  "type": "thread",
+  "at": [
+   -72.778,
+   80.39,
+   -56.021
+  ],
+  "dir": [
+   -0.0,
+   0.014,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender.nut": {
+  "a": "front_pillar_left",
+  "b": "front_fender",
+  "type": "face",
+  "at": [
+   80.787,
+   77.49,
+   -21.408
+  ],
+  "dir": [
+   -0.015,
+   -0.999,
+   -0.033
+  ],
+  "size": 1.8,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_nut"
+  ],
+  "on": ""
+ },
+ "front_fender.nut.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_r",
+  "type": "face",
+  "at": [
+   -80.787,
+   77.49,
+   -21.408
+  ],
+  "dir": [
+   0.015,
+   -0.999,
+   -0.033
+  ],
+  "size": 1.8,
+  "src": "manual 684739605",
+  "by": [
+   "front_fender_nut"
+  ],
+  "on": ""
+ },
+ "front_fender_nut.1": {
+  "a": "front_pillar_left",
+  "b": "front_fender_nut",
+  "type": "thread",
+  "at": [
+   80.787,
+   77.49,
+   -21.408
+  ],
+  "dir": [
+   -0.015,
+   -0.999,
+   -0.033
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "front_fender_nut.1.passenger": {
+  "a": "front_pillar_right",
+  "b": "front_fender_nut_r",
+  "type": "thread",
+  "at": [
+   -80.787,
+   77.49,
+   -21.408
+  ],
+  "dir": [
+   0.015,
+   -0.999,
+   -0.033
+  ],
+  "size": 0.6,
+  "src": "manual 684739605",
+  "by": "itself",
+  "on": ""
+ },
+ "side_step_clips.low1": {
+  "a": "front_pillar_left",
+  "b": "side_step_clips",
+  "type": "plug",
+  "at": [
+   71.44,
+   71.9,
+   -58.33
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.7,
+  "src": "manual 667208711",
+  "by": "itself",
+  "on": ""
+ },
+ "side_step_clips.low1.passenger": {
+  "a": "front_pillar_right",
+  "b": "side_step_clips_r",
+  "type": "plug",
+  "at": [
+   -71.44,
+   71.9,
+   -58.33
+  ],
+  "dir": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.7,
+  "src": "manual 667208711",
+  "by": "itself",
+  "on": ""
+ },
+ "side_step_fasteners.front": {
+  "a": "front_pillar_left",
+  "b": "side_step_fasteners",
+  "type": "plug",
+  "at": [
+   70.68,
+   57.6,
+   -58.23
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "manual 667208711",
+  "by": "itself",
+  "on": ""
+ },
+ "side_step_fasteners.front.passenger": {
+  "a": "front_pillar_right",
+  "b": "side_step_fasteners_r",
+  "type": "plug",
+  "at": [
+   -70.68,
+   57.6,
+   -58.23
+  ],
+  "dir": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "manual 667208711",
+  "by": "itself",
+  "on": ""
+ },
+ "windshield_frame.foot.d": {
+  "a": "cowl",
+  "b": "windshield_frame",
+  "type": "weld",
+  "at": [
+   68.56,
+   88.31,
+   2.33
+  ],
+  "dir": [
+   0.231,
+   -0.749,
+   -0.621
+  ],
+  "size": 6,
+  "src": "photo",
+  "by": "weld",
+  "on": ""
+ },
+ "windshield_frame.foot.p": {
+  "a": "cowl",
+  "b": "windshield_frame",
+  "type": "weld",
+  "at": [
+   -68.56,
+   88.31,
+   2.33
+  ],
+  "dir": [
+   -0.231,
+   -0.749,
+   -0.621
+  ],
+  "size": 6,
+  "src": "photo",
+  "by": "weld",
+  "on": ""
+ },
+ "windshield_spacers.d": {
+  "a": "cowl",
+  "b": "windshield_spacers",
+  "type": "plug",
+  "at": [
+   44.77,
+   79.24,
+   4.26
+  ],
+  "dir": [
+   0.265,
+   -0.541,
+   0.798
+  ],
+  "size": 0.6,
+  "src": "manual 776090688",
+  "by": "itself",
+  "on": ""
+ },
+ "windshield_spacers.p": {
+  "a": "cowl",
+  "b": "windshield_spacers",
+  "type": "plug",
+  "at": [
+   -44.77,
+   79.24,
+   4.26
+  ],
+  "dir": [
+   -0.265,
+   -0.541,
+   0.798
+  ],
+  "size": 0.6,
+  "src": "manual 776090688",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.1": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   -59.75,
+   83.14,
+   4.45
+  ],
+  "dir": [
+   -0.198,
+   -0.159,
+   0.967
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.1": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   -59.68,
+   83.2,
+   4.11
+  ],
+  "dir": [
+   -0.198,
+   -0.159,
+   0.967
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.2": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   -44.06,
+   72.63,
+   5.6
+  ],
+  "dir": [
+   0.051,
+   0.159,
+   0.986
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.2": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   -44.08,
+   72.57,
+   5.26
+  ],
+  "dir": [
+   0.051,
+   0.159,
+   0.986
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.3": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   -27.01,
+   67.64,
+   5.49
+  ],
+  "dir": [
+   0.005,
+   0.0,
+   1.0
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.3": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   -27.01,
+   67.64,
+   5.14
+  ],
+  "dir": [
+   0.005,
+   0.0,
+   1.0
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.4": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   -4.97,
+   64.95,
+   5.84
+  ],
+  "dir": [
+   -0.02,
+   -0.082,
+   0.996
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.4": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   -4.97,
+   64.98,
+   5.49
+  ],
+  "dir": [
+   -0.02,
+   -0.082,
+   0.996
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.5": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   16.96,
+   65.97,
+   5.57
+  ],
+  "dir": [
+   0.031,
+   -0.078,
+   0.996
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.5": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   16.95,
+   66.0,
+   5.22
+  ],
+  "dir": [
+   0.031,
+   -0.078,
+   0.996
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.6": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   35.05,
+   69.59,
+   5.57
+  ],
+  "dir": [
+   -0.039,
+   0.091,
+   0.995
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.6": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   35.06,
+   69.56,
+   5.22
+  ],
+  "dir": [
+   -0.039,
+   0.091,
+   0.995
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "cowl_grille.7": {
+  "a": "cowl",
+  "b": "cowl_grille",
+  "type": "face",
+  "at": [
+   59.75,
+   83.14,
+   4.45
+  ],
+  "dir": [
+   0.198,
+   -0.159,
+   0.967
+  ],
+  "size": 2.2,
+  "src": "manual 671928588",
+  "by": [
+   "cowl_grille_screws"
+  ],
+  "on": ""
+ },
+ "cowl_grille_screws.7": {
+  "a": "cowl",
+  "b": "cowl_grille_screws",
+  "type": "thread",
+  "at": [
+   59.68,
+   83.2,
+   4.11
+  ],
+  "dir": [
+   0.198,
+   -0.159,
+   0.967
+  ],
+  "size": 0.44,
+  "src": "manual 671928588",
+  "by": "itself",
+  "on": ""
+ },
+ "wiper_arms.p": {
+  "a": "cowl",
+  "b": "wiper_arms",
+  "type": "bore",
+  "at": [
+   -9.97,
+   65.39,
+   6.0
+  ],
+  "dir": [
+   -0.03,
+   -0.087,
+   0.996
+  ],
+  "size": 1.1,
+  "src": "photo p3, p12",
+  "by": "itself",
+  "on": ""
+ },
+ "wiper_arms.d": {
+  "a": "cowl",
+  "b": "wiper_arms",
+  "type": "bore",
+  "at": [
+   50.03,
+   75.14,
+   5.7
+  ],
+  "dir": [
+   -0.032,
+   0.156,
+   0.987
+  ],
+  "size": 1.1,
+  "src": "photo p3, p12",
+  "by": "itself",
+  "on": ""
+ },
+ "shell_grommet_pillar_r": {
+  "a": "front_pillar_right",
+  "b": "door_grommet_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -77.4,
+   76.0,
+   -17.22
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.0,
+   2.6
+  ],
+  "src": "estimate",
+  "by": "itself",
+  "open": false
+ },
+ "shell_pillar_hinge_upper_r": {
+  "a": "front_pillar_right",
+  "b": "door_hinge_upper_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -74.6,
+   76.0,
+   -9.62
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   4.0,
+   5.8
+  ],
+  "src": "estimate",
+  "by": [
+   "door_hinge_bolts_r"
+  ],
+  "open": false
+ },
+ "shell_pillar_bolts_upper_r": {
+  "a": "front_pillar_right",
+  "b": "door_hinge_bolts_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -75.55,
+   76.0,
+   -7.87
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.66,
+  "src": "estimate",
+  "by": [
+   "door_hinge_bolts_r"
+  ],
+  "open": false
+ },
+ "shell_pillar_hinge_lower_r": {
+  "a": "front_pillar_right",
+  "b": "door_hinge_lower_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -74.6,
+   76.0,
+   -33.62
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   4.0,
+   5.8
+  ],
+  "src": "estimate",
+  "by": [
+   "door_hinge_bolts_r"
+  ],
+  "open": false
+ },
+ "shell_pillar_bolts_lower_r": {
+  "a": "front_pillar_right",
+  "b": "door_hinge_bolts_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -75.55,
+   76.0,
+   -31.87
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.66,
+  "src": "estimate",
+  "by": [
+   "door_hinge_bolts_r"
+  ],
+  "open": false
+ },
+ "shell_pillar_check_r": {
+  "a": "front_pillar_right",
+  "b": "door_check_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -78.4,
+   76.0,
+   -22.62
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": [
+   1.5,
+   3.8
+  ],
+  "src": "estimate",
+  "by": [
+   "door_check_bolts_r"
+  ],
+  "open": false
+ },
+ "shell_pillar_check_bolts_r": {
+  "a": "front_pillar_right",
+  "b": "door_check_bolts_r",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -78.4,
+   76.0,
+   -21.17
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.56,
+  "src": "estimate",
+  "by": "itself",
+  "open": false
+ },
+ "bars.front_bracket_r": {
+  "a": "frame_rail_right",
+  "b": "front_stabilizer_bracket_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -37.9,
+   -12.2,
+   -42.8
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": [
+   4,
+   8.0
+  ],
+  "src": "estimate (chassis)",
+  "by": [
+   "front_stabilizer_bracket_bolts_r"
+  ],
+  "open": false,
+  "bolts": [
+   [
+    0,
+    -2.5,
+    0
+   ],
+   [
+    0,
+    2.5,
+    0
+   ]
+  ],
+  "bolt": 0.8
+ },
+ "front_shock_mount.tower_r": {
+  "a": "strut_tower_right",
+  "b": "front_shock_mount_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -49.0,
+   20.7,
+   -13.9
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 11.0,
+  "src": "manual 5079",
+  "by": [
+   "front_shock_top_nuts_r"
+  ],
+  "open": false,
+  "bolts": [
+   [
+    3.9,
+    -3.9,
+    0.0
+   ],
+   [
+    -3.9,
+    3.9,
+    0.0
+   ]
+  ],
+  "bolt": 1.0
+ },
+ "front_abs_sensor_r.body": {
+  "a": "inner_fender_right",
+  "b": "front_abs_sensor_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -52.7,
+   32.4,
+   -28.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.68,
+  "src": "estimate (chassis)",
+  "by": "itself"
+ },
+ "under_lines.clip.toe": {
+  "a": "body",
+  "b": "under_line_clips",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -23.5,
+   59.5,
+   -47.1178
+  ],
+  "dir": [
+   0.0,
+   -0.8561,
+   -0.5168
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "under_lines.clip.floor": {
+  "a": "body",
+  "b": "under_line_clips",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -21.5,
+   72.0,
+   -55.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "body.pcm.1": {
+  "a": "body",
+  "b": "pcm_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   66.5,
+   54.0,
+   -22.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "body.pcm.2": {
+  "a": "body",
+  "b": "pcm_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   66.5,
+   54.0,
+   -25.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "body.pcm.3": {
+  "a": "body",
+  "b": "pcm_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   53.0,
+   54.0,
+   -24.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_plug_hole.left": {
+  "a": "front_pillar_left",
+  "b": "wire_front_loom",
+  "type": "bore",
+  "on": "",
+  "at": [
+   69.3,
+   66.3,
+   -16.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 3.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "wire.door_plug_hole.right": {
+  "a": "front_pillar_right",
+  "b": "wire_front_loom_r",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -69.3,
+   66.3,
+   -16.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 3.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "dash.crossbar_thread_l.1": {
+  "a": "front_pillar_left",
+  "b": "dash_crossbar",
+  "type": "thread",
+  "on": "",
+  "at": [
+   69.3,
+   73.7,
+   -11.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual p. 3116, two bolts at each end; place estimated",
+  "by": "itself"
+ },
+ "dash.crossbar_thread_l.2": {
+  "a": "front_pillar_left",
+  "b": "dash_crossbar",
+  "type": "thread",
+  "on": "",
+  "at": [
+   69.3,
+   73.7,
+   -8.0
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual p. 3116, two bolts at each end; place estimated",
+  "by": "itself"
+ },
+ "dash.crossbar_thread_r.1": {
+  "a": "front_pillar_right",
+  "b": "dash_crossbar",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -69.3,
+   73.7,
+   -11.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual p. 3116, two bolts at each end; place estimated",
+  "by": "itself"
+ },
+ "dash.crossbar_thread_r.2": {
+  "a": "front_pillar_right",
+  "b": "dash_crossbar",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -69.3,
+   73.7,
+   -8.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual p. 3116, two bolts at each end; place estimated",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.1": {
+  "a": "radiator_support",
+  "b": "front_splash_shield",
+  "type": "face",
+  "on": "",
+  "at": [
+   69.6,
+   -14.0,
+   -18.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.1": {
+  "a": "radiator_support",
+  "b": "front_splash_shield_fasteners",
+  "type": "plug",
+  "on": "",
+  "at": [
+   69.6,
+   -14.0,
+   -18.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.2": {
+  "a": "frame_rail_left",
+  "b": "front_splash_shield",
+  "type": "face",
+  "on": "",
+  "at": [
+   46.4,
+   -22.4,
+   -34.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.2": {
+  "a": "frame_rail_left",
+  "b": "front_splash_shield_fasteners",
+  "type": "plug",
+  "on": "",
+  "at": [
+   46.4,
+   -22.4,
+   -34.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.3": {
+  "a": "frame_rail_left",
+  "b": "front_splash_shield",
+  "type": "face",
+  "on": "",
+  "at": [
+   46.4,
+   -18.9,
+   -34.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.3": {
+  "a": "frame_rail_left",
+  "b": "front_splash_shield_fasteners",
+  "type": "plug",
+  "on": "",
+  "at": [
+   46.4,
+   -18.9,
+   -34.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.1.passenger": {
+  "a": "radiator_support",
+  "b": "front_splash_shield_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -69.6,
+   -14.0,
+   -18.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners_r"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.1.passenger": {
+  "a": "radiator_support",
+  "b": "front_splash_shield_fasteners_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -69.6,
+   -14.0,
+   -18.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.2.passenger": {
+  "a": "frame_rail_right",
+  "b": "front_splash_shield_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -46.4,
+   -22.4,
+   -34.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners_r"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.2.passenger": {
+  "a": "frame_rail_right",
+  "b": "front_splash_shield_fasteners_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -46.4,
+   -22.4,
+   -34.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.3.passenger": {
+  "a": "frame_rail_right",
+  "b": "front_splash_shield_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -46.4,
+   -18.9,
+   -34.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners_r"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.3.passenger": {
+  "a": "frame_rail_right",
+  "b": "front_splash_shield_fasteners_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -46.4,
+   -18.9,
+   -34.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.4.passenger": {
+  "a": "radiator_support",
+  "b": "front_splash_shield_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -69.6,
+   -14.0,
+   -13.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners_r"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.4.passenger": {
+  "a": "radiator_support",
+  "b": "front_splash_shield_fasteners_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -69.6,
+   -14.0,
+   -13.0
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_splash_shield.inner.5.passenger": {
+  "a": "frame_rail_right",
+  "b": "front_splash_shield_r",
+  "type": "face",
+  "on": "",
+  "at": [
+   -46.4,
+   -15.4,
+   -34.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.8,
+  "src": "estimate",
+  "by": [
+   "front_splash_shield_fasteners_r"
+  ],
+  "open": false
+ },
+ "front_splash_shield_fasteners.inner.5.passenger": {
+  "a": "frame_rail_right",
+  "b": "front_splash_shield_fasteners_r",
+  "type": "plug",
+  "on": "",
+  "at": [
+   -46.4,
+   -15.4,
+   -34.5
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "radiator_support.hood_latch": {
+  "a": "radiator_support",
+  "b": "hood_latch",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   -42.0,
+   -18.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": [
+   12,
+   4
+  ],
+  "src": "estimate",
+  "by": [
+   "radiator_support_bolts"
+  ],
+  "open": false
+ },
+ "footwell.steering_shaft_boot": {
+  "a": "body",
+  "b": "steering_shaft_boot",
+  "type": "bore",
+  "on": "",
+  "at": [
+   34.4,
+   54,
+   -26.95
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 5.0,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "brake_booster.pedal_brake_hardware": {
+  "a": "brake_booster",
+  "b": "pedal_brake_hardware",
+  "type": "face",
+  "on": "",
+  "at": [
+   41.9,
+   56.4,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 3.4,
+  "src": "manual side view",
+  "open": false,
+  "by": "itself"
+ }
+}

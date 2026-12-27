@@ -1,0 +1,15 @@
+{
+ "solid": [
+  "mirror_actuator", "mirror_arm", "mirror_base", "mirror_base_gasket", "mirror_glass", "mirror_glass_holder", "mirror_housing", "mirror_pin_outer",
+  "mirror_pivot_plate", "mirror_switch", "mirror_switch_knob"
+ ],
+ "fastener": [
+  "mirror_actuator_screws", "mirror_pin_lower", "mirror_pivot_screw", "mirror_screw_front", "mirror_screw_rear"
+ ],
+ "soft": [
+  "mirror_cable", "mirror_connector", "mirror_door_connector", "mirror_switch_connector"
+ ],
+ "soft set": [
+  "mirror_head_wires"
+ ]
+}

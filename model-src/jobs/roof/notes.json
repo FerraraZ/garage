@@ -1,0 +1,369 @@
+{
+ "units": "cm, car axes: x driver side, y rearward, z up. *_app = app units (x, z, -y)/10. Driver side; passenger side is the mirror image (x -> -x, turning angles change sign with the mirrored axis)",
+ "handle": {
+  "hinge": [
+   44.7602,
+   139.7235,
+   37.6425
+  ],
+  "axis": [
+   0.9695,
+   0.0763,
+   -0.2327
+  ],
+  "open_deg": 125.0,
+  "hinge_app": [
+   4.476,
+   3.7643,
+   -13.9724
+  ],
+  "axis_app": [
+   0.9695,
+   -0.2327,
+   -0.0763
+  ],
+  "src": "estimate, swing as in the photos"
+ },
+ "latch_axes": {
+  "origin": [
+   44.9659,
+   137.4773,
+   37.7633
+  ],
+  "rearward": [
+   0.0251,
+   0.9144,
+   0.404
+  ],
+  "inboard": [
+   -0.9695,
+   -0.0763,
+   0.2327
+  ],
+  "up": [
+   0.2436,
+   -0.3976,
+   0.8846
+  ],
+  "note": "origin = cap screw on the upper face of the latch"
+ },
+ "nut_axis": {
+  "at": [
+   44.7009,
+   138.0243,
+   36.8387
+  ],
+  "dir": [
+   0.0251,
+   0.9144,
+   0.404
+  ]
+ },
+ "comes_off": [
+  {
+   "parts": [
+    "roof_latch_screws"
+   ],
+   "dir": [
+    -0.2436,
+    0.3976,
+    -0.8846
+   ],
+   "dir_app": [
+    -0.2436,
+    -0.8846,
+    -0.3976
+   ],
+   "how": "unscrew downward; all three heads are clear of the closed handle"
+  },
+  {
+   "parts": [
+    "roof_latch_base",
+    "roof_latch_handle",
+    "roof_latch_hook",
+    "roof_latch_nut",
+    "roof_latch_protector",
+    "roof_latch_lock",
+    "roof_latch_pins",
+    "roof_latch_spring",
+    "roof_cap",
+    "roof_cap_screw"
+   ],
+   "dir": [
+    -0.2436,
+    0.3976,
+    -0.8846
+   ],
+   "dir_app": [
+    -0.2436,
+    -0.8846,
+    -0.3976
+   ],
+   "how": "whole latch straight down off the bow. First release the hook and lift the front of the top: closed, the cap sits in the striker cup and can not drop"
+  },
+  {
+   "parts": [
+    "roof_cap_screw"
+   ],
+   "dir": [
+    0.2436,
+    -0.3976,
+    0.8846
+   ],
+   "dir_app": [
+    0.2436,
+    0.8846,
+    0.3976
+   ],
+   "how": "cap screw comes out of the upper face, only with the latch off the bow"
+  },
+  {
+   "parts": [
+    "roof_cap"
+   ],
+   "dir": [
+    0.0358,
+    -1.0138,
+    -0.1829
+   ],
+   "dir_app": [
+    0.0358,
+    -0.1829,
+    1.0138
+   ],
+   "how": "cap slides forward off the peg"
+  },
+  {
+   "parts": [
+    "roof_latch_protector"
+   ],
+   "dir": [
+    -0.2436,
+    0.3976,
+    -0.8846
+   ],
+   "dir_app": [
+    -0.2436,
+    -0.8846,
+    -0.3976
+   ],
+   "how": "clip pulls down off the nut, handle open"
+  },
+  {
+   "parts": [
+    "roof_striker_bolts"
+   ],
+   "dir": [
+    -0.2436,
+    0.3976,
+    -0.8846
+   ],
+   "dir_app": [
+    -0.2436,
+    -0.8846,
+    -0.3976
+   ],
+   "how": "unscrew downward"
+  },
+  {
+   "parts": [
+    "roof_striker"
+   ],
+   "dir": [
+    -0.2436,
+    0.3976,
+    -0.8846
+   ],
+   "dir_app": [
+    -0.2436,
+    -0.8846,
+    -0.3976
+   ],
+   "how": "down off the header"
+  }
+ ],
+ "open_pose": [
+  {
+   "what": "lock button pressed in: first",
+   "parts": [
+    "roof_latch_lock"
+   ],
+   "pivot": [
+    44.9838,
+    140.3616,
+    38.7833
+   ],
+   "axis": [
+    0.9695,
+    0.0763,
+    -0.2327
+   ],
+   "deg": 14.0,
+   "move": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "what": "main handle swings down and back",
+   "parts": [
+    "roof_latch_handle"
+   ],
+   "pivot": [
+    44.7602,
+    139.7235,
+    37.6425
+   ],
+   "axis": [
+    0.9695,
+    0.0763,
+    -0.2327
+   ],
+   "deg": 125.0,
+   "move": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "what": "hook, nut and protector follow the handle, off the striker",
+   "parts": [
+    "roof_latch_hook",
+    "roof_latch_nut",
+    "roof_latch_protector"
+   ],
+   "pivot": [
+    44.7581,
+    140.2046,
+    37.7915
+   ],
+   "axis": [
+    0.9695,
+    0.0763,
+    -0.2327
+   ],
+   "deg": 62.0,
+   "move": [
+    0.1043,
+    -0.8749,
+    0.1478
+   ]
+  },
+  {
+   "what": "hook spring follows the hook",
+   "parts": [
+    "roof_latch_spring"
+   ],
+   "pivot": [
+    43.4619,
+    136.7732,
+    37.0246
+   ],
+   "axis": [
+    0.9695,
+    0.0763,
+    -0.2327
+   ],
+   "deg": -24.1,
+   "move": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "open_pose_app": [
+  {
+   "what": "lock button pressed in: first",
+   "parts": [
+    "roof_latch_lock"
+   ],
+   "pivot": [
+    4.4984,
+    3.8783,
+    -14.0362
+   ],
+   "axis": [
+    0.9695,
+    -0.2327,
+    -0.0763
+   ],
+   "deg": 14.0,
+   "move": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "what": "main handle swings down and back",
+   "parts": [
+    "roof_latch_handle"
+   ],
+   "pivot": [
+    4.476,
+    3.7642,
+    -13.9724
+   ],
+   "axis": [
+    0.9695,
+    -0.2327,
+    -0.0763
+   ],
+   "deg": 125.0,
+   "move": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "what": "hook, nut and protector follow the handle, off the striker",
+   "parts": [
+    "roof_latch_hook",
+    "roof_latch_nut",
+    "roof_latch_protector"
+   ],
+   "pivot": [
+    4.4758,
+    3.7792,
+    -14.0205
+   ],
+   "axis": [
+    0.9695,
+    -0.2327,
+    -0.0763
+   ],
+   "deg": 62.0,
+   "move": [
+    0.0104,
+    0.0148,
+    0.0875
+   ]
+  },
+  {
+   "what": "hook spring follows the hook",
+   "parts": [
+    "roof_latch_spring"
+   ],
+   "pivot": [
+    4.3462,
+    3.7025,
+    -13.6773
+   ],
+   "axis": [
+    0.9695,
+    -0.2327,
+    -0.0763
+   ],
+   "deg": -24.1,
+   "move": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  }
+ ]
+}

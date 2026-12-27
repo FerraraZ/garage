@@ -1,0 +1,34 @@
+{
+ "solid": [
+  "lamp_flasher", "lamp_flasher_bracket", "lamp_fog_relay", "lamp_fog_relay_bracket", "lamp_fog_switch", "lamp_head_relay", "lamp_high_brake_socket",
+  "lamp_low_rest_r", "lamp_marker_socket", "lamp_plate_light", "lamp_plate_relay", "lamp_plate_relay_bracket", "lamp_plate_socket",
+  "lamp_relay_bracket", "lamp_relay_cover", "lamp_reverse_switch", "lamp_tns_relay", "lamp_trunk_switch_body"
+ ],
+ "set": [
+  "lamp_tail_sockets"
+ ],
+ "fastener": [
+  "lamp_flasher_bracket_bolt", "lamp_fog_relay_bracket_bolt", "lamp_ground_left_bolt", "lamp_ground_rear_bolts", "lamp_ground_right_bolt",
+  "lamp_plate_relay_bracket_bolt", "lamp_relay_bracket_fasteners"
+ ],
+ "soft": [
+  "lamp_column_plug", "lamp_column_socket", "lamp_fender_grommet", "lamp_firewall_grommet", "lamp_flasher_ground", "lamp_flasher_plug",
+  "lamp_fog_coil", "lamp_fog_feed", "lamp_fog_ground_left", "lamp_fog_ground_right", "lamp_fog_left", "lamp_fog_plug", "lamp_fog_power",
+  "lamp_fog_relay_plug", "lamp_fog_right", "lamp_fog_switch_f", "lamp_fog_switch_i", "lamp_fog_switch_plug", "lamp_front_ground_left",
+  "lamp_front_ground_right", "lamp_ground_grommet", "lamp_ground_left", "lamp_ground_link", "lamp_ground_rear", "lamp_ground_right",
+  "lamp_hazard_feed", "lamp_hazard_ground", "lamp_hazard_plug", "lamp_hazard_switch_f", "lamp_hazard_switch_i", "lamp_head_feed", "lamp_head_feed_e",
+  "lamp_head_left", "lamp_head_power", "lamp_head_relay_plug", "lamp_head_right", "lamp_head_switch", "lamp_high_brake_plug", "lamp_high_plug",
+  "lamp_high_return", "lamp_high_sign_feed", "lamp_high_sign_return", "lamp_lid_grommet", "lamp_loom_cabin", "lamp_loom_dash", "lamp_loom_front_left",
+  "lamp_loom_front_right", "lamp_loom_lid", "lamp_loom_rear", "lamp_low_ground", "lamp_low_ground_right", "lamp_low_input", "lamp_low_plug",
+  "lamp_marker_plug", "lamp_park_left", "lamp_park_right", "lamp_plate_feed_f", "lamp_plate_feed_r", "lamp_plate_plug", "lamp_plate_power",
+  "lamp_plate_relay_plug", "lamp_quarter_grommet", "lamp_rear_ground_left", "lamp_rear_ground_right", "lamp_reverse_e", "lamp_reverse_feed_e",
+  "lamp_reverse_feed_f", "lamp_reverse_r", "lamp_reverse_switch_plug", "lamp_stop_f", "lamp_stop_feed", "lamp_stop_feed_e", "lamp_stop_r",
+  "lamp_switch_ground", "lamp_tail_f", "lamp_tail_plug", "lamp_tail_power", "lamp_tail_r", "lamp_tns_feed", "lamp_tns_feed_e", "lamp_tns_relay_plug",
+  "lamp_tns_switch", "lamp_trunk_switch", "lamp_trunk_switch_ground", "lamp_trunk_switch_plug", "lamp_turn_feed", "lamp_turn_key", "lamp_turn_left",
+  "lamp_turn_plug", "lamp_turn_rear_f", "lamp_turn_rear_left", "lamp_turn_rear_right", "lamp_turn_right", "lamp_turn_sign", "lamp_turn_switch",
+  "lamp_x17_e", "lamp_x17_rear"
+ ],
+ "clamp": [
+  "lamp_loom_cabin_clips", "lamp_loom_dash_clips", "lamp_loom_lid_clips", "lamp_loom_rear_clips"
+ ]
+}

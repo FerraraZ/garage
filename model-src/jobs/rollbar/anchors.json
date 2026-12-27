@@ -1,0 +1,1112 @@
+{
+ "rollbar.front_plate": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   60.8,
+   200.476,
+   -28.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 3,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_front_bolts"
+  ],
+  "open": false
+ },
+ "rollbar.front_plate_r": {
+  "a": "rear_quarter_inner_right",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   -60.8,
+   200.476,
+   -28.4
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 3,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_front_bolts_r"
+  ],
+  "open": false
+ },
+ "rollbar.rear_plate": {
+  "a": "rear_wheelhouse_left",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   48.796,
+   226.799,
+   -18.322
+  ],
+  "dir": [
+   -0.075,
+   -0.045,
+   0.996
+  ],
+  "size": 2.5,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_rear_bolts"
+  ],
+  "open": false
+ },
+ "rollbar.rear_plate_r": {
+  "a": "rear_wheelhouse_right",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   -48.796,
+   226.799,
+   -18.322
+  ],
+  "dir": [
+   0.075,
+   -0.045,
+   0.996
+  ],
+  "size": 2.5,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_rear_bolts_r"
+  ],
+  "open": false
+ },
+ "rollbar.upper_plate": {
+  "a": "rollbar_tower_spacer",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   60.5,
+   209.9,
+   8.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.2,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_tower_bolt"
+  ],
+  "open": false
+ },
+ "rollbar.upper_plate_r": {
+  "a": "rollbar_tower_spacer_r",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   -60.5,
+   209.9,
+   8.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.2,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_tower_bolt_r"
+  ],
+  "open": false
+ },
+ "rollbar.reel_plate": {
+  "a": "belt_retractor",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   65.776,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_reel_bolt"
+  ],
+  "open": false
+ },
+ "rollbar.reel_plate_r": {
+  "a": "belt_retractor_r",
+  "b": "rollbar",
+  "type": "face",
+  "at": [
+   -65.776,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_reel_bolt_r"
+  ],
+  "open": false
+ },
+ "rollbar_tower_spacer.tower": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_tower_spacer",
+  "type": "face",
+  "at": [
+   60.5,
+   209.9,
+   6.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.2,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_tower_bolt"
+  ],
+  "open": false
+ },
+ "rollbar_tower_bolt.tower": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_tower_bolt",
+  "type": "thread",
+  "at": [
+   60.5,
+   209.9,
+   6.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.1,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_tower_bolt.plate": {
+  "a": "rollbar",
+  "b": "rollbar_tower_bolt",
+  "type": "face",
+  "at": [
+   60.5,
+   209.9,
+   8.676
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.9,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_tower_bolt.plate_r": {
+  "a": "rollbar",
+  "b": "rollbar_tower_bolt_r",
+  "type": "face",
+  "at": [
+   -60.5,
+   209.9,
+   8.676
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.9,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_tower_bolt.spacer": {
+  "a": "rollbar_tower_spacer",
+  "b": "rollbar_tower_bolt",
+  "type": "bore",
+  "at": [
+   60.5,
+   209.9,
+   7.7
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.2,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_tower_cap.bolt": {
+  "a": "rollbar_tower_bolt",
+  "b": "rollbar_tower_cap",
+  "type": "face",
+  "at": [
+   60.5,
+   209.9,
+   8.816
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.9,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_reel_bolt.pillar": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_reel_bolt",
+  "type": "thread",
+  "at": [
+   66.05,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.1,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_reel_bolt.plate": {
+  "a": "rollbar",
+  "b": "rollbar_reel_bolt",
+  "type": "face",
+  "at": [
+   65.3,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.4,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_reel_bolt.plate_r": {
+  "a": "rollbar",
+  "b": "rollbar_reel_bolt_r",
+  "type": "face",
+  "at": [
+   -65.3,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.4,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_reel_bolt.reel": {
+  "a": "belt_retractor",
+  "b": "rollbar_reel_bolt",
+  "type": "bore",
+  "at": [
+   65.826,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_front_bolts.plate": {
+  "a": "rollbar",
+  "b": "rollbar_front_bolts",
+  "type": "face",
+  "at": [
+   58.6,
+   200.0,
+   -28.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 2,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_front_bolts.plate_r": {
+  "a": "rollbar",
+  "b": "rollbar_front_bolts_r",
+  "type": "face",
+  "at": [
+   -58.6,
+   200.0,
+   -28.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 2,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_front_bolts.panel": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_front_bolts",
+  "type": "thread",
+  "at": [
+   58.6,
+   200.476,
+   -28.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.95,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_front_backup.panel": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_front_backup",
+  "type": "face",
+  "at": [
+   60.8,
+   200.78,
+   -28.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 3,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_front_bolts",
+   "rollbar_front_nuts"
+  ],
+  "open": false
+ },
+ "rollbar_front_bolts.backup": {
+  "a": "rollbar_front_backup",
+  "b": "rollbar_front_bolts",
+  "type": "bore",
+  "at": [
+   58.6,
+   200.93,
+   -28.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_front_nuts.backup": {
+  "a": "rollbar_front_backup",
+  "b": "rollbar_front_nuts",
+  "type": "face",
+  "at": [
+   58.6,
+   201.08,
+   -28.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.9,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_front_nuts.bolts": {
+  "a": "rollbar_front_bolts",
+  "b": "rollbar_front_nuts",
+  "type": "thread",
+  "at": [
+   58.6,
+   201.38,
+   -28.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.95,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_rear_bolts.plate": {
+  "a": "rollbar",
+  "b": "rollbar_rear_bolts",
+  "type": "face",
+  "at": [
+   50.77,
+   222.382,
+   -17.895
+  ],
+  "dir": [
+   -0.075,
+   -0.045,
+   0.996
+  ],
+  "size": 2,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_rear_bolts.plate_r": {
+  "a": "rollbar",
+  "b": "rollbar_rear_bolts_r",
+  "type": "face",
+  "at": [
+   -50.77,
+   222.382,
+   -17.895
+  ],
+  "dir": [
+   0.075,
+   -0.045,
+   0.996
+  ],
+  "size": 2,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_rear_bolts.panel": {
+  "a": "rear_wheelhouse_left",
+  "b": "rollbar_rear_bolts",
+  "type": "thread",
+  "at": [
+   50.806,
+   222.404,
+   -18.369
+  ],
+  "dir": [
+   -0.075,
+   -0.045,
+   0.996
+  ],
+  "size": 0.95,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_rear_backup.panel": {
+  "a": "rear_wheelhouse_left",
+  "b": "rollbar_rear_backup",
+  "type": "face",
+  "at": [
+   48.814,
+   226.81,
+   -18.561
+  ],
+  "dir": [
+   0.075,
+   0.045,
+   -0.996
+  ],
+  "size": 2.5,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_rear_bolts",
+   "rollbar_rear_nuts"
+  ],
+  "open": false
+ },
+ "rollbar_rear_bolts.backup": {
+  "a": "rollbar_rear_backup",
+  "b": "rollbar_rear_bolts",
+  "type": "bore",
+  "at": [
+   50.835,
+   222.421,
+   -18.757
+  ],
+  "dir": [
+   -0.075,
+   -0.045,
+   0.996
+  ],
+  "size": 1,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_rear_nuts.backup": {
+  "a": "rollbar_rear_backup",
+  "b": "rollbar_rear_nuts",
+  "type": "face",
+  "at": [
+   50.846,
+   222.428,
+   -18.907
+  ],
+  "dir": [
+   0.075,
+   0.045,
+   -0.996
+  ],
+  "size": 1.9,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_rear_nuts.bolts": {
+  "a": "rollbar_rear_bolts",
+  "b": "rollbar_rear_nuts",
+  "type": "thread",
+  "at": [
+   50.868,
+   222.441,
+   -19.206
+  ],
+  "dir": [
+   0.075,
+   0.045,
+   -0.996
+  ],
+  "size": 0.95,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_padding.tube": {
+  "a": "rollbar",
+  "b": "rollbar_padding",
+  "type": "face",
+  "at": [
+   0.0,
+   198.0,
+   40.005
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 3,
+  "src": "estimate",
+  "by": "itself",
+  "note": "a split foam sleeve: it grips the tube by itself",
+  "open": false
+ },
+ "rollbar_guide_bolt.plate": {
+  "a": "rollbar",
+  "b": "rollbar_guide_bolt",
+  "type": "thread",
+  "at": [
+   46.8,
+   205.3,
+   8.438
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.4,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_guide_bolt.plate_r": {
+  "a": "rollbar",
+  "b": "rollbar_guide_bolt_r",
+  "type": "thread",
+  "at": [
+   -46.8,
+   205.3,
+   8.438
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.4,
+  "src": "manual, maker's install sheet",
+  "by": "itself"
+ },
+ "rollbar_belt_guide.plate": {
+  "a": "rollbar",
+  "b": "rollbar_belt_guide",
+  "type": "face",
+  "at": [
+   46.8,
+   205.3,
+   8.676
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.6,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_guide_bolt"
+  ],
+  "open": false
+ },
+ "rollbar_belt_guide.plate_r": {
+  "a": "rollbar",
+  "b": "rollbar_belt_guide_r",
+  "type": "face",
+  "at": [
+   -46.8,
+   205.3,
+   8.676
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.6,
+  "src": "manual, maker's install sheet",
+  "by": [
+   "rollbar_guide_bolt_r"
+  ],
+  "open": false
+ },
+ "rollbar_guide_bolt.guide": {
+  "a": "rollbar_belt_guide",
+  "b": "rollbar_guide_bolt",
+  "type": "face",
+  "at": [
+   46.8,
+   205.3,
+   9.066
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.2,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_guide_cap.bolt": {
+  "a": "rollbar_guide_bolt",
+  "b": "rollbar_guide_cap",
+  "type": "face",
+  "at": [
+   46.8,
+   205.3,
+   9.376
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 2.9,
+  "src": "manual, maker's install sheet",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_belt_webbing.lower": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_belt_webbing",
+  "type": "face",
+  "at": [
+   66.05,
+   197.4,
+   -28.1
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 3,
+  "src": "manual 4697, place estimate",
+  "by": [
+   "belt_lower_bolt"
+  ],
+  "note": "lower end plate of the belt"
+ },
+ "rollbar_belt_webbing.reel": {
+  "a": "belt_retractor",
+  "b": "rollbar_belt_webbing",
+  "type": "bore",
+  "at": [
+   60.5,
+   204.9,
+   -10
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   4.8,
+   0.12
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "mouth of the belt guide on the reel: slot 5.1 x .3 round the belt 4.8 x .12; the belt goes straight up"
+ },
+ "rollbar_belt_webbing.guide": {
+  "a": "rollbar_belt_guide",
+  "b": "rollbar_belt_webbing",
+  "type": "rest",
+  "at": [
+   46.8,
+   199.815,
+   11.066
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   4.4,
+   0.4
+  ],
+  "src": "estimate",
+  "by": "itself",
+  "note": "the flat belt lies on the top of the bar, straight above the reel"
+ },
+ "rollbar_belt_tongue.belt": {
+  "a": "rollbar_belt_tongue",
+  "b": "rollbar_belt_webbing",
+  "type": "rest",
+  "at": [
+   57.042,
+   192.834,
+   -8.616
+  ],
+  "dir": [
+   -0.538,
+   -0.029,
+   0.842
+  ],
+  "size": 4.8,
+  "src": "estimate",
+  "by": "itself",
+  "pads": [
+   [
+    -0.028,
+    1.878,
+    0.017
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.027,
+    -1.877,
+    -0.017
+   ]
+  ]
+ },
+ "rollbar_trim_front.clip_a1": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_trim_front",
+  "type": "plug",
+  "at": [
+   66.05,
+   195.5,
+   -12
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip"
+ },
+ "rollbar_trim_front.clip_a2": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_trim_front",
+  "type": "plug",
+  "at": [
+   66.05,
+   194.4,
+   -30.4
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip. z -40 is under the floor shelf (z -33.3)"
+ },
+ "rollbar_trim_front.pin_b1": {
+  "a": "sill_left",
+  "b": "rollbar_trim_front",
+  "type": "plug",
+  "at": [
+   66.7,
+   170.2,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin, goes through a hole in the end of the scuff plate. At y 181 the floor lies over the sill top"
+ },
+ "rollbar_trim_front.wall": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_trim_front",
+  "type": "face",
+  "at": [
+   66.05,
+   196,
+   -22.8
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   4,
+   3
+  ],
+  "src": "manual 4518",
+  "by": [
+   "trim_quarter_bolt",
+   "trim_quarter_fastener"
+  ],
+  "note": "flat back of the trim on the side wall. Moved down: at z -10 the trim already swings inboard to pass round the belt line ledge (x 57)"
+ },
+ "rollbar_trim_rear.pin_b2": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_trim_rear",
+  "type": "plug",
+  "at": [
+   60.5,
+   214.3,
+   6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin into the top plate"
+ },
+ "rollbar_trim_rear.screws": {
+  "a": "rear_quarter_inner_left",
+  "b": "rollbar_trim_rear",
+  "type": "face",
+  "at": [
+   55.55,
+   210.5,
+   0.74
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 2,
+  "src": "manual 4683",
+  "by": [
+   "trim_quarter_bolt",
+   "trim_quarter_fastener"
+  ],
+  "open": false
+ },
+ "rollbar_trim_rear.cover": {
+  "a": "rollbar_trim_rear",
+  "b": "trim_quarter_cover",
+  "type": "face",
+  "at": [
+   55,
+   213.4,
+   1
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   2.0,
+   3.4
+  ],
+  "src": "manual 4518 (cover), place estimate",
+  "by": "itself",
+  "note": "small cap over the bolt, 3.4 along y"
+ },
+ "rollbar_belt_bezel.trim": {
+  "a": "rollbar_trim_rear",
+  "b": "rollbar_belt_bezel",
+  "type": "face",
+  "at": [
+   60.5,
+   204.9,
+   6.9
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   8,
+   4
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "8 along x, 4 along y (the belt lies across the car here); hole in the trim x +-3.35, y +-1.4"
+ },
+ "rollbar_rear_mat.riser": {
+  "a": "rear_bulkhead",
+  "b": "rollbar_rear_mat",
+  "type": "face",
+  "at": [
+   0,
+   200.5,
+   -23.5
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": [
+   130,
+   18
+  ],
+  "src": "manual 4513, places estimate",
+  "by": [
+   "trim_rear_mat_fasteners"
+  ],
+  "note": "carpet on the wall behind the seats; below z -27 it reaches out to |x| 65.3"
+ },
+ "rollbar_tank_cover.lip": {
+  "a": "rear_bulkhead",
+  "b": "rollbar_tank_cover",
+  "type": "face",
+  "at": [
+   0.0,
+   202.3,
+   -14.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "fuel_tank_cover_bolts"
+  ],
+  "open": false,
+  "note": "lies on a lip welded under the edge of the shelf"
+ },
+ "rollbar_tank_cover.fuel_tank_cover_bolts": {
+  "a": "rollbar_tank_cover",
+  "b": "fuel_tank_cover_bolts",
+  "type": "face",
+  "at": [
+   24.0,
+   202.35,
+   -14.35
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself",
+  "open": false
+ },
+ "rollbar_tank_cover.rear_bulkhead_cover": {
+  "a": "rollbar_tank_cover",
+  "b": "rear_bulkhead_cover",
+  "type": "face",
+  "at": [
+   1.15,
+   204.35,
+   -15.05
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2,
+  "src": "estimate",
+  "by": [
+   "rear_bulkhead_cover_screws"
+  ]
+ }
+}

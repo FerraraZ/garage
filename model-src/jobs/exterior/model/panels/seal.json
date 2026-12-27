@@ -1,0 +1,56 @@
+{
+ "windshield_side_seal.low": {
+  "a": "windshield_frame",
+  "b": "windshield_side_seal",
+  "type": "face",
+  "at": [
+   67.31,
+   99.65,
+   9.33
+  ],
+  "dir": [
+   0.747,
+   0.543,
+   -0.383
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "windshield_side_seal.mid": {
+  "a": "windshield_frame",
+  "b": "windshield_side_seal",
+  "type": "face",
+  "at": [
+   63.07,
+   112.96,
+   19.5
+  ],
+  "dir": [
+   0.769,
+   0.531,
+   -0.357
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "windshield_side_seal.top": {
+  "a": "windshield_frame",
+  "b": "windshield_side_seal",
+  "type": "face",
+  "at": [
+   58.67,
+   129.53,
+   31.6
+  ],
+  "dir": [
+   0.868,
+   0.45,
+   -0.207
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ }
+}

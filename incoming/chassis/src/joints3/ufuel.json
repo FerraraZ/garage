@@ -1,0 +1,486 @@
+{
+ "underbody_pipe_clips.toe": {
+  "a": "body",
+  "b": "underbody_pipe_clips",
+  "type": "face",
+  "at": [
+   -23.0,
+   59.5,
+   -47.118
+  ],
+  "dir": [
+   0.0,
+   -0.856,
+   -0.517
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clip_bolts.toe": {
+  "a": "body",
+  "b": "underbody_pipe_clip_bolts",
+  "type": "thread",
+  "at": [
+   -23.5,
+   59.5,
+   -47.118
+  ],
+  "dir": [
+   0.0,
+   -0.856,
+   -0.517
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "underbody_fuel_pipe.toe": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_fuel_pipe",
+  "type": "clamp",
+  "at": [
+   -22.46,
+   58.644,
+   -47.635
+  ],
+  "dir": [
+   0.0,
+   -0.517,
+   0.856
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_vapor_pipe.toe": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_vapor_pipe",
+  "type": "clamp",
+  "at": [
+   -20.0,
+   58.644,
+   -47.635
+  ],
+  "dir": [
+   0.0,
+   -0.517,
+   0.856
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clips.floor": {
+  "a": "body",
+  "b": "underbody_pipe_clips",
+  "type": "face",
+  "at": [
+   -21.0,
+   72.0,
+   -55.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clip_bolts.floor": {
+  "a": "body",
+  "b": "underbody_pipe_clip_bolts",
+  "type": "thread",
+  "at": [
+   -21.5,
+   72.0,
+   -55.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "underbody_fuel_pipe.floor": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_fuel_pipe",
+  "type": "clamp",
+  "at": [
+   -22.46,
+   72.0,
+   -56.1
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_vapor_pipe.floor": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_vapor_pipe",
+  "type": "clamp",
+  "at": [
+   -19.3,
+   72.0,
+   -56.1
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clips.tunnel_1": {
+  "a": "rear_floor",
+  "b": "underbody_pipe_clips",
+  "type": "face",
+  "at": [
+   -24.95,
+   100.0,
+   -47.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clip_bolts.tunnel_1": {
+  "a": "rear_floor",
+  "b": "underbody_pipe_clip_bolts",
+  "type": "thread",
+  "at": [
+   -24.95,
+   100.0,
+   -46.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "underbody_fuel_pipe.tunnel_1": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_fuel_pipe",
+  "type": "clamp",
+  "at": [
+   -23.7,
+   100.0,
+   -49.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_vapor_pipe.tunnel_1": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_vapor_pipe",
+  "type": "clamp",
+  "at": [
+   -23.7,
+   100.0,
+   -51.3
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clips.tunnel_2": {
+  "a": "rear_floor",
+  "b": "underbody_pipe_clips",
+  "type": "face",
+  "at": [
+   -24.95,
+   128.0,
+   -47.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clip_bolts.tunnel_2": {
+  "a": "rear_floor",
+  "b": "underbody_pipe_clip_bolts",
+  "type": "thread",
+  "at": [
+   -24.95,
+   128.0,
+   -46.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "underbody_fuel_pipe.tunnel_2": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_fuel_pipe",
+  "type": "clamp",
+  "at": [
+   -23.7,
+   128.0,
+   -49.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_vapor_pipe.tunnel_2": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_vapor_pipe",
+  "type": "clamp",
+  "at": [
+   -23.7,
+   128.0,
+   -51.3
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clips.tunnel_3": {
+  "a": "rear_floor",
+  "b": "underbody_pipe_clips",
+  "type": "face",
+  "at": [
+   -24.95,
+   156.0,
+   -47.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_pipe_clip_bolts.tunnel_3": {
+  "a": "rear_floor",
+  "b": "underbody_pipe_clip_bolts",
+  "type": "thread",
+  "at": [
+   -24.95,
+   156.0,
+   -46.5
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "underbody_fuel_pipe.tunnel_3": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_fuel_pipe",
+  "type": "clamp",
+  "at": [
+   -23.7,
+   156.0,
+   -49.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_vapor_pipe.tunnel_3": {
+  "a": "underbody_pipe_clips",
+  "b": "underbody_vapor_pipe",
+  "type": "clamp",
+  "at": [
+   -23.7,
+   156.0,
+   -51.3
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": [
+   "underbody_pipe_clip_bolts"
+  ]
+ },
+ "underbody_fuel_pipe.bay_hose": {
+  "a": "fuel_feed_hose_rear_fittings",
+  "b": "underbody_fuel_pipe",
+  "type": "nipple",
+  "at": [
+   -29.586,
+   51.838,
+   -42.091
+  ],
+  "dir": [
+   0.041,
+   0.965,
+   -0.26
+  ],
+  "size": 0.8,
+  "src": "manual 260333549",
+  "by": "itself"
+ },
+ "underbody_vapor_hose.bay_pipe": {
+  "a": "canister_vapor_pipe",
+  "b": "underbody_vapor_hose",
+  "type": "nipple",
+  "at": [
+   -34.4,
+   50.102,
+   -39.934
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   -0.024
+  ],
+  "size": 1.4,
+  "src": "manual 445172214",
+  "by": [
+   "underbody_vapor_hose_clamps"
+  ]
+ },
+ "underbody_vapor_hose.pipe": {
+  "a": "underbody_vapor_pipe",
+  "b": "underbody_vapor_hose",
+  "type": "nipple",
+  "at": [
+   -31.908,
+   54.95,
+   -41.698
+  ],
+  "dir": [
+   -0.753,
+   -0.433,
+   0.496
+  ],
+  "size": 1.4,
+  "src": "manual 445172214",
+  "by": [
+   "underbody_vapor_hose_clamps"
+  ]
+ },
+ "underbody_vapor_hose_clamps.bay_pipe": {
+  "a": "underbody_vapor_hose",
+  "b": "underbody_vapor_hose_clamps",
+  "type": "clamp",
+  "at": [
+   -34.4,
+   50.425,
+   -39.952
+  ],
+  "dir": [
+   0.0,
+   0.998,
+   -0.055
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "underbody_vapor_hose_clamps.pipe": {
+  "a": "underbody_vapor_hose",
+  "b": "underbody_vapor_hose_clamps",
+  "type": "clamp",
+  "at": [
+   -32.435,
+   54.647,
+   -41.351
+  ],
+  "dir": [
+   0.753,
+   0.433,
+   -0.496
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ }
+}

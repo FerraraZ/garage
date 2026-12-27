@@ -1,0 +1,12 @@
+{
+ "solid": [
+  "conlock_key", "conlock_latch", "conlock_latch_base", "conlock_latch_spring", "conlock_lid_inner", "conlock_lid_outer", "conlock_lock_barrel",
+  "conlock_lock_body", "conlock_stay"
+ ],
+ "set": [
+  "conlock_cushions"
+ ],
+ "fastener": [
+  "conlock_hinge_pin", "conlock_latch_screw", "conlock_lock_pin", "conlock_lock_screws", "conlock_stay_screws"
+ ]
+}

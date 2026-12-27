@@ -1,0 +1,1234 @@
+{
+ "attach: NO SEAT | rear_drive_shaft.differential": [
+  1.68,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: NO SEAT | belt.tongue": [
+  1.61,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: NO SEAT | rvalance.1": [
+  1.06,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: NO SEAT | differential_cover.mount_driver": [
+  0.64,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: NO SEAT | trim_screw_cover:r": [
+  0.39,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | jack_front_frame": [
+  3.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | jack_rear_frame": [
+  3.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | bleed_bottle_front": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | bleed_bottle_rear": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | canister_vapor_pipe": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | chocks_front": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | chocks_rear": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | door_grease": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | door_regulator_upper_guide": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | jack_front_handle": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | jack_rear_handle": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | rear_valance": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | side_step_clips": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | stand_front": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | stand_rear": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: IN PIECES | door_grease": [
+  6.48,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: IN PIECES | pedal_brake_bracket": [
+  0.18,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: IN PIECES | door_grease_carrier": [
+  0.12,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: IN PIECES | pedal_brake": [
+  0.12,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | air_pipe_4": [
+  1.0,
+  "nothing holds it, to be fixed with its part"
+ ],
+ "attach: FLOATS | valve_cover_gasket": [
+  1.0,
+  "nothing holds it, to be fixed with its part"
+ ],
+ "attach: FLOATS | valve_cover_lettering": [
+  1.0,
+  "nothing holds it, to be fixed with its part"
+ ],
+ "attach: IN PIECES | air_pipe_4": [
+  0.47,
+  "part in pieces that do not touch, to be remodeled or joined"
+ ],
+ "attach: IN PIECES | exhaust_heat_shield": [
+  1.22,
+  "part in pieces that do not touch, to be remodeled or joined"
+ ],
+ "attach: IN PIECES | power_steering_adjuster": [
+  0.45,
+  "part in pieces that do not touch, to be remodeled or joined"
+ ],
+ "attach: IN PIECES | roof_latch_spring": [
+  1.83,
+  "part in pieces that do not touch, to be remodeled or joined"
+ ],
+ "attach: IN PIECES | roof_latch_spring_r": [
+  1.83,
+  "part in pieces that do not touch, to be remodeled or joined"
+ ],
+ "attach: IN PIECES | timing_backplate": [
+  22.03,
+  "part in pieces that do not touch, to be remodeled or joined"
+ ],
+ "attach: IN PIECES | valve_cover_gasket": [
+  5.08,
+  "really made of separate pieces"
+ ],
+ "attach: IN PIECES | valve_cover_lettering": [
+  0.65,
+  "really made of separate pieces"
+ ],
+ "attach: NOT HELD | air_bypass_valve": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | alternator_adjuster": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | alternator_pivot": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | alternator_pulley": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | cam_sprocket_exhaust": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | cam_sprocket_intake": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | cylinder_head": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | exhaust_heat_shield": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | exhaust_manifold": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | joint_pipe": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | power_steering_adjuster": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | power_steering_pulley": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | timing_backplate": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: NOT HELD | turbocharger": [
+  0.0,
+  "nobody has said what holds it (`by`)"
+ ],
+ "attach: POKES IN | ac_cooler_pipe_1.fittings.2": [
+  0.4,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | ac_cooler_pipe_1.fittings.3": [
+  0.34,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | ac_cooler_pipe_2.fittings.2": [
+  0.39,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | ac_cooler_pipe_2.fittings.3": [
+  0.39,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | body.brake_pipe_front_right_fittings": [
+  0.37,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | exhaust_manifold.exhaust_heat_shield.1": [
+  1.46,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | exhaust_manifold.exhaust_heat_shield.2": [
+  1.87,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | exhaust_manifold.exhaust_heat_shield.3": [
+  0.78,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | exhaust_manifold.exhaust_heat_shield.4": [
+  2.17,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | radiator.cap": [
+  0.95,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | rail.damper": [
+  0.55,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | turbocharger.turbo_coolant_in_fittings": [
+  1.04,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "attach: POKES IN | turbocharger.turbo_coolant_out_fittings": [
+  1.01,
+  "goes into its neighbour instead of meeting it, to be fixed with its part"
+ ],
+ "check: HIDDEN absHarness | abs_unit": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acCharge | ac_condenser": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acHigh | ac_compressor": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acLow | ac_compressor": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acLow | ac_cooler_pipe_2": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acPipe1 | ac_cooler_pipe_3": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acPipe2 | ac_flexible_hose_lo": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acPipe3 | ac_condenser": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN acPipe3 | ac_cooler_pipe_1": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN accelerator | body": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN airHose4 | turbocharger": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN airHose6 | charge_air_cooler": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN airHose7 | charge_air_cooler": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN brakePipeA | brake_pipe_joint": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN brakePipeB | brake_pipe_joint": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN brakePipeMC | brake_pipe_joint": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN crankSensorBody | crank_sensor_connector": [
+  0,
+  "back of the plug, a flat 5 mm end"
+ ],
+ "check: HIDDEN crankSensorBody+crankSensorBolt | crank_sensor_connector": [
+  0,
+  "back of the plug, a flat 5 mm end"
+ ],
+ "check: HIDDEN dipstickTube | dipstick": [
+  0,
+  "the plain end of the blade"
+ ],
+ "check: HIDDEN engineHarness | body": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN engineHarness | crank_sensor_connector": [
+  0,
+  "back of the plug, a flat 5 mm end"
+ ],
+ "check: HIDDEN engineHarness | ignition_coils": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN engineHarness | power_steering_pump": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN headlampHarness | xenon_igniter": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN heaterSupply | cylinder_head": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN psPressureHose | ps_pressure_pipe": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN psPressureHose | ps_pressure_pipe end b": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN psPressurePipe | ps_pressure_hose": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN psPressurePipe | ps_pressure_hose end a": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN psReturn | steering_gear": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN psSuction | power_steering_pump": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN purgeTankHose | purge_canister": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN throttleHoseOut | oil_cooler": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN turboOilOut | engine_block": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN turboOilOut | turbocharger": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN vaporHose | purge_canister": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN vtcsSupplyHose | intake_manifold": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN waterBypassPipe | water_inlet_o_ring": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN waterBypassPipe | water_inlet_pipe": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "check: HIDDEN waterPump+waterInlet+waterInletBolts+waterInletGasket+waterPumpSeal+waterInletRing | water_bypass_pipe end b": [
+  0,
+  "the socket has no hole, seen only when the part in it is hidden"
+ ],
+ "steps: BLOCKED | fitCapDriver 3: roofCapScrew": [
+  1.16,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | fitCapPassenger 3: roofCapScrewR": [
+  1.16,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | moveAcCompressor 2: acCompressor": [
+  4.19,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeAirPipe1 8: airPipe1": [
+  0.36,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeAltBelt 4: altBelt": [
+  1.32,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeFrontPulleys 3: crankPulley": [
+  2.5,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeHeatShield 4: heatShield": [
+  4.89,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeStrutBar 3: strutBar": [
+  3.94,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeTensioner 1: tensionerSpring": [
+  0.91,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeTensioner 2: tensioner": [
+  1.65,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: BLOCKED | removeTimingCovers 1: timingCoverUpper": [
+  0.56,
+  "moves through another part in the app, path to be fixed"
+ ],
+ "steps: LEFT HANGING | movePsPump 2: ps_pressure_pipe": [
+  0.0,
+  "its holder is taken off first in the app, step order to be fixed"
+ ],
+ "steps: LEFT HANGING | movePsPump 2: ps_pressure_pipe_fittings": [
+  0.0,
+  "its holder is taken off first in the app, step order to be fixed"
+ ],
+ "steps: LEFT HANGING | removeTimingBelt 9: crank_sprocket": [
+  0.0,
+  "its holder is taken off first in the app, step order to be fixed"
+ ],
+ "steps: LEFT HANGING | removeTimingBelt 9: crank_sprocket_key": [
+  0.0,
+  "its holder is taken off first in the app, step order to be fixed"
+ ],
+ "steps: LEFT HANGING | removeValveCover 5: pcv_valve": [
+  0.0,
+  "its holder is taken off first in the app, step order to be fixed"
+ ],
+ "steps: LEFT HANGING | removeWaterPump 4: water_bypass_pipe": [
+  0.0,
+  "its holder is taken off first in the app, step order to be fixed"
+ ],
+ "steps: NOT BACK | end: tape": [
+  0.0,
+  "comes off and is never put back"
+ ],
+ "steps: STILL ON | adjustLatch 3: roof_latch_protector": [
+  0.0,
+  "is taken off while a fastener still holds it"
+ ],
+ "steps: STILL ON | removeOilFilter 2: oil_filter": [
+  0.0,
+  "is taken off while a fastener still holds it"
+ ],
+ "steps: STILL ON | removeStrutBar 3: breather_pipe": [
+  0.0,
+  "is taken off while a fastener still holds it"
+ ],
+ "attach: NO SEAT | rear_drive_shaft.differential:r": [
+  1.68,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: NO SEAT | belt.tongue:r": [
+  1.55,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | bleed_bottle_front_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | bleed_bottle_rear_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | chocks_front_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | chocks_rear_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | door_grease_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | door_regulator_upper_guide_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | side_step_clips_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | stand_front_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | stand_rear_r": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: IN PIECES | door_grease_r": [
+  6.48,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: IN PIECES | door_grease_carrier_r": [
+  0.12,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: POKES IN | trim.scuff": [
+  1.4,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: POKES IN | trim.a_pillar": [
+  1.16,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: POKES IN | trim.header": [
+  1.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: POKES IN | trim.hbrake_opening": [
+  0.87,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: POKES IN | trim.header.striker_opening": [
+  0.57,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: POKES IN | switch.seat": [
+  0.42,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | badge_mx5.lid.passenger": [
+  61.08,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | cowl_caps.5.passenger": [
+  9.33,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | cowl_caps.6.passenger": [
+  7.43,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | door.frontguide.foot": [
+  4.75,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | jack_front_frame.jack_front_handle": [
+  3.4,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | jack_rear_frame.jack_rear_handle": [
+  3.4,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | propeller_shaft.gearbox": [
+  2.83,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | trim.scuff.clip_c": [
+  2.0,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | cluster.covers": [
+  1.75,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | door.guide.upper": [
+  0.7,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | front_fender.nut": [
+  0.43,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | front_fender.nut.passenger": [
+  0.43,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | rbumper.corner": [
+  0.32,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | roof.bow.top": [
+  0.17,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | dash.seam": [
+  0.12,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: JOINT OFF | trunk_hinge.lid.d": [
+  0.12,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | lamp_loom_cabin": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | lamp_loom_dash": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | lamp_loom_front_right": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | lamp_plate_feed_f": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | lamp_turn_key": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | pwr_loom_cabin": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | pwr_loom_engine": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | pwr_loom_rear": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: FLOATS | pwr_start_cluster": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: IN PIECES | lamp_ground_rear": [
+  1.41,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "attach: IN PIECES | lamp_fog_switch_f": [
+  0.7,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "attach: IN PIECES | pwr_alt_control_em": [
+  0.07,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "attach: IN PIECES | pwr_pcm_plug": [
+  0.06,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "steps: BLOCKED | removeTrunkLock 7: lock_trunk_latch": [
+  0.46,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_turn_rear_f": [
+  1.21,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_rear_f": [
+  1.18,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_start_sense": [
+  1.07,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_start_sense": [
+  1.06,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_feed": [
+  1.04,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_hazard_feed": [
+  1.0,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_start_key": [
+  0.94,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_start_key": [
+  0.93,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_sign": [
+  0.9,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_ground_link": [
+  0.88,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_high_return": [
+  0.85,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_key": [
+  0.82,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_tns_switch": [
+  0.82,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_reverse_feed_f": [
+  0.81,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_high_return": [
+  0.8,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_left": [
+  0.79,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_turn_key": [
+  0.78,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_stop_feed": [
+  0.77,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_coil": [
+  0.76,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_high_sign_feed": [
+  0.76,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_tns_switch": [
+  0.74,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_alt_control_em": [
+  0.74,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_power": [
+  0.73,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_alt_control_f": [
+  0.7,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_switch_i": [
+  0.69,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_engine.on.pwr_cable_fuse": [
+  0.69,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_engine.on.pwr_charge": [
+  0.68,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_front_ground_right": [
+  0.67,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.pwr_loom_rear.on.lamp_reverse_e": [
+  0.67,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_tns_switch": [
+  0.66,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_flasher_ground": [
+  0.65,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_high_sign_return": [
+  0.64,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_reverse_feed_f": [
+  0.64,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_charge_lamp_em": [
+  0.61,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_start_cluster": [
+  0.61,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_high_sign_feed": [
+  0.6,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_low_ground": [
+  0.57,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_battery.on.lamp_reverse_feed_e": [
+  0.57,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_alt_control_f": [
+  0.57,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_plate_power": [
+  0.57,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_stop_f": [
+  0.55,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_switch_ground": [
+  0.54,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_tail_f": [
+  0.54,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_switch": [
+  0.54,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_fog_power": [
+  0.54,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_left": [
+  0.53,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_trunk_switch_ground": [
+  0.53,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_turn_feed": [
+  0.53,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_head_feed": [
+  0.51,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_tns_feed": [
+  0.51,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_head_power": [
+  0.51,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_rear_ground_right": [
+  0.51,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_head_power": [
+  0.51,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.pwr_start_f": [
+  0.49,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_fog_feed": [
+  0.48,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_park_left": [
+  0.47,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_turn_rear_right": [
+  0.47,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_head_left": [
+  0.47,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_hazard_feed": [
+  0.47,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_feed": [
+  0.46,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_fog_right": [
+  0.46,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.pwr_loom_rear.on.lamp_reverse_feed_e": [
+  0.46,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_rear_ground_left": [
+  0.45,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_trunk_switch": [
+  0.43,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_lid.on.lamp_rear_ground_right": [
+  0.43,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_battery.on.pwr_cable_battery": [
+  0.43,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_hazard_switch_f": [
+  0.42,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_tail_power": [
+  0.42,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_engine.on.lamp_reverse_feed_e": [
+  0.42,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_head_left": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_switch_f": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_lid.on.lamp_stop_r": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_low_ground_right": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_head_right": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_park_right": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_turn_left": [
+  0.41,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_fog_ground_right": [
+  0.4,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_plate_feed_r": [
+  0.4,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_turn_right": [
+  0.39,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_start_f": [
+  0.39,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_reverse_r": [
+  0.39,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_start_cluster": [
+  0.39,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_tail_power": [
+  0.38,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_park_left": [
+  0.38,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_fog_left": [
+  0.36,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_fog_right": [
+  0.36,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_high_return": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_dash.on.lamp_turn_key": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_engine.on.lamp_tns_feed_e": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.lamp_fog_coil": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_alt_control_em": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_ground_link": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_engine.on.pwr_alt_control_e": [
+  0.35,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_fog_right": [
+  0.34,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_ground_link": [
+  0.34,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_plate_feed_f": [
+  0.34,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.lamp_turn_right": [
+  0.34,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_cabin.on.pwr_charge_lamp_f": [
+  0.34,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_right.on.lamp_ground_link": [
+  0.33,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_stop_r": [
+  0.33,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_lid.on.lamp_plate_power": [
+  0.33,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_fog_ground_left": [
+  0.3,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.pwr_loom_engine.on.pwr_start_e": [
+  0.3,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_turn_left": [
+  0.29,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | back.lamp_loom_rear.on.lamp_tail_r": [
+  0.27,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_charge_lamp_em": [
+  0.24,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | bay.lamp_loom_front_left.on.lamp_front_ground_left": [
+  0.24,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_dash.on.lamp_flasher_ground": [
+  0.24,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_dash.on.lamp_fog_switch_i": [
+  0.23,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.pwr_loom_cabin.on.pwr_charge_lamp_f": [
+  0.2,
+  "wires run inside their harness tape"
+ ],
+ "attach: POKES IN | cabin.lamp_loom_dash.on.lamp_hazard_ground": [
+  0.18,
+  "wires run inside their harness tape"
+ ],
+ "check: LOOSE | inner_fender_left": [
+  0.01,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "graph: DATA | circuit headLow/Driver’s side: wire_fuses is not joined to lamp_head_left": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit headLow/Driver’s side: headlamp_relay_harness is not joined to xenon_ballast": [
+  0.01,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "graph: DATA | circuit headLow/Driver’s side: xenon_igniter is not joined to headlamps": [
+  0.01,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "graph: DATA | circuit headLow/Passenger’s side: wire_fuses is not joined to lamp_head_right": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit headHigh/Driver’s side bulb: wire_fuses is not joined to lamp_head_left": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit headHigh/Passenger’s side bulb: wire_fuses is not joined to lamp_head_right": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit parking/Driver’s side parking light: wire_fuses is not joined to lamp_park_left": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit plate/Trunk shut, lights on: wire_fuses is not joined to lamp_park_left": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit plate/Trunk open: wire_fuse_room is not joined to lamp_plate_feed_f": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit turn/Ignition switch to the lever: wire_fuses is not joined to lamp_turn_feed": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit turn/Power for the flasher module: wire_fuses is not joined to lamp_hazard_feed": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit hazard/Power for the flasher module: wire_fuses is not joined to lamp_hazard_feed": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit reverse/Ignition switch to the transmission: wire_fuses is not joined to lamp_reverse_feed_f": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit fog/Headlight power to the relay coil: wire_fuses is not joined to lamp_head_left": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit fog/Driver’s side fog light: wire_fuses is not joined to lamp_fog_left": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit startCable/Back to the battery: gearbox is not joined to pwr_ground_battery_bolt": [
+  0.01,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "graph: DATA | circuit startKey/Bulb check while the starter runs: wire_fuses is not joined to pwr_start_cluster": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit mainPower/Key ON, first contact: wire_x03 is not joined to wire_fuse_block": [
+  0.01,
+  "fuses sit in the fuse block, the joint names the block"
+ ],
+ "graph: DATA | circuit batteryGround/Alternator: alternator is not joined to engine_block": [
+  0.01,
+  "small gap or hole, open since the light wiring went in, 26 Dec"
+ ],
+ "joints: NO JOINT | xenon_ballast_lead x xenon_igniter_lead_1": [
+  0.2,
+  "two xenon leads brush each other at the front harness"
+ ],
+ "attach: NO SEAT | trim_screw_cover": [
+  0.39,
+  "open after the move to the final places, 26 Dec"
+ ],
+ "attach: FLOATS | rear_spoiler": [
+  16.0,
+  "only the joint data is missing since wires no longer count as holding a part, 26 Dec"
+ ],
+ "attach: FLOATS | pedal_brake_bracket": [
+  3.0,
+  "only the joint data is missing since wires no longer count as holding a part, 26 Dec"
+ ],
+ "attach: FLOATS | lamp_low_rest_r": [
+  1.0,
+  "only the joint data is missing since wires no longer count as holding a part, 26 Dec"
+ ]
+}

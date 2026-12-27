@@ -1,0 +1,1677 @@
+{
+ "lines": [
+  {
+   "id": "bypass_hose",
+   "name": "Coolant bypass hose",
+   "number": "BP6D-15-261",
+   "carries": "engine coolant, thermostat housing to pump inlet",
+   "from": "coolant tee under the thermostat housing, large nipple pointing to the driver side",
+   "to": "upright nipple on the water pump inlet casting (water pump / water inlet pipe), just to the driver side of the water pump pulley, behind the outer belt",
+   "pages": [
+    1999,
+    6282,
+    6207,
+    6204,
+    6219
+   ],
+   "photos": [
+    "0216",
+    "0218",
+    "0217",
+    "0208",
+    "0222_042",
+    "0222_058",
+    "0222_065"
+   ],
+   "nodes": [
+    "bypass_hose (BH, line 169)",
+    "tape (line 175)",
+    "bypass_clamp_upper",
+    "bypass_clamp_lower"
+   ],
+   "verdict": "reshape",
+   "od": 1.86,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      5.5,
+      -6.7,
+      -22.55
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      11.4,
+      -3.95,
+      -32.6
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     4.35,
+     -6.7,
+     -22.15
+    ],
+    [
+     6.3,
+     -6.7,
+     -22.8
+    ],
+    [
+     8.2,
+     -6.8,
+     -23.2
+    ],
+    [
+     9.6,
+     -6.75,
+     -23.4
+    ],
+    [
+     10.8,
+     -6.3,
+     -23.4
+    ],
+    [
+     11.55,
+     -5.3,
+     -23.7
+    ],
+    [
+     11.6,
+     -4.3,
+     -24.7
+    ],
+    [
+     11.4,
+     -3.8,
+     -26.2
+    ],
+    [
+     11.3,
+     -3.75,
+     -28.0
+    ],
+    [
+     11.35,
+     -3.85,
+     -30.5
+    ],
+    [
+     11.4,
+     -4.0,
+     -33.6
+    ]
+   ],
+   "end_a": [
+    4.35,
+    -6.7,
+    -22.15
+   ],
+   "end_b": [
+    11.4,
+    -4.0,
+    -33.6
+   ],
+   "fittings": [
+    {
+     "on": "coolant_tee",
+     "at": [
+      4.35,
+      -6.7,
+      -22.15
+     ],
+     "dir": [
+      1,
+      0,
+      -0.35
+     ],
+     "d": 1.45,
+     "exists": true
+    },
+    {
+     "on": "water_inlet_pipe (new casting, joins water_pump)",
+     "at": [
+      11.4,
+      -3.95,
+      -33.2
+     ],
+     "dir": [
+      0,
+      0.05,
+      1
+     ],
+     "d": 1.45,
+     "exists": false
+    }
+   ],
+   "visible": "tee end, taped straight, tight hook, the drop behind the outer belt and the lower spring clamp are all visible. The nipple itself is hidden inside the hose end.",
+   "confidence": "seen",
+   "unsure": "Which casting carries the lower nipple (pump housing or the inlet pipe bolted to it) cannot be seen; they are bolted together there. The part number is the one the owner ordered (his notes and seller fitment list), not in the manual. The hook is a tight moulded bend, tighter than the 1.2x rule: about 0.65x OD, as in photo 0217."
+  },
+  {
+   "id": "throttle_body_hose_in",
+   "name": "Throttle body coolant hose (thermostat housing to throttle body)",
+   "number": "BP4W-13-682",
+   "carries": "engine coolant that warms the throttle body",
+   "from": "coolant tee, small nipple pointing down/forward to the passenger side",
+   "to": "throttle body, front coolant nipple on its underside",
+   "pages": [
+    2282,
+    1999,
+    6282
+   ],
+   "photos": [
+    "0216",
+    "0218",
+    "0224",
+    "0219_024"
+   ],
+   "nodes": [
+    "throttle_body_hose (TH, line 179)"
+   ],
+   "verdict": "reshape",
+   "od": 1.5,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      2.65,
+      -7.55,
+      -24.8
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -20.6,
+      0.0,
+      -14.6
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     3.15,
+     -7.0,
+     -23.4
+    ],
+    [
+     2.7,
+     -7.5,
+     -24.7
+    ],
+    [
+     1.2,
+     -8.7,
+     -25.5
+    ],
+    [
+     -1.5,
+     -10.1,
+     -25.2
+    ],
+    [
+     -4.0,
+     -10.8,
+     -25.0
+    ],
+    [
+     -7.0,
+     -11.0,
+     -25.1
+    ],
+    [
+     -10.0,
+     -10.6,
+     -25.7
+    ],
+    [
+     -13.0,
+     -9.9,
+     -26.4
+    ],
+    [
+     -16.2,
+     -8.6,
+     -26.5
+    ],
+    [
+     -18.6,
+     -6.6,
+     -24.6
+    ],
+    [
+     -19.8,
+     -4.4,
+     -21.0
+    ],
+    [
+     -20.2,
+     -2.4,
+     -17.4
+    ],
+    [
+     -20.6,
+     0.0,
+     -14.6
+    ],
+    [
+     -20.8,
+     2.0,
+     -13.0
+    ]
+   ],
+   "end_a": [
+    3.15,
+    -7.0,
+    -23.4
+   ],
+   "end_b": [
+    -20.8,
+    2.0,
+    -13.0
+   ],
+   "fittings": [
+    {
+     "on": "coolant_tee",
+     "at": [
+      3.15,
+      -7.0,
+      -23.4
+     ],
+     "dir": [
+      -0.25,
+      -0.3,
+      -1
+     ],
+     "d": 1.1,
+     "exists": true
+    },
+    {
+     "on": "throttle_body",
+     "at": [
+      -20.8,
+      2,
+      -13
+     ],
+     "dir": [
+      0,
+      -0.8,
+      -0.6
+     ],
+     "d": 1.1,
+     "exists": false
+    }
+   ],
+   "visible": "tee end to about x=-13 (runs in front of the water pump pulley, under the upper radiator hose); the climb to the throttle body is hidden behind the throttle elbow",
+   "confidence": "seen",
+   "unsure": "Manual page 2282 labels this throttle body hose TO THERMOSTAT CASE, so both ends are certain; the hidden last 12 cm is estimated. Part number from the owner's order, not in the manual."
+  },
+  {
+   "id": "throttle_body_hose_out",
+   "name": "Throttle body to oil cooler coolant hose",
+   "number": null,
+   "carries": "engine coolant",
+   "from": "throttle body, second coolant nipple on its underside (just outboard of the first)",
+   "to": "oil cooler upper nipple (cooler sits behind the oil filter, passenger side of the block)",
+   "pages": [
+    2282,
+    6304
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.5,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -23.6,
+      2.3,
+      -14.8
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      -16.9,
+      13.0,
+      -34
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -23.6,
+     2.4,
+     -12.9
+    ],
+    [
+     -23.6,
+     2.3,
+     -16.0
+    ],
+    [
+     -23.9,
+     2.4,
+     -20.0
+    ],
+    [
+     -24.4,
+     3.2,
+     -24.5
+    ],
+    [
+     -24.3,
+     5.4,
+     -28.0
+    ],
+    [
+     -22.6,
+     8.6,
+     -30.2
+    ],
+    [
+     -19.6,
+     11.4,
+     -31.4
+    ],
+    [
+     -17.2,
+     12.8,
+     -33.0
+    ],
+    [
+     -16.6,
+     13.2,
+     -35.0
+    ]
+   ],
+   "end_a": [
+    -23.6,
+    2.4,
+    -12.9
+   ],
+   "end_b": [
+    -16.6,
+    13.2,
+    -35.0
+   ],
+   "fittings": [
+    {
+     "on": "throttle_body",
+     "at": [
+      -23.6,
+      2.4,
+      -13.2
+     ],
+     "dir": [
+      0,
+      0,
+      -1
+     ],
+     "d": 1.1,
+     "exists": false
+    },
+    {
+     "on": "oil_cooler (new; stacked disc about 11 cm across on the block side at about x=-13,y=14,z=-38.5, axis x)",
+     "at": [
+      -16.6,
+      13.2,
+      -35.2
+     ],
+     "dir": [
+      0,
+      -0.2,
+      1
+     ],
+     "d": 1.1,
+     "exists": false
+    }
+   ],
+   "visible": "not visible in any photo",
+   "confidence": "manual",
+   "unsure": "Ends are from the manual (2282 TO OIL COOLER, 6304 hose 1). Route and cooler position are estimated."
+  },
+  {
+   "id": "oil_cooler_outlet_hose",
+   "name": "Oil cooler coolant hose (lower)",
+   "number": null,
+   "carries": "engine coolant",
+   "from": "oil cooler lower/front nipple",
+   "to": "engine end is not shown in the manual; drawn going down out of sight between block and subframe",
+   "pages": [
+    6304
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.5,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -18.2,
+      10.5,
+      -40.2
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     -17.6,
+     11.8,
+     -39.8
+    ],
+    [
+     -18.6,
+     9.5,
+     -40.6
+    ],
+    [
+     -19.0,
+     7.2,
+     -43.0
+    ],
+    [
+     -18.8,
+     6.4,
+     -47.0
+    ],
+    [
+     -18.4,
+     6.2,
+     -51.0
+    ],
+    [
+     -18.0,
+     6.2,
+     -56.0
+    ]
+   ],
+   "end_a": [
+    -17.6,
+    11.8,
+    -39.8
+   ],
+   "end_b": [
+    -18.0,
+    6.2,
+    -56.0
+   ],
+   "fittings": [
+    {
+     "on": "oil_cooler (new)",
+     "at": [
+      -17.6,
+      11.8,
+      -39.8
+     ],
+     "dir": [
+      -0.4,
+      -0.8,
+      -0.2
+     ],
+     "d": 1.1,
+     "exists": false
+    }
+   ],
+   "visible": "not visible in any photo",
+   "confidence": "estimate",
+   "unsure": "Page 6304 shows the hose and its cooler end only. Leave it out if every end must be certain. Nothing in the bay view depends on it."
+  },
+  {
+   "id": "upper_radiator_hose",
+   "name": "Upper radiator hose",
+   "number": "BP4W15186B",
+   "carries": "hot coolant, engine to radiator",
+   "from": "thermostat cover outlet",
+   "to": "radiator top tank inlet, passenger side",
+   "pages": [
+    6219,
+    1239,
+    1998
+   ],
+   "photos": [
+    "0223",
+    "0216",
+    "0218",
+    "0224"
+   ],
+   "nodes": [
+    "upper_radiator_hose (RH, line 183)"
+   ],
+   "verdict": "reshape",
+   "od": 4.6,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      -5.7,
+      -12.6,
+      -17.45
+     ],
+     "type": "worm"
+    },
+    {
+     "at": [
+      -26.1,
+      -20.8,
+      -17.15
+     ],
+     "type": "worm"
+    }
+   ],
+   "path": [
+    [
+     -4.5,
+     -12.4,
+     -17.5
+    ],
+    [
+     -7.3,
+     -12.9,
+     -17.4
+    ],
+    [
+     -10.7,
+     -13.6,
+     -17.0
+    ],
+    [
+     -14.1,
+     -14.1,
+     -16.4
+    ],
+    [
+     -17.9,
+     -13.5,
+     -15.9
+    ],
+    [
+     -21.6,
+     -13.2,
+     -15.5
+    ],
+    [
+     -24.2,
+     -14.8,
+     -15.7
+    ],
+    [
+     -25.6,
+     -17.6,
+     -16.3
+    ],
+    [
+     -26.2,
+     -21.0,
+     -17.2
+    ],
+    [
+     -26.3,
+     -23.8,
+     -17.9
+    ]
+   ],
+   "end_a": [
+    -4.5,
+    -12.4,
+    -17.5
+   ],
+   "end_b": [
+    -26.3,
+    -23.8,
+    -17.9
+   ],
+   "fittings": [
+    {
+     "on": "thermostat_cover",
+     "at": [
+      -4.5,
+      -12.4,
+      -17.5
+     ],
+     "dir": [
+      -1,
+      -0.2,
+      0.05
+     ],
+     "d": 4.1,
+     "exists": true
+    },
+    {
+     "on": "radiator",
+     "at": [
+      -26.3,
+      -23.8,
+      -17.9
+     ],
+     "dir": [
+      0,
+      0.95,
+      0.3
+     ],
+     "d": 3.9,
+     "exists": true
+    }
+   ],
+   "visible": "whole hose",
+   "confidence": "seen",
+   "unsure": "Only a small change: the engine half sits 0.5 to 1 cm higher than modelled. Raise the end of the thermostat cover outlet with it."
+  },
+  {
+   "id": "water_inlet_pipe",
+   "name": "Water inlet pipe",
+   "number": null,
+   "carries": "cool coolant into the water pump",
+   "from": "water pump housing, driver-side flange (gasket, 2 bolts)",
+   "to": "lower radiator hose, outlet pointing to the driver side below the power steering pump and above the A/C compressor",
+   "pages": [
+    6204,
+    6219
+   ],
+   "photos": [
+    "0208",
+    "0222_065"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 3.4,
+   "material": "cast",
+   "clamps": [],
+   "path": [
+    [
+     9.4,
+     -1.0,
+     -35.0
+    ],
+    [
+     11.6,
+     -1.8,
+     -35.8
+    ],
+    [
+     13.9,
+     -1.0,
+     -36.3
+    ],
+    [
+     15.2,
+     1.4,
+     -36.3
+    ],
+    [
+     15.5,
+     4.6,
+     -36.3
+    ],
+    [
+     15.7,
+     7.8,
+     -36.3
+    ],
+    [
+     17.0,
+     10.6,
+     -36.4
+    ],
+    [
+     19.6,
+     12.0,
+     -36.6
+    ],
+    [
+     22.2,
+     12.1,
+     -36.8
+    ]
+   ],
+   "end_a": [
+    9.4,
+    -1.0,
+    -35.0
+   ],
+   "end_b": [
+    22.2,
+    12.1,
+    -36.8
+   ],
+   "fittings": [
+    {
+     "on": "water_pump",
+     "at": [
+      9.4,
+      -1.0,
+      -35
+     ],
+     "dir": [
+      1,
+      -0.3,
+      -0.3
+     ],
+     "d": 4.2,
+     "exists": true
+    }
+   ],
+   "visible": "front part only, in shade below the outer belt (0208)",
+   "confidence": "manual",
+   "unsure": "Shape is from the 6204 and 6219 drawings; exact position estimated between the modelled pumps. Model as a rough casting with an upright 1.45 cm nipple at (11.4,-3.95,-33) for the bypass hose, an O-ring boss at about (15.6,8.4,-34.6) for the water bypass pipe, and a hose neck at the end."
+  },
+  {
+   "id": "lower_radiator_hose",
+   "name": "Lower radiator hose",
+   "number": "BP4W15185B",
+   "carries": "cooled coolant, radiator to engine",
+   "from": "water inlet pipe outlet",
+   "to": "radiator bottom tank outlet, driver side, rear face",
+   "pages": [
+    6219,
+    1239,
+    1998
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 4.2,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      22.0,
+      12.05,
+      -36.8
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      22.5,
+      -22.0,
+      -55.4
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     20.6,
+     12.0,
+     -36.7
+    ],
+    [
+     23.6,
+     12.1,
+     -37.0
+    ],
+    [
+     26.6,
+     11.3,
+     -37.8
+    ],
+    [
+     28.6,
+     8.6,
+     -39.2
+    ],
+    [
+     29.2,
+     4.0,
+     -41.2
+    ],
+    [
+     28.6,
+     -2.5,
+     -44.2
+    ],
+    [
+     27.2,
+     -8.5,
+     -48.2
+    ],
+    [
+     25.2,
+     -13.5,
+     -52.2
+    ],
+    [
+     23.4,
+     -17.6,
+     -54.6
+    ],
+    [
+     22.6,
+     -21.4,
+     -55.4
+    ],
+    [
+     22.4,
+     -24.6,
+     -55.4
+    ]
+   ],
+   "end_a": [
+    20.6,
+    12.0,
+    -36.7
+   ],
+   "end_b": [
+    22.4,
+    -24.6,
+    -55.4
+   ],
+   "fittings": [
+    {
+     "on": "water_inlet_pipe (new)",
+     "at": [
+      20.6,
+      12.0,
+      -36.7
+     ],
+     "dir": [
+      1,
+      0.05,
+      -0.1
+     ],
+     "d": 3.6,
+     "exists": false
+    },
+    {
+     "on": "radiator",
+     "at": [
+      22.4,
+      -24.2,
+      -55.4
+     ],
+     "dir": [
+      0,
+      1,
+      0
+     ],
+     "d": 3.6,
+     "exists": false
+    }
+   ],
+   "visible": "hidden in all photos (below the air hoses)",
+   "confidence": "manual",
+   "unsure": "Ends, driver-side placement and U-turn shape are from 6219; coordinates estimated. The tip should start 0.5 cm inside the tank. Keep the drain plug at x=27 clear."
+  },
+  {
+   "id": "heater_hose_supply",
+   "name": "Heater hose (engine to heater)",
+   "number": null,
+   "carries": "hot coolant to the heater core",
+   "from": "coolant outlet at the rear of the cylinder head",
+   "to": "heater core pipe at the firewall, inner of the two (nearer the engine)",
+   "pages": [
+    4896,
+    172
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses: second list entry in line 378 (C2 1560,180 to 1650,160)"
+   ],
+   "verdict": "new",
+   "od": 2.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      16.95,
+      53.6,
+      -7.9
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      11.0,
+      43,
+      -15.95
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     16.8,
+     55.6,
+     -7.6
+    ],
+    [
+     17.0,
+     53.0,
+     -8.0
+    ],
+    [
+     17.4,
+     49.2,
+     -9.0
+    ],
+    [
+     17.9,
+     46.6,
+     -10.6
+    ],
+    [
+     17.4,
+     44.6,
+     -13.0
+    ],
+    [
+     15.4,
+     43.4,
+     -15.0
+    ],
+    [
+     12.6,
+     43.0,
+     -15.8
+    ],
+    [
+     9.5,
+     43.0,
+     -16.0
+    ]
+   ],
+   "end_a": [
+    16.8,
+    55.6,
+    -7.6
+   ],
+   "end_b": [
+    9.5,
+    43.0,
+    -16.0
+   ],
+   "fittings": [
+    {
+     "on": "body (firewall grommet and heater core pipe)",
+     "at": [
+      16.8,
+      55.6,
+      -7.6
+     ],
+     "dir": [
+      0,
+      -1,
+      -0.1
+     ],
+     "d": 1.6,
+     "exists": false
+    },
+    {
+     "on": "engine_block (rear head coolant outlet, at about x=8..10,y=41..43,z=-16)",
+     "at": [
+      9.5,
+      43,
+      -16
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 1.6,
+     "exists": false
+    }
+   ],
+   "visible": "firewall clamp and first 9 cm, behind the strut bar, next to the dipstick",
+   "confidence": "seen",
+   "unsure": "path runs firewall to engine. Firewall end is seen. The engine end (rear of head) is from Atlas, not in this manual. Which of the two hoses is supply and which is return is inferred from routing."
+  },
+  {
+   "id": "heater_hose_return",
+   "name": "Heater hose (heater to heater return pipe)",
+   "number": null,
+   "carries": "coolant back from the heater core",
+   "from": "heater core pipe at the firewall, outer of the two (nearer the brake booster)",
+   "to": "rear end of the metal return pipe beside the engine, under air hose No. 3",
+   "pages": [
+    4896,
+    172
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses: second list entry in line 378"
+   ],
+   "verdict": "new",
+   "od": 2.4,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      22.1,
+      53.4,
+      -7.85
+     ],
+     "type": "spring"
+    },
+    {
+     "at": [
+      21.7,
+      34.3,
+      -14.85
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     22.1,
+     55.6,
+     -7.6
+    ],
+    [
+     22.1,
+     53.0,
+     -7.9
+    ],
+    [
+     22.4,
+     48.9,
+     -8.6
+    ],
+    [
+     24.0,
+     45.0,
+     -10.0
+    ],
+    [
+     25.3,
+     41.4,
+     -12.2
+    ],
+    [
+     25.7,
+     38.7,
+     -14.0
+    ],
+    [
+     25.1,
+     36.1,
+     -14.6
+    ],
+    [
+     23.2,
+     34.6,
+     -14.8
+    ],
+    [
+     20.8,
+     34.2,
+     -14.9
+    ]
+   ],
+   "end_a": [
+    22.1,
+    55.6,
+    -7.6
+   ],
+   "end_b": [
+    20.8,
+    34.2,
+    -14.9
+   ],
+   "fittings": [
+    {
+     "on": "body (firewall grommet and heater core pipe)",
+     "at": [
+      22.1,
+      55.6,
+      -7.6
+     ],
+     "dir": [
+      0,
+      -1,
+      -0.1
+     ],
+     "d": 1.6,
+     "exists": false
+    },
+    {
+     "on": "water_bypass_pipe (new)",
+     "at": [
+      20.8,
+      34.2,
+      -14.9
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 1.7,
+     "exists": false
+    }
+   ],
+   "visible": "firewall clamp and first 9 cm; after the strut bar the black hose curving inboard to a clamped fitting (pixels 1015,250 to 965,270) matches its continuation",
+   "confidence": "seen",
+   "unsure": "That the hose before and after the strut bar is the same one is inferred. Depth under the bar is estimated."
+  },
+  {
+   "id": "water_bypass_pipe",
+   "name": "Water bypass pipe (metal heater return pipe)",
+   "number": null,
+   "carries": "coolant from the heater back to the pump inlet",
+   "from": "heater return hose",
+   "to": "O-ring joint in the water inlet pipe",
+   "pages": [
+    6204
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.7,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     21.8,
+     34.3,
+     -14.7
+    ],
+    [
+     19.0,
+     34.2,
+     -15.6
+    ],
+    [
+     16.4,
+     33.6,
+     -18.0
+    ],
+    [
+     15.0,
+     32.0,
+     -22.0
+    ],
+    [
+     14.6,
+     29.8,
+     -27.0
+    ],
+    [
+     14.6,
+     27.0,
+     -31.0
+    ],
+    [
+     14.6,
+     22.0,
+     -32.6
+    ],
+    [
+     14.7,
+     14.0,
+     -32.8
+    ],
+    [
+     14.9,
+     10.4,
+     -33.6
+    ],
+    [
+     15.6,
+     8.4,
+     -35.4
+    ]
+   ],
+   "end_a": [
+    21.8,
+    34.3,
+    -14.7
+   ],
+   "end_b": [
+    15.6,
+    8.4,
+    -35.4
+   ],
+   "fittings": [
+    {
+     "on": "water_inlet_pipe (new)",
+     "at": [
+      15.6,
+      8.4,
+      -35.4
+     ],
+     "dir": [
+      -0.1,
+      0.3,
+      1
+     ],
+     "d": 1.7,
+     "exists": false
+    }
+   ],
+   "visible": "not visible",
+   "confidence": "estimate",
+   "unsure": "6204 shows the pipe name (item 3), the O-ring joint and its first bend, then cuts it off. That its other end takes the heater hose is from Atlas (heater return joins at the pump inlet); route along the exhaust side of the block is estimated."
+  },
+  {
+   "id": "turbo_coolant_in",
+   "name": "Turbo coolant feed pipe (coolant in)",
+   "number": "BP8J-13-530A",
+   "carries": "coolant to the turbo centre housing",
+   "from": "turbo centre housing, top banjo bolt",
+   "to": "boss on the exhaust side of the engine",
+   "pages": [
+    2008
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.6,
+   "material": "rubber",
+   "clamps": [
+    {
+     "at": [
+      14.2,
+      11.6,
+      -16.7
+     ],
+     "type": "spring"
+    }
+   ],
+   "path": [
+    [
+     19.0,
+     8.6,
+     -16.8
+    ],
+    [
+     18.4,
+     9.9,
+     -15.6
+    ],
+    [
+     16.8,
+     11.2,
+     -15.2
+    ],
+    [
+     15.0,
+     11.6,
+     -16.0
+    ],
+    [
+     13.6,
+     11.6,
+     -17.2
+    ],
+    [
+     12.2,
+     11.6,
+     -17.6
+    ]
+   ],
+   "end_a": [
+    19.0,
+    8.6,
+    -16.8
+   ],
+   "end_b": [
+    12.2,
+    11.6,
+    -17.6
+   ],
+   "fittings": [
+    {
+     "on": "turbocharger",
+     "at": [
+      19,
+      8.6,
+      -16.8
+     ],
+     "dir": [
+      0,
+      0.3,
+      1
+     ],
+     "d": 1.2,
+     "exists": false
+    },
+    {
+     "on": "engine_block",
+     "at": [
+      12.6,
+      11.6,
+      -17.5
+     ],
+     "dir": [
+      1,
+      0,
+      0.2
+     ],
+     "d": 1.2,
+     "exists": false
+    }
+   ],
+   "visible": "not visible (under the heat shield)",
+   "confidence": "estimate",
+   "unsure": "2008 draws a short bent pipe with a banjo on top of the turbo pointing to the engine; its other end is not shown. Atlas says its own engine end is a reconstruction. If the turbo model is moved, move this end with it. Number from Atlas (enthusiast source)."
+  },
+  {
+   "id": "turbo_coolant_out",
+   "name": "Engine coolant pipe (engine coolant out)",
+   "number": "BP8J-13-590B",
+   "carries": "coolant back from the turbo",
+   "from": "turbo centre housing, outboard side, banjo bolt (15.7-23.5 Nm)",
+   "to": "cylinder block, exhaust side, rear, banjo bolt",
+   "pages": [
+    2008,
+    2266
+   ],
+   "photos": [],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.2,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     23.6,
+     8.6,
+     -22.0
+    ],
+    [
+     25.0,
+     9.0,
+     -23.2
+    ],
+    [
+     25.4,
+     9.6,
+     -26.0
+    ],
+    [
+     24.6,
+     11.0,
+     -28.2
+    ],
+    [
+     22.4,
+     14.4,
+     -28.6
+    ],
+    [
+     19.4,
+     19.0,
+     -27.6
+    ],
+    [
+     16.4,
+     22.8,
+     -26.8
+    ],
+    [
+     12.4,
+     24.0,
+     -26.6
+    ]
+   ],
+   "end_a": [
+    23.6,
+    8.6,
+    -22.0
+   ],
+   "end_b": [
+    12.4,
+    24.0,
+    -26.6
+   ],
+   "fittings": [
+    {
+     "on": "turbocharger",
+     "at": [
+      23.6,
+      8.6,
+      -22
+     ],
+     "dir": [
+      1,
+      0.2,
+      0
+     ],
+     "d": 1.2,
+     "exists": false
+    },
+    {
+     "on": "engine_block",
+     "at": [
+      12.6,
+      24,
+      -26.6
+     ],
+     "dir": [
+      1,
+      0,
+      0
+     ],
+     "d": 1.2,
+     "exists": false
+    }
+   ],
+   "visible": "not visible (under the heat shield)",
+   "confidence": "manual",
+   "unsure": "Name, two banjo ends and U shape are from 2008. The drawing only points the second end toward the engine; the block position is from Atlas and estimated. Number from Atlas."
+  },
+  {
+   "id": "reservoir_hose",
+   "name": "Coolant reserve tank hose (radiator overflow)",
+   "number": null,
+   "carries": "coolant overflow to and from the reserve tank",
+   "from": "coolant reserve tank cap",
+   "to": "radiator filler neck nipple below the radiator cap",
+   "pages": [
+    6236,
+    6238
+   ],
+   "photos": [
+    "0223",
+    "0221_002"
+   ],
+   "nodes": [
+    "overflow_hose (line 337)",
+    "coolant_reservoir: rubber tube in line 434"
+   ],
+   "verdict": "reshape",
+   "od": 1.3,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     -60.4,
+     8.9,
+     -6.6
+    ],
+    [
+     -58.6,
+     8.7,
+     -5.6
+    ],
+    [
+     -55.3,
+     7.3,
+     -6.4
+    ],
+    [
+     -52.9,
+     6.0,
+     -7.8
+    ],
+    [
+     -51.4,
+     4.8,
+     -10.2
+    ],
+    [
+     -51.0,
+     2.8,
+     -14.0
+    ],
+    [
+     -51.6,
+     -0.6,
+     -17.6
+    ],
+    [
+     -52.5,
+     -4.8,
+     -19.0
+    ],
+    [
+     -51.0,
+     -9.3,
+     -19.0
+    ],
+    [
+     -47.7,
+     -14.4,
+     -19.0
+    ],
+    [
+     -44.0,
+     -19.2,
+     -18.8
+    ],
+    [
+     -40.8,
+     -24.6,
+     -17.9
+    ],
+    [
+     -38.7,
+     -28.8,
+     -16.4
+    ],
+    [
+     -35.6,
+     -31.3,
+     -15.25
+    ],
+    [
+     -31.1,
+     -31.5,
+     -15.2
+    ],
+    [
+     -26.7,
+     -29.4,
+     -14.9
+    ],
+    [
+     -22.2,
+     -29.0,
+     -14.6
+    ],
+    [
+     -15.6,
+     -29.4,
+     -14.6
+    ],
+    [
+     -10.9,
+     -28.7,
+     -14.6
+    ],
+    [
+     -5.9,
+     -28.6,
+     -14.8
+    ]
+   ],
+   "end_a": [
+    -60.4,
+    8.9,
+    -6.6
+   ],
+   "end_b": [
+    -5.9,
+    -28.6,
+    -14.8
+   ],
+   "fittings": [
+    {
+     "on": "coolant_reservoir (cap)",
+     "at": [
+      -60.4,
+      8.9,
+      -6.6
+     ],
+     "dir": [
+      1,
+      0,
+      0.3
+     ],
+     "d": 0.7,
+     "exists": true
+    },
+    {
+     "on": "radiator (neck nipple)",
+     "at": [
+      -5.9,
+      -28.6,
+      -14.8
+     ],
+     "dir": [
+      -1,
+      -0.05,
+      0.05
+     ],
+     "d": 0.8,
+     "exists": true
+    }
+   ],
+   "visible": "cap to (180,408) on the tank; from the front of the tank (195,560) to the radiator corner (238,775); from the mount bracket (303,852) to the cap. Three visible pieces of one hose.",
+   "confidence": "seen",
+   "unsure": "Join of the pieces is inferred (same size, matching ends): hidden once under the purge hose and tank, once under the passenger radiator bracket. Hidden piece passes through the modelled tank: give the tank a slot there or let it hide the hose. Two hose clips on the tank front edge at u=378 and u=510."
+  }
+ ],
+ "remove": [
+  {
+   "node": "overflow_hose, last two points of line 337 and its carry-on to z=-56",
+   "why": "filler; the hose turns back under the bracket and goes to the reserve tank"
+  },
+  {
+   "node": "bay_wiring rubber tube, line 474 [(-36,20,-20),(-38,10,-19),(-34,4,-20)] r=1.1",
+   "why": "no coolant hose there; no photo or manual page shows a part at this place"
+  },
+  {
+   "node": "rear_hoses, second list entry in line 378 (C2 1560,180 / 1600,150 / 1650,160)",
+   "why": "a short stub joining the two heater hoses side to side; replaced by heater_hose_supply and heater_hose_return"
+  },
+  {
+   "node": "coolant_reservoir rubber tube, line 434",
+   "why": "replaced by the first part of reservoir_hose"
+  },
+  {
+   "node": "all carry-on extensions to z=-56 (lines 495-508) that touch coolant parts: coolant_reservoir, overflow_hose, engine_harness, air_hose_1, misc_front, breather_hose",
+   "why": "auto-generated tails, not parts. air_hose_1 and misc_front tails cut through the lower radiator hose space; the breather_hose tail touches the heater return hose; the engine_harness tail touches the throttle body to oil cooler hose"
+  }
+ ],
+ "notes": [
+  "Radiator stubs: there are four posts on the rear edge of the Mishimoto top tank, at photo 0223 pixels (325,735), (598,765), (735,770) and (1040,800). The outer two carry bolted bracket plates, the inner two are bare closed posts. They look like fan shroud mounting posts, not coolant nipples: no hose, no open end, no clamp. Keep as solid welded posts and do not call them capped nipples or bleed fittings.",
+  "Air bleed: no bleed fitting is shown on this engine in the manual or photos. Page 6238 fills and bleeds at the radiator cap. Do not add one.",
+  "Coolant tee: single brass-coloured fitting under the driver side of the thermostat housing with two nipples: large to the driver side (bypass hose), small down/forward (throttle body hose). Both have spring clamps. Existing coolant_tee is right.",
+  "Thermostat: the cover has one outlet only (upper radiator hose). The tee belongs to the housing behind the gasket (page 1999), so taking off the cover does not disturb the tee.",
+  "Bypass hose for the repair guide: both clamps are spring clamps. The lower clamp is reached below and behind the outer (power steering and A/C) belt, tabs facing forward. The hose leaves the tee toward the driver side, hooks rearward, then drops straight down.",
+  "purge_canister hoses (line 440) near the coolant tank are not coolant: the ones seen in 0223 with clamps go to the black canister. The hose with a brass-coloured nipple behind the intake manifold (0223 pixels 540,85 to 605,140; first and third entries of line 378) is not a heater hose; I did not identify it.",
+  "Both heater hoses are on the driver side of the firewall at x=16.8 and x=22.1, z about -7.5, behind the dipstick. Neither goes to the coolant tank.",
+  "small_hoses, idle_air_hose, vacuum_hose: I found no coolant end on any of them (they stay up by the air bypass valve and valve cover), but I did not trace each one; they belong to the air/vacuum research.",
+  "Radiator needs a lower outlet neck (does not exist in the model) at (22.4,-24.2,-55.4) and the pump needs its inlet casting (see water_inlet_pipe).",
+  "Part numbers: BP4W15185B and BP4W15186B are printed in the manual (page 1239). BP6D-15-261 and BP4W-13-682 come from the owner's order notes. BP8J numbers come from Atlas."
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "front_brake_caliper_support.knuckle": {
+  "a": "front_knuckle",
+  "b": "front_brake_caliper_support",
+  "type": "face",
+  "at": [
+   68.0,
+   27.51,
+   -38.868
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 2.6,
+  "src": "manual 556089111",
+  "by": [
+   "front_caliper_support_bolts"
+  ]
+ },
+ "front_caliper_support_bolts.support": {
+  "a": "front_brake_caliper_support",
+  "b": "front_caliper_support_bolts",
+  "type": "thread",
+  "at": [
+   68.0,
+   27.51,
+   -38.868
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 556089111",
+  "by": "itself"
+ },
+ "front_brake_caliper.pin": {
+  "a": "front_brake_caliper_support",
+  "b": "front_brake_caliper",
+  "type": "bore",
+  "at": [
+   68.0,
+   30.327,
+   -37.361
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": [
+   "front_caliper_guide_pin"
+  ]
+ },
+ "front_brake_caliper.lock": {
+  "a": "front_brake_caliper_support",
+  "b": "front_brake_caliper",
+  "type": "bore",
+  "at": [
+   68.0,
+   32.192,
+   -50.631
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": [
+   "front_caliper_lock_bolt"
+  ]
+ },
+ "front_caliper_guide_pin.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_caliper_guide_pin",
+  "type": "thread",
+  "at": [
+   64.75,
+   30.327,
+   -37.361
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 556089111",
+  "by": "itself"
+ },
+ "front_caliper_lock_bolt.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_caliper_lock_bolt",
+  "type": "thread",
+  "at": [
+   64.75,
+   32.192,
+   -50.631
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.2,
+  "src": "manual 554764914",
+  "by": "itself"
+ },
+ "front_pad_guide_plates.support": {
+  "a": "front_brake_caliper_support",
+  "b": "front_pad_guide_plates",
+  "type": "clamp",
+  "at": [
+   69.425,
+   27.83,
+   -39.712
+  ],
+  "dir": [
+   0.0,
+   0.1392,
+   -0.9903
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": "itself"
+ },
+ "front_brake_pad_inner.plate_up": {
+  "a": "front_pad_guide_plates",
+  "b": "front_brake_pad_inner",
+  "type": "rest",
+  "at": [
+   69.355,
+   27.837,
+   -39.761
+  ],
+  "dir": [
+   0.0,
+   0.1392,
+   -0.9903
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": "rests"
+ },
+ "front_brake_pad_inner.plate_low": {
+  "a": "front_pad_guide_plates",
+  "b": "front_brake_pad_inner",
+  "type": "rest",
+  "at": [
+   69.355,
+   29.137,
+   -49.01
+  ],
+  "dir": [
+   0.0,
+   -0.1392,
+   0.9903
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": "rests"
+ },
+ "front_brake_pad_inner.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_brake_pad_inner",
+  "type": "clamp",
+  "at": [
+   69.02,
+   30.418,
+   -44.114
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 5.4,
+  "src": "manual 556089111",
+  "by": "itself"
+ },
+ "front_brake_pad_outer.plate_up": {
+  "a": "front_pad_guide_plates",
+  "b": "front_brake_pad_outer",
+  "type": "rest",
+  "at": [
+   73.345,
+   27.837,
+   -39.761
+  ],
+  "dir": [
+   0.0,
+   0.1392,
+   -0.9903
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": "rests"
+ },
+ "front_brake_pad_outer.plate_low": {
+  "a": "front_pad_guide_plates",
+  "b": "front_brake_pad_outer",
+  "type": "rest",
+  "at": [
+   73.345,
+   29.137,
+   -49.01
+  ],
+  "dir": [
+   0.0,
+   -0.1392,
+   0.9903
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": "rests"
+ },
+ "front_brake_pad_outer.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_brake_pad_outer",
+  "type": "clamp",
+  "at": [
+   73.68,
+   27.68,
+   -41.874
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 2.0,
+  "src": "manual 556089111",
+  "by": "itself"
+ },
+ "front_brake_shims.inner": {
+  "a": "front_brake_pad_inner",
+  "b": "front_brake_shims",
+  "type": "plug",
+  "at": [
+   69.08,
+   27.992,
+   -44.455
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 4.0,
+  "src": "manual 554764914",
+  "by": "itself"
+ },
+ "front_brake_shims.outer": {
+  "a": "front_brake_pad_outer",
+  "b": "front_brake_shims",
+  "type": "plug",
+  "at": [
+   73.62,
+   27.992,
+   -44.455
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 4.0,
+  "src": "manual 554764914",
+  "by": "itself"
+ },
+ "front_bleeder.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_bleeder",
+  "type": "thread",
+  "at": [
+   63.032,
+   26.714,
+   -40.534
+  ],
+  "dir": [
+   -0.284,
+   -0.2818,
+   0.9165
+  ],
+  "size": 0.8,
+  "src": "manual 554109863",
+  "by": "itself"
+ },
+ "front_bleeder_cap.bleeder": {
+  "a": "front_bleeder",
+  "b": "front_bleeder_cap",
+  "type": "plug",
+  "at": [
+   62.631,
+   26.317,
+   -39.242
+  ],
+  "dir": [
+   -0.284,
+   -0.2818,
+   0.9165
+  ],
+  "size": 0.66,
+  "src": "manual 554109863",
+  "by": "itself"
+ },
+ "front_brake_hose.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_brake_hose",
+  "type": "face",
+  "at": [
+   63.25,
+   29.73,
+   -40.656
+  ],
+  "dir": [
+   0.0,
+   -0.1392,
+   0.9903
+  ],
+  "size": 1.6,
+  "src": "manual 556089111",
+  "by": [
+   "front_brake_hose_bolt"
+  ]
+ },
+ "front_brake_hose_bolt.caliper": {
+  "a": "front_brake_caliper",
+  "b": "front_brake_hose_bolt",
+  "type": "thread",
+  "at": [
+   63.25,
+   29.744,
+   -40.755
+  ],
+  "dir": [
+   0.0,
+   0.1392,
+   -0.9903
+  ],
+  "size": 1.0,
+  "src": "manual 556089111",
+  "by": "itself"
+ },
+ "front_brake_hose.body": {
+  "a": "body",
+  "b": "front_brake_hose",
+  "type": "clamp",
+  "at": [
+   55.6,
+   34.9,
+   -31.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.0,
+  "src": "manual 556089111",
+  "by": "itself"
+ }
+}

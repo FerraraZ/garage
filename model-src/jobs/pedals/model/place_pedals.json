@@ -1,0 +1,164 @@
+{
+ "note": "cm, car axes: x driver's side (outboard), y rearward, z up. Second version: new sheet of the body thread. Shared by pd_clutch.py, pd_floor.py and the checks. Change here only.",
+ "wall_y": 54.0,
+ "wall_front_y": 52.0,
+ "carpet_y": 54.73,
+ "carpet_top_z": -24.5,
+ "wall_low_z": -34.7,
+ "toe_dir": [
+  0,
+  0.517,
+  -0.856
+ ],
+ "floor_z": -53.6,
+ "floor_rear_z": -54.3,
+ "clutch": {
+  "drawn_at": [
+   61.66,
+   57.4,
+   -14.4
+  ],
+  "shift": [
+   -4.26,
+   -3.55,
+   2.2
+  ],
+  "shift_note": "pd_clutch.py draws in the frame of the manual's side view and moves everything by this at the end",
+  "x": 57.4,
+  "rod_z": -12.2,
+  "pivot": [
+   63.9,
+   -8.31
+  ],
+  "rod_pin": [
+   64.73,
+   -12.2
+  ],
+  "pad_mid_rest": [
+   72.48,
+   -32.25
+  ],
+  "stroke_deg": 23.5,
+  "stop_deg_drawing": 28.4,
+  "switch_axis_down_to_front_deg": 28,
+  "pad_x": 52.0,
+  "bracket_studs_xz": [
+   [
+    59.57,
+    -10.35
+   ],
+   [
+    55.23,
+    -14.05
+   ]
+  ],
+  "bracket_studs_note": "wall_joints.json; studs belong to pedal_bracket, through wall 2 and flange 1.05, end at y 49.6; nuts = bay part clutch_master_cylinder_nuts"
+ },
+ "brake": {
+  "booster_axis": [
+   41.9,
+   -12.4
+  ],
+  "field_y": 58.4,
+  "plate": 0.3,
+  "studs_dx_dz": [
+   3.45,
+   2.85
+  ],
+  "pin": [
+   63.6,
+   -12.4
+  ],
+  "pivot": [
+   64.12,
+   -5.75
+  ],
+  "pad_x": 39.6,
+  "pad_mid_rest": [
+   72.33,
+   -32.25
+  ]
+ },
+ "accelerator": {
+  "cable": [
+   27.9,
+   -12.4
+  ],
+  "spindle": [
+   59.45,
+   -20.0
+  ],
+  "bolts_xz": [
+   [
+    29.6,
+    -15.6
+   ],
+   [
+    30.0,
+    -22.2
+   ]
+  ],
+  "pad_x": 28.5
+ },
+ "steering": {
+  "opening": [
+   34.4,
+   54.0,
+   -26.95
+  ],
+  "hole_dia": 5.0,
+  "seat_dia": 7.0,
+  "shaft_dia": 2.2,
+  "note": "shaft: middle of the upper and of the lower universal joint, printed by jobs/cluster/model/cl_shaft.py; the opening sits where the shaft crosses the wall",
+  "shaft": [
+   [
+    35.5,
+    67.787,
+    -22.4
+   ],
+   [
+    30.673,
+    8.219,
+    -42.059
+   ]
+  ]
+ },
+ "column_support": {
+  "crossbar_threads": [
+   [
+    31.3,
+    84.0,
+    -9.5
+   ],
+   [
+    39.7,
+    84.0,
+    -9.5
+   ]
+  ]
+ },
+ "footrest": {
+  "mid": [
+   60.1,
+   68.18,
+   -42.75
+  ],
+  "down": [
+   0,
+   0.4472,
+   -0.8944
+  ],
+  "length": 18.8
+ },
+ "column": {
+  "hub": [
+   35.5,
+   126.2,
+   1.2
+  ],
+  "angle": 22,
+  "note": "copy of gauge-cluster/model/place.json (version 2 of the cabin places, 26 Dec 09:20). Lower column bolts and steering shaft follow from it: change here if the column moves again"
+ },
+ "carpet_note": "0.73 thick on wall, toe board and floor: clutch pad 17.75, brake pad 17.6 to the carpet",
+ "lock_note": "lock module: clutch-pedal/second/lock_module_moved.blend is already at its place"
+}

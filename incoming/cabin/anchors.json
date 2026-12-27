@@ -1,0 +1,2233 @@
+{
+ "seat.slide.floor.fi": {
+  "a": "rear_floor",
+  "b": "seat_slide",
+  "type": "face",
+  "at": [
+   28.5,
+   119,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4423 (four bolts), places estimate",
+  "by": [
+   "seat_bolts"
+  ],
+  "note": "foot of the slide rail on the raised pad of the floor"
+ },
+ "seat.bolts.fi": {
+  "a": "rear_floor",
+  "b": "seat_bolts",
+  "type": "thread",
+  "at": [
+   28.5,
+   119,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.0,
+  "src": "manual 4423, 38-51 Nm (28-38 ft-lb)",
+  "by": "itself"
+ },
+ "seat.slide.floor.fo": {
+  "a": "rear_floor",
+  "b": "seat_slide",
+  "type": "face",
+  "at": [
+   57,
+   119,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4423 (four bolts), places estimate",
+  "by": [
+   "seat_bolts"
+  ],
+  "note": "foot of the slide rail on the raised pad of the floor"
+ },
+ "seat.bolts.fo": {
+  "a": "rear_floor",
+  "b": "seat_bolts",
+  "type": "thread",
+  "at": [
+   57,
+   119,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.0,
+  "src": "manual 4423, 38-51 Nm (28-38 ft-lb)",
+  "by": "itself"
+ },
+ "seat.slide.floor.ri": {
+  "a": "rear_floor",
+  "b": "seat_slide",
+  "type": "face",
+  "at": [
+   28.5,
+   163,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4423 (four bolts), places estimate",
+  "by": [
+   "seat_bolts"
+  ],
+  "note": "foot of the slide rail on the raised pad of the floor"
+ },
+ "seat.bolts.ri": {
+  "a": "rear_floor",
+  "b": "seat_bolts",
+  "type": "thread",
+  "at": [
+   28.5,
+   163,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.0,
+  "src": "manual 4423, 38-51 Nm (28-38 ft-lb)",
+  "by": "itself"
+ },
+ "seat.slide.floor.ro": {
+  "a": "rear_floor",
+  "b": "seat_slide",
+  "type": "face",
+  "at": [
+   57,
+   163,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4423 (four bolts), places estimate",
+  "by": [
+   "seat_bolts"
+  ],
+  "note": "foot of the slide rail on the raised pad of the floor"
+ },
+ "seat.bolts.ro": {
+  "a": "rear_floor",
+  "b": "seat_bolts",
+  "type": "thread",
+  "at": [
+   57,
+   163,
+   -46.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.0,
+  "src": "manual 4423, 38-51 Nm (28-38 ft-lb)",
+  "by": "itself"
+ },
+ "seat.frame.slide.fi": {
+  "a": "seat_slide",
+  "b": "seat_frame",
+  "type": "face",
+  "at": [
+   28.5,
+   126,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": [
+   "seat_frame_bolts"
+  ],
+  "note": "pan sits on top of the upper rails"
+ },
+ "seat.frame_bolts.fi": {
+  "a": "seat_slide",
+  "b": "seat_frame_bolts",
+  "type": "thread",
+  "at": [
+   28.5,
+   126,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.8,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": "itself",
+  "note": "heads under the upper rail flange"
+ },
+ "seat.frame.slide.fo": {
+  "a": "seat_slide",
+  "b": "seat_frame",
+  "type": "face",
+  "at": [
+   57,
+   126,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": [
+   "seat_frame_bolts"
+  ],
+  "note": "pan sits on top of the upper rails"
+ },
+ "seat.frame_bolts.fo": {
+  "a": "seat_slide",
+  "b": "seat_frame_bolts",
+  "type": "thread",
+  "at": [
+   57,
+   126,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.8,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": "itself",
+  "note": "heads under the upper rail flange"
+ },
+ "seat.frame.slide.ri": {
+  "a": "seat_slide",
+  "b": "seat_frame",
+  "type": "face",
+  "at": [
+   28.5,
+   156,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": [
+   "seat_frame_bolts"
+  ],
+  "note": "pan sits on top of the upper rails"
+ },
+ "seat.frame_bolts.ri": {
+  "a": "seat_slide",
+  "b": "seat_frame_bolts",
+  "type": "thread",
+  "at": [
+   28.5,
+   156,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.8,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": "itself",
+  "note": "heads under the upper rail flange"
+ },
+ "seat.frame.slide.ro": {
+  "a": "seat_slide",
+  "b": "seat_frame",
+  "type": "face",
+  "at": [
+   57,
+   156,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": [
+   "seat_frame_bolts"
+  ],
+  "note": "pan sits on top of the upper rails"
+ },
+ "seat.frame_bolts.ro": {
+  "a": "seat_slide",
+  "b": "seat_frame_bolts",
+  "type": "thread",
+  "at": [
+   57,
+   156,
+   -41.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.8,
+  "src": "manual 4424 (drawing), places estimate",
+  "by": "itself",
+  "note": "heads under the upper rail flange"
+ },
+ "seat.cushion.frame": {
+  "a": "seat_frame",
+  "b": "seat_cushion",
+  "type": "face",
+  "at": [
+   37.5,
+   140,
+   -39.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   36,
+   36
+  ],
+  "src": "manual 4424",
+  "by": "itself",
+  "note": "foam and cover hook round the edge of the pan; pan top zs+9"
+ },
+ "seat.recliner.frame": {
+  "a": "seat_frame",
+  "b": "seat_recliner",
+  "type": "face",
+  "at": [
+   60.2,
+   160,
+   -36.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 6,
+  "src": "manual 4424, 37-53 Nm",
+  "by": [
+   "seat_recliner_bolts"
+  ],
+  "note": "recliner knuckle, outboard side only, lower arm on the upturned side of the pan"
+ },
+ "seat.recliner.back": {
+  "a": "seat_recliner",
+  "b": "seat_back",
+  "type": "face",
+  "at": [
+   60.2,
+   171,
+   -24.75
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 5,
+  "src": "manual 4424, 37-53 Nm",
+  "by": [
+   "seat_recliner_bolts"
+  ],
+  "note": "upper arm on the side of the back frame; the back has a flat pad here"
+ },
+ "seat.recliner_bolts.l1": {
+  "a": "seat_frame",
+  "b": "seat_recliner_bolts",
+  "type": "thread",
+  "at": [
+   60.2,
+   156,
+   -36.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.9,
+  "src": "manual 4424 (drawing), number estimate",
+  "by": "itself"
+ },
+ "seat.recliner_bolts.l2": {
+  "a": "seat_frame",
+  "b": "seat_recliner_bolts",
+  "type": "thread",
+  "at": [
+   60.2,
+   163,
+   -36.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.9,
+  "src": "manual 4424 (drawing), number estimate",
+  "by": "itself"
+ },
+ "seat.recliner_bolts.u1": {
+  "a": "seat_back",
+  "b": "seat_recliner_bolts",
+  "type": "thread",
+  "at": [
+   60.2,
+   170,
+   -27.25
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.9,
+  "src": "manual 4424 (drawing), number estimate",
+  "by": "itself"
+ },
+ "seat.recliner_bolts.u2": {
+  "a": "seat_back",
+  "b": "seat_recliner_bolts",
+  "type": "thread",
+  "at": [
+   60.2,
+   172.5,
+   -21.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.9,
+  "src": "manual 4424 (drawing), number estimate",
+  "by": "itself"
+ },
+ "seat.hinge.inner": {
+  "a": "seat_frame",
+  "b": "seat_back",
+  "type": "bore",
+  "at": [
+   14.3,
+   167,
+   -34.75
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 2.2,
+  "src": "manual 4424",
+  "by": [
+   "seat_hinge_bolt"
+  ],
+  "note": "inner hinge: bushing and silencer in the upturned ear of the pan; same turning axis as the recliner"
+ },
+ "seat.hinge_bolt": {
+  "a": "seat_back",
+  "b": "seat_hinge_bolt",
+  "type": "thread",
+  "at": [
+   14.3,
+   167,
+   -34.75
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.9,
+  "src": "manual 4424",
+  "by": "itself"
+ },
+ "seat.hinge_cover": {
+  "a": "seat_frame",
+  "b": "seat_hinge_cover",
+  "type": "face",
+  "at": [
+   13.6,
+   167,
+   -34.75
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 4,
+  "src": "manual 4424",
+  "by": "itself",
+  "note": "plastic cap over the inner hinge"
+ },
+ "seat.recliner_cover": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_cover",
+  "type": "face",
+  "at": [
+   62.0,
+   159.5,
+   -36.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 6,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": [
+   "seat_recliner_cover_screw"
+  ],
+  "note": "long lower cover, one screw and a hook at the top; mounting boss moved between the two lower arm bolts"
+ },
+ "seat.recliner_cover_screw": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_cover_screw",
+  "type": "thread",
+  "at": [
+   62.6,
+   159.5,
+   -36.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.45,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": "itself",
+  "note": "was 1 cm from bolt l1, inside its head"
+ },
+ "seat.recliner_knuckle": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_knuckle",
+  "type": "face",
+  "at": [
+   61.3,
+   171.25,
+   -24.5
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 5,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": [
+   "seat_recliner_knuckle_screw"
+  ],
+  "note": "upper cover on the back; mounting boss moved between the two upper arm bolts, 0.7 inboard to clear the door armrest"
+ },
+ "seat.recliner_knuckle_screw": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_knuckle_screw",
+  "type": "thread",
+  "at": [
+   61.6,
+   171.25,
+   -24.5
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.45,
+  "src": "manual 4424; moved by seat_frame modeler",
+  "by": "itself",
+  "note": "was 1 cm from bolt u2, inside its head; 1.0 inboard, the armrest of the door stands at x 62.0"
+ },
+ "seat.recliner_lever": {
+  "a": "seat_recliner",
+  "b": "seat_recliner_lever",
+  "type": "bore",
+  "at": [
+   62.0,
+   165,
+   -32.75
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.4,
+  "src": "manual 4424",
+  "by": "itself"
+ },
+ "belt.buckle": {
+  "a": "seat_frame",
+  "b": "belt_buckle",
+  "type": "face",
+  "at": [
+   13.6,
+   160,
+   -36.75
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 3,
+  "src": "manual 4695",
+  "by": [
+   "belt_buckle_bolt"
+  ],
+  "note": "buckle strap on the inner side of the seat; red button about zs+24, y 152 (photo)"
+ },
+ "belt.buckle_bolt": {
+  "a": "seat_frame",
+  "b": "belt_buckle_bolt",
+  "type": "thread",
+  "at": [
+   13.2,
+   160,
+   -36.75
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 1.1,
+  "src": "manual 4695, 39-78 Nm (29-57 ft-lb)",
+  "by": "itself"
+ },
+ "belt.upper": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_guide",
+  "type": "face",
+  "at": [
+   60.5,
+   209.9,
+   6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4697; place from scan",
+  "by": [
+   "belt_upper_bolt"
+  ],
+  "note": "slotted guide on a long bolt with spacers, stands on the top plate of the tower"
+ },
+ "belt.upper_bolt": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_upper_bolt",
+  "type": "thread",
+  "at": [
+   60.5,
+   209.9,
+   6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.1,
+  "src": "manual 4697, 39-78 Nm (29-57 ft-lb)",
+  "by": "itself"
+ },
+ "belt.retractor": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_retractor",
+  "type": "face",
+  "at": [
+   66.05,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 4,
+  "src": "manual 4697, place estimate",
+  "by": [
+   "belt_retractor_bolt",
+   "belt_retractor_screw"
+  ],
+  "note": "in the pocket of the tower: x 55.7..66, y 202.9..215.9, floor z about -26"
+ },
+ "belt.retractor_bolt": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_retractor_bolt",
+  "type": "thread",
+  "at": [
+   66.05,
+   206.9,
+   -20.6
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 1.1,
+  "src": "manual 4697, 39-78 Nm (29-57 ft-lb)",
+  "by": "itself"
+ },
+ "belt.retractor_screw": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_retractor_screw",
+  "type": "thread",
+  "at": [
+   66.05,
+   206.9,
+   -6.6
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4697",
+  "by": "itself"
+ },
+ "belt.lower": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_webbing",
+  "type": "face",
+  "at": [
+   66.05,
+   197.4,
+   -28.1
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 3,
+  "src": "manual 4697, place estimate",
+  "by": [
+   "belt_lower_bolt"
+  ],
+  "note": "lower end plate of the belt"
+ },
+ "belt.lower_bolt": {
+  "a": "rear_quarter_inner_left",
+  "b": "belt_lower_bolt",
+  "type": "thread",
+  "at": [
+   66.05,
+   197.4,
+   -28.1
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 1.1,
+  "src": "manual 4697, 39-78 Nm (29-57 ft-lb)",
+  "by": "itself"
+ },
+ "belt.webbing.reel": {
+  "a": "belt_retractor",
+  "b": "belt_webbing",
+  "type": "bore",
+  "at": [
+   60.5,
+   204.9,
+   -10
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   4.8,
+   0.12
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "mouth of the belt guide on the reel: slot 5.1 x .3 round the belt 4.8 x .12; the belt goes straight up"
+ },
+ "belt.webbing.guide": {
+  "a": "belt_guide",
+  "b": "belt_webbing",
+  "type": "rest",
+  "at": [
+   60.5,
+   204.415,
+   11.17
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   4.4,
+   0.4
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "the flat belt lies on the top of the bar, straight above the reel"
+ },
+ "belt.tongue": {
+  "a": "belt_webbing",
+  "b": "belt_tongue",
+  "type": "bore",
+  "at": [
+   59.3,
+   196.9,
+   -8
+  ],
+  "dir": [
+   -0.33,
+   0,
+   0.944
+  ],
+  "size": 4.8,
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "the belt runs aslant through the slot and lies on its two long edges (pads); the belt hangs past the inner side of the belt line ledge (trim x 56.6); at x 61, y 199.9 it would run through the ledge",
+  "pads": [
+   [
+    0.28,
+    -2.0,
+    -0.42
+   ],
+   [
+    0.28,
+    0,
+    -0.42
+   ],
+   [
+    0.28,
+    2.0,
+    -0.42
+   ],
+   [
+    -0.26,
+    -2.0,
+    0.39
+   ],
+   [
+    -0.26,
+    0,
+    0.39
+   ],
+   [
+    -0.26,
+    2.0,
+    0.39
+   ]
+  ]
+ },
+ "belt.bezel": {
+  "a": "trim_quarter",
+  "b": "belt_bezel",
+  "type": "face",
+  "at": [
+   60.5,
+   204.9,
+   6.9
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   8,
+   4
+  ],
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "8 along x, 4 along y (the belt lies across the car here); hole in the trim x +-3.35, y +-1.4"
+ },
+ "belt.anchor_cover": {
+  "a": "belt_guide",
+  "b": "belt_anchor_cover",
+  "type": "face",
+  "at": [
+   60.5,
+   209.9,
+   9.15
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 4,
+  "src": "manual 4697",
+  "by": "itself",
+  "note": "inner ribs of the cover stand on the plate of the guide"
+ },
+ "trim.carpet.floor": {
+  "a": "rear_floor",
+  "b": "trim_carpet",
+  "type": "rest",
+  "at": [
+   37,
+   140,
+   -54.75
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   40,
+   60
+  ],
+  "src": "manual 4530",
+  "by": "rests"
+ },
+ "trim.carpet_fasteners.tunnel_f": {
+  "a": "rear_floor",
+  "b": "trim_carpet_fasteners",
+  "type": "plug",
+  "at": [
+   12.3,
+   130,
+   -40.25
+  ],
+  "dir": [
+   0.8,
+   0,
+   0.6
+  ],
+  "size": 0.7,
+  "src": "manual 4530 (three fasteners, places estimate)",
+  "by": "itself",
+  "note": "8 cm further back: at y 122 the console stands .9 away and left no cloth round the fastener"
+ },
+ "trim.carpet_fasteners.tunnel_r": {
+  "a": "rear_floor",
+  "b": "trim_carpet_fasteners",
+  "type": "plug",
+  "at": [
+   -12.3,
+   130,
+   -40.25
+  ],
+  "dir": [
+   -0.8,
+   0,
+   0.6
+  ],
+  "size": 0.7,
+  "src": "manual 4530 (three fasteners, places estimate)",
+  "by": "itself",
+  "note": "8 cm further back: at y 122 the console stands .9 away and left no cloth round the fastener"
+ },
+ "trim.carpet_fasteners.rear": {
+  "a": "rear_floor",
+  "b": "trim_carpet_fasteners",
+  "type": "plug",
+  "at": [
+   0,
+   195.7,
+   -33.3
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.7,
+  "src": "manual 4530 (three fasteners, places estimate)",
+  "by": "itself",
+  "note": "behind the end of the console (y 193.3), where it can be seen and reached"
+ },
+ "trim.carpet": {
+  "a": "rear_floor",
+  "b": "trim_carpet",
+  "type": "face",
+  "at": [
+   0,
+   195.7,
+   -33.3
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 3,
+  "src": "manual 4530",
+  "by": [
+   "trim_carpet_fasteners"
+  ],
+  "note": "behind the end of the console (y 193.3), where it can be seen and reached"
+ },
+ "trim.floor_mat": {
+  "a": "trim_carpet",
+  "b": "trim_floor_mat",
+  "type": "rest",
+  "at": [
+   38,
+   96,
+   -53.55
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   31,
+   39
+  ],
+  "src": "photo",
+  "by": "itself",
+  "note": "nibbed rubber back grips the pile"
+ },
+ "trim.rear_mat": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat",
+  "type": "face",
+  "at": [
+   0,
+   200.5,
+   -23.5
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": [
+   130,
+   18
+  ],
+  "src": "manual 4513, places estimate",
+  "by": [
+   "trim_rear_mat_fasteners"
+  ],
+  "note": "carpet on the wall behind the seats; below z -27 it reaches out to |x| 65.3"
+ },
+ "trim.rear_mat_fasteners.u1": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   -48,
+   200.5,
+   -17
+  ],
+  "dir": [
+   -0.002,
+   -1.0,
+   -0.002
+  ],
+  "size": 0.7,
+  "src": "manual 4513 (count from drawing), places estimate",
+  "by": "itself"
+ },
+ "trim.rear_mat_fasteners.u2": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   -24,
+   200.5,
+   -17
+  ],
+  "dir": [
+   -0.002,
+   -1.0,
+   -0.002
+  ],
+  "size": 0.7,
+  "src": "manual 4513 (count from drawing), places estimate",
+  "by": "itself"
+ },
+ "trim.rear_mat_fasteners.u3": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   0,
+   200.5,
+   -17
+  ],
+  "dir": [
+   -0.0,
+   -1.0,
+   -0.002
+  ],
+  "size": 0.7,
+  "src": "manual 4513 (count from drawing), places estimate",
+  "by": "itself"
+ },
+ "trim.rear_mat_fasteners.u4": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   24,
+   200.5,
+   -17
+  ],
+  "dir": [
+   0.002,
+   -1.0,
+   -0.001
+  ],
+  "size": 0.7,
+  "src": "manual 4513 (count from drawing), places estimate",
+  "by": "itself"
+ },
+ "trim.rear_mat_fasteners.u5": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   48,
+   200.5,
+   -17
+  ],
+  "dir": [
+   0.003,
+   -1.0,
+   -0.002
+  ],
+  "size": 0.7,
+  "src": "manual 4513 (count from drawing), places estimate",
+  "by": "itself"
+ },
+ "trim.rear_mat_fasteners.l1": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   -38,
+   200.5,
+   -30
+  ],
+  "dir": [
+   -0.002,
+   -1.0,
+   -0.001
+  ],
+  "size": 0.7,
+  "src": "manual 4513, places estimate",
+  "by": "itself"
+ },
+ "trim.rear_mat_fasteners.l2": {
+  "a": "rear_bulkhead",
+  "b": "trim_rear_mat_fasteners",
+  "type": "plug",
+  "at": [
+   38,
+   200.5,
+   -30
+  ],
+  "dir": [
+   0.002,
+   -1.0,
+   -0.001
+  ],
+  "size": 0.7,
+  "src": "manual 4513, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "face",
+  "at": [
+   66,
+   126.15,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   9,
+   94.3
+  ],
+  "src": "manual 4520 (clips A, C, pin B)",
+  "by": "itself",
+  "note": "ends at y 173.3: from there the floor climbs over the sill top; the foot of the quarter trim lies over the end"
+ },
+ "trim.scuff.clip_a1": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   92,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff.clip_a2": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   119,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff.clip_a3": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   146,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff.clip_a4": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   168,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself",
+  "note": "3.5 in front of the edge of the floor sheet on the sill (y 172)"
+ },
+ "trim.front_side": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "face",
+  "at": [
+   69.3,
+   74.6,
+   -37.8
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   0.3,
+   8.4
+  ],
+  "src": "manual 4516; place from pedal_firewall",
+  "by": [
+   "trim_front_side_fastener"
+  ],
+  "note": "standing rib of the panel on the flat rim of the pillar behind the pressed bead"
+ },
+ "trim.front_side_fastener": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side_fastener",
+  "type": "plug",
+  "at": [
+   69.3,
+   64,
+   -21.4
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.7,
+  "src": "manual 4516",
+  "by": "itself",
+  "note": "moved with the panel: upper front corner"
+ },
+ "trim.quarter": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter",
+  "type": "face",
+  "at": [
+   66.05,
+   196,
+   -22.8
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   4,
+   3
+  ],
+  "src": "manual 4518",
+  "by": [
+   "trim_quarter_bolt",
+   "trim_quarter_fastener"
+  ],
+  "note": "flat back of the trim on the side wall. Moved down: at z -10 the trim already swings inboard to pass round the belt line ledge (x 57)"
+ },
+ "trim.quarter_bolt": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter_bolt",
+  "type": "thread",
+  "at": [
+   55.7,
+   213.4,
+   0.74
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4518, place estimate",
+  "by": "itself"
+ },
+ "trim.quarter_fastener": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter_fastener",
+  "type": "plug",
+  "at": [
+   55.7,
+   207.5,
+   0.74
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.7,
+  "src": "manual 4518, place estimate",
+  "by": "itself"
+ },
+ "trim.a_pillar": {
+  "a": "windshield_frame",
+  "b": "trim_a_pillar",
+  "type": "face",
+  "at": [
+   59.388,
+   110.928,
+   18.499
+  ],
+  "dir": [
+   -0.5354,
+   0.3862,
+   -0.7511
+  ],
+  "size": [
+   6,
+   36
+  ],
+  "src": "manual 4517 (clips A x2, pins B x2, tab C)",
+  "by": "itself",
+  "note": "trim stands 0.1 off the frame on its rolled edge"
+ },
+ "trim.header": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "face",
+  "at": [
+   0.0,
+   130.379,
+   41.129
+  ],
+  "dir": [
+   0.0,
+   0.4093,
+   -0.9124
+  ],
+  "size": [
+   100,
+   8
+  ],
+  "src": "manual 4515 (4 clips A, 2 clips B, pin C)",
+  "by": "itself"
+ },
+ "trim.visor": {
+  "a": "windshield_frame",
+  "b": "trim_visor",
+  "type": "face",
+  "at": [
+   38.379,
+   130.877,
+   36.843
+  ],
+  "dir": [
+   -0.2179,
+   0.4021,
+   -0.8893
+  ],
+  "size": [
+   3.0,
+   2.2
+  ],
+  "src": "photo 035 043 097 (rod enters the header at x 38 to 39, not 52)",
+  "by": [
+   "trim_visor_screws"
+  ]
+ },
+ "trim.visor_screws": {
+  "a": "windshield_frame",
+  "b": "trim_visor_screws",
+  "type": "thread",
+  "at": [
+   37.449,
+   130.815,
+   37.028
+  ],
+  "dir": [
+   -0.2032,
+   0.4035,
+   -0.8921
+  ],
+  "size": 0.4,
+  "src": "estimate (2 in the bracket, 1 in the clip)",
+  "by": "itself"
+ },
+ "trim.mirror": {
+  "a": "windshield_glass",
+  "b": "trim_mirror",
+  "type": "face",
+  "at": [
+   0.0,
+   121.5,
+   38.476
+  ],
+  "dir": [
+   0.0049,
+   0.4958,
+   -0.8684
+  ],
+  "size": [
+   2.4,
+   3.0
+  ],
+  "src": "photo 107 (glued shoe on the glass)",
+  "by": "itself"
+ },
+ "trim.hbrake": {
+  "a": "rear_floor",
+  "b": "trim_hbrake",
+  "type": "face",
+  "at": [
+   17.25,
+   155.5,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   5.3,
+   11.0
+  ],
+  "src": "estimate, lever plane from scan",
+  "by": [
+   "trim_hbrake_bolts"
+  ],
+  "note": "base plate of the pressed bracket on the flat tunnel shoulder, x 14.6..19.9; its step climbs over the inboard edge of the carpet opening (x 13.6) and on over the carpet to x 11.6"
+ },
+ "trim.hbrake_bolts.f": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_bolts",
+  "type": "thread",
+  "at": [
+   18,
+   152,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "trim.hbrake_bolts.r": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_bolts",
+  "type": "thread",
+  "at": [
+   18,
+   159,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "trim.a_pillar.clip_a1": {
+  "a": "windshield_frame",
+  "b": "trim_a_pillar",
+  "type": "plug",
+  "at": [
+   55.212,
+   125.062,
+   28.464
+  ],
+  "dir": [
+   -0.4046,
+   0.4375,
+   -0.803
+  ],
+  "size": 0.8,
+  "src": "manual 4517, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.a_pillar.pin_b1": {
+  "a": "windshield_frame",
+  "b": "trim_a_pillar",
+  "type": "plug",
+  "at": [
+   57.26,
+   117.884,
+   23.499
+  ],
+  "dir": [
+   -0.4682,
+   0.4103,
+   -0.7826
+  ],
+  "size": 0.6,
+  "src": "manual 4517, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.a_pillar.clip_a2": {
+  "a": "windshield_frame",
+  "b": "trim_a_pillar",
+  "type": "plug",
+  "at": [
+   60.235,
+   108.217,
+   16.499
+  ],
+  "dir": [
+   -0.552,
+   0.3802,
+   -0.7421
+  ],
+  "size": 0.8,
+  "src": "manual 4517, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.a_pillar.pin_b2": {
+  "a": "windshield_frame",
+  "b": "trim_a_pillar",
+  "type": "plug",
+  "at": [
+   63.209,
+   99.05,
+   9.498
+  ],
+  "dir": [
+   -0.5767,
+   0.3789,
+   -0.7238
+  ],
+  "size": 0.6,
+  "src": "manual 4517, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.a_pillar.foot": {
+  "a": "windshield_frame",
+  "b": "trim_a_pillar",
+  "type": "rest",
+  "at": [
+   65.277,
+   92.778,
+   4.479
+  ],
+  "dir": [
+   -0.5658,
+   0.4044,
+   -0.7185
+  ],
+  "size": [
+   1.8,
+   2.4
+  ],
+  "src": "manual 4517 (tab C)",
+  "by": "itself",
+  "note": "tongue at the foot, goes down behind the dash"
+ },
+ "trim.header.clip_a1_l": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   14.591,
+   128.95,
+   39.834
+  ],
+  "dir": [
+   -0.0836,
+   0.4082,
+   -0.909
+  ],
+  "size": 0.8,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.clip_a2_l": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   30.462,
+   129.585,
+   37.934
+  ],
+  "dir": [
+   -0.1735,
+   0.4056,
+   -0.8974
+  ],
+  "size": 0.8,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.clip_b_l": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   47.969,
+   130.382,
+   34.049
+  ],
+  "dir": [
+   -0.269,
+   0.3979,
+   -0.8771
+  ],
+  "size": 0.6,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.clip_a1_r": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   -14.591,
+   128.95,
+   39.833
+  ],
+  "dir": [
+   0.084,
+   0.4082,
+   -0.909
+  ],
+  "size": 0.8,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.clip_a2_r": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   -30.462,
+   129.585,
+   37.935
+  ],
+  "dir": [
+   0.1733,
+   0.4056,
+   -0.8975
+  ],
+  "size": 0.8,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.clip_b_r": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   -47.968,
+   130.384,
+   34.045
+  ],
+  "dir": [
+   0.2688,
+   0.3998,
+   -0.8763
+  ],
+  "size": 0.6,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.pin_c": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "plug",
+  "at": [
+   0.0,
+   132.719,
+   42.178
+  ],
+  "dir": [
+   0.0,
+   0.4093,
+   -0.9124
+  ],
+  "size": 0.6,
+  "src": "manual 4515, places read from the drawing",
+  "by": "itself"
+ },
+ "trim.header.striker_opening": {
+  "a": "windshield_frame",
+  "b": "trim_header",
+  "type": "rest",
+  "at": [
+   45.065,
+   134.241,
+   36.634
+  ],
+  "dir": [
+   -0.2466,
+   0.3991,
+   -0.8831
+  ],
+  "size": [
+   5.0,
+   3.4
+  ],
+  "src": "photo 035 107, roof_striker is 5.0 wide",
+  "by": "itself",
+  "note": "open notch in the rear edge of trim_header: roof_striker lands here on windshield_frame when the latches move to the new header. Mirrored at x -45"
+ },
+ "trim.visor.clip": {
+  "a": "windshield_frame",
+  "b": "trim_visor",
+  "type": "face",
+  "at": [
+   18.581,
+   129.426,
+   39.645
+  ],
+  "dir": [
+   -0.099,
+   0.4083,
+   -0.9075
+  ],
+  "size": [
+   1.6,
+   2.2
+  ],
+  "src": "estimate (inner end of the hinge rod)",
+  "by": [
+   "trim_visor_screws"
+  ]
+ },
+ "trim.visor_screws.2": {
+  "a": "windshield_frame",
+  "b": "trim_visor_screws",
+  "type": "thread",
+  "at": [
+   39.305,
+   130.943,
+   36.646
+  ],
+  "dir": [
+   -0.2179,
+   0.4021,
+   -0.8893
+  ],
+  "size": 0.4,
+  "src": "estimate (2 in the bracket, 1 in the clip)",
+  "by": "itself"
+ },
+ "trim.visor_screws.clip": {
+  "a": "windshield_frame",
+  "b": "trim_visor_screws",
+  "type": "thread",
+  "at": [
+   18.574,
+   128.887,
+   39.403
+  ],
+  "dir": [
+   -0.099,
+   0.4083,
+   -0.9075
+  ],
+  "size": 0.4,
+  "src": "estimate (2 in the bracket, 1 in the clip)",
+  "by": "itself"
+ },
+ "trim.map_light": {
+  "a": "windshield_frame",
+  "b": "trim_map_light",
+  "type": "face",
+  "at": [
+   0.0,
+   129.209,
+   40.604
+  ],
+  "dir": [
+   0.0,
+   0.4093,
+   -0.9124
+  ],
+  "size": [
+   10.4,
+   3.4
+  ],
+  "src": "photo 107 043 097, size estimate",
+  "by": "itself"
+ },
+ "trim.front_side.clip_a": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   75.0,
+   -36
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4516 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip, on the flat rim"
+ },
+ "trim.front_side.pin_b1": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.66,
+   65.5,
+   -33
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4516 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin; in front of the interior fuse box"
+ },
+ "trim.front_side.pin_b2": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   73.4,
+   -41.5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4516 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin, on the flat rim"
+ },
+ "trim.scuff.pin_b": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   98,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4520 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.scuff.clip_c": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   82,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520 (clip C), place estimate",
+  "by": "itself",
+  "note": "hook clip under the raised front end"
+ },
+ "trim.seaming_welt": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_seaming_welt",
+  "type": "face",
+  "at": [
+   69.75,
+   190.91,
+   -15
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 1,
+  "src": "manual 4518 step 3",
+  "by": "itself",
+  "note": "nose and lip on the edge of the quarter trim; its web runs back to the front face of the jamb (y 190.9). The metal has no flange along the edge of the trim"
+ },
+ "trim.floor_mat_r": {
+  "a": "trim_carpet",
+  "b": "trim_floor_mat_r",
+  "type": "rest",
+  "at": [
+   -38,
+   96,
+   -53.55
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   31,
+   51
+  ],
+  "src": "photo",
+  "by": "itself",
+  "note": "nibbed rubber back grips the pile"
+ },
+ "trim.hbrake_boot": {
+  "a": "trim_hbrake",
+  "b": "trim_hbrake_boot",
+  "type": "face",
+  "at": [
+   10.91,
+   145.376,
+   -27.026
+  ],
+  "dir": [
+   -0.05119,
+   0.97681,
+   -0.20791
+  ],
+  "size": 3.2,
+  "src": "photo 059 111: cuff meets the ring at the end of the grip",
+  "by": "itself",
+  "note": "cuff of the leather boot against the rear face of the grip ring; lever plane 1.5 further inboard than in round 2"
+ },
+ "trim.quarter.clip_a1": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.05,
+   195.5,
+   -12
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip"
+ },
+ "trim.quarter.clip_a2": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.05,
+   194.4,
+   -30.4
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip. z -40 is under the floor shelf (z -33.3)"
+ },
+ "trim.quarter.pin_b1": {
+  "a": "sill_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.7,
+   170.2,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin, goes through a hole in the end of the scuff plate. At y 181 the floor lies over the sill top"
+ },
+ "trim.quarter.pin_b2": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   60.5,
+   214.3,
+   6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin into the top plate"
+ },
+ "trim.quarter_cover": {
+  "a": "trim_quarter",
+  "b": "trim_quarter_cover",
+  "type": "face",
+  "at": [
+   55,
+   213.4,
+   1
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   2.0,
+   3.4
+  ],
+  "src": "manual 4518 (cover), place estimate",
+  "by": "itself",
+  "note": "small cap over the bolt, 3.4 along y"
+ },
+ "trim.hbrake_opening": {
+  "a": "trim_carpet",
+  "b": "trim_hbrake_boot",
+  "type": "rest",
+  "at": [
+   17.0,
+   155.25,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   6.8,
+   18.5
+  ],
+  "radius": 1.5,
+  "src": "photo 059: bound opening in the carpet; place from the tunnel shoulder",
+  "by": "rests",
+  "note": "opening x 13.6..20.4, y 150..168.5. Skirt and hem of the boot lie inside it. Along the inboard edge (x 13.6, y 153..168) the bracket and the cable pass over the carpet with little room: keep carpet and binding there at most 0.5 above the metal, rising to full thickness by x 13.2"
+ },
+ "trim.hbrake_boot.foot": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_boot",
+  "type": "rest",
+  "at": [
+   17.0,
+   155.25,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   6.5,
+   18.2
+  ],
+  "src": "photo 059 060",
+  "by": "rests",
+  "note": "outboard hem of the boot stands on the shoulder just inside the carpet opening; the inboard hem lies on the carpet of the tunnel top, .3 clear of the console"
+ },
+ "trim.hbrake_cable": {
+  "a": "rear_floor",
+  "b": "trim_hbrake",
+  "type": "plug",
+  "at": [
+   18,
+   164.5,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.6,
+  "src": "estimate",
+  "by": "itself",
+  "note": "rubber grommet sits in the hole, the cable leaves through its nozzle at y 167.6"
+ },
+ "trim.seaming_welt_front": {
+  "a": "front_pillar_left",
+  "b": "trim_seaming_welt_front",
+  "type": "face",
+  "at": [
+   69.75,
+   77.5,
+   -26
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.8,
+  "src": "photos 057 059 111",
+  "by": "itself",
+  "note": "foot of the rubber on the rear face of the pillar; wraps round the corner, lip on the side trim"
+ },
+ "trim.visor_label": {
+  "a": "trim_visor",
+  "b": "trim_visor_label",
+  "type": "face",
+  "at": [
+   16.4,
+   125.3,
+   34.3
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 3,
+  "src": "photo",
+  "by": "itself",
+  "note": "sticker"
+ }
+}

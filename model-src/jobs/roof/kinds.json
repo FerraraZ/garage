@@ -1,0 +1,9 @@
+{
+ "solid": [
+  "roof_bow", "roof_cap", "roof_latch_base", "roof_latch_handle", "roof_latch_hook", "roof_latch_lock", "roof_latch_protector", "roof_latch_spring",
+  "roof_striker"
+ ],
+ "fastener": [
+  "roof_cap_screw", "roof_latch_nut", "roof_latch_pins", "roof_latch_screws", "roof_striker_bolts"
+ ]
+}

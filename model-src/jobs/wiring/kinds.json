@@ -1,0 +1,27 @@
+{
+ "solid": [
+  "wire_amp", "wire_amp_hanger", "wire_dash_bracket", "wire_fuse_audio", "wire_fuse_block", "wire_fuse_lock", "wire_fuse_radio", "wire_fuse_room",
+  "wire_fuse_window", "wire_relay", "wire_relay_bracket"
+ ],
+ "set": [
+  "wire_fuses"
+ ],
+ "fastener": [
+  "wire_amp_nuts", "wire_ground_console_bolt", "wire_ground_dash_bolt", "wire_ground_joint_bolt", "wire_relay_bracket_screws"
+ ],
+ "soft": [
+  "wire_amp_plug", "wire_d_key", "wire_d_lock", "wire_d_lock_switch", "wire_d_speaker", "wire_f_audio", "wire_f_door_left", "wire_f_door_right",
+  "wire_f_feed", "wire_f_key", "wire_f_key_feed", "wire_f_key_ground_right", "wire_f_lock_ground", "wire_f_lock_left", "wire_f_lock_power",
+  "wire_f_lock_right", "wire_f_lock_signal", "wire_f_lock_signal_right", "wire_f_mirror_common", "wire_f_mirror_left", "wire_f_mirror_right",
+  "wire_f_radio_battery", "wire_f_radio_key", "wire_f_rear_ground", "wire_f_rear_power", "wire_f_rear_signal", "wire_f_room_feed", "wire_f_window_feed",
+  "wire_f_window_ground", "wire_f_window_left", "wire_f_window_power", "wire_f_window_right", "wire_firewall_grommet", "wire_ground_console",
+  "wire_ground_dash", "wire_ground_joint", "wire_i_amp_power", "wire_i_door_left", "wire_i_door_right", "wire_i_door_signal", "wire_i_mirror_ground",
+  "wire_i_mirror_left", "wire_i_mirror_power", "wire_i_mirror_right", "wire_i_radio_battery", "wire_i_radio_ground", "wire_i_radio_key",
+  "wire_i_rear_ground", "wire_i_rear_power", "wire_i_rear_signal", "wire_i_relay_feed", "wire_i_relay_ground", "wire_i_turn_on", "wire_loom_dash",
+  "wire_loom_door", "wire_loom_front", "wire_loom_rear", "wire_r_ground", "wire_r_power", "wire_r_signal", "wire_relay_plug", "wire_x03", "wire_x05_f",
+  "wire_x05_i", "wire_x06_f", "wire_x06_i", "wire_x07_f", "wire_x07_rear", "wire_x10"
+ ],
+ "clamp": [
+  "wire_loom_clips", "wire_loom_door_clips"
+ ]
+}

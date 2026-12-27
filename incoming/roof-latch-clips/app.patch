@@ -1,0 +1,51 @@
+--- a/next/js/viewer.js	2026-12-26 05:10:47.414826000 +0000
++++ b/next/js/viewer.js	2026-12-26 05:15:18.869753954 +0000
+@@ -205,7 +205,7 @@
+   const poseHeld = (id, mat) => { const h = held[id] && stance(held[id], id); for (const o of of(id)) pose(o, h ? mat.clone().multiply(h) : mat); };
+   const poseAll = mat => { for (const id of [step.part, ...(step.with || [])]) poseHeld(id, mat); };
+   function animate(t) {
+-    const m = step?.motion, shift = new THREE.Vector3(), p0 = step?.pose; if (p0) hold(Object.fromEntries(p0.parts.map(id => [id, p0])), ease(span(t, .6, 2.6)), held); if (!m) return shift;
++    const m = step?.motion, shift = new THREE.Vector3(), p0 = step?.pose; if (p0) hold(Object.fromEntries([p0].flat().flatMap(p => p.parts.map(id => [id, p]))), ease(span(t, .6, 2.6)), held); if (!m) return shift;
+     if (m.kind === 'slide') {
+       const l = lines[m.along], a = dist(m.from, l.L), b = dist(m.to, l.L), H = l.at(dist(m.home ?? m.from, l.L)), k = ease(span(t, .8, 2.2)) * (m.home == null ? 1 - ease(span(t, 4.4, 5)) : 1);
+       const B = l.at(a + (b - a) * k), q = new THREE.Quaternion().setFromUnitVectors(H.t, B.t), open = 1 + .2 * ease(span(t, .3, .8)) * (1 - ease(span(t, 2.3, 2.7))); // squeezed tabs open the clamp
+@@ -230,7 +230,7 @@
+     return shift;
+   }
+ 
+-  const carry = (id, t) => { const p = !sel && step?.pose?.parts.includes(id) ? step.pose : null; return p ? stance(p, id, ease(span(t, .6, 2.6)), held[id]) : held[id] ? stance(held[id], id) : new THREE.Matrix4(); };
++  const carry = (id, t) => { const p = !sel && [step?.pose || []].flat().find(p => p.parts.includes(id)); return p ? stance(p, id, ease(span(t, .6, 2.6)), held[id]) : held[id] ? stance(held[id], id) : new THREE.Matrix4(); };
+ 
+   // ---- drawing: only when something moves
+   let tick = 0; const lampOff = new THREE.Vector3();
+@@ -316,7 +316,7 @@
+     let hit = cast(0, 0);
+     // thin hoses are hard to hit with a finger: look a little around the tap before settling for a panel or nothing
+     if (!hit?.id || hit.id === 'body') for (const [dx, dy] of [[7, 0], [-7, 0], [0, 7], [0, -7]]) { const h = cast(dx, dy); if (h?.id && h.id !== 'body') { hit = h; break; } }
+-    if (hit?.id && !one && nodes[pair(hit.node)]) { clearLight(); side(hit.node.endsWith('_r') ? '_r' : ''); }
++    if (hit?.id && !one && nodes[pair(hit.node)]) { clearLight(); side(hit.node.endsWith('_r') && !parts[hit.id].nodes.includes(hit.node) ? '_r' : ''); }
+     onPick?.(hit?.id || null, hit?.point);
+   }
+ 
+--- a/next/js/app.js	2026-12-26 05:10:47.327025000 +0000
++++ b/next/js/app.js	2026-12-26 05:15:18.869968590 +0000
+@@ -66,7 +66,7 @@
+ const asked = (j, st) => st.path.filter(([k]) => checks[j].steps[k]?.ask).length;
+ // nodes that are off the car when step `at` begins
+ // parts that a step has folded, lowered or opened, and that are still like that when step `at` begins
+-function held(steps, at, before = []) { const h = {}; for (const { pose: p } of [...before, ...steps.slice(0, at)]) if (p) for (const id of p.parts) h[id] = p; return h; }
++function held(steps, at, before = []) { const h = {}; for (const { pose: p } of [...before, ...steps.slice(0, at)]) for (const q of [p || []].flat()) for (const id of q.parts) h[id] = q; return h; }
+ const flagged = Object.keys(parts).filter(id => parts[id].spare || parts[id].until);
+ function offCar(steps, at, before, j, show) {
+   const off = new Set(flagged.filter(id => id !== show && absent(id, j)).flatMap(id => [...onSide([id]), ...onSide([id], 'passenger')]));
+--- a/next-tools/check-data.mjs	2026-12-26 05:10:47.735932000 +0000
++++ b/next-tools/check-data.mjs	2026-12-26 05:14:30.547374723 +0000
+@@ -4,7 +4,7 @@
+ const [P,D,R,J,S,C]=(await Promise.all(['parts','details','procedures','jobs','safety','checks'].map(m))).map(x=>x.default);const {areas,files}=await m('areas');
+ let bad=0;const no=(...a)=>{bad++;console.log('WRONG',...a)};
+ const part=(w,...L)=>{for(const p of L.flat())if(p&&!P[p])no(w,'no part',p)};
+-const steps=(w,L)=>L.forEach((s,i)=>{const at=`${w} step ${i+1}`;part(at,s.part,s.with||[],s.removes||[],s.fits||[],s.seeThrough||[],s.pose?.parts||[]);if(!s.do)no(at,'no text');if(s.motion?.kind==='turn'&&!P[s.part]?.axis)no(at,'turns a part without axis',s.part);if(s.pose&&(!s.pose.pivot||!s.pose.axis)&&s.pose.deg)no(at,'pose needs pivot and axis')});
++const steps=(w,L)=>L.forEach((s,i)=>{const at=`${w} step ${i+1}`;part(at,s.part,s.with||[],s.removes||[],s.fits||[],s.seeThrough||[],[s.pose||[]].flat().flatMap(p=>p.parts));if(!s.do)no(at,'no text');if(s.motion?.kind==='turn'&&!P[s.part]?.axis)no(at,'turns a part without axis',s.part);for(const p of [s.pose||[]].flat())if((!p.pivot||!p.axis)&&p.deg)no(at,'pose needs pivot and axis')});
+ const procs=(w,L)=>{for(let q of L){if(q?.proc){if(!J[q.ifDone])no(w,'ifDone names no job',q.ifDone);q=q.proc}if(!R[q]){no(w,'no procedure',q);continue}for(const k of R[q].safety||[])if(!S[k])no(q,'no safety text',k);steps(q,R[q].steps)}};
+ for(const k in files){if(!areas[files[k].area])no('file',k,'no area',files[k].area);if(!fs.existsSync(A+'/'+files[k].model))no('file missing',files[k].model)}
+ const nodes={};const glb=f=>{if(!nodes[f]){let b=fs.readFileSync(A+'/'+f);if(f.endsWith('.txt'))b=Buffer.from(b.toString('latin1'),'base64');nodes[f]=new Set(JSON.parse(b.slice(20,20+b.readUInt32LE(12))).nodes.map(x=>x.name))}return nodes[f]};

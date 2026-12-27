@@ -1,0 +1,12 @@
+{
+ "solid": [
+  "tray_air_guide", "tray_cover", "tray_offcut_d", "tray_offcut_p", "tray_trap_door"
+ ],
+ "set": [
+  "tray_cut_lines"
+ ],
+ "fastener": [
+  "tray_bolts_front", "tray_bolts_rear", "tray_bolts_side_d", "tray_bolts_side_p", "tray_nuts_corner", "tray_panel_bolts", "tray_rear_nuts",
+  "tray_trap_bolt", "tray_trap_nut"
+ ]
+}

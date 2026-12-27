@@ -1,0 +1,85 @@
+{
+ "air_box.fresh_air_duct": {
+  "a": "air_box",
+  "b": "fresh_air_duct",
+  "type": "bore",
+  "on": "",
+  "at": [
+   43.982,
+   -1.753,
+   -19.053
+  ],
+  "dir": [
+   0.974,
+   0.139,
+   -0.177
+  ],
+  "size": [
+   8.5,
+   10.7
+  ],
+  "line": "fresh_air_duct:a",
+  "src": "manual 6294",
+  "open": false,
+  "by": "itself"
+ },
+ "body.fresh_air_duct": {
+  "a": "body",
+  "b": "fresh_air_duct",
+  "type": "face",
+  "on": "",
+  "at": [
+   65.903,
+   5.2,
+   -6.667
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.0,
+  "src": "manual 6294",
+  "open": false,
+  "by": [
+   "fresh_air_duct_bolt"
+  ]
+ },
+ "body.fresh_air_duct_bolt": {
+  "a": "body",
+  "b": "fresh_air_duct_bolt",
+  "type": "thread",
+  "on": "",
+  "at": [
+   65.903,
+   5.2,
+   -6.667
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 6294"
+ },
+ "fresh_air_duct.fresh_air_duct_bolt": {
+  "a": "fresh_air_duct",
+  "b": "fresh_air_duct_bolt",
+  "type": "thread",
+  "on": "",
+  "at": [
+   65.903,
+   5.2,
+   -4.427
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.65,
+  "src": "manual 6294",
+  "open": false
+ }
+}

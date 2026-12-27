@@ -1,0 +1,145 @@
+{
+ "body.clutch_master_cylinder": {
+  "a": "body",
+  "b": "clutch_master_cylinder",
+  "type": "face",
+  "on": "",
+  "at": [
+   62.4,
+   55.4,
+   -15.0
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": [
+   6.0,
+   5.4
+  ],
+  "open": false,
+  "by": [
+   "clutch_master_cylinder_nuts"
+  ],
+  "src": "photo"
+ },
+ "body.clutch_master_cylinder.spigot": {
+  "a": "body",
+  "b": "clutch_master_cylinder",
+  "type": "bore",
+  "on": "",
+  "at": [
+   62.4,
+   55.4,
+   -15.0
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 2.76,
+  "by": [
+   "clutch_master_cylinder_nuts"
+  ],
+  "src": "manual 5433"
+ },
+ "clutch_master_cylinder.clutch_pipe_fittings": {
+  "a": "clutch_master_cylinder",
+  "b": "clutch_pipe_fittings",
+  "type": "thread",
+  "on": "",
+  "at": [
+   63.551,
+   46.163,
+   -9.532
+  ],
+  "dir": [
+   0.043,
+   0.524,
+   0.851
+  ],
+  "size": [
+   1.6,
+   2.5
+  ],
+  "src": "estimate"
+ },
+ "body.clutch_master_cylinder_nuts.1": {
+  "a": "body",
+  "b": "clutch_master_cylinder_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   64.57,
+   55.4,
+   -13.15
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 5433"
+ },
+ "clutch_master_cylinder.nuts.1": {
+  "a": "clutch_master_cylinder",
+  "b": "clutch_master_cylinder_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   64.57,
+   54.35,
+   -13.15
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 1.5,
+  "open": false,
+  "by": "itself",
+  "src": "manual 5433"
+ },
+ "body.clutch_master_cylinder_nuts.2": {
+  "a": "body",
+  "b": "clutch_master_cylinder_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   60.23,
+   55.4,
+   -16.85
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 5433"
+ },
+ "clutch_master_cylinder.nuts.2": {
+  "a": "clutch_master_cylinder",
+  "b": "clutch_master_cylinder_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   60.23,
+   54.35,
+   -16.85
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 1.5,
+  "open": false,
+  "by": "itself",
+  "src": "manual 5433"
+ }
+}

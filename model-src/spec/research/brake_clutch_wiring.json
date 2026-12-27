@@ -1,0 +1,3193 @@
+{
+ "lines": [
+  {
+   "id": "brake_pipe_primary",
+   "name": "Brake pipe (joint to ABS HU/CM, no. 1)",
+   "number": null,
+   "carries": "brake fluid",
+   "from": "ABS HU/CM, rear-left top port",
+   "to": "brake pipe joint (with ABS) on its bracket beside the master cylinder",
+   "pages": [
+    5280,
+    5282,
+    5269
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "abs_unit (446: 1st polyline)",
+    "cowl_pipes (426: 2nd tube stood in for these pipes)"
+   ],
+   "verdict": "split",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -53.21,
+     53.68,
+     -7.8
+    ],
+    [
+     -50.46,
+     49.41,
+     -3.36
+    ],
+    [
+     -49.17,
+     47.47,
+     -0.02
+    ],
+    [
+     -48.58,
+     47.38,
+     0.52
+    ],
+    [
+     -47.14,
+     47.61,
+     0.08
+    ],
+    [
+     -43.85,
+     47.52,
+     0.07
+    ],
+    [
+     -39.52,
+     47.39,
+     0.52
+    ],
+    [
+     -33.08,
+     47.27,
+     0.93
+    ],
+    [
+     -29.99,
+     47.44,
+     1.53
+    ],
+    [
+     -28.57,
+     47.83,
+     1.77
+    ],
+    [
+     -26.42,
+     49.2,
+     1.73
+    ],
+    [
+     -22.11,
+     51.32,
+     1.95
+    ],
+    [
+     -19.66,
+     51.97,
+     2.01
+    ],
+    [
+     -15.61,
+     52.19,
+     1.89
+    ],
+    [
+     -12.79,
+     52.21,
+     2.19
+    ],
+    [
+     -9.86,
+     52.2,
+     3.36
+    ],
+    [
+     -8.39,
+     52.2,
+     3.63
+    ],
+    [
+     -3.43,
+     52.2,
+     3.69
+    ],
+    [
+     3.47,
+     52.2,
+     3.78
+    ],
+    [
+     8.73,
+     52.2,
+     3.83
+    ],
+    [
+     13.84,
+     52.2,
+     3.88
+    ],
+    [
+     19.84,
+     52.23,
+     4.01
+    ],
+    [
+     23.15,
+     52.23,
+     4.06
+    ],
+    [
+     29.75,
+     52.23,
+     3.85
+    ],
+    [
+     32.27,
+     52.21,
+     3.5
+    ],
+    [
+     33.84,
+     51.4,
+     3.42
+    ],
+    [
+     34.8,
+     49.11,
+     3.27
+    ],
+    [
+     34.76,
+     47.79,
+     2.39
+    ],
+    [
+     34.64,
+     47.32,
+     0.98
+    ],
+    [
+     34.96,
+     47.3,
+     -3.2
+    ],
+    [
+     35.85,
+     47.7,
+     -7.6
+    ],
+    [
+     36.6,
+     48.2,
+     -12.0
+    ],
+    [
+     36.21,
+     48.38,
+     -14.51
+    ],
+    [
+     36.2,
+     49.0,
+     -16.2
+    ]
+   ],
+   "end_a": [
+    -53.21,
+    53.68,
+    -7.8
+   ],
+   "end_b": [
+    36.2,
+    49.0,
+    -16.2
+   ],
+   "fittings": [
+    {
+     "on": "abs_unit",
+     "at": [
+      -53.21,
+      53.68,
+      -7.8
+     ],
+     "dir": [
+      0.41,
+      -0.63,
+      0.66
+     ],
+     "d": 0.91,
+     "exists": false
+    },
+    {
+     "on": "brake pipe joint",
+     "at": [
+      36.2,
+      49.0,
+      -16.2
+     ],
+     "dir": [
+      0.01,
+      -0.34,
+      0.94
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "ABS nut, loop, whole run across the cowl, and the bend down behind the washer tank",
+   "confidence": "seen",
+   "unsure": "Which pipe is primary or secondary is not shown. Joint end is hidden behind the washer tank (estimated). Metal pipe with black sleeving in places."
+  },
+  {
+   "id": "brake_pipe_secondary",
+   "name": "Brake pipe (joint to ABS HU/CM, no. 2)",
+   "number": null,
+   "carries": "brake fluid",
+   "from": "ABS HU/CM, rear-right top port",
+   "to": "brake pipe joint (with ABS) on its bracket beside the master cylinder",
+   "pages": [
+    5280,
+    5282,
+    5269
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "abs_unit (446: 3rd polyline)",
+    "cowl_pipes (426: 3rd tube)"
+   ],
+   "verdict": "split",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -47.68,
+     53.93,
+     -7.8
+    ],
+    [
+     -45.28,
+     49.94,
+     -3.76
+    ],
+    [
+     -43.78,
+     47.18,
+     -0.54
+    ],
+    [
+     -43.28,
+     45.29,
+     1.89
+    ],
+    [
+     -43.96,
+     44.9,
+     2.54
+    ],
+    [
+     -44.67,
+     45.03,
+     2.69
+    ],
+    [
+     -45.86,
+     45.89,
+     2.53
+    ],
+    [
+     -45.9,
+     46.81,
+     2.09
+    ],
+    [
+     -44.84,
+     47.53,
+     1.43
+    ],
+    [
+     -43.04,
+     47.46,
+     1.5
+    ],
+    [
+     -35.27,
+     47.72,
+     1.8
+    ],
+    [
+     -30.66,
+     50.47,
+     1.46
+    ],
+    [
+     -28.8,
+     51.45,
+     1.44
+    ],
+    [
+     -24.0,
+     53.12,
+     1.83
+    ],
+    [
+     -19.52,
+     53.5,
+     1.84
+    ],
+    [
+     -15.02,
+     53.5,
+     1.97
+    ],
+    [
+     -11.3,
+     53.6,
+     3.13
+    ],
+    [
+     -8.17,
+     53.6,
+     3.47
+    ],
+    [
+     0.39,
+     53.6,
+     3.59
+    ],
+    [
+     8.21,
+     53.6,
+     3.62
+    ],
+    [
+     15.42,
+     53.63,
+     3.71
+    ],
+    [
+     21.87,
+     53.73,
+     3.88
+    ],
+    [
+     29.38,
+     53.51,
+     3.96
+    ],
+    [
+     33.7,
+     53.02,
+     3.81
+    ],
+    [
+     35.21,
+     52.39,
+     3.84
+    ],
+    [
+     36.07,
+     51.37,
+     4.01
+    ],
+    [
+     36.86,
+     49.9,
+     3.46
+    ],
+    [
+     36.68,
+     48.06,
+     2.92
+    ],
+    [
+     36.85,
+     47.47,
+     1.27
+    ],
+    [
+     37.19,
+     47.38,
+     -3.51
+    ],
+    [
+     37.61,
+     48.06,
+     -10.22
+    ],
+    [
+     37.7,
+     48.31,
+     -12.61
+    ],
+    [
+     37.67,
+     48.32,
+     -14.11
+    ],
+    [
+     37.3,
+     49.0,
+     -16.2
+    ]
+   ],
+   "end_a": [
+    -47.68,
+    53.93,
+    -7.8
+   ],
+   "end_b": [
+    37.3,
+    49.0,
+    -16.2
+   ],
+   "fittings": [
+    {
+     "on": "abs_unit",
+     "at": [
+      -47.68,
+      53.93,
+      -7.8
+     ],
+     "dir": [
+      0.39,
+      -0.65,
+      0.66
+     ],
+     "d": 0.91,
+     "exists": false
+    },
+    {
+     "on": "brake pipe joint",
+     "at": [
+      37.3,
+      49.0,
+      -16.2
+     ],
+     "dir": [
+      0.17,
+      -0.31,
+      0.94
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "ABS nut, loop, whole run across the cowl (topmost pipe), bend down behind the washer tank",
+   "confidence": "seen",
+   "unsure": "Joint end hidden (estimated)."
+  },
+  {
+   "id": "brake_pipe_front_left",
+   "name": "Brake pipe, left front wheel",
+   "number": null,
+   "carries": "brake fluid",
+   "from": "ABS HU/CM, rear/side port",
+   "to": "brake pipe joint (with ABS) on its bracket beside the master cylinder (then to the left front wheel)",
+   "pages": [
+    5280,
+    5282,
+    5269,
+    5267
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "cowl_pipes (426)"
+   ],
+   "verdict": "new",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -45.2,
+     53.8,
+     -7.8
+    ],
+    [
+     -43.74,
+     48.83,
+     -3.01
+    ],
+    [
+     -42.16,
+     47.21,
+     -0.85
+    ],
+    [
+     -41.09,
+     47.04,
+     -0.58
+    ],
+    [
+     -40.31,
+     47.22,
+     -0.98
+    ],
+    [
+     -39.0,
+     47.44,
+     -2.57
+    ],
+    [
+     -38.85,
+     48.41,
+     -5.39
+    ],
+    [
+     -39.7,
+     50.75,
+     -11.18
+    ],
+    [
+     -39.74,
+     52.51,
+     -14.79
+    ],
+    [
+     -38.58,
+     52.81,
+     -15.62
+    ],
+    [
+     -34.41,
+     52.77,
+     -16.08
+    ],
+    [
+     -30.53,
+     52.48,
+     -15.72
+    ],
+    [
+     -25.27,
+     50.93,
+     -13.41
+    ],
+    [
+     -23.51,
+     49.42,
+     -11.76
+    ],
+    [
+     -22.36,
+     48.67,
+     -9.81
+    ],
+    [
+     -19.95,
+     47.91,
+     -3.08
+    ],
+    [
+     -20.11,
+     47.33,
+     -0.45
+    ],
+    [
+     -19.47,
+     47.03,
+     1.67
+    ],
+    [
+     -18.66,
+     46.97,
+     2.31
+    ],
+    [
+     -14.51,
+     47.15,
+     2.84
+    ],
+    [
+     -8.53,
+     47.65,
+     2.95
+    ],
+    [
+     -2.92,
+     49.31,
+     2.63
+    ],
+    [
+     1.58,
+     50.88,
+     2.01
+    ],
+    [
+     5.75,
+     51.34,
+     1.84
+    ],
+    [
+     14.75,
+     51.4,
+     2.18
+    ],
+    [
+     21.78,
+     51.03,
+     2.6
+    ],
+    [
+     27.08,
+     49.41,
+     2.92
+    ],
+    [
+     28.4,
+     48.44,
+     2.98
+    ],
+    [
+     29.31,
+     47.65,
+     2.41
+    ],
+    [
+     30.0,
+     47.3,
+     1.14
+    ],
+    [
+     31.24,
+     47.58,
+     -3.18
+    ],
+    [
+     32.76,
+     48.04,
+     -10.83
+    ],
+    [
+     33.47,
+     48.28,
+     -14.05
+    ],
+    [
+     34.2,
+     49.0,
+     -16.2
+    ]
+   ],
+   "end_a": [
+    -45.2,
+    53.8,
+    -7.8
+   ],
+   "end_b": [
+    34.2,
+    49.0,
+    -16.2
+   ],
+   "fittings": [
+    {
+     "on": "abs_unit",
+     "at": [
+      -45.2,
+      53.8,
+      -7.8
+     ],
+     "dir": [
+      0.21,
+      -0.7,
+      0.68
+     ],
+     "d": 0.91,
+     "exists": false
+    },
+    {
+     "on": "brake pipe joint",
+     "at": [
+      34.2,
+      49.0,
+      -16.2
+     ],
+     "dir": [
+      -0.31,
+      -0.3,
+      0.9
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "Loop at the ABS unit down to u441 v124; dark run at u590 v45-90 and under the gold pipe to u690; right part u985-1078 and drop behind the washer tank",
+   "confidence": "estimate",
+   "unsure": "The three visible pieces are certain; that they are one pipe, and that it is the left-front one, is inferred. The link behind the plenum and strut bar is hidden. Manual gives 3 outputs: right front, left front, rear (5267)."
+  },
+  {
+   "id": "brake_pipe_rear",
+   "name": "Brake pipe, rear",
+   "number": null,
+   "carries": "brake fluid",
+   "from": "ABS HU/CM, front-right top port",
+   "to": "down the firewall beside the gearbox tunnel to the rear brakes, out of sight",
+   "pages": [
+    5280,
+    5282,
+    5269,
+    5267
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "abs_unit (446: 2nd polyline)"
+   ],
+   "verdict": "reshape",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -47.59,
+     50.42,
+     -7.8
+    ],
+    [
+     -45.66,
+     47.04,
+     -4.03
+    ],
+    [
+     -44.2,
+     45.49,
+     -1.71
+    ],
+    [
+     -42.25,
+     44.94,
+     -0.53
+    ],
+    [
+     -40.67,
+     44.73,
+     -1.23
+    ],
+    [
+     -40.34,
+     44.36,
+     -3.82
+    ],
+    [
+     -40.75,
+     44.01,
+     -6.16
+    ],
+    [
+     -39.92,
+     44.17,
+     -11.65
+    ],
+    [
+     -39.27,
+     44.78,
+     -14.2
+    ],
+    [
+     -37.92,
+     46.59,
+     -18.27
+    ],
+    [
+     -35.7,
+     48.77,
+     -25.94
+    ],
+    [
+     -33.19,
+     50.88,
+     -33.37
+    ],
+    [
+     -31.49,
+     51.63,
+     -39.25
+    ],
+    [
+     -30.11,
+     51.97,
+     -45.25
+    ],
+    [
+     -29.87,
+     52.04,
+     -48.39
+    ],
+    [
+     -30.0,
+     52.0,
+     -52.0
+    ]
+   ],
+   "end_a": [
+    -47.59,
+    50.42,
+    -7.8
+   ],
+   "end_b": [
+    -30.0,
+    52.0,
+    -52.0
+   ],
+   "fittings": [
+    {
+     "on": "abs_unit",
+     "at": [
+      -47.59,
+      50.42,
+      -7.8
+     ],
+     "dir": [
+      0.36,
+      -0.62,
+      0.7
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "Nut, loop over the block, and drop to u407 v133",
+   "confidence": "estimate",
+   "unsure": "Shape at the unit seen. Rear (not left front) is inferred; lower part hidden."
+  },
+  {
+   "id": "brake_pipe_front_right",
+   "name": "Brake pipe, right front wheel",
+   "number": null,
+   "carries": "brake fluid",
+   "from": "ABS HU/CM, front-left top port",
+   "to": "behind the passenger strut tower, into the right front wheel arch",
+   "pages": [
+    5280,
+    5282,
+    5269,
+    5267
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "abs_unit (446: 4th polyline)"
+   ],
+   "verdict": "reshape",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     -53.28,
+     50.16,
+     -7.8
+    ],
+    [
+     -52.41,
+     48.62,
+     -5.18
+    ],
+    [
+     -51.98,
+     48.05,
+     -3.86
+    ],
+    [
+     -51.35,
+     47.63,
+     -3.4
+    ],
+    [
+     -49.82,
+     45.84,
+     -3.84
+    ],
+    [
+     -46.43,
+     41.6,
+     -5.11
+    ],
+    [
+     -43.6,
+     38.07,
+     -7.08
+    ],
+    [
+     -42.72,
+     37.98,
+     -7.85
+    ],
+    [
+     -41.3,
+     39.24,
+     -9.33
+    ],
+    [
+     -40.36,
+     39.63,
+     -10.21
+    ],
+    [
+     -37.16,
+     38.86,
+     -12.81
+    ],
+    [
+     -34.76,
+     37.58,
+     -17.11
+    ],
+    [
+     -34.23,
+     36.31,
+     -19.61
+    ],
+    [
+     -34.63,
+     33.96,
+     -23.06
+    ],
+    [
+     -37.5,
+     31.5,
+     -26.0
+    ]
+   ],
+   "end_a": [
+    -53.28,
+    50.16,
+    -7.8
+   ],
+   "end_b": [
+    -37.5,
+    31.5,
+    -26.0
+   ],
+   "fittings": [
+    {
+     "on": "abs_unit",
+     "at": [
+      -53.28,
+      50.16,
+      -7.8
+     ],
+     "dir": [
+      0.28,
+      -0.49,
+      0.83
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "Nut, loop, and diagonal run over the black control module until it goes under the strut bar at u373 v177",
+   "confidence": "estimate",
+   "unsure": "Shape at the unit seen; wheel is inferred from its direction. End hidden."
+  },
+  {
+   "id": "brake_pipe_mc_a",
+   "name": "Brake pipe, master cylinder to brake pipe joint",
+   "number": null,
+   "carries": "brake fluid",
+   "from": "brake master cylinder, front outlet (brass-coloured nut)",
+   "to": "brake pipe joint (with ABS) on its bracket beside the master cylinder",
+   "pages": [
+    5280,
+    5282,
+    5269
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     51.1,
+     45.8,
+     -14.65
+    ],
+    [
+     53.37,
+     45.8,
+     -14.61
+    ],
+    [
+     54.54,
+     45.6,
+     -14.74
+    ],
+    [
+     56.0,
+     44.92,
+     -16.51
+    ],
+    [
+     55.96,
+     44.61,
+     -17.36
+    ],
+    [
+     55.31,
+     44.4,
+     -17.79
+    ],
+    [
+     50.99,
+     44.17,
+     -18.31
+    ],
+    [
+     50.15,
+     44.51,
+     -19.08
+    ],
+    [
+     49.51,
+     45.13,
+     -20.11
+    ],
+    [
+     46.78,
+     46.67,
+     -21.05
+    ],
+    [
+     41.86,
+     48.35,
+     -20.22
+    ],
+    [
+     40.1,
+     48.78,
+     -19.44
+    ],
+    [
+     37.6,
+     49.0,
+     -18.4
+    ]
+   ],
+   "end_a": [
+    51.1,
+    45.8,
+    -14.65
+   ],
+   "end_b": [
+    37.6,
+    49.0,
+    -18.4
+   ],
+   "fittings": [
+    {
+     "on": "reservoirs_electrics (brake master cylinder body, line 456)",
+     "at": [
+      51.1,
+      45.8,
+      -14.65
+     ],
+     "dir": [
+      1.0,
+      -0.0,
+      0.02
+     ],
+     "d": 0.91,
+     "exists": false
+    },
+    {
+     "on": "brake pipe joint",
+     "at": [
+      37.6,
+      49.0,
+      -18.4
+     ],
+     "dir": [
+      0.92,
+      -0.08,
+      -0.38
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "Nut and first bend, u1235-1273 v214-243",
+   "confidence": "seen",
+   "unsure": "After u1273 v243 hidden, estimated. Manual shows at least two master-to-joint pipes; only this one is visible, so only this one is given."
+  },
+  {
+   "id": "clutch_pipe",
+   "name": "Clutch pipe",
+   "number": null,
+   "carries": "clutch (brake) fluid",
+   "from": "clutch master cylinder, fitting on top of its side cylinder (BP with TC type, p.5433)",
+   "to": "clutch hose, brass nut at the passenger side of the firewall",
+   "pages": [
+    5433,
+    5432
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "reservoirs_electrics (457: zinc stub)",
+    "cowl_pipes (426)"
+   ],
+   "verdict": "new",
+   "od": 0.48,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     63.91,
+     45.49,
+     -8.6
+    ],
+    [
+     62.93,
+     42.4,
+     -5.74
+    ],
+    [
+     63.62,
+     41.91,
+     -5.0
+    ],
+    [
+     64.56,
+     42.26,
+     -4.85
+    ],
+    [
+     65.15,
+     42.75,
+     -4.4
+    ],
+    [
+     65.17,
+     44.0,
+     -3.14
+    ],
+    [
+     65.01,
+     45.8,
+     -2.41
+    ],
+    [
+     62.84,
+     47.98,
+     0.07
+    ],
+    [
+     60.91,
+     50.01,
+     -0.23
+    ],
+    [
+     57.35,
+     52.16,
+     -0.4
+    ],
+    [
+     51.44,
+     53.06,
+     1.02
+    ],
+    [
+     47.25,
+     52.99,
+     2.2
+    ],
+    [
+     40.84,
+     53.77,
+     2.4
+    ],
+    [
+     38.0,
+     54.01,
+     2.35
+    ],
+    [
+     32.09,
+     53.2,
+     2.98
+    ],
+    [
+     29.74,
+     53.37,
+     2.55
+    ],
+    [
+     27.34,
+     53.45,
+     2.4
+    ],
+    [
+     19.97,
+     53.5,
+     2.38
+    ],
+    [
+     10.2,
+     53.5,
+     2.11
+    ],
+    [
+     -0.01,
+     53.54,
+     1.85
+    ],
+    [
+     -6.32,
+     53.24,
+     1.97
+    ],
+    [
+     -9.05,
+     52.53,
+     2.18
+    ],
+    [
+     -11.35,
+     50.9,
+     2.55
+    ],
+    [
+     -15.04,
+     50.74,
+     2.01
+    ],
+    [
+     -16.97,
+     50.48,
+     1.8
+    ],
+    [
+     -19.54,
+     49.67,
+     1.71
+    ],
+    [
+     -21.43,
+     48.74,
+     1.78
+    ],
+    [
+     -23.14,
+     47.93,
+     1.35
+    ],
+    [
+     -25.58,
+     47.2,
+     0.1
+    ],
+    [
+     -29.32,
+     47.2,
+     -1.83
+    ],
+    [
+     -32.12,
+     47.15,
+     -3.83
+    ],
+    [
+     -32.44,
+     46.93,
+     -4.56
+    ],
+    [
+     -31.95,
+     46.54,
+     -5.34
+    ],
+    [
+     -29.18,
+     46.0,
+     -6.3
+    ]
+   ],
+   "end_a": [
+    63.91,
+    45.49,
+    -8.6
+   ],
+   "end_b": [
+    -29.18,
+    46.0,
+    -6.3
+   ],
+   "fittings": [
+    {
+     "on": "reservoirs_electrics (clutch master cylinder side fitting)",
+     "at": [
+      63.91,
+      45.49,
+      -8.6
+     ],
+     "dir": [
+      -0.23,
+      -0.71,
+      0.66
+     ],
+     "d": 0.91,
+     "exists": false
+    }
+   ],
+   "visible": "Master cylinder fitting to u1090; u700-770; then u566 v42 to the brass nut at u513 v124",
+   "confidence": "seen",
+   "unsure": "Hidden behind the gold vacuum pipe from u770 to u1068. That the left piece (sharp bend, brass nut) is this pipe is inferred. Yellow clip at u1355 v60."
+  },
+  {
+   "id": "clutch_hose",
+   "name": "Clutch hose (flexible)",
+   "number": null,
+   "carries": "clutch fluid",
+   "from": "clutch pipe, brass nut",
+   "to": "down behind the engine to the clutch release cylinder pipe on the gearbox, out of sight",
+   "pages": [
+    5432,
+    5433
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.1,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     -29.18,
+     46.0,
+     -6.3
+    ],
+    [
+     -26.91,
+     45.72,
+     -7.0
+    ],
+    [
+     -25.79,
+     45.38,
+     -8.35
+    ],
+    [
+     -27.97,
+     44.99,
+     -14.75
+    ],
+    [
+     -25.96,
+     44.8,
+     -17.7
+    ],
+    [
+     -24.4,
+     44.92,
+     -22.4
+    ],
+    [
+     -22.02,
+     45.59,
+     -33.89
+    ],
+    [
+     -20.0,
+     47.0,
+     -46.0
+    ]
+   ],
+   "end_a": [
+    -29.18,
+    46.0,
+    -6.3
+   ],
+   "end_b": [
+    -20.0,
+    47.0,
+    -46.0
+   ],
+   "fittings": [
+    {
+     "on": "clutch_pipe",
+     "at": [
+      -29.18,
+      46.0,
+      -6.3
+     ],
+     "dir": [
+      0.95,
+      -0.12,
+      -0.29
+     ],
+     "d": 1.38,
+     "exists": false
+    }
+   ],
+   "visible": "Only the brass end fittings, u513-548 v122-138",
+   "confidence": "estimate",
+   "unsure": "No page draws the hose. 5432 shows a rigid pipe at the release cylinder. Route down is a guess; simplest is to stop it once out of sight."
+  },
+  {
+   "id": "accelerator_cable",
+   "name": "Accelerator (throttle) cable",
+   "number": "NC10-41-660A",
+   "carries": "pedal movement",
+   "from": "firewall grommet, driver side (u1022 v137)",
+   "to": "throttle drum on the throttle body, through the two lock nuts on its bracket",
+   "pages": [
+    5684,
+    5686,
+    1087
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "cowl_pipes (426: 2nd tube)"
+   ],
+   "verdict": "new",
+   "od": 0.62,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     27.9,
+     54.6,
+     -12.4
+    ],
+    [
+     27.76,
+     52.12,
+     -12.92
+    ],
+    [
+     27.46,
+     50.49,
+     -13.95
+    ],
+    [
+     26.86,
+     49.08,
+     -14.56
+    ],
+    [
+     26.33,
+     48.19,
+     -14.55
+    ],
+    [
+     25.66,
+     47.28,
+     -13.4
+    ],
+    [
+     25.33,
+     46.89,
+     -9.41
+    ],
+    [
+     24.85,
+     46.9,
+     -7.84
+    ],
+    [
+     23.57,
+     47.02,
+     -6.37
+    ],
+    [
+     22.14,
+     47.13,
+     -4.83
+    ],
+    [
+     19.31,
+     47.29,
+     -1.53
+    ],
+    [
+     16.09,
+     47.25,
+     1.17
+    ],
+    [
+     11.64,
+     48.25,
+     2.97
+    ],
+    [
+     9.57,
+     49.11,
+     3.2
+    ],
+    [
+     6.93,
+     49.63,
+     3.36
+    ],
+    [
+     -0.88,
+     49.8,
+     3.51
+    ],
+    [
+     -6.28,
+     49.84,
+     3.2
+    ],
+    [
+     -10.48,
+     49.72,
+     2.91
+    ],
+    [
+     -14.8,
+     49.31,
+     2.62
+    ],
+    [
+     -16.99,
+     48.8,
+     2.56
+    ],
+    [
+     -22.49,
+     46.78,
+     1.36
+    ],
+    [
+     -27.26,
+     46.22,
+     -1.97
+    ],
+    [
+     -31.58,
+     45.39,
+     -5.6
+    ],
+    [
+     -35.46,
+     45.29,
+     -9.05
+    ],
+    [
+     -36.16,
+     43.32,
+     -9.64
+    ],
+    [
+     -36.12,
+     38.96,
+     -9.59
+    ],
+    [
+     -35.86,
+     34.62,
+     -9.66
+    ],
+    [
+     -35.48,
+     31.49,
+     -9.74
+    ],
+    [
+     -35.26,
+     28.53,
+     -10.19
+    ],
+    [
+     -35.34,
+     24.76,
+     -11.65
+    ],
+    [
+     -34.91,
+     21.64,
+     -11.71
+    ],
+    [
+     -33.8,
+     14.72,
+     -10.95
+    ],
+    [
+     -32.6,
+     10.44,
+     -10.2
+    ],
+    [
+     -30.78,
+     2.97,
+     -8.8
+    ]
+   ],
+   "end_a": [
+    27.9,
+    54.6,
+    -12.4
+   ],
+   "end_b": [
+    -30.78,
+    2.97,
+    -8.8
+   ],
+   "fittings": [
+    {
+     "on": "body (firewall grommet)",
+     "at": [
+      27.9,
+      54.6,
+      -12.4
+     ],
+     "dir": [
+      -0.06,
+      -0.98,
+      -0.2
+     ],
+     "d": 0.78,
+     "exists": false
+    },
+    {
+     "on": "throttle_body drum",
+     "at": [
+      -30.78,
+      2.97,
+      -8.8
+     ],
+     "dir": [
+      -0.23,
+      0.96,
+      -0.18
+     ],
+     "d": 0.78,
+     "exists": true
+    }
+   ],
+   "visible": "Grommet; u1008 v150 up to the gold clip at u850, across, down to u482 v128; lock nuts at u411 v365, boot, bare inner wire to the drum",
+   "confidence": "seen",
+   "unsure": "Two hidden pieces estimated: the U-turn under the strut bar near the grommet and the stretch under the hose at u480-440. Make the last 6 cm (after the boot, u408 v393) a 0.15 cm bare steel wire."
+  },
+  {
+   "id": "hood_release_cable",
+   "name": "Hood release cable (most likely)",
+   "number": null,
+   "carries": "hood latch pull",
+   "from": "firewall/cowl edge, driver side (u1444 v32)",
+   "to": "out of sight under the aftermarket ballast, then along the driver fender to the hood lock",
+   "pages": [
+    4559
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.7,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     63.05,
+     48.5,
+     4.85
+    ],
+    [
+     63.39,
+     45.77,
+     2.5
+    ],
+    [
+     63.48,
+     39.24,
+     -2.63
+    ],
+    [
+     63.81,
+     35.37,
+     -7.24
+    ],
+    [
+     63.48,
+     34.0,
+     -8.07
+    ],
+    [
+     62.2,
+     32.6,
+     -9.0
+    ]
+   ],
+   "end_a": [
+    63.05,
+    48.5,
+    4.85
+   ],
+   "end_b": [
+    62.2,
+    32.6,
+    -9.0
+   ],
+   "fittings": [
+    {
+     "on": "body",
+     "at": [
+      63.05,
+      48.5,
+      4.85
+     ],
+     "dir": [
+      0.09,
+      -0.75,
+      -0.65
+     ],
+     "d": 0.88,
+     "exists": false
+    }
+   ],
+   "visible": "Straight black line u1444 v32 to u1415 v228 with a white label band",
+   "confidence": "estimate",
+   "unsure": "The object is certain, its name is not: manual 4559 routes the hood cable along this side. Could also be the washer line. Not modelled past the ballast."
+  },
+  {
+   "id": "washer_hose",
+   "name": "Windshield washer hose",
+   "number": null,
+   "carries": "washer fluid",
+   "from": "washer pump at the foot of the washer tank",
+   "to": "under the cowl edge to the nozzle joint pipe, out of sight",
+   "pages": [
+    4082,
+    4087
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 0.7,
+   "material": "rubber",
+   "clamps": [],
+   "path": [
+    [
+     39.6,
+     40.5,
+     -18.6
+    ],
+    [
+     41.15,
+     41.12,
+     -17.62
+    ],
+    [
+     41.94,
+     42.44,
+     -15.76
+    ],
+    [
+     41.92,
+     43.22,
+     -14.13
+    ],
+    [
+     40.92,
+     44.06,
+     -11.24
+    ],
+    [
+     37.61,
+     46.0,
+     -2.72
+    ],
+    [
+     38.56,
+     46.43,
+     -1.72
+    ],
+    [
+     40.02,
+     47.5,
+     -1.64
+    ],
+    [
+     41.99,
+     48.6,
+     -1.37
+    ]
+   ],
+   "end_a": [
+    39.6,
+    40.5,
+    -18.6
+   ],
+   "end_b": [
+    41.99,
+    48.6,
+    -1.37
+   ],
+   "fittings": [
+    {
+     "on": "reservoirs_electrics (washer tank)",
+     "at": [
+      39.6,
+      40.5,
+      -18.6
+     ],
+     "dir": [
+      0.8,
+      0.32,
+      0.51
+     ],
+     "d": 0.88,
+     "exists": false
+    }
+   ],
+   "visible": "Thin black hose u1138 v112 to u1172 v94 only",
+   "confidence": "estimate",
+   "unsure": "Name from its place next to the tank; pump end not visible."
+  },
+  {
+   "id": "engine_harness",
+   "name": "Engine harness (E), main trunk",
+   "number": null,
+   "carries": "wiring",
+   "from": "firewall grommet, u664 v90, corrugated boot",
+   "to": "front of the engine, where it carries on as engine_harness_front",
+   "pages": [
+    2371,
+    1573
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "engine_harness (383)",
+    "rear_hoses (379: loom)"
+   ],
+   "verdict": "reshape",
+   "od": 2.3,
+   "material": "weave",
+   "clamps": [],
+   "path": [
+    [
+     -13.66,
+     54.6,
+     -7.6
+    ],
+    [
+     -14.25,
+     51.93,
+     -6.19
+    ],
+    [
+     -14.33,
+     48.69,
+     -6.27
+    ],
+    [
+     -15.07,
+     45.29,
+     -6.15
+    ],
+    [
+     -15.38,
+     43.37,
+     -6.95
+    ],
+    [
+     -15.3,
+     41.27,
+     -7.43
+    ],
+    [
+     -14.7,
+     35.92,
+     -7.02
+    ],
+    [
+     -14.39,
+     21.04,
+     -6.98
+    ],
+    [
+     -15.32,
+     10.87,
+     -7.33
+    ],
+    [
+     -15.98,
+     6.6,
+     -7.85
+    ],
+    [
+     -16.02,
+     3.99,
+     -8.55
+    ],
+    [
+     -14.77,
+     -2.21,
+     -11.29
+    ],
+    [
+     -13.9,
+     -3.56,
+     -12.35
+    ],
+    [
+     -12.67,
+     -4.36,
+     -13.4
+    ]
+   ],
+   "end_a": [
+    -13.66,
+    54.6,
+    -7.6
+   ],
+   "end_b": [
+    -12.67,
+    -4.36,
+    -13.4
+   ],
+   "fittings": [
+    {
+     "on": "body (firewall grommet, 7 cm wide disc)",
+     "at": [
+      -13.66,
+      54.6,
+      -7.6
+     ],
+     "dir": [
+      -0.19,
+      -0.87,
+      0.46
+     ],
+     "d": 2.88,
+     "exists": false
+    }
+   ],
+   "visible": "Grommet and boot; between intake manifold and valve cover; down to u590 v560",
+   "confidence": "seen",
+   "unsure": "Hidden only under the strut bar and breather pipe. 383 and 379 are the same harness: join them."
+  },
+  {
+   "id": "engine_harness_front",
+   "name": "Engine harness (E), front branch",
+   "number": null,
+   "carries": "wiring",
+   "from": "engine_harness",
+   "to": "power steering pressure switch on the pump (also feeds cam sensor at u612 v530 and crank sensor)",
+   "pages": [
+    1573
+   ],
+   "photos": [
+    "0223",
+    "0224",
+    "video 0221",
+    "video 0222"
+   ],
+   "nodes": [
+    "small_hoses (218: loom)"
+   ],
+   "verdict": "keep",
+   "od": 1.5,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -12.67,
+     -4.36,
+     -13.4
+    ],
+    [
+     -10.31,
+     -2.27,
+     -13.59
+    ],
+    [
+     -8.53,
+     -1.65,
+     -13.55
+    ],
+    [
+     -6.29,
+     -2.4,
+     -13.2
+    ],
+    [
+     -3.53,
+     -3.08,
+     -13.02
+    ],
+    [
+     5.9,
+     -4.19,
+     -13.09
+    ],
+    [
+     11.8,
+     -4.64,
+     -14.09
+    ],
+    [
+     14.58,
+     -4.6,
+     -15.59
+    ],
+    [
+     17.47,
+     -3.35,
+     -18.1
+    ],
+    [
+     18.5,
+     -1.4,
+     -19.63
+    ],
+    [
+     18.6,
+     0.4,
+     -20.4
+    ]
+   ],
+   "end_a": [
+    -12.67,
+    -4.36,
+    -13.4
+   ],
+   "end_b": [
+    18.6,
+    0.4,
+    -20.4
+   ],
+   "fittings": [
+    {
+     "on": "power_steering_pump (pressure switch)",
+     "at": [
+      18.6,
+      0.4,
+      -20.4
+     ],
+     "dir": [
+      -0.05,
+      -0.92,
+      0.39
+     ],
+     "d": 1.88,
+     "exists": false
+    }
+   ],
+   "visible": "Corrugated piece u620-690 v560-575; corrugated loom beside the crank sensor in video 0221_012-017, 0222_016-031",
+   "confidence": "seen",
+   "unsure": "Existing tube 218 path kept, left end joined to the trunk. Last 3 cm to the switch estimated."
+  },
+  {
+   "id": "ignition_harness_branch",
+   "name": "Engine harness (E), ignition coil branch",
+   "number": null,
+   "carries": "wiring",
+   "from": "engine_harness, behind the engine",
+   "to": "ignition coil connector at the back of the valve cover, u790 v96",
+   "pages": [
+    2371,
+    1573
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "rear_hoses (379: grey tube)"
+   ],
+   "verdict": "reshape",
+   "od": 1.5,
+   "material": "weave",
+   "clamps": [],
+   "path": [
+    [
+     -15.4,
+     43.6,
+     -7.4
+    ],
+    [
+     -13.09,
+     43.58,
+     -5.95
+    ],
+    [
+     -10.89,
+     43.41,
+     -3.89
+    ],
+    [
+     -7.97,
+     45.23,
+     -2.09
+    ],
+    [
+     -6.14,
+     45.9,
+     -1.82
+    ],
+    [
+     -1.46,
+     46.3,
+     -1.68
+    ],
+    [
+     1.5,
+     45.77,
+     -1.8
+    ]
+   ],
+   "end_a": [
+    -15.4,
+    43.6,
+    -7.4
+   ],
+   "end_b": [
+    1.5,
+    45.77,
+    -1.8
+   ],
+   "fittings": [
+    {
+     "on": "ignition_coils",
+     "at": [
+      1.5,
+      45.77,
+      -1.8
+     ],
+     "dir": [
+      -0.98,
+      0.18,
+      0.04
+     ],
+     "d": 1.88,
+     "exists": true
+    }
+   ],
+   "visible": "u660-790: grey spiral-taped branch over the back of the valve cover",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "throttle_sensor_branch",
+   "name": "Engine harness (E), throttle position sensor branch",
+   "number": null,
+   "carries": "wiring",
+   "from": "engine_harness, u561 v455",
+   "to": "throttle position sensor on the throttle body",
+   "pages": [
+    1573
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "engine_harness (384: both tubes)"
+   ],
+   "verdict": "reshape",
+   "od": 1.0,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -16.03,
+     3.83,
+     -9.0
+    ],
+    [
+     -16.77,
+     2.96,
+     -9.18
+    ],
+    [
+     -18.04,
+     2.05,
+     -9.42
+    ],
+    [
+     -19.18,
+     2.15,
+     -9.54
+    ],
+    [
+     -20.0,
+     2.6,
+     -9.6
+    ]
+   ],
+   "end_a": [
+    -16.03,
+    3.83,
+    -9.0
+   ],
+   "end_b": [
+    -20.0,
+    2.6,
+    -9.6
+   ],
+   "fittings": [
+    {
+     "on": "throttle_body (TP sensor)",
+     "at": [
+      -20.0,
+      2.6,
+      -9.6
+     ],
+     "dir": [
+      0.87,
+      -0.48,
+      0.06
+     ],
+     "d": 1.25,
+     "exists": false
+    }
+   ],
+   "visible": "Taped branch u555-520 v455-510",
+   "confidence": "seen",
+   "unsure": "One branch replaces the two in 384. Last 3 cm to the sensor hidden."
+  },
+  {
+   "id": "abs_harness",
+   "name": "Front harness (F), ABS HU/CM connector lead",
+   "number": null,
+   "carries": "wiring",
+   "from": "ABS HU/CM connector, passenger side of the black module",
+   "to": "down beside the fuse box, out of sight",
+   "pages": [
+    5269,
+    2371
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [],
+   "verdict": "new",
+   "od": 1.6,
+   "material": "weave",
+   "clamps": [],
+   "path": [
+    [
+     -56.31,
+     47.03,
+     -14.5
+    ],
+    [
+     -57.07,
+     45.5,
+     -13.51
+    ],
+    [
+     -57.73,
+     44.18,
+     -13.23
+    ],
+    [
+     -58.23,
+     42.24,
+     -13.25
+    ],
+    [
+     -57.89,
+     40.51,
+     -13.98
+    ],
+    [
+     -56.82,
+     39.33,
+     -16.48
+    ],
+    [
+     -56.79,
+     38.76,
+     -19.3
+    ],
+    [
+     -56.8,
+     38.6,
+     -24.0
+    ]
+   ],
+   "end_a": [
+    -56.31,
+    47.03,
+    -14.5
+   ],
+   "end_b": [
+    -56.8,
+    38.6,
+    -24.0
+   ],
+   "fittings": [
+    {
+     "on": "abs_unit (connector)",
+     "at": [
+      -56.31,
+      47.03,
+      -14.5
+     ],
+     "dir": [
+      -0.38,
+      -0.77,
+      0.5
+     ],
+     "d": 2.0,
+     "exists": false
+    }
+   ],
+   "visible": "Coloured wires at u298 v175 and taped lead to u262 v215",
+   "confidence": "seen",
+   "unsure": null
+  },
+  {
+   "id": "front_harness_right",
+   "name": "Front harness (F), passenger side",
+   "number": null,
+   "carries": "wiring",
+   "from": "fuse box area, along the passenger fender (hidden under the coolant reservoir)",
+   "to": "down beside the radiator to the front lamps, out of sight",
+   "pages": [
+    2371
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "bay_wiring (473, left side, 1st tube)"
+   ],
+   "verdict": "reshape",
+   "od": 1.9,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -74.5,
+     21.0,
+     -22.0
+    ],
+    [
+     -73.27,
+     15.05,
+     -23.09
+    ],
+    [
+     -70.1,
+     5.02,
+     -24.57
+    ],
+    [
+     -67.65,
+     3.32,
+     -23.95
+    ],
+    [
+     -65.61,
+     1.62,
+     -23.51
+    ],
+    [
+     -60.26,
+     -3.62,
+     -22.83
+    ],
+    [
+     -54.53,
+     -9.16,
+     -22.69
+    ],
+    [
+     -48.83,
+     -16.51,
+     -22.71
+    ],
+    [
+     -46.26,
+     -20.4,
+     -22.8
+    ],
+    [
+     -45.38,
+     -22.17,
+     -23.48
+    ],
+    [
+     -44.63,
+     -24.28,
+     -25.0
+    ]
+   ],
+   "end_a": [
+    -74.5,
+    21.0,
+    -22.0
+   ],
+   "end_b": [
+    -44.63,
+    -24.28,
+    -25.0
+   ],
+   "fittings": [],
+   "visible": "Corrugated loom with white tag, u118-200 v512-650",
+   "confidence": "seen",
+   "unsure": "Shown lower end merges with a smooth black tube beside it (see notes)."
+  },
+  {
+   "id": "fan_harness",
+   "name": "Taped branch lead to the radiator fan side",
+   "number": null,
+   "carries": "wiring",
+   "from": "front_harness_right",
+   "to": "behind the upper radiator hose, towards the fan motor, out of sight",
+   "pages": [
+    2371
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "misc_front (468: 2nd and 3rd tubes, looms)"
+   ],
+   "verdict": "reshape",
+   "od": 1.1,
+   "material": "weave",
+   "clamps": [],
+   "path": [
+    [
+     -47.53,
+     -17.93,
+     -22.4
+    ],
+    [
+     -44.65,
+     -15.84,
+     -21.78
+    ],
+    [
+     -42.66,
+     -12.7,
+     -21.34
+    ],
+    [
+     -38.31,
+     -11.2,
+     -21.19
+    ],
+    [
+     -34.6,
+     -12.24,
+     -21.68
+    ],
+    [
+     -32.04,
+     -14.1,
+     -23.1
+    ],
+    [
+     -27.2,
+     -16.4,
+     -27.0
+    ]
+   ],
+   "end_a": [
+    -47.53,
+    -17.93,
+    -22.4
+   ],
+   "end_b": [
+    -27.2,
+    -16.4,
+    -27.0
+   ],
+   "fittings": [
+    {
+     "on": "front_harness_right",
+     "at": [
+      -47.53,
+      -17.93,
+      -22.4
+     ],
+     "dir": [
+      0.8,
+      0.58,
+      0.17
+     ],
+     "d": 1.38,
+     "exists": false
+    }
+   ],
+   "visible": "u235-395 v645-700",
+   "confidence": "seen",
+   "unsure": "Destination inferred, not seen. It also has a thin side lead to a sensor at u365 v597."
+  },
+  {
+   "id": "headlamp_relay_harness",
+   "name": "Aftermarket xenon headlamp relay harness (not a Mazda part)",
+   "number": null,
+   "carries": "wiring",
+   "from": "behind the passenger headlamp",
+   "to": "behind the driver headlamp",
+   "pages": [],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "body (421: long corrugated tube)"
+   ],
+   "verdict": "reshape",
+   "od": 1.4,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     -55.46,
+     -26.15,
+     -17.6
+    ],
+    [
+     -52.06,
+     -28.12,
+     -14.82
+    ],
+    [
+     -48.75,
+     -30.44,
+     -12.88
+    ],
+    [
+     -47.11,
+     -31.94,
+     -12.53
+    ],
+    [
+     -44.93,
+     -34.21,
+     -12.69
+    ],
+    [
+     -40.36,
+     -37.05,
+     -12.9
+    ],
+    [
+     -38.01,
+     -37.8,
+     -14.3
+    ],
+    [
+     -35.72,
+     -38.1,
+     -14.89
+    ],
+    [
+     -28.96,
+     -38.23,
+     -14.7
+    ],
+    [
+     -13.47,
+     -38.14,
+     -14.7
+    ],
+    [
+     -2.35,
+     -38.5,
+     -14.7
+    ],
+    [
+     8.62,
+     -38.93,
+     -14.7
+    ],
+    [
+     19.43,
+     -39.38,
+     -14.73
+    ],
+    [
+     28.83,
+     -38.98,
+     -13.64
+    ],
+    [
+     32.71,
+     -38.65,
+     -13.51
+    ],
+    [
+     34.19,
+     -38.51,
+     -13.3
+    ],
+    [
+     38.77,
+     -37.21,
+     -12.64
+    ],
+    [
+     41.53,
+     -36.02,
+     -12.61
+    ],
+    [
+     45.26,
+     -33.82,
+     -13.06
+    ],
+    [
+     48.02,
+     -31.49,
+     -14.01
+    ],
+    [
+     51.04,
+     -28.41,
+     -17.5
+    ]
+   ],
+   "end_a": [
+    -55.46,
+    -26.15,
+    -17.6
+   ],
+   "end_b": [
+    51.04,
+    -28.41,
+    -17.5
+   ],
+   "fittings": [],
+   "visible": "Whole run along the radiator support, held by black tape at u85 v800, u505, u800, u1170",
+   "confidence": "seen",
+   "unsure": "Not in the manual. The car has an aftermarket \"Xenon\" ballast (u1450 v250) and igniter; this loom is taped on by hand, so it is taken as that kit's. Current 421 ends stop in mid-air; these go down behind the lamps."
+  },
+  {
+   "id": "front_harness_left",
+   "name": "Front harness (F), driver side",
+   "number": null,
+   "carries": "wiring",
+   "from": "driver fender, under the fresh-air duct",
+   "to": "down behind the front corner panel to the lamps, out of sight",
+   "pages": [
+    2371
+   ],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "reservoirs_electrics (464: 2nd tube)",
+    "bay_wiring (473, right side, 1st tube)"
+   ],
+   "verdict": "reshape",
+   "od": 1.9,
+   "material": "plastic",
+   "clamps": [],
+   "path": [
+    [
+     70.0,
+     16.0,
+     -19.0
+    ],
+    [
+     73.98,
+     10.18,
+     -19.38
+    ],
+    [
+     74.06,
+     5.95,
+     -19.59
+    ],
+    [
+     69.13,
+     -1.96,
+     -19.89
+    ],
+    [
+     66.43,
+     -6.64,
+     -20.21
+    ],
+    [
+     64.11,
+     -12.22,
+     -22.44
+    ],
+    [
+     58.0,
+     -21.0,
+     -26.5
+    ]
+   ],
+   "end_a": [
+    70.0,
+    16.0,
+    -19.0
+   ],
+   "end_b": [
+    58.0,
+    -21.0,
+    -26.5
+   ],
+   "fittings": [],
+   "visible": "Corrugated loom u1500-1460 v640-735",
+   "confidence": "seen",
+   "unsure": "Upper part under the duct estimated."
+  },
+  {
+   "id": "hood_prop_rod",
+   "name": "Hood stay (prop rod)",
+   "number": null,
+   "carries": "nothing, holds the hood up",
+   "from": "pivot bracket on the driver front panel, u1397 v822, bent foot to u1428 v848",
+   "to": "up to the open hood, out of the picture",
+   "pages": [],
+   "photos": [
+    "0223"
+   ],
+   "nodes": [
+    "reservoirs_electrics (464: 1st tube)"
+   ],
+   "verdict": "reshape",
+   "od": 1.0,
+   "material": "steel",
+   "clamps": [],
+   "path": [
+    [
+     54.06,
+     -24.24,
+     -12.7
+    ],
+    [
+     52.32,
+     -23.51,
+     -12.24
+    ],
+    [
+     51.14,
+     -21.76,
+     -10.4
+    ],
+    [
+     50.41,
+     -19.04,
+     -4.26
+    ],
+    [
+     50.67,
+     -15.92,
+     -0.59
+    ],
+    [
+     52.04,
+     -13.26,
+     4.02
+    ],
+    [
+     54.61,
+     -13.49,
+     8.42
+    ],
+    [
+     58.32,
+     -15.18,
+     13.46
+    ],
+    [
+     61.59,
+     -16.97,
+     17.61
+    ],
+    [
+     66.5,
+     -19.5,
+     24.0
+    ]
+   ],
+   "end_a": [
+    54.06,
+    -24.24,
+    -12.7
+   ],
+   "end_b": [
+    66.5,
+    -19.5,
+    24.0
+   ],
+   "fittings": [
+    {
+     "on": "body (pivot bracket with two bolts)",
+     "at": [
+      54.06,
+      -24.24,
+      -12.7
+     ],
+     "dir": [
+      -0.9,
+      0.38,
+      0.24
+     ],
+     "d": 1.25,
+     "exists": false
+    }
+   ],
+   "visible": "Whole run from pivot to photo edge",
+   "confidence": "seen",
+   "unsure": "A rod, not a hose. No manual page found for it. Past the photo edge estimated; if the model has no hood, show it lying down or leave it out."
+  }
+ ],
+ "remove": [
+  {
+   "node": "cowl_pipes line 426, 2nd tube",
+   "why": "one 0.4 cm tube over the whole cowl; replaced by the real pipes: brake_pipe_primary, brake_pipe_secondary, brake_pipe_front_left, clutch_pipe, accelerator_cable"
+  },
+  {
+   "node": "cowl_pipes line 426, 3rd tube",
+   "why": "ends in mid-air at (-16,46,-4); replaced by the same real pipes"
+  },
+  {
+   "node": "abs_unit line 446, all 4 polylines",
+   "why": "wrong ends; replaced by the five brake pipes"
+  },
+  {
+   "node": "reservoirs_electrics line 457 tube",
+   "why": "stub in mid-air; replaced by clutch_pipe. The zinc box is the clutch master cylinder fitting: keep it, joined to the cylinder"
+  },
+  {
+   "node": "engine_harness line 384, 2nd tube",
+   "why": "only one taped branch in the photo"
+  },
+  {
+   "node": "bay_wiring line 473, 2nd tube, both sides",
+   "why": "made-up parallel cable"
+  },
+  {
+   "node": "bay_wiring line 474, both 0.35 steel tubes",
+   "why": "not in the photo; look like brake pipes but reach nothing"
+  },
+  {
+   "node": "bay_wiring line 475 boxes",
+   "why": "not in the photo, made-up"
+  },
+  {
+   "node": "bay_wiring line 474, 1st tube (rubber 1.1)",
+   "why": "made-up path. Two real hoses run at u340 and u358, v330-380; the vacuum/coolant worker's to trace"
+  },
+  {
+   "node": "fuse_box line 451 grey tube",
+   "why": "not a pipe: it is a grey two-pole connector, u190-240 v200-220, with its lead to u275 v235"
+  },
+  {
+   "node": "misc_front line 468, 3rd tube (loom at -46,-6)",
+   "why": "nothing like it there; the real taped lead is fan_harness"
+  },
+  {
+   "node": "rear_hoses line 378, 2nd path (z -8)",
+   "why": "an arc in the middle of the driver-side firewall; real: two separate heater hoses on firewall pipes with spring clamps, u930 v100 and u985 v105"
+  }
+ ],
+ "audit": [
+  {
+   "call": "373 tube 1 (alu)",
+   "object": "breather_pipe",
+   "is": "real: silver pipe across the engine, u510-1040, behind the strut bar",
+   "do": "keep; name/path: air or vacuum worker"
+  },
+  {
+   "call": "373 tube 2 (rubber)",
+   "object": "breather_pipe",
+   "is": "real: hose from the silver pipe at u505, bends down at u395 v165",
+   "do": "reshape; end now loose; other worker"
+  },
+  {
+   "call": "376",
+   "object": "rear_hoses",
+   "is": "real: thick hose u430 v205 to u344 v314, spring clamp each end",
+   "do": "keep; other worker names it"
+  },
+  {
+   "call": "377 tube 1",
+   "object": "rear_hoses",
+   "is": "real: crankcase ventilation (PCV) hose, valve cover u640 v245 to manifold nipple u572 v300",
+   "do": "reshape; vacuum worker"
+  },
+  {
+   "call": "377 tube 2 (steel)",
+   "object": "rear_hoses",
+   "is": "PCV valve/elbow in the valve cover, not a pipe",
+   "do": "reshape"
+  },
+  {
+   "call": "378 path 1",
+   "object": "rear_hoses",
+   "is": "real: looped hose u540 v130, u550 v80, u610 v125, clamp on a tan pipe at u602 v140",
+   "do": "keep; identity unknown, coolant/vacuum worker"
+  },
+  {
+   "call": "378 path 2",
+   "object": "rear_hoses",
+   "is": "heater hoses, drawn wrong",
+   "do": "remove, redraw as two; coolant worker"
+  },
+  {
+   "call": "378 path 3",
+   "object": "rear_hoses",
+   "is": "same loop's left leg",
+   "do": "merge with path 1"
+  },
+  {
+   "call": "379 tube 1 (loom)",
+   "object": "rear_hoses",
+   "is": "engine harness boot at the firewall",
+   "do": "merge into engine_harness"
+  },
+  {
+   "call": "379 tube 2 (grey)",
+   "object": "rear_hoses",
+   "is": "ignition coil branch",
+   "do": "reshape: ignition_harness_branch"
+  },
+  {
+   "call": "380 tube 1",
+   "object": "rear_hoses",
+   "is": "real: hose at the driver side of the valve cover, u890 v200-340, clamp at the bottom",
+   "do": "keep; PCV/air worker"
+  },
+  {
+   "call": "380 tube 2 (zinc)",
+   "object": "rear_hoses",
+   "is": "real: metal nipple from the valve cover, u870-898 v349",
+   "do": "keep"
+  },
+  {
+   "call": "383",
+   "object": "engine_harness",
+   "is": "engine harness trunk",
+   "do": "reshape: engine_harness"
+  },
+  {
+   "call": "384 tube 1",
+   "object": "engine_harness",
+   "is": "TP sensor branch",
+   "do": "reshape: throttle_sensor_branch"
+  },
+  {
+   "call": "384 tube 2",
+   "object": "engine_harness",
+   "is": "filler",
+   "do": "remove"
+  },
+  {
+   "call": "413, 417 (0.35-0.45 tubes, material body)",
+   "object": "body",
+   "is": "pressed edges of the panels, not lines",
+   "do": "keep"
+  },
+  {
+   "call": "407",
+   "object": "body",
+   "is": "pressed ribs",
+   "do": "keep"
+  },
+  {
+   "call": "421",
+   "object": "body",
+   "is": "aftermarket headlamp harness",
+   "do": "reshape: headlamp_relay_harness"
+  },
+  {
+   "call": "426 tube 1 (gold)",
+   "object": "cowl_pipes",
+   "is": "real: brake booster vacuum pipe; left end turns down at u570 v35-70 into a clamped hose",
+   "do": "reshape left end; vacuum worker"
+  },
+  {
+   "call": "426 tube 2",
+   "object": "cowl_pipes",
+   "is": "filler for five real lines",
+   "do": "remove"
+  },
+  {
+   "call": "426 tube 3",
+   "object": "cowl_pipes",
+   "is": "filler",
+   "do": "remove"
+  },
+  {
+   "call": "427",
+   "object": "cowl_pipes",
+   "is": "real: brake booster vacuum hose, clamp at u1137 v72, goes over the back of the brake reservoir to the booster at u1290 v140 (pp.5271, 5272)",
+   "do": "reshape: runs behind, not into, the reservoir; vacuum worker"
+  },
+  {
+   "call": "434",
+   "object": "coolant_reservoir",
+   "is": "real: overflow hose from the reservoir cap",
+   "do": "keep; coolant worker"
+  },
+  {
+   "call": "439",
+   "object": "purge_canister",
+   "is": "hose nipples on the canister lid",
+   "do": "keep; vacuum worker"
+  },
+  {
+   "call": "440 path 1",
+   "object": "purge_canister",
+   "is": "real: hose u155 v300 - u190 v410 - u265 v425",
+   "do": "reshape; vacuum worker"
+  },
+  {
+   "call": "440 path 2",
+   "object": "purge_canister",
+   "is": "stands for real hoses around u190-270; mixed up",
+   "do": "reshape; vacuum worker"
+  },
+  {
+   "call": "440 path 3",
+   "object": "purge_canister",
+   "is": "real: hose u290 v430, over u330 v405, down u370 v440",
+   "do": "reshape; vacuum worker"
+  },
+  {
+   "call": "440 path 4",
+   "object": "purge_canister",
+   "is": "not found in the photo; crosses the reservoir hoses",
+   "do": "remove unless the vacuum worker claims it"
+  },
+  {
+   "call": "440 path 5",
+   "object": "purge_canister",
+   "is": "real: hose u180 v310 to u270 v440",
+   "do": "keep; vacuum worker"
+  },
+  {
+   "call": "446 (4 paths)",
+   "object": "abs_unit",
+   "is": "brake pipes",
+   "do": "replaced by five"
+  },
+  {
+   "call": "451",
+   "object": "fuse_box",
+   "is": "connector, not a pipe",
+   "do": "remove"
+  },
+  {
+   "call": "457",
+   "object": "reservoirs_electrics",
+   "is": "clutch pipe stub",
+   "do": "replaced by clutch_pipe"
+  },
+  {
+   "call": "460 (2 tubes)",
+   "object": "reservoirs_electrics",
+   "is": "real: leads of the aftermarket xenon igniter, u1455-1490 v400-480",
+   "do": "keep; run them on under the duct"
+  },
+  {
+   "call": "463",
+   "object": "reservoirs_electrics",
+   "is": "real: coloured wires where a harness sheath is open, u1340-1430 v655-720",
+   "do": "keep; both ends must go into front_harness_left's sheath"
+  },
+  {
+   "call": "464 tube 1",
+   "object": "reservoirs_electrics",
+   "is": "hood prop rod",
+   "do": "reshape: hood_prop_rod"
+  },
+  {
+   "call": "464 tube 2",
+   "object": "reservoirs_electrics",
+   "is": "front harness",
+   "do": "reshape: front_harness_left"
+  },
+  {
+   "call": "468 hose",
+   "object": "misc_front",
+   "is": "meant as a power steering hose; the photo does not show it here",
+   "do": "power steering worker decides; else remove"
+  },
+  {
+   "call": "468 tube 2",
+   "object": "misc_front",
+   "is": "taped lead",
+   "do": "replaced by fan_harness"
+  },
+  {
+   "call": "468 tube 3",
+   "object": "misc_front",
+   "is": "filler",
+   "do": "remove"
+  },
+  {
+   "call": "473 left tube 1",
+   "object": "bay_wiring",
+   "is": "front harness",
+   "do": "reshape: front_harness_right"
+  },
+  {
+   "call": "473 left/right tube 2",
+   "object": "bay_wiring",
+   "is": "filler",
+   "do": "remove"
+  },
+  {
+   "call": "473 right tube 1",
+   "object": "bay_wiring",
+   "is": "front harness, driver side",
+   "do": "replaced by front_harness_left"
+  },
+  {
+   "call": "474 tube 1",
+   "object": "bay_wiring",
+   "is": "filler path",
+   "do": "remove"
+  },
+  {
+   "call": "474 tubes 2, 3",
+   "object": "bay_wiring",
+   "is": "filler",
+   "do": "remove"
+  },
+  {
+   "call": "476 tube",
+   "object": "bay_wiring",
+   "is": "a black taped lead does exist at u1145-1165 v800-960 beside the radiator end; the drawn path is wrong and its destination is not visible",
+   "do": "remove, or redraw straight down at (41,-25)"
+  },
+  {
+   "call": "476 lathe",
+   "object": "bay_wiring",
+   "is": "real: grey round cap with two thin wires, u1190 v895; identity unknown",
+   "do": "keep, unnamed"
+  }
+ ],
+ "notes": [
+  "Sides (photo 0223): fuse box (u200 v100) and ABS unit (u350 v100) are both on the PASSENGER side (photo left). Brake master (clear reservoir, ribbed cap, u1220) and clutch master (u1370) are on the driver side. Model matches.",
+  "ABS unit: five pipe connections, four on top plus one at the rear/side, as in p.5269. Outputs: right front, left front, rear (one shared), p.5267. So the Atlas text 'dual diagonal' does not match the manual for this ABS car.",
+  "ABS top nut positions in the model block: about (-53.2,53.7), (-47.7,53.9), (-53.3,50.2), (-47.6,50.4), z -7.8. They come from the photo at the model's block height.",
+  "MODEL PROBLEM: the cowl step (line 392 box at y 48-58, z -4.2..-1.8) covers the back of the ABS unit, and its lip (y 48.4-50.8) is about 5 cm too far forward. In the photo the lip lies near y 54.5 and the ABS block is in the open. The three rear ABS pipes pass 1-2 cm through that box at x -52..-43. Notch or move the step back there. Do not bend the pipes.",
+  "The black smooth tube beside front_harness_right (u195 v560 to u243 v790, about 1.6 cm) is real and not modelled. Could be an A/C line or a second harness: A/C worker to decide.",
+  "White round thing with a wing cap at u1200 v690 is the power steering reservoir, not wiring.",
+  "Large dark cup at u1440 v185 behind the clutch master cylinder fits the cruise actuator (pp.4374, 4376). Its cable is not visible, so no cruise cable is given.",
+  "Two black tubes in line 460 and boxes h, g (grey ballast, black igniter) are an aftermarket xenon kit, not in the manual.",
+  "Clutch master cylinder on this car is the BP-with-TC type: a second small cylinder in front carries the pipe fitting (p.5433). Reservoir and that cylinder need one common body; now they float.",
+  "Brake pipe joint and bracket (p.5282) does not exist in the model: add a small block about 2.5 x 3 x 5 cm centred (35.6,49.6,-18), hidden behind the washer tank.",
+  "Only photo 0223 shows this area, so positions fit from above, but depth is not measured: no second view exists. Paths have more than 16 points where a pipe has many bends.",
+  "Atlas has no clutch pipe and says the wiring is deliberately not drawn; its brake lines were not used."
+ ]
+}

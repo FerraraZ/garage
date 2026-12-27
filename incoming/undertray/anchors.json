@@ -1,0 +1,1689 @@
+{
+ "frame_rail_left.tray_cover.corner": {
+  "a": "frame_rail_left",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   42.4,
+   -42.0,
+   -43.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_nuts_corner"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "frame_rail_left.tray_nuts_corner": {
+  "a": "frame_rail_left",
+  "b": "tray_nuts_corner",
+  "type": "thread",
+  "on": "",
+  "at": [
+   42.4,
+   -42.0,
+   -43.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "frame_rail_left.tray_cover.side_front": {
+  "a": "frame_rail_left",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   43.4,
+   -26.5,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_side_d"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "frame_rail_left.tray_cover.side_rear": {
+  "a": "frame_rail_left",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   43.4,
+   -12.8,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_side_d"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "frame_rail_left.tray_bolts_side_d.1": {
+  "a": "frame_rail_left",
+  "b": "tray_bolts_side_d",
+  "type": "thread",
+  "on": "",
+  "at": [
+   43.4,
+   -26.5,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "frame_rail_left.tray_bolts_side_d.2": {
+  "a": "frame_rail_left",
+  "b": "tray_bolts_side_d",
+  "type": "thread",
+  "on": "",
+  "at": [
+   43.4,
+   -12.8,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "subframe.tray_rear_nuts.d": {
+  "a": "subframe",
+  "b": "tray_rear_nuts",
+  "type": "weld",
+  "on": "",
+  "at": [
+   24.2,
+   5.4,
+   -59.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.3,
+  "src": "photo: height from the crossmember tab",
+  "by": "weld",
+  "open": false
+ },
+ "subframe.tray.d": {
+  "a": "tray_rear_nuts",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   24.2,
+   5.4,
+   -59.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.4,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_rear"
+  ],
+  "pads": [
+   [
+    0.6,
+    0.0,
+    0
+   ],
+   [
+    0.3,
+    0.52,
+    0
+   ],
+   [
+    -0.3,
+    0.52,
+    0
+   ],
+   [
+    -0.6,
+    0.0,
+    0
+   ],
+   [
+    -0.3,
+    -0.52,
+    0
+   ],
+   [
+    0.3,
+    -0.52,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "tray_rear_nuts.tray_bolts_rear.d": {
+  "a": "tray_rear_nuts",
+  "b": "tray_bolts_rear",
+  "type": "thread",
+  "on": "",
+  "at": [
+   24.2,
+   5.4,
+   -59.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "frame_rail_right.tray_cover.corner": {
+  "a": "frame_rail_right",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   -42.4,
+   -42.0,
+   -43.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_nuts_corner"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "frame_rail_right.tray_nuts_corner": {
+  "a": "frame_rail_right",
+  "b": "tray_nuts_corner",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -42.4,
+   -42.0,
+   -43.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "frame_rail_right.tray_cover.side_front": {
+  "a": "frame_rail_right",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   -43.4,
+   -26.5,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_side_p"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "frame_rail_right.tray_cover.side_rear": {
+  "a": "frame_rail_right",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   -43.4,
+   -12.8,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_side_p"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "frame_rail_right.tray_bolts_side_p.1": {
+  "a": "frame_rail_right",
+  "b": "tray_bolts_side_p",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -43.4,
+   -26.5,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "frame_rail_right.tray_bolts_side_p.2": {
+  "a": "frame_rail_right",
+  "b": "tray_bolts_side_p",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -43.4,
+   -12.8,
+   -37.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "subframe.tray_rear_nuts.p": {
+  "a": "subframe",
+  "b": "tray_rear_nuts",
+  "type": "weld",
+  "on": "",
+  "at": [
+   -24.2,
+   5.4,
+   -59.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.3,
+  "src": "photo: height from the crossmember tab",
+  "by": "weld",
+  "open": false
+ },
+ "subframe.tray.p": {
+  "a": "tray_rear_nuts",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   -24.2,
+   5.4,
+   -59.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.4,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_rear"
+  ],
+  "pads": [
+   [
+    0.6,
+    0.0,
+    0
+   ],
+   [
+    0.3,
+    0.52,
+    0
+   ],
+   [
+    -0.3,
+    0.52,
+    0
+   ],
+   [
+    -0.6,
+    0.0,
+    0
+   ],
+   [
+    -0.3,
+    -0.52,
+    0
+   ],
+   [
+    0.3,
+    -0.52,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "tray_rear_nuts.tray_bolts_rear.p": {
+  "a": "tray_rear_nuts",
+  "b": "tray_bolts_rear",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -24.2,
+   5.4,
+   -59.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "tray_cover.tray_bolts_front.1": {
+  "a": "tray_cover",
+  "b": "tray_bolts_front",
+  "type": "face",
+  "on": "",
+  "at": [
+   -30.5,
+   -39.2,
+   -63.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_front.2": {
+  "a": "tray_cover",
+  "b": "tray_bolts_front",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   -39.2,
+   -63.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_front.3": {
+  "a": "tray_cover",
+  "b": "tray_bolts_front",
+  "type": "face",
+  "on": "",
+  "at": [
+   23.5,
+   -39.2,
+   -63.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_rear.1": {
+  "a": "tray_cover",
+  "b": "tray_bolts_rear",
+  "type": "face",
+  "on": "",
+  "at": [
+   24.2,
+   5.4,
+   -59.7
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_rear.2": {
+  "a": "tray_cover",
+  "b": "tray_bolts_rear",
+  "type": "face",
+  "on": "",
+  "at": [
+   -24.2,
+   5.4,
+   -59.7
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_side_d.1": {
+  "a": "tray_cover",
+  "b": "tray_bolts_side_d",
+  "type": "face",
+  "on": "",
+  "at": [
+   43.4,
+   -26.5,
+   -37.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_side_d.2": {
+  "a": "tray_cover",
+  "b": "tray_bolts_side_d",
+  "type": "face",
+  "on": "",
+  "at": [
+   43.4,
+   -12.8,
+   -37.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_side_p.1": {
+  "a": "tray_cover",
+  "b": "tray_bolts_side_p",
+  "type": "face",
+  "on": "",
+  "at": [
+   -43.4,
+   -26.5,
+   -37.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_bolts_side_p.2": {
+  "a": "tray_cover",
+  "b": "tray_bolts_side_p",
+  "type": "face",
+  "on": "",
+  "at": [
+   -43.4,
+   -12.8,
+   -37.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_nuts_corner.d": {
+  "a": "tray_cover",
+  "b": "tray_nuts_corner",
+  "type": "face",
+  "on": "",
+  "at": [
+   42.4,
+   -42.0,
+   -43.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.7,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "frame_rail_left.tray_offcut_d": {
+  "a": "frame_rail_left",
+  "b": "tray_offcut_d",
+  "type": "rest",
+  "on": "",
+  "at": [
+   41.15,
+   -41.1,
+   -43.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_nuts_corner.p": {
+  "a": "tray_cover",
+  "b": "tray_nuts_corner",
+  "type": "face",
+  "on": "",
+  "at": [
+   -42.4,
+   -42.0,
+   -43.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.7,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "rests",
+  "open": false
+ },
+ "frame_rail_right.tray_offcut_p": {
+  "a": "frame_rail_right",
+  "b": "tray_offcut_p",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -41.15,
+   -41.1,
+   -43.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.5,
+  "src": "estimate",
+  "by": "rests",
+  "open": false
+ },
+ "tray_air_guide.tray_cover.1": {
+  "a": "tray_air_guide",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   -30.5,
+   -39.2,
+   -63.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_front"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "tray_air_guide.tray_bolts_front.1": {
+  "a": "tray_air_guide",
+  "b": "tray_bolts_front",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -30.5,
+   -39.2,
+   -63.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "tray_air_guide.tray_cover.2": {
+  "a": "tray_air_guide",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   -39.2,
+   -63.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_front"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "tray_air_guide.tray_bolts_front.2": {
+  "a": "tray_air_guide",
+  "b": "tray_bolts_front",
+  "type": "thread",
+  "on": "",
+  "at": [
+   0.0,
+   -39.2,
+   -63.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "tray_air_guide.tray_cover.3": {
+  "a": "tray_air_guide",
+  "b": "tray_cover",
+  "type": "face",
+  "on": "",
+  "at": [
+   23.5,
+   -39.2,
+   -63.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": [
+   "tray_bolts_front"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "tray_air_guide.tray_bolts_front.3": {
+  "a": "tray_air_guide",
+  "b": "tray_bolts_front",
+  "type": "thread",
+  "on": "",
+  "at": [
+   23.5,
+   -39.2,
+   -63.2
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: bolt holes solved from two photos of the genuine tray, moved onto the mounting points of the new body (outline.py)",
+  "by": "itself"
+ },
+ "front_bumper_cover.tray_air_guide.1": {
+  "a": "front_bumper_cover",
+  "b": "tray_air_guide",
+  "type": "face",
+  "on": "",
+  "at": [
+   -26.42,
+   -55.85,
+   -56.23
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.9,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": [
+   "tray_panel_bolts"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "front_bumper_cover.tray_panel_bolts.1": {
+  "a": "front_bumper_cover",
+  "b": "tray_panel_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -26.42,
+   -55.85,
+   -56.48
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": "rests",
+  "open": false
+ },
+ "tray_air_guide.tray_panel_bolts.1": {
+  "a": "tray_air_guide",
+  "b": "tray_panel_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -26.42,
+   -55.85,
+   -56.23
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": "itself"
+ },
+ "front_bumper_cover.tray_air_guide.2": {
+  "a": "front_bumper_cover",
+  "b": "tray_air_guide",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   -55.85,
+   -56.23
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.9,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": [
+   "tray_panel_bolts"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "front_bumper_cover.tray_panel_bolts.2": {
+  "a": "front_bumper_cover",
+  "b": "tray_panel_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   0.0,
+   -55.85,
+   -56.48
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": "rests",
+  "open": false
+ },
+ "tray_air_guide.tray_panel_bolts.2": {
+  "a": "tray_air_guide",
+  "b": "tray_panel_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   0.0,
+   -55.85,
+   -56.23
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": "itself"
+ },
+ "front_bumper_cover.tray_air_guide.3": {
+  "a": "front_bumper_cover",
+  "b": "tray_air_guide",
+  "type": "face",
+  "on": "",
+  "at": [
+   26.42,
+   -55.85,
+   -56.23
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.9,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": [
+   "tray_panel_bolts"
+  ],
+  "pads": [
+   [
+    0.8,
+    0.0,
+    0
+   ],
+   [
+    0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.4,
+    0.69,
+    0
+   ],
+   [
+    -0.8,
+    0.0,
+    0
+   ],
+   [
+    -0.4,
+    -0.69,
+    0
+   ],
+   [
+    0.4,
+    -0.69,
+    0
+   ]
+  ],
+  "bolts": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "bolt": 0.6
+ },
+ "front_bumper_cover.tray_panel_bolts.3": {
+  "a": "front_bumper_cover",
+  "b": "tray_panel_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   26.42,
+   -55.85,
+   -56.48
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": "rests",
+  "open": false
+ },
+ "tray_air_guide.tray_panel_bolts.3": {
+  "a": "tray_air_guide",
+  "b": "tray_panel_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   26.42,
+   -55.85,
+   -56.23
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo: tabs of the bumper lip, fitted tray from below",
+  "by": "itself"
+ },
+ "tray_cover.tray_trap_door.bolt": {
+  "a": "tray_cover",
+  "b": "tray_trap_door",
+  "type": "face",
+  "on": "",
+  "at": [
+   27.9,
+   -4.8,
+   -66.025
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.4,
+  "src": "photo",
+  "by": [
+   "tray_trap_bolt"
+  ],
+  "open": false
+ },
+ "tray_cover.tray_trap_door.hooks": {
+  "a": "tray_cover",
+  "b": "tray_trap_door",
+  "type": "rest",
+  "on": "",
+  "at": [
+   28.2,
+   -25.5,
+   -65.775
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   9.799999999999995,
+   1.4
+  ],
+  "src": "estimate",
+  "by": "rests",
+  "pads": [
+   [
+    -3.699999999999998,
+    0,
+    0
+   ],
+   [
+    3.699999999999998,
+    0,
+    0
+   ]
+  ]
+ },
+ "tray_trap_nut.tray_trap_bolt": {
+  "a": "tray_trap_nut",
+  "b": "tray_trap_bolt",
+  "type": "thread",
+  "on": "",
+  "at": [
+   27.9,
+   -4.8,
+   -65.775
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.6,
+  "src": "photo",
+  "by": "itself"
+ },
+ "tray_cover.tray_trap_nut": {
+  "a": "tray_cover",
+  "b": "tray_trap_nut",
+  "type": "face",
+  "on": "",
+  "at": [
+   27.9,
+   -4.8,
+   -65.775
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.5,
+  "src": "photo",
+  "by": "weld",
+  "open": false
+ },
+ "tray_trap_door.tray_trap_bolt": {
+  "a": "tray_trap_door",
+  "b": "tray_trap_bolt",
+  "type": "face",
+  "on": "",
+  "at": [
+   27.9,
+   -4.8,
+   -66.305
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "photo",
+  "by": "rests",
+  "open": false
+ },
+ "tray_cover.tray_offcut_d": {
+  "a": "tray_cover",
+  "b": "tray_offcut_d",
+  "type": "rest",
+  "on": "",
+  "at": [
+   39.282,
+   -38.74,
+   -51.191
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   1,
+   9
+  ],
+  "src": "photo: same sheet as the tray before the opening is cut",
+  "by": "itself",
+  "open": false
+ },
+ "tray_cover.tray_cut_lines.d": {
+  "a": "tray_cover",
+  "b": "tray_cut_lines",
+  "type": "rest",
+  "on": "",
+  "at": [
+   39.282,
+   -38.74,
+   -51.191
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": [
+   9,
+   1
+  ],
+  "src": "photo: painted line, same sheet as the tray before the opening is cut",
+  "by": "itself",
+  "open": false
+ },
+ "tray_cover.tray_offcut_p": {
+  "a": "tray_cover",
+  "b": "tray_offcut_p",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -39.282,
+   -38.74,
+   -51.191
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   1,
+   9
+  ],
+  "src": "photo: same sheet as the tray before the opening is cut",
+  "by": "itself",
+  "open": false
+ },
+ "tray_cover.tray_cut_lines.p": {
+  "a": "tray_cover",
+  "b": "tray_cut_lines",
+  "type": "rest",
+  "on": "",
+  "at": [
+   -39.282,
+   -38.74,
+   -51.191
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   9,
+   1
+  ],
+  "src": "photo: painted line, same sheet as the tray before the opening is cut",
+  "by": "itself",
+  "open": false
+ }
+}

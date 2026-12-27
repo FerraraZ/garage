@@ -1,0 +1,29 @@
+name: Something is wrong
+description: A wrong value, step, part or a fault in the app.
+labels: [bug]
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: Job and step, or the part.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should be, and how you know
+      description: For example the manual section, a parts catalog, or your own car. Name the source and do not paste pages from it.
+    validations:
+      required: true
+  - type: textarea
+    id: browser
+    attributes:
+      label: Browser and computer
+      description: Only for faults in the app.

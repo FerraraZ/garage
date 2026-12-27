@@ -1,0 +1,156 @@
+{
+ "_note": "cm, world axes of the car. From the home pose: rotate about pivot by angle (degrees, right hand about axis), then add move.",
+ "lift": 25.5,
+ "jack_front": {
+  "frame": {
+   "pivot": [
+    0.0,
+    -51.2969,
+    -67.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 0,
+   "move": [
+    0,
+    6.2617,
+    -25.5
+   ]
+  },
+  "arm": {
+   "pivot": [
+    0.0,
+    -51.2969,
+    -67.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 26.3971,
+   "move": [
+    0,
+    6.2617,
+    -25.5
+   ]
+  },
+  "handle": {
+   "pivot": [
+    0.0,
+    -75.7969,
+    -65.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 0,
+   "move": [
+    0,
+    6.2617,
+    -25.5
+   ]
+  },
+  "saddle": {
+   "pivot": [
+    0,
+    6.2,
+    -60.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 0,
+   "move": [
+    0,
+    0,
+    0
+   ]
+  },
+  "arm_angle_home": 0.598,
+  "arm_angle_raised": 26.995
+ },
+ "jack_rear": {
+  "frame": {
+   "pivot": [
+    0.0,
+    295.6642,
+    -67.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 0,
+   "move": [
+    0,
+    -7.9785,
+    -25.5
+   ]
+  },
+  "arm": {
+   "pivot": [
+    0.0,
+    295.6642,
+    -67.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": -26.8697,
+   "move": [
+    0,
+    -7.9785,
+    -25.5
+   ]
+  },
+  "handle": {
+   "pivot": [
+    0.0,
+    320.1642,
+    -65.0
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 0,
+   "move": [
+    0,
+    -7.9785,
+    -25.5
+   ]
+  },
+  "saddle": {
+   "pivot": [
+    0,
+    238.3,
+    -57.05
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "angle": 0,
+   "move": [
+    0,
+    0,
+    0
+   ]
+  },
+  "arm_angle_home": 3.939,
+  "arm_angle_raised": 30.809
+ }
+}

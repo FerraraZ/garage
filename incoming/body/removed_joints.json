@@ -1,0 +1,16 @@
+[
+ "body.abs_unit",
+ "body.fuse_box",
+ "body.oil_separator",
+ "body.subframe.1",
+ "body.subframe.2",
+ "body.subframe.3",
+ "body.subframe.4",
+ "body.subframe.5",
+ "body.subframe.6",
+ "body.xenon_ballast",
+ "radiator.cooling_fans.3",
+ "radiator.cooling_fans.7",
+ "radiator_mounts.radiator.3",
+ "xenon_ballast.xenon_igniter"
+]

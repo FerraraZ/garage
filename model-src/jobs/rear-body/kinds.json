@@ -1,0 +1,10 @@
+{
+ "solid": [
+  "floor_rail_left", "floor_rail_right", "fuel_tank_cover", "rear_bulkhead", "rear_bulkhead_cover", "rear_corner_left", "rear_corner_right", "rear_end_panel",
+  "rear_floor", "rear_frame_rail_left", "rear_frame_rail_right", "rear_quarter_inner_left", "rear_quarter_inner_right", "rear_wheelhouse_left",
+  "rear_wheelhouse_right", "sill_left", "sill_right", "top_well_side_left", "top_well_side_right", "trunk_floor", "trunk_opening_frame"
+ ],
+ "fastener": [
+  "fuel_tank_cover_bolts", "rear_bulkhead_cover_screws"
+ ]
+}

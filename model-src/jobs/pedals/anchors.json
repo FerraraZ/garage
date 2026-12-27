@@ -1,0 +1,2216 @@
+{
+ "pedal.master_nose": {
+  "a": "clutch_master_cylinder",
+  "b": "pedal_master_nose",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.4,
+   52.05,
+   -12.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 2.0,
+  "src": "manual 527130944, length into the cylinder estimate"
+ },
+ "pedal.master_piston": {
+  "a": "pedal_master_nose",
+  "b": "pedal_master_piston",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.4,
+   54.07,
+   -12.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.43,
+  "src": "manual 526620904, diameter estimate"
+ },
+ "pedal.master_nose_wall": {
+  "a": "body",
+  "b": "pedal_master_nose",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.4,
+   54,
+   -12.2
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 2.36,
+  "src": "manual 527130944",
+  "hole": 2.76,
+  "by": "itself"
+ },
+ "pedal.bracket_stud.1": {
+  "a": "body",
+  "b": "pedal_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.57,
+   54,
+   -10.35
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.3,
+  "src": "manual 5433",
+  "hole": 0.95,
+  "by": [
+   "clutch_master_cylinder_nuts"
+  ],
+  "note": "studs belong to pedal_bracket, run forward through wall and flange"
+ },
+ "pedal.bracket_stud.2": {
+  "a": "body",
+  "b": "pedal_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   55.23,
+   54,
+   -14.05
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.3,
+  "src": "manual 5433",
+  "hole": 0.95,
+  "by": [
+   "clutch_master_cylinder_nuts"
+  ],
+  "note": "studs belong to pedal_bracket, run forward through wall and flange"
+ },
+ "pedal.bracket_nut.1": {
+  "a": "pedal_bracket",
+  "b": "clutch_master_cylinder_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   59.57,
+   50.55,
+   -10.35
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 526490910, 19-25 N m; nut = bay part"
+ },
+ "pedal.bracket_nut.2": {
+  "a": "pedal_bracket",
+  "b": "clutch_master_cylinder_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   55.23,
+   50.55,
+   -14.05
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 526490910, 19-25 N m; nut = bay part"
+ },
+ "pedal.pivot_bolt": {
+  "a": "pedal_bracket",
+  "b": "pedal_pivot_bolt",
+  "type": "face",
+  "on": "",
+  "at": [
+   54.62,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.5,
+  "src": "manual 527236538"
+ },
+ "pedal.pivot_nut": {
+  "a": "pedal_pivot_bolt",
+  "b": "pedal_pivot_nut",
+  "type": "thread",
+  "on": "",
+  "at": [
+   59.19,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 527236538, 20-34 N m, thread estimate"
+ },
+ "pedal.pivot_nut_seat": {
+  "a": "pedal_bracket",
+  "b": "pedal_pivot_nut",
+  "type": "face",
+  "on": "",
+  "at": [
+   58.56,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.4,
+  "src": "manual 527236538"
+ },
+ "pedal.pivot_spacer": {
+  "a": "pedal_pivot_bolt",
+  "b": "pedal_pivot_spacer",
+  "type": "bore",
+  "on": "",
+  "at": [
+   56.74,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.02,
+  "src": "manual 527236538"
+ },
+ "pedal.bushing_spacer.1": {
+  "a": "pedal_pivot_spacer",
+  "b": "pedal_bushings",
+  "type": "bore",
+  "on": "",
+  "at": [
+   55.74,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.41,
+  "src": "manual 527236538"
+ },
+ "pedal.bushing_hub.1": {
+  "a": "pedal_clutch",
+  "b": "pedal_bushings",
+  "type": "bore",
+  "on": "",
+  "at": [
+   55.74,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.7,
+  "src": "manual 527236538"
+ },
+ "pedal.bushing_spacer.2": {
+  "a": "pedal_pivot_spacer",
+  "b": "pedal_bushings",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.54,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.41,
+  "src": "manual 527236538"
+ },
+ "pedal.bushing_hub.2": {
+  "a": "pedal_clutch",
+  "b": "pedal_bushings",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.54,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.7,
+  "src": "manual 527236538"
+ },
+ "pedal.pad": {
+  "a": "pedal_clutch",
+  "b": "pedal_pad",
+  "type": "face",
+  "on": "",
+  "at": [
+   52.0,
+   71.752,
+   -32.073
+  ],
+  "dir": [
+   0.0,
+   0.8334,
+   0.5527
+  ],
+  "size": 2.6,
+  "src": "manual 527236538"
+ },
+ "pedal.pad_nut.1": {
+  "a": "pedal_pad",
+  "b": "pedal_pad_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   50.58,
+   70.364,
+   -31.124
+  ],
+  "dir": [
+   -0.0,
+   -0.7542,
+   -0.6567
+  ],
+  "size": 0.5,
+  "src": "manual, nut 527236538, 4.0-5.8 N m; stud on the back of the cover: estimate, no screw shows on the front in the scan"
+ },
+ "pedal.pad_nut_seat.1": {
+  "a": "pedal_clutch",
+  "b": "pedal_pad_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   50.58,
+   70.553,
+   -30.959
+  ],
+  "dir": [
+   -0.0,
+   -0.7542,
+   -0.6567
+  ],
+  "size": 0.95,
+  "src": "manual 527236538"
+ },
+ "pedal.pad_nut.2": {
+  "a": "pedal_pad",
+  "b": "pedal_pad_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   53.5,
+   72.492,
+   -34.647
+  ],
+  "dir": [
+   -0.0,
+   -0.9322,
+   -0.3619
+  ],
+  "size": 0.5,
+  "src": "manual, nut 527236538, 4.0-5.8 N m; stud on the back of the cover: estimate, no screw shows on the front in the scan"
+ },
+ "pedal.pad_nut_seat.2": {
+  "a": "pedal_clutch",
+  "b": "pedal_pad_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   53.5,
+   72.725,
+   -34.556
+  ],
+  "dir": [
+   -0.0,
+   -0.9322,
+   -0.3619
+  ],
+  "size": 0.95,
+  "src": "manual 527236538"
+ },
+ "pedal.stopper": {
+  "a": "pedal_clutch",
+  "b": "pedal_stopper",
+  "type": "bore",
+  "on": "",
+  "at": [
+   56.14,
+   67.588,
+   -12.525
+  ],
+  "dir": [
+   0.0,
+   -0.8829,
+   -0.4695
+  ],
+  "size": 0.5,
+  "src": "manual 527236538"
+ },
+ "pedal.stopper_switch": {
+  "a": "pedal_stopper",
+  "b": "pedal_clutch_switch",
+  "type": "rest",
+  "on": "",
+  "at": [
+   56.14,
+   67.906,
+   -12.356
+  ],
+  "dir": [
+   -0.0,
+   0.8829,
+   0.4695
+  ],
+  "size": 0.25,
+  "src": "manual 527130944",
+  "by": "rests"
+ },
+ "pedal.return_spring": {
+  "a": "pedal_clutch",
+  "b": "pedal_return_spring",
+  "type": "rest",
+  "on": "",
+  "at": [
+   56.04,
+   63.9,
+   -8.31
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.12,
+  "src": "manual 527236538",
+  "by": "itself"
+ },
+ "pedal.return_spring_pedal": {
+  "a": "pedal_clutch",
+  "b": "pedal_return_spring",
+  "type": "rest",
+  "on": "",
+  "at": [
+   57.4,
+   62.903,
+   -10.8
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.12,
+  "src": "manual 527130944 (hidden lines)",
+  "by": "itself"
+ },
+ "pedal.return_spring_bracket": {
+  "a": "pedal_bracket",
+  "b": "pedal_return_spring",
+  "type": "rest",
+  "on": "",
+  "at": [
+   55.26,
+   58.35,
+   -8.58
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.12,
+  "src": "manual 527130944 (hidden lines)",
+  "by": "itself"
+ },
+ "pedal.push_rod_piston": {
+  "a": "pedal_master_piston",
+  "b": "pedal_push_rod",
+  "type": "rest",
+  "on": "",
+  "at": [
+   57.4,
+   54.285,
+   -12.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.12,
+  "src": "manual 527130944",
+  "by": "itself"
+ },
+ "pedal.push_rod_locknut": {
+  "a": "pedal_push_rod",
+  "b": "pedal_push_rod_locknut",
+  "type": "thread",
+  "on": "",
+  "at": [
+   57.4,
+   62.25,
+   -12.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 527130944, 11.8-16.6 N m, 12 mm wrench"
+ },
+ "pedal.push_rod_clevis": {
+  "a": "pedal_push_rod",
+  "b": "pedal_clevis",
+  "type": "thread",
+  "on": "",
+  "at": [
+   57.4,
+   62.85,
+   -12.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 527130944"
+ },
+ "pedal.locknut_clevis": {
+  "a": "pedal_clevis",
+  "b": "pedal_push_rod_locknut",
+  "type": "face",
+  "on": "",
+  "at": [
+   57.4,
+   62.55,
+   -12.2
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 1.08,
+  "src": "manual 527130944"
+ },
+ "pedal.clevis_pin.1": {
+  "a": "pedal_clevis",
+  "b": "pedal_clevis_pin",
+  "type": "bore",
+  "on": "",
+  "at": [
+   56.75,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.82,
+  "src": "manual 527236538"
+ },
+ "pedal.clevis_pin.2": {
+  "a": "pedal_clevis",
+  "b": "pedal_clevis_pin",
+  "type": "bore",
+  "on": "",
+  "at": [
+   58.05,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.82,
+  "src": "manual 527236538"
+ },
+ "pedal.clevis_spacer": {
+  "a": "pedal_clevis_pin",
+  "b": "pedal_clevis_spacer",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.4,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.82,
+  "src": "manual 527236538"
+ },
+ "pedal.clevis_pedal": {
+  "a": "pedal_clutch",
+  "b": "pedal_clevis_spacer",
+  "type": "bore",
+  "on": "",
+  "at": [
+   57.4,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.07,
+  "src": "manual 527130944"
+ },
+ "pedal.clevis_washer": {
+  "a": "pedal_clevis",
+  "b": "pedal_clevis_washer",
+  "type": "rest",
+  "on": "",
+  "at": [
+   58.2,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.1,
+  "src": "manual 527236538",
+  "pads": [
+   [
+    0,
+    3.3371625276765375e-17,
+    0.545
+   ],
+   [
+    0,
+    -0.4719825104590043,
+    -0.2725023115880229
+   ],
+   [
+    0,
+    0.47198651423558485,
+    -0.2724953768043452
+   ]
+  ],
+  "by": "itself"
+ },
+ "pedal.clevis_clip": {
+  "a": "pedal_clevis_pin",
+  "b": "pedal_clevis_clip",
+  "type": "bore",
+  "on": "",
+  "at": [
+   58.385,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.61,
+  "src": "manual 527236538",
+  "pads": [
+   [
+    0,
+    0.2946073770181658,
+    -0.07893980875626883
+   ],
+   [
+    0,
+    1.8675863686997135e-17,
+    0.305
+   ],
+   [
+    0,
+    -0.2946073770181658,
+    -0.07893980875626884
+   ]
+  ]
+ },
+ "pedal.clevis_washer_clip": {
+  "a": "pedal_clevis_washer",
+  "b": "pedal_clevis_clip",
+  "type": "rest",
+  "on": "",
+  "at": [
+   58.34,
+   64.73,
+   -12.2
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.1,
+  "src": "manual 527236538",
+  "pads": [
+   [
+    0,
+    0.4719838450625191,
+    0.27249999999999996
+   ],
+   [
+    0,
+    -0.47198517965471254,
+    0.2724976884054408
+   ],
+   [
+    0,
+    5.338391416779202e-06,
+    -0.5449999999738547
+   ]
+  ]
+ },
+ "pedal.clutch_switch": {
+  "a": "pedal_bracket",
+  "b": "pedal_clutch_switch",
+  "type": "thread",
+  "on": "",
+  "at": [
+   56.14,
+   68.683,
+   -11.942
+  ],
+  "dir": [
+   -0.0,
+   0.8829,
+   0.4695
+  ],
+  "size": 1.0,
+  "src": "manual 527130944"
+ },
+ "pedal.clutch_switch_nut": {
+  "a": "pedal_clutch_switch",
+  "b": "pedal_clutch_switch_nut",
+  "type": "thread",
+  "on": "",
+  "at": [
+   56.14,
+   69.495,
+   -11.511
+  ],
+  "dir": [
+   -0.0,
+   0.8829,
+   0.4695
+  ],
+  "size": 1.0,
+  "src": "manual 527130944, 13.8-17.6 N m, size estimate"
+ },
+ "pedal.clutch_switch_nut_seat": {
+  "a": "pedal_bracket",
+  "b": "pedal_clutch_switch_nut",
+  "type": "face",
+  "on": "",
+  "at": [
+   56.14,
+   69.274,
+   -11.628
+  ],
+  "dir": [
+   -0.0,
+   0.8829,
+   0.4695
+  ],
+  "size": 1.25,
+  "src": "manual 527130944"
+ },
+ "pedal.clutch_switch_plug": {
+  "a": "pedal_clutch_switch",
+  "b": "pedal_clutch_switch_plug",
+  "type": "plug",
+  "on": "",
+  "at": [
+   56.14,
+   74.554,
+   -8.82
+  ],
+  "dir": [
+   -0.0,
+   0.8829,
+   0.4695
+  ],
+  "size": 1.8,
+  "src": "manual, socket 527236538, plug estimate"
+ },
+ "pedal.interlock_spacer.1": {
+  "a": "pedal_bracket",
+  "b": "pedal_interlock_spacers",
+  "type": "face",
+  "on": "",
+  "at": [
+   58.63,
+   57.116,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "manual 527236538",
+  "by": [
+   "pedal_interlock_nuts"
+  ]
+ },
+ "pedal.interlock_seat.1": {
+  "a": "pedal_interlock_spacers",
+  "b": "pedal_interlock_switch",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.36,
+   57.116,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "manual 527236538",
+  "by": [
+   "pedal_interlock_nuts"
+  ]
+ },
+ "pedal.interlock_nut.1": {
+  "a": "pedal_bracket",
+  "b": "pedal_interlock_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   60.11,
+   57.116,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.5,
+  "src": "manual 527236538, 4.0-5.8 N m"
+ },
+ "pedal.interlock_nut_seat.1": {
+  "a": "pedal_interlock_switch",
+  "b": "pedal_interlock_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.86,
+   57.116,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.95,
+  "src": "manual 527236538"
+ },
+ "pedal.interlock_spacer.2": {
+  "a": "pedal_bracket",
+  "b": "pedal_interlock_spacers",
+  "type": "face",
+  "on": "",
+  "at": [
+   58.63,
+   59.777,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "manual 527236538",
+  "by": [
+   "pedal_interlock_nuts"
+  ]
+ },
+ "pedal.interlock_seat.2": {
+  "a": "pedal_interlock_spacers",
+  "b": "pedal_interlock_switch",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.36,
+   59.777,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "manual 527236538",
+  "by": [
+   "pedal_interlock_nuts"
+  ]
+ },
+ "pedal.interlock_nut.2": {
+  "a": "pedal_bracket",
+  "b": "pedal_interlock_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   60.11,
+   59.777,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.5,
+  "src": "manual 527236538, 4.0-5.8 N m"
+ },
+ "pedal.interlock_nut_seat.2": {
+  "a": "pedal_interlock_switch",
+  "b": "pedal_interlock_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.86,
+   59.777,
+   -14.328
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.95,
+  "src": "manual 527236538"
+ },
+ "pedal.interlock_plug": {
+  "a": "pedal_interlock_switch",
+  "b": "pwr_interlock_plug",
+  "type": "plug",
+  "on": "",
+  "at": [
+   61.74,
+   58.35,
+   -6.7
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   1.2,
+   0.8
+  ],
+  "src": "estimate, mouth of the switch connector; plug = lights wiring, manual A-04",
+  "by": "itself"
+ },
+ "harness.clutch_switch": {
+  "a": "pedal_clutch_switch_plug",
+  "b": "pedal_harness",
+  "type": "plug",
+  "on": "",
+  "at": [
+   50.64,
+   74.219,
+   -8.999
+  ],
+  "dir": [
+   -0.6,
+   -0.7064,
+   -0.3756
+  ],
+  "size": 0.7,
+  "src": "estimate",
+  "note": "splice: the cable of the clutch switch connector (dia 0.7) is held here by the harness; it turns about this point, axis = swing_axis, when it is unplugged",
+  "swing_axis": [
+   0.0,
+   -0.4695,
+   0.8829
+  ],
+  "swing_deg": 20
+ },
+ "footwell.brake_bracket.1": {
+  "a": "body",
+  "b": "pedal_brake_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   38.45,
+   58.4,
+   -9.55
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.7,
+  "src": "manual 5272",
+  "hole": 0.95,
+  "by": [
+   "brake_booster_nuts"
+  ]
+ },
+ "footwell.brake_bracket.2": {
+  "a": "body",
+  "b": "pedal_brake_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   38.45,
+   58.4,
+   -15.25
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.7,
+  "src": "manual 5272",
+  "hole": 0.95,
+  "by": [
+   "brake_booster_nuts"
+  ]
+ },
+ "footwell.brake_bracket.3": {
+  "a": "body",
+  "b": "pedal_brake_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   45.35,
+   58.4,
+   -9.55
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.7,
+  "src": "manual 5272",
+  "hole": 0.95,
+  "by": [
+   "brake_booster_nuts"
+  ]
+ },
+ "footwell.brake_bracket.4": {
+  "a": "body",
+  "b": "pedal_brake_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   45.35,
+   58.4,
+   -15.25
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.7,
+  "src": "manual 5272",
+  "hole": 0.95,
+  "by": [
+   "brake_booster_nuts"
+  ]
+ },
+ "footwell.booster_nose": {
+  "a": "body",
+  "b": "pedal_brake_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   41.9,
+   58.4,
+   -12.4
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 3.7,
+  "src": "manual side view",
+  "open": false
+ },
+ "footwell.accelerator_cable.wall": {
+  "a": "body",
+  "b": "pedal_accelerator_cable",
+  "type": "bore",
+  "on": "",
+  "at": [
+   27.9,
+   54,
+   -12.4
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.9,
+  "src": "estimate, bay part accelerator_cable",
+  "by": "itself"
+ },
+ "footwell.accelerator_bracket.1": {
+  "a": "body",
+  "b": "pedal_accelerator_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   29.6,
+   54,
+   -15.6
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": [
+   "pedal_accelerator_hardware"
+  ],
+  "open": false
+ },
+ "footwell.accelerator_nut.1": {
+  "a": "body",
+  "b": "pedal_accelerator_hardware",
+  "type": "thread",
+  "on": "",
+  "at": [
+   29.6,
+   54.5,
+   -15.6
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "note": "stud M6 welded into the wall, 1.45 long from y 54"
+ },
+ "footwell.accelerator_bracket.2": {
+  "a": "body",
+  "b": "pedal_accelerator_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   30.0,
+   54,
+   -22.2
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.9,
+  "src": "estimate",
+  "by": [
+   "pedal_accelerator_hardware"
+  ],
+  "open": false
+ },
+ "footwell.accelerator_nut.2": {
+  "a": "body",
+  "b": "pedal_accelerator_hardware",
+  "type": "thread",
+  "on": "",
+  "at": [
+   30.0,
+   54.5,
+   -22.2
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "note": "stud M6 welded into the wall, 1.45 long from y 54"
+ },
+ "footwell.lock_module_boss": {
+  "a": "body",
+  "b": "lock_module_bracket",
+  "type": "thread",
+  "on": "",
+  "at": [
+   49.9,
+   58.9,
+   -12.4
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "note": "nut welded on the raised field for the bolt of the lock module (lock_module_moved.blend); belongs to body"
+ },
+ "footwell.steering_boot": {
+  "a": "body",
+  "b": "pedal_steering_boot",
+  "type": "face",
+  "on": "",
+  "at": [
+   34.4,
+   54,
+   -26.95
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 7,
+  "src": "estimate, where the intermediate shaft crosses the wall",
+  "hole": 5.0,
+  "by": "itself"
+ },
+ "footwell.footrest_support.1": {
+  "a": "body",
+  "b": "pedal_footrest_support",
+  "type": "thread",
+  "on": "",
+  "at": [
+   57.15,
+   58.601,
+   -42.318
+  ],
+  "dir": [
+   0,
+   0.856,
+   0.517
+  ],
+  "size": 0.6,
+  "src": "estimate, foot rest from the scan",
+  "by": [
+   "pedal_footrest_support"
+  ],
+  "note": "weld nut on the underside, hole .64"
+ },
+ "footwell.footrest_support.2": {
+  "a": "body",
+  "b": "pedal_footrest_support",
+  "type": "thread",
+  "on": "",
+  "at": [
+   57.15,
+   61.186,
+   -46.598
+  ],
+  "dir": [
+   0,
+   0.856,
+   0.517
+  ],
+  "size": 0.6,
+  "src": "estimate, foot rest from the scan",
+  "by": [
+   "pedal_footrest_support"
+  ],
+  "note": "weld nut on the underside, hole .64"
+ },
+ "footwell.footrest_support.3": {
+  "a": "body",
+  "b": "pedal_footrest_support",
+  "type": "thread",
+  "on": "",
+  "at": [
+   61.08,
+   58.601,
+   -42.318
+  ],
+  "dir": [
+   0,
+   0.856,
+   0.517
+  ],
+  "size": 0.6,
+  "src": "estimate, foot rest from the scan",
+  "by": [
+   "pedal_footrest_support"
+  ],
+  "note": "weld nut on the underside, hole .64"
+ },
+ "footwell.footrest_support.4": {
+  "a": "body",
+  "b": "pedal_footrest_support",
+  "type": "thread",
+  "on": "",
+  "at": [
+   61.08,
+   61.186,
+   -46.598
+  ],
+  "dir": [
+   0,
+   0.856,
+   0.517
+  ],
+  "size": 0.6,
+  "src": "estimate, foot rest from the scan",
+  "by": [
+   "pedal_footrest_support"
+  ],
+  "note": "weld nut on the underside, hole .64"
+ },
+ "footwell.carpet.wall": {
+  "a": "body",
+  "b": "pedal_carpet",
+  "type": "rest",
+  "on": "",
+  "at": [
+   47,
+   54,
+   -30
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 8,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "footwell.carpet.toe": {
+  "a": "body",
+  "b": "pedal_carpet",
+  "type": "rest",
+  "on": "",
+  "at": [
+   47,
+   60.204,
+   -44.972
+  ],
+  "dir": [
+   0,
+   0.856,
+   0.517
+  ],
+  "size": 10,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "footwell.carpet.floor": {
+  "a": "body",
+  "b": "pedal_carpet",
+  "type": "rest",
+  "on": "",
+  "at": [
+   45,
+   74,
+   -53.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 10,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "footwell.harness.grommet_left": {
+  "a": "body",
+  "b": "pedal_harness",
+  "type": "bore",
+  "on": "",
+  "at": [
+   65.6,
+   54,
+   -7.6
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 1.7,
+  "src": "estimate",
+  "by": "itself",
+  "note": "cable of the clutch switch only, dia .72"
+ },
+ "footwell.booster_nut.1": {
+  "a": "pedal_brake_bracket",
+  "b": "brake_booster_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   38.45,
+   58.7,
+   -9.55
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "manual exploded view; nut and stud = bay parts",
+  "open": false
+ },
+ "footwell.booster_nut.2": {
+  "a": "pedal_brake_bracket",
+  "b": "brake_booster_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   38.45,
+   58.7,
+   -15.25
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "manual exploded view; nut and stud = bay parts",
+  "open": false
+ },
+ "footwell.booster_nut.3": {
+  "a": "pedal_brake_bracket",
+  "b": "brake_booster_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   45.35,
+   58.7,
+   -9.55
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "manual exploded view; nut and stud = bay parts",
+  "open": false
+ },
+ "footwell.booster_nut.4": {
+  "a": "pedal_brake_bracket",
+  "b": "brake_booster_nuts",
+  "type": "face",
+  "on": "",
+  "at": [
+   45.35,
+   58.7,
+   -15.25
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "manual exploded view; nut and stud = bay parts",
+  "open": false
+ },
+ "footwell.brake_pivot": {
+  "a": "pedal_brake_hardware",
+  "b": "pedal_brake",
+  "type": "bore",
+  "on": "",
+  "at": [
+   43.9,
+   64.12,
+   -5.75
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.0,
+  "src": "manual exploded view"
+ },
+ "footwell.brake_pivot_bolt": {
+  "a": "pedal_brake_bracket",
+  "b": "pedal_brake_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   44.65,
+   64.12,
+   -5.75
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual exploded view"
+ },
+ "footwell.brake_clevis_pin": {
+  "a": "pedal_brake",
+  "b": "pedal_brake_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   41.9,
+   63.6,
+   -12.4
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual exploded view"
+ },
+ "footwell.brake_pad": {
+  "a": "pedal_brake",
+  "b": "pedal_brake_pad",
+  "type": "face",
+  "on": "",
+  "at": [
+   39.6,
+   71.873,
+   -32.499
+  ],
+  "dir": [
+   0.0,
+   0.8783,
+   0.4782
+  ],
+  "size": [
+   4.6,
+   6.8
+  ],
+  "src": "photo, scan of the car, height manual",
+  "open": false,
+  "by": "itself"
+ },
+ "footwell.brake_pad_nut.1": {
+  "a": "pedal_brake_pad",
+  "b": "pedal_brake_hardware",
+  "type": "thread",
+  "on": "",
+  "at": [
+   37.98,
+   70.043,
+   -30.679
+  ],
+  "dir": [
+   0.0,
+   0.7608,
+   0.649
+  ],
+  "size": 0.5,
+  "src": "estimate: no fastener shows on the front in the scan"
+ },
+ "footwell.brake_pad_nut.2": {
+  "a": "pedal_brake_pad",
+  "b": "pedal_brake_hardware",
+  "type": "thread",
+  "on": "",
+  "at": [
+   41.22,
+   72.408,
+   -35.024
+  ],
+  "dir": [
+   0.0,
+   0.958,
+   0.2868
+  ],
+  "size": 0.5,
+  "src": "estimate: no fastener shows on the front in the scan"
+ },
+ "footwell.brake_stopper": {
+  "a": "pedal_brake",
+  "b": "pedal_brake_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   42.0,
+   66.681,
+   -12.677
+  ],
+  "dir": [
+   0.0,
+   0.991,
+   0.134
+  ],
+  "size": 0.4,
+  "src": "manual exploded view"
+ },
+ "footwell.brake_switch": {
+  "a": "pedal_brake_bracket",
+  "b": "pedal_brake_switch",
+  "type": "thread",
+  "on": "",
+  "at": [
+   42.0,
+   68.069,
+   -12.49
+  ],
+  "dir": [
+   0.0,
+   0.991,
+   0.134
+  ],
+  "size": 1.2,
+  "src": "manual exploded view"
+ },
+ "footwell.brake_switch_tip": {
+  "a": "pedal_brake_hardware",
+  "b": "pedal_brake_switch",
+  "type": "rest",
+  "on": "",
+  "at": [
+   42.0,
+   67.276,
+   -12.597
+  ],
+  "dir": [
+   0.0,
+   0.991,
+   0.134
+  ],
+  "size": 0.6,
+  "src": "manual side view",
+  "by": "rests"
+ },
+ "footwell.brake_spring.pedal": {
+  "a": "pedal_brake",
+  "b": "pedal_brake_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   41.9,
+   65.686,
+   -10.157
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.4,
+  "src": "manual side view"
+ },
+ "footwell.brake_spring.bracket": {
+  "a": "pedal_brake_bracket",
+  "b": "pedal_brake_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   40.4,
+   74.4,
+   -4.002
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.4,
+  "src": "estimate"
+ },
+ "pedal.column_support_r": {
+  "a": "dash_crossbar",
+  "b": "pedal_column_support",
+  "type": "thread",
+  "on": "",
+  "at": [
+   31.3,
+   84.0,
+   -9.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate, center-trim/final-place",
+  "by": "itself"
+ },
+ "pedal.column_support_l": {
+  "a": "dash_crossbar",
+  "b": "pedal_column_support",
+  "type": "thread",
+  "on": "",
+  "at": [
+   39.7,
+   84.0,
+   -9.5
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "estimate, center-trim/final-place",
+  "by": "itself"
+ },
+ "footwell.column_support.column_left": {
+  "a": "pedal_column_support",
+  "b": "cluster_column",
+  "type": "thread",
+  "on": "",
+  "at": [
+   39.7,
+   75.615,
+   -19.885
+  ],
+  "dir": [
+   0.0,
+   0.9272,
+   0.3746
+  ],
+  "size": 0.7,
+  "src": "estimate, gauge cluster job, place.json version 2"
+ },
+ "footwell.column_support.column_right": {
+  "a": "pedal_column_support",
+  "b": "cluster_column",
+  "type": "thread",
+  "on": "",
+  "at": [
+   31.3,
+   75.615,
+   -19.885
+  ],
+  "dir": [
+   0.0,
+   0.9272,
+   0.3746
+  ],
+  "size": 0.7,
+  "src": "estimate, gauge cluster job, place.json version 2"
+ },
+ "footwell.steering_boot.shaft": {
+  "a": "steering_intermediate_shaft",
+  "b": "pedal_steering_boot",
+  "type": "bore",
+  "on": "",
+  "at": [
+   34.982,
+   61.4,
+   -24.508
+  ],
+  "dir": [
+   0.0767,
+   0.9468,
+   0.3125
+  ],
+  "size": 2.2,
+  "src": "photo of the car, sizes estimate"
+ },
+ "footwell.accelerator_nut_seat.1": {
+  "a": "pedal_accelerator_bracket",
+  "b": "pedal_accelerator_hardware",
+  "type": "face",
+  "on": "",
+  "at": [
+   29.6,
+   54.24,
+   -15.6
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "photo (lower nut); upper one estimate",
+  "open": false,
+  "by": "itself"
+ },
+ "footwell.accelerator_nut_seat.2": {
+  "a": "pedal_accelerator_bracket",
+  "b": "pedal_accelerator_hardware",
+  "type": "face",
+  "on": "",
+  "at": [
+   30.0,
+   54.24,
+   -22.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "photo (lower nut); upper one estimate",
+  "open": false,
+  "by": "itself"
+ },
+ "footwell.accelerator_pivot": {
+  "a": "pedal_accelerator_bracket",
+  "b": "pedal_accelerator",
+  "type": "bore",
+  "on": "",
+  "at": [
+   31.62,
+   59.45,
+   -20.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual drawing, place estimate"
+ },
+ "footwell.accelerator_clip": {
+  "a": "pedal_accelerator",
+  "b": "pedal_accelerator_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   31.92,
+   59.45,
+   -20.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "manual drawing, place estimate"
+ },
+ "footwell.accelerator_stop": {
+  "a": "pedal_accelerator_bracket",
+  "b": "pedal_accelerator_hardware",
+  "type": "thread",
+  "on": "",
+  "at": [
+   28.88,
+   61.02,
+   -17.2
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.6,
+  "src": "photo, place estimate"
+ },
+ "footwell.accelerator_spring": {
+  "a": "pedal_accelerator_bracket",
+  "b": "pedal_accelerator_hardware",
+  "type": "bore",
+  "on": "",
+  "at": [
+   31.62,
+   59.05,
+   -19.35
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.25,
+  "src": "manual drawing, place estimate"
+ },
+ "footwell.accelerator_spring_lever": {
+  "a": "pedal_accelerator",
+  "b": "pedal_accelerator_hardware",
+  "type": "rest",
+  "on": "",
+  "at": [
+   27.75,
+   59.7,
+   -22.55
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.4,
+  "src": "manual drawing, place estimate",
+  "by": "rests"
+ },
+ "footwell.accelerator_cable.lever": {
+  "a": "pedal_accelerator",
+  "b": "pedal_accelerator_cable",
+  "type": "bore",
+  "on": "",
+  "at": [
+   27.9,
+   59.14,
+   -12.4
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 0.4,
+  "src": "manual drawing"
+ },
+ "footwell.footrest_foot.1": {
+  "a": "pedal_carpet",
+  "b": "pedal_footrest_support",
+  "type": "rest",
+  "on": "",
+  "at": [
+   57.15,
+   59.226,
+   -41.941
+  ],
+  "dir": [
+   0.0,
+   0.856,
+   0.517
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": [
+   "pedal_footrest_screws"
+  ]
+ },
+ "footwell.footrest_foot.2": {
+  "a": "pedal_carpet",
+  "b": "pedal_footrest_support",
+  "type": "rest",
+  "on": "",
+  "at": [
+   57.15,
+   61.811,
+   -46.221
+  ],
+  "dir": [
+   0.0,
+   0.856,
+   0.517
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": [
+   "pedal_footrest_screws"
+  ]
+ },
+ "footwell.footrest_foot.3": {
+  "a": "pedal_carpet",
+  "b": "pedal_footrest_support",
+  "type": "rest",
+  "on": "",
+  "at": [
+   61.08,
+   59.226,
+   -41.941
+  ],
+  "dir": [
+   0.0,
+   0.856,
+   0.517
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": [
+   "pedal_footrest_screws"
+  ]
+ },
+ "footwell.footrest_foot.4": {
+  "a": "pedal_carpet",
+  "b": "pedal_footrest_support",
+  "type": "rest",
+  "on": "",
+  "at": [
+   61.08,
+   61.811,
+   -46.221
+  ],
+  "dir": [
+   0.0,
+   0.856,
+   0.517
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": [
+   "pedal_footrest_screws"
+  ]
+ },
+ "footwell.footrest_screw.1": {
+  "a": "pedal_footrest",
+  "b": "pedal_footrest_screws",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.0,
+   71.355,
+   -49.324
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 0.8,
+  "src": "photo, scan of the car"
+ },
+ "footwell.footrest_thread.1": {
+  "a": "pedal_footrest_support",
+  "b": "pedal_footrest_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   59.0,
+   70.667,
+   -49.668
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 0.4,
+  "src": "estimate"
+ },
+ "footwell.footrest_screw.2": {
+  "a": "pedal_footrest",
+  "b": "pedal_footrest_screws",
+  "type": "face",
+  "on": "",
+  "at": [
+   60.718,
+   67.107,
+   -40.827
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 0.8,
+  "src": "photo, scan of the car"
+ },
+ "footwell.footrest_thread.2": {
+  "a": "pedal_footrest_support",
+  "b": "pedal_footrest_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   60.718,
+   66.418,
+   -41.171
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 0.4,
+  "src": "estimate"
+ },
+ "footwell.footrest_screw.3": {
+  "a": "pedal_footrest",
+  "b": "pedal_footrest_screws",
+  "type": "face",
+  "on": "",
+  "at": [
+   62.15,
+   64.155,
+   -34.924
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 0.8,
+  "src": "photo, scan of the car"
+ },
+ "footwell.footrest_thread.3": {
+  "a": "pedal_footrest_support",
+  "b": "pedal_footrest_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   62.15,
+   63.466,
+   -35.268
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 0.4,
+  "src": "estimate"
+ },
+ "footwell.footrest": {
+  "a": "pedal_footrest_support",
+  "b": "pedal_footrest",
+  "type": "face",
+  "on": "",
+  "at": [
+   59.414,
+   69.951,
+   -47.455
+  ],
+  "dir": [
+   0.0,
+   0.8944,
+   0.4472
+  ],
+  "size": 3,
+  "src": "photo, scan of the car",
+  "open": false
+ },
+ "footwell.harness.clip.7": {
+  "a": "pedal_bracket",
+  "b": "pedal_harness",
+  "type": "rest",
+  "on": "",
+  "at": [
+   54.62,
+   71.35,
+   -7.1
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "footwell.harness.clip.8": {
+  "a": "pedal_bracket",
+  "b": "pedal_harness",
+  "type": "rest",
+  "on": "",
+  "at": [
+   54.62,
+   66.35,
+   -7.45
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.2,
+  "src": "estimate",
+  "by": "rests"
+ },
+ "pedal.brake_switch_plug": {
+  "a": "pedal_brake_switch",
+  "b": "lamp_brake_switch_plug",
+  "type": "plug",
+  "on": "",
+  "at": [
+   42.0,
+   72.31,
+   -11.916
+  ],
+  "dir": [
+   0.0,
+   0.991,
+   0.134
+  ],
+  "size": [
+   1.5,
+   1.7
+  ],
+  "src": "estimate, seat of the plug in the switch; plug = lights wiring, manual F3-01",
+  "by": "itself"
+ },
+ "footwell.harness.clutch_switch": {
+  "a": "pedal_clutch_switch_plug",
+  "b": "pedal_harness",
+  "type": "plug",
+  "on": "",
+  "at": [
+   50.64,
+   74.219,
+   -8.999
+  ],
+  "dir": [
+   -0.6,
+   -0.7064,
+   -0.3756
+  ],
+  "size": 0.7,
+  "src": "estimate"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "valve_cover.solenoid_bracket": {
+  "a": "valve_cover",
+  "b": "solenoid_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   -2.0,
+   -1.6,
+   -5.7
+  ],
+  "dir": [
+   0.17,
+   -0.98,
+   0.04
+  ],
+  "size": [
+   1.5,
+   0.5
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "solenoid_bracket_bolts"
+  ]
+ },
+ "solenoid_bracket.bolts.1": {
+  "a": "valve_cover",
+  "b": "solenoid_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -1.788,
+   -1.556,
+   -5.532
+  ],
+  "dir": [
+   0.17,
+   -0.98,
+   0.04
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "solenoid_bracket.bolts.1.seat": {
+  "a": "solenoid_bracket",
+  "b": "solenoid_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -1.76,
+   -1.714,
+   -5.525
+  ],
+  "dir": [
+   0.17,
+   -0.98,
+   0.04
+  ],
+  "size": 1.2,
+  "open": false,
+  "src": "estimate"
+ }
+}

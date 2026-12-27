@@ -1,0 +1,230 @@
+{
+ "ppf.gearbox": {
+  "a": "gearbox",
+  "b": "ppf",
+  "type": "face",
+  "at": [
+   -6.6,
+   101.5,
+   -49.9
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.6,
+  "src": "manual 535976730",
+  "by": [
+   "ppf_bolts"
+  ]
+ },
+ "ppf.gearbox_top": {
+  "a": "gearbox",
+  "b": "ppf",
+  "type": "face",
+  "at": [
+   -6.6,
+   109.5,
+   -44.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.6,
+  "src": "manual 535976730",
+  "by": [
+   "ppf_bolts"
+  ]
+ },
+ "ppf.differential": {
+  "a": "differential",
+  "b": "ppf",
+  "type": "face",
+  "at": [
+   -6.6,
+   230.7,
+   -42.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.6,
+  "src": "manual 528587353",
+  "by": [
+   "ppf_bolts"
+  ]
+ },
+ "ppf.spacer": {
+  "a": "ppf_spacer",
+  "b": "ppf",
+  "type": "face",
+  "at": [
+   -6.6,
+   230.7,
+   -51.8
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.6,
+  "src": "manual 528618346",
+  "by": [
+   "ppf_bolts"
+  ]
+ },
+ "ppf_bolts.gearbox": {
+  "a": "gearbox",
+  "b": "ppf_bolts",
+  "type": "clamp",
+  "at": [
+   -6.6,
+   101.5,
+   -46.95
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.2,
+  "src": "manual 535976730",
+  "by": "itself"
+ },
+ "ppf_bolts.differential": {
+  "a": "differential",
+  "b": "ppf_bolts",
+  "type": "clamp",
+  "at": [
+   -6.6,
+   230.7,
+   -44.8
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.2,
+  "src": "manual 528587353",
+  "by": "itself"
+ },
+ "ppf_bolts.ppf": {
+  "a": "ppf",
+  "b": "ppf_bolts",
+  "type": "thread",
+  "at": [
+   -6.6,
+   101.5,
+   -43.55
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.2,
+  "src": "manual 528643936",
+  "by": "itself"
+ },
+ "ppf_spacer.differential": {
+  "a": "differential",
+  "b": "ppf_spacer",
+  "type": "face",
+  "at": [
+   -6.6,
+   226.95,
+   -46.8
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.8,
+  "src": "manual 528618346",
+  "by": "itself"
+ },
+ "ppf_bracket.ppf": {
+  "a": "ppf",
+  "b": "ppf_bracket",
+  "type": "face",
+  "at": [
+   -7.6,
+   115.9,
+   -51.6
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.8,
+  "src": "manual 528624310",
+  "by": [
+   "ppf_bracket_bolts"
+  ]
+ },
+ "ppf_bracket.gearbox": {
+  "a": "gearbox",
+  "b": "ppf_bracket",
+  "type": "face",
+  "at": [
+   -2.6,
+   117.9,
+   -51.6
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.0,
+  "src": "manual 528624310",
+  "by": [
+   "ppf_bracket_bolts"
+  ]
+ },
+ "ppf_bracket_bolts.gearbox": {
+  "a": "gearbox",
+  "b": "ppf_bracket_bolts",
+  "type": "thread",
+  "at": [
+   -2.6,
+   117.9,
+   -50.6
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.0,
+  "src": "manual 528624310",
+  "by": "itself"
+ },
+ "ppf_bracket_bolts.ppf": {
+  "a": "ppf",
+  "b": "ppf_bracket_bolts",
+  "type": "thread",
+  "at": [
+   -7.6,
+   115.9,
+   -50.6
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.2,
+  "src": "manual 528624310",
+  "by": "itself"
+ }
+}

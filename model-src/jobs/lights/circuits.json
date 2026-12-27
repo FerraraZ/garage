@@ -1,0 +1,1353 @@
+{
+ "headLow/Battery to the headlight relay": {
+  "path": [
+   "fuse_box",
+   "lamp_head_feed_e",
+   "pwr_x08_e",
+   "pwr_x08_f",
+   "lamp_head_feed",
+   "lamp_head_relay_plug",
+   "lamp_head_relay"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591"
+ },
+ "headLow/Relay to the lever": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_switch",
+   "lamp_column_plug",
+   "lamp_column_socket",
+   "cluster_switch",
+   "cluster_stalk_lights"
+  ],
+  "wires": [
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3591"
+ },
+ "headLow/Lever to ground": {
+  "path": [
+   "cluster_stalk_lights",
+   "cluster_switch",
+   "lamp_column_socket",
+   "lamp_column_plug",
+   "lamp_switch_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591"
+ },
+ "headLow/Driver’s side": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_head_left",
+   "lamp_low_plug",
+   "lamp_low_input",
+   "headlamp_relay_harness",
+   "xenon_ballast",
+   "xenon_igniter",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "B/L"
+   ],
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3591"
+ },
+ "headLow/Passenger’s side": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_head_right",
+   "lamp_low_plug_r",
+   "lamp_low_rest_r"
+  ],
+  "wires": [
+   [
+    "B/L"
+   ],
+   [
+    "G"
+   ]
+  ],
+  "src": "manual 3591"
+ },
+ "headHigh/Battery to the headlight relay": {
+  "path": [
+   "fuse_box",
+   "lamp_head_feed_e",
+   "pwr_x08_e",
+   "pwr_x08_f",
+   "lamp_head_feed",
+   "lamp_head_relay_plug",
+   "lamp_head_relay"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "headHigh/Relay to the lever": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_switch",
+   "lamp_column_plug",
+   "lamp_column_socket",
+   "cluster_switch",
+   "cluster_stalk_lights"
+  ],
+  "wires": [
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "headHigh/Driver’s side bulb": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_head_left",
+   "lamp_high_plug",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "B/L"
+   ],
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "headHigh/Passenger’s side bulb": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_head_right",
+   "lamp_high_plug_r",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "B/L"
+   ],
+   [
+    "G"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "headHigh/Bulbs to the lever": {
+  "path": [
+   "headlamps",
+   "lamp_high_plug",
+   "lamp_high_return",
+   "lamp_column_plug",
+   "lamp_column_socket",
+   "cluster_switch",
+   "cluster_stalk_lights"
+  ],
+  "wires": [
+   [
+    "W"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "headHigh/Lever to ground": {
+  "path": [
+   "cluster_stalk_lights",
+   "cluster_switch",
+   "lamp_column_socket",
+   "lamp_column_plug",
+   "lamp_switch_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "headHigh/Indicator": {
+  "path": [
+   "lamp_head_right",
+   "lamp_high_sign_feed",
+   "cluster_plug_1",
+   "lamp_high_sign_return",
+   "lamp_high_return"
+  ],
+  "wires": [
+   [
+    "G"
+   ],
+   [
+    "G"
+   ],
+   [
+    "W"
+   ],
+   [
+    "W"
+   ]
+  ],
+  "src": "manual 3591, 3589"
+ },
+ "parking/Battery to the relay": {
+  "path": [
+   "fuse_box",
+   "lamp_tns_feed_e",
+   "pwr_x08_e",
+   "pwr_x08_f",
+   "lamp_tns_feed",
+   "lamp_tns_relay_plug",
+   "lamp_tns_relay"
+  ],
+  "wires": [
+   [
+    "LG/R"
+   ],
+   [
+    "LG/R"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Relay to the lever": {
+  "path": [
+   "lamp_tns_relay",
+   "lamp_tns_relay_plug",
+   "lamp_tns_switch",
+   "lamp_column_plug",
+   "lamp_column_socket",
+   "cluster_switch",
+   "cluster_stalk_lights"
+  ],
+  "wires": [
+   [
+    "LG"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Lever to ground": {
+  "path": [
+   "cluster_stalk_lights",
+   "cluster_switch",
+   "lamp_column_socket",
+   "lamp_column_plug",
+   "lamp_switch_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Driver’s side parking light": {
+  "path": [
+   "lamp_tns_relay",
+   "lamp_tns_relay_plug",
+   "lamp_tail_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_park_left",
+   "lamp_turn_plug",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "Y/G"
+   ],
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Driver’s side marker light": {
+  "path": [
+   "lamp_park_left",
+   "lamp_marker_plug",
+   "lamp_marker_socket",
+   "side_marker"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Passenger’s side parking light": {
+  "path": [
+   "lamp_park_left",
+   "lamp_park_right",
+   "lamp_turn_plug_r",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Passenger’s side marker light": {
+  "path": [
+   "lamp_park_right",
+   "lamp_marker_plug_r",
+   "lamp_marker_socket_r",
+   "side_marker_r"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Driver’s side tail light": {
+  "path": [
+   "lamp_park_left",
+   "lamp_tail_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_tail_r",
+   "lamp_tail_plug",
+   "lamp_tail_sockets",
+   "tail_lamp"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "parking/Passenger’s side tail light": {
+  "path": [
+   "lamp_tail_r",
+   "lamp_tail_plug_r",
+   "lamp_tail_sockets_r",
+   "tail_lamp_r"
+  ],
+  "wires": [
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3591, 3593"
+ },
+ "plate/Trunk shut, lights on": {
+  "path": [
+   "lamp_tns_relay",
+   "lamp_tns_relay_plug",
+   "lamp_tail_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_park_left",
+   "lamp_tail_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_tail_r",
+   "lamp_plate_relay_plug",
+   "lamp_plate_relay"
+  ],
+  "wires": [
+   [
+    "Y/G"
+   ],
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ],
+   [
+    "R/B"
+   ]
+  ],
+  "src": "manual 3593"
+ },
+ "plate/Trunk open": {
+  "path": [
+   "fuse_box",
+   "wire_f_room_feed",
+   "wire_fuse_block",
+   "wire_fuse_room",
+   "lamp_plate_feed_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_plate_feed_r",
+   "lamp_plate_relay_plug",
+   "lamp_plate_relay"
+  ],
+  "wires": [
+   [
+    "L/R"
+   ],
+   [
+    "L/R"
+   ]
+  ],
+  "src": "manual 3593"
+ },
+ "plate/Relay to the trunk switch": {
+  "path": [
+   "lamp_plate_relay",
+   "lamp_plate_relay_plug",
+   "lamp_trunk_switch",
+   "lamp_trunk_switch_plug",
+   "lamp_trunk_switch_body"
+  ],
+  "wires": [
+   [
+    "G/O"
+   ]
+  ],
+  "src": "manual 3593"
+ },
+ "plate/Trunk switch to ground": {
+  "path": [
+   "lamp_trunk_switch_body",
+   "lamp_trunk_switch_plug",
+   "lamp_trunk_switch_ground",
+   "lamp_ground_rear"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3593"
+ },
+ "plate/Driver’s side light": {
+  "path": [
+   "lamp_plate_relay",
+   "lamp_plate_relay_plug",
+   "lamp_plate_power",
+   "lamp_plate_plug",
+   "lamp_plate_socket",
+   "lamp_plate_light"
+  ],
+  "wires": [
+   [
+    "R/L"
+   ]
+  ],
+  "src": "manual 3593"
+ },
+ "plate/Passenger’s side light": {
+  "path": [
+   "lamp_plate_power",
+   "lamp_plate_plug_r",
+   "lamp_plate_socket_r",
+   "lamp_plate_light_r"
+  ],
+  "wires": [
+   [
+    "R/L"
+   ]
+  ],
+  "src": "manual 3593"
+ },
+ "turn/Ignition switch to the lever": {
+  "path": [
+   "fuse_box",
+   "wire_f_key_feed",
+   "wire_x03",
+   "lamp_turn_key",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_turn_feed",
+   "lamp_column_plug",
+   "lamp_column_socket",
+   "cluster_switch",
+   "cluster_stalk_lights"
+  ],
+  "wires": [
+   [
+    "L"
+   ],
+   [
+    "V/W"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Lever to the flasher module": {
+  "path": [
+   "cluster_stalk_lights",
+   "cluster_switch",
+   "lamp_column_socket",
+   "lamp_column_plug",
+   "lamp_turn_switch",
+   "lamp_flasher_plug",
+   "lamp_flasher"
+  ],
+  "wires": [
+   [
+    "B/R",
+    "G/Y"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Power for the flasher module": {
+  "path": [
+   "fuse_box",
+   "wire_f_feed",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_hazard_feed",
+   "lamp_flasher_plug",
+   "lamp_flasher"
+  ],
+  "wires": [
+   [
+    "BR/W"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Driver’s side, front": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_turn_left",
+   "lamp_turn_plug",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "G/B"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Driver’s side, rear": {
+  "path": [
+   "lamp_turn_left",
+   "lamp_turn_rear_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_turn_rear_left",
+   "lamp_tail_plug",
+   "lamp_tail_sockets",
+   "tail_lamp"
+  ],
+  "wires": [
+   [
+    "G/B"
+   ],
+   [
+    "G/B"
+   ],
+   [
+    "G/B"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Passenger’s side, front": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_turn_right",
+   "lamp_turn_plug_r",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "G/W"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Passenger’s side, rear": {
+  "path": [
+   "lamp_turn_right",
+   "lamp_turn_rear_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_turn_rear_right",
+   "lamp_tail_plug_r",
+   "lamp_tail_sockets_r",
+   "tail_lamp_r"
+  ],
+  "wires": [
+   [
+    "G/W"
+   ],
+   [
+    "G/W"
+   ],
+   [
+    "G/W"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Indicators": {
+  "path": [
+   "lamp_turn_left",
+   "lamp_turn_sign",
+   "cluster_plug_2"
+  ],
+  "wires": [
+   [
+    "G/B"
+   ],
+   [
+    "G/B",
+    "G/W"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "turn/Flasher module ground": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_flasher_ground",
+   "lamp_switch_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3596, 3589"
+ },
+ "hazard/Power for the flasher module": {
+  "path": [
+   "fuse_box",
+   "wire_f_feed",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_hazard_feed",
+   "lamp_flasher_plug",
+   "lamp_flasher"
+  ],
+  "wires": [
+   [
+    "BR/W"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Flasher module to the switch": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_hazard_switch_f",
+   "wire_x06_f",
+   "wire_x06_i",
+   "lamp_hazard_switch_i",
+   "lamp_hazard_plug",
+   "dash_hazard_switch"
+  ],
+  "wires": [
+   [
+    "O"
+   ],
+   [
+    "O"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Switch to ground": {
+  "path": [
+   "dash_hazard_switch",
+   "lamp_hazard_plug",
+   "lamp_hazard_ground",
+   "wire_ground_dash"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Driver’s side, front": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_turn_left",
+   "lamp_turn_plug",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "G/B"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Driver’s side, rear": {
+  "path": [
+   "lamp_turn_left",
+   "lamp_turn_rear_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_turn_rear_left",
+   "lamp_tail_plug",
+   "lamp_tail_sockets",
+   "tail_lamp"
+  ],
+  "wires": [
+   [
+    "G/B"
+   ],
+   [
+    "G/B"
+   ],
+   [
+    "G/B"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Passenger’s side, front": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_turn_right",
+   "lamp_turn_plug_r",
+   "headlamps"
+  ],
+  "wires": [
+   [
+    "G/W"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Passenger’s side, rear": {
+  "path": [
+   "lamp_turn_right",
+   "lamp_turn_rear_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_turn_rear_right",
+   "lamp_tail_plug_r",
+   "lamp_tail_sockets_r",
+   "tail_lamp_r"
+  ],
+  "wires": [
+   [
+    "G/W"
+   ],
+   [
+    "G/W"
+   ],
+   [
+    "G/W"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Indicators": {
+  "path": [
+   "lamp_turn_left",
+   "lamp_turn_sign",
+   "cluster_plug_2"
+  ],
+  "wires": [
+   [
+    "G/B"
+   ],
+   [
+    "G/B",
+    "G/W"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "hazard/Flasher module ground": {
+  "path": [
+   "lamp_flasher",
+   "lamp_flasher_plug",
+   "lamp_flasher_ground",
+   "lamp_switch_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3596"
+ },
+ "brakeLights/Battery to the brake pedal": {
+  "path": [
+   "fuse_box",
+   "lamp_stop_feed_e",
+   "pwr_x08_e",
+   "pwr_x08_f",
+   "lamp_stop_feed",
+   "lamp_brake_switch_plug",
+   "pedal_brake_switch"
+  ],
+  "wires": [
+   [
+    "W/G"
+   ],
+   [
+    "W/G"
+   ]
+  ],
+  "src": "manual 3598"
+ },
+ "brakeLights/Driver’s side brake light": {
+  "path": [
+   "pedal_brake_switch",
+   "lamp_brake_switch_plug",
+   "lamp_stop_f",
+   "wire_x07_f",
+   "wire_x07_rear",
+   "lamp_stop_r",
+   "lamp_tail_plug",
+   "lamp_tail_sockets",
+   "tail_lamp"
+  ],
+  "wires": [
+   [
+    "G"
+   ],
+   [
+    "G"
+   ]
+  ],
+  "src": "manual 3598"
+ },
+ "brakeLights/Passenger’s side brake light": {
+  "path": [
+   "lamp_stop_r",
+   "lamp_tail_plug_r",
+   "lamp_tail_sockets_r",
+   "tail_lamp_r"
+  ],
+  "wires": [
+   [
+    "G"
+   ]
+  ],
+  "src": "manual 3598"
+ },
+ "brakeLights/Third brake light": {
+  "path": [
+   "lamp_stop_r",
+   "lamp_high_brake_plug",
+   "lamp_high_brake_socket",
+   "high_brake_lamp"
+  ],
+  "wires": [
+   [
+    "G"
+   ]
+  ],
+  "src": "manual 3598"
+ },
+ "reverse/Ignition switch to the transmission": {
+  "path": [
+   "fuse_box",
+   "wire_f_key_feed",
+   "wire_x03",
+   "lamp_turn_key",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_reverse_feed_f",
+   "pwr_x08_f",
+   "pwr_x08_e",
+   "lamp_reverse_feed_e",
+   "lamp_reverse_switch_plug",
+   "lamp_reverse_switch"
+  ],
+  "wires": [
+   [
+    "L"
+   ],
+   [
+    "B/Y"
+   ],
+   [
+    "B/Y"
+   ]
+  ],
+  "src": "manual 3597"
+ },
+ "reverse/Driver’s side back-up light": {
+  "path": [
+   "lamp_reverse_switch",
+   "lamp_reverse_switch_plug",
+   "lamp_reverse_e",
+   "lamp_x17_e",
+   "lamp_x17_rear",
+   "lamp_reverse_r",
+   "lamp_tail_plug",
+   "lamp_tail_sockets",
+   "tail_lamp"
+  ],
+  "wires": [
+   [
+    "R/Y"
+   ],
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3597"
+ },
+ "reverse/Passenger’s side back-up light": {
+  "path": [
+   "lamp_reverse_r",
+   "lamp_tail_plug_r",
+   "lamp_tail_sockets_r",
+   "tail_lamp_r"
+  ],
+  "wires": [
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3597"
+ },
+ "fog/Battery to the relay": {
+  "path": [
+   "fuse_box",
+   "lamp_tns_feed_e",
+   "pwr_x08_e",
+   "pwr_x08_f",
+   "lamp_tns_feed",
+   "lamp_fog_feed",
+   "lamp_fog_relay_plug",
+   "lamp_fog_relay"
+  ],
+  "wires": [
+   [
+    "LG/R"
+   ],
+   [
+    "LG/R"
+   ],
+   [
+    "LG/R"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Headlight power to the relay coil": {
+  "path": [
+   "lamp_head_relay",
+   "lamp_head_relay_plug",
+   "lamp_head_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_head_left",
+   "lamp_fog_coil",
+   "lamp_fog_relay_plug",
+   "lamp_fog_relay"
+  ],
+  "wires": [
+   [
+    "B/L"
+   ],
+   [
+    "R/Y"
+   ],
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Relay to the fog light switch": {
+  "path": [
+   "lamp_fog_relay",
+   "lamp_fog_relay_plug",
+   "lamp_fog_switch_f",
+   "wire_x05_f",
+   "wire_x05_i",
+   "lamp_fog_switch_i",
+   "lamp_fog_switch_plug",
+   "lamp_fog_switch"
+  ],
+  "wires": [
+   [
+    "P/L"
+   ],
+   [
+    "P/L"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Fog light switch to the lever": {
+  "path": [
+   "lamp_fog_switch",
+   "lamp_fog_switch_plug",
+   "lamp_fog_switch_i",
+   "wire_x05_i",
+   "wire_x05_f",
+   "lamp_fog_switch_f",
+   "lamp_column_plug",
+   "lamp_column_socket",
+   "cluster_switch",
+   "cluster_stalk_lights"
+  ],
+  "wires": [
+   [
+    "R"
+   ],
+   [
+    "R"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Lever to ground": {
+  "path": [
+   "cluster_stalk_lights",
+   "cluster_switch",
+   "lamp_column_socket",
+   "lamp_column_plug",
+   "lamp_switch_ground",
+   "wire_ground_joint"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Light in the switch": {
+  "path": [
+   "lamp_fog_coil",
+   "wire_x05_f",
+   "wire_x05_i",
+   "lamp_fog_switch_i",
+   "lamp_fog_switch_plug",
+   "lamp_fog_switch"
+  ],
+  "wires": [
+   [
+    "R/Y"
+   ],
+   [
+    "R/Y"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Driver’s side fog light": {
+  "path": [
+   "lamp_fog_relay",
+   "lamp_fog_relay_plug",
+   "lamp_fog_power",
+   "wire_fuse_block",
+   "wire_fuses",
+   "lamp_fog_left",
+   "lamp_fog_plug",
+   "fog_lamp"
+  ],
+  "wires": [
+   [
+    "W"
+   ],
+   [
+    "G/Y"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "fog/Passenger’s side fog light": {
+  "path": [
+   "lamp_fog_left",
+   "lamp_fog_right",
+   "lamp_fog_plug_r",
+   "fog_lamp_r"
+  ],
+  "wires": [
+   [
+    "G/Y"
+   ],
+   [
+    "G/Y"
+   ]
+  ],
+  "src": "manual 3594, 3591"
+ },
+ "frontGrounds/Driver’s side parking light and turn signal": {
+  "path": [
+   "headlamps",
+   "lamp_turn_plug",
+   "lamp_front_ground_left",
+   "lamp_ground_left"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Driver’s side marker light": {
+  "path": [
+   "side_marker",
+   "lamp_marker_socket",
+   "lamp_marker_plug",
+   "lamp_front_ground_left",
+   "lamp_ground_left"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Driver’s side low beam": {
+  "path": [
+   "lamp_low_input",
+   "lamp_low_plug",
+   "lamp_low_ground",
+   "lamp_ground_left"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Driver’s side fog light": {
+  "path": [
+   "fog_lamp",
+   "lamp_fog_plug",
+   "lamp_fog_ground_left",
+   "lamp_ground_left"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Passenger’s side parking light and turn signal": {
+  "path": [
+   "headlamps",
+   "lamp_turn_plug_r",
+   "lamp_front_ground_right",
+   "lamp_ground_right"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Passenger’s side marker light": {
+  "path": [
+   "side_marker_r",
+   "lamp_marker_socket_r",
+   "lamp_marker_plug_r",
+   "lamp_front_ground_right",
+   "lamp_ground_right"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Passenger’s side low beam": {
+  "path": [
+   "lamp_low_plug_r",
+   "lamp_low_ground_right",
+   "lamp_ground_right"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Passenger’s side fog light": {
+  "path": [
+   "fog_lamp_r",
+   "lamp_fog_plug_r",
+   "lamp_fog_ground_right",
+   "lamp_ground_right"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "frontGrounds/Link between the ground connectors": {
+  "path": [
+   "lamp_ground_right",
+   "lamp_fog_ground_right",
+   "lamp_ground_link",
+   "wire_ground_joint",
+   "lamp_ground_link",
+   "lamp_ground_left"
+  ],
+  "wires": [
+   [
+    "B"
+   ],
+   [
+    "B"
+   ],
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3591, 3593, 3594, 3596, 3625"
+ },
+ "rearGrounds/Driver’s side tail lamp": {
+  "path": [
+   "tail_lamp",
+   "lamp_tail_sockets",
+   "lamp_tail_plug",
+   "lamp_rear_ground_left",
+   "lamp_ground_rear"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3593, 3596-3598, 3625"
+ },
+ "rearGrounds/Passenger’s side tail lamp": {
+  "path": [
+   "tail_lamp_r",
+   "lamp_tail_sockets_r",
+   "lamp_tail_plug_r",
+   "lamp_rear_ground_right",
+   "lamp_ground_rear"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3593, 3596-3598, 3625"
+ },
+ "rearGrounds/License plate lights": {
+  "path": [
+   "lamp_plate_light",
+   "lamp_plate_socket",
+   "lamp_plate_plug",
+   "lamp_rear_ground_right",
+   "lamp_ground_rear"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3593, 3596-3598, 3625"
+ },
+ "rearGrounds/Third brake light": {
+  "path": [
+   "high_brake_lamp",
+   "lamp_high_brake_socket",
+   "lamp_high_brake_plug",
+   "lamp_rear_ground_right",
+   "lamp_ground_rear"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3593, 3596-3598, 3625"
+ },
+ "rearGrounds/Trunk light switch": {
+  "path": [
+   "lamp_trunk_switch_body",
+   "lamp_trunk_switch_plug",
+   "lamp_trunk_switch_ground",
+   "lamp_ground_rear"
+  ],
+  "wires": [
+   [
+    "B"
+   ]
+  ],
+  "src": "manual 3593, 3596-3598, 3625"
+ }
+}

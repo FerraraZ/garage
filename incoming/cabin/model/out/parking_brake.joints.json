@@ -1,0 +1,122 @@
+{
+ "trim.hbrake": {
+  "a": "rear_floor",
+  "b": "trim_hbrake",
+  "type": "face",
+  "at": [
+   11.83,
+   160.5,
+   -33.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   3.1,
+   11.4
+  ],
+  "src": "scan (lever ridge x 9 to 10.5) moved outboard to clear the console wall",
+  "by": [
+   "trim_hbrake_bolts"
+  ],
+  "note": "lever bracket on the tunnel, driver side of the console"
+ },
+ "trim.hbrake_axis": {
+  "a": "trim_hbrake",
+  "b": "trim_hbrake",
+  "type": "axis",
+  "at": [
+   11.8,
+   161,
+   -29.5
+  ],
+  "dir": [
+   0.99863,
+   0.05234,
+   0
+  ],
+  "size": 0.8,
+  "src": "scan (pulled lever axis carried down to the tunnel)",
+  "by": "itself",
+  "note": "turning axis of the lever; released 12 degrees above level"
+ },
+ "trim.hbrake_bolts.f": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_bolts",
+  "type": "thread",
+  "at": [
+   12.92,
+   155.95,
+   -33.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate; beside the ratchet plate",
+  "by": "itself"
+ },
+ "trim.hbrake_bolts.r": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_bolts",
+  "type": "thread",
+  "at": [
+   12.72,
+   159.65,
+   -33.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate; beside the ratchet plate",
+  "by": "itself"
+ },
+ "trim.hbrake_boot": {
+  "a": "trim_hbrake",
+  "b": "trim_hbrake_boot",
+  "type": "face",
+  "at": [
+   12.4092,
+   149.3757,
+   -27.0258
+  ],
+  "dir": [
+   -0.05119,
+   0.97681,
+   -0.20791
+  ],
+  "size": 3.2,
+  "src": "photo 059 111: cuff meets the ring at the end of the grip",
+  "by": "itself",
+  "note": "cuff of the leather boot against the rear face of the grip ring"
+ },
+ "trim.hbrake_boot.foot": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_boot",
+  "type": "face",
+  "at": [
+   11.86,
+   159.9,
+   -33.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   3.7,
+   14.2
+  ],
+  "src": "photo 059 060, scan",
+  "by": "itself",
+  "note": "the hem goes down through the bound opening in the carpet and rests on the tunnel round the bracket; carpet opening about x 9.6 to 14, y 152.5 to 167.5"
+ }
+}

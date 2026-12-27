@@ -1,0 +1,200 @@
+{
+ "about": "Every wire of the starting and charging systems, one entry per object. colors: base/stripe as on the manual's diagram; the first is the base. od in cm is drawn, not measured. `cut` = the end is a splice on another wire object. from and to name the ends, not the direction of the current: that is in parts.js.",
+ "codes": {
+  "B": "black",
+  "BR": "brown",
+  "G": "green",
+  "GY": "gray",
+  "L": "blue",
+  "LG": "light green",
+  "O": "orange",
+  "P": "pink",
+  "R": "red",
+  "V": "violet",
+  "W": "white",
+  "Y": "yellow"
+ },
+ "wires": {
+  "pwr_cable_battery": {
+   "harness": "engine",
+   "colors": [
+    "B"
+   ],
+   "od": 1.3,
+   "from": "pwr_battery_plus",
+   "to": "pwr_starter terminal B",
+   "pages": [
+    3583
+   ],
+   "note": "battery in the trunk to the starter; ring shared with pwr_cable_fuse"
+  },
+  "pwr_cable_fuse": {
+   "harness": "engine",
+   "colors": [
+    "B"
+   ],
+   "od": 0.9,
+   "from": "pwr_starter terminal B",
+   "to": "fuse_box terminal D (MAIN 100 A, HEAD 40 A, FUEL INJ 30 A)",
+   "pages": [
+    3583,
+    3576
+   ],
+   "note": "second cable on the same starter stud"
+  },
+  "pwr_ground_battery": {
+   "harness": "engine",
+   "colors": [
+    "B"
+   ],
+   "od": 1.1,
+   "from": "pwr_battery_minus",
+   "to": "pwr_ground_battery_bolt on the trunk body",
+   "pages": [
+    3583
+   ]
+  },
+  "pwr_charge": {
+   "harness": "engine",
+   "colors": [
+    "W"
+   ],
+   "od": 0.8,
+   "from": "alternator terminal B",
+   "to": "fuse_box terminal E (behind MAIN)",
+   "pages": [
+    3583,
+    3576
+   ]
+  },
+  "pwr_alt_control_e": {
+   "harness": "engine",
+   "colors": [
+    "GY",
+    "GY/R"
+   ],
+   "od": 0.24,
+   "from": "pwr_alt_plug",
+   "to": "pwr_x08_e",
+   "pages": [
+    3583,
+    2338
+   ]
+  },
+  "pwr_alt_control_f": {
+   "harness": "front",
+   "colors": [
+    "GY",
+    "GY/R"
+   ],
+   "od": 0.24,
+   "from": "pwr_x08_f",
+   "to": "pwr_x04_f",
+   "pages": [
+    2338,
+    3578
+   ]
+  },
+  "pwr_alt_control_em": {
+   "harness": "emission",
+   "colors": [
+    "GY",
+    "GY/R"
+   ],
+   "od": 0.24,
+   "from": "pwr_x04_em",
+   "to": "pwr_pcm_plug (4T GY, 3M GY/R)",
+   "pages": [
+    2338
+   ]
+  },
+  "pwr_start_key": {
+   "harness": "front",
+   "colors": [
+    "W/B"
+   ],
+   "od": 0.32,
+   "from": "wire_x03 cavity W/B",
+   "to": "pwr_interlock_plug",
+   "pages": [
+    3583
+   ],
+   "note": "12 V while the key is at START"
+  },
+  "pwr_start_sense": {
+   "harness": "front",
+   "colors": [
+    "W/B"
+   ],
+   "od": 0.24,
+   "from": "cut on pwr_start_key",
+   "to": "wire_fuse_block ST SIG 7.5 A",
+   "pages": [
+    3583
+   ]
+  },
+  "pwr_start_cluster": {
+   "harness": "front",
+   "colors": [
+    "V"
+   ],
+   "od": 0.24,
+   "from": "wire_fuse_block ST SIG 7.5 A",
+   "to": "cluster_plug_1 1P",
+   "pages": [
+    3583,
+    3588
+   ],
+   "note": "lights the brake warning lamp while cranking (bulb check)"
+  },
+  "pwr_start_f": {
+   "harness": "front",
+   "colors": [
+    "B/R"
+   ],
+   "od": 0.32,
+   "from": "pwr_interlock_plug",
+   "to": "pwr_x08_f",
+   "pages": [
+    3583
+   ]
+  },
+  "pwr_start_e": {
+   "harness": "engine",
+   "colors": [
+    "B/R"
+   ],
+   "od": 0.32,
+   "from": "pwr_x08_e",
+   "to": "pwr_starter_plug terminal S",
+   "pages": [
+    3583
+   ]
+  },
+  "pwr_charge_lamp_f": {
+   "harness": "front",
+   "colors": [
+    "BR/R"
+   ],
+   "od": 0.24,
+   "from": "pwr_x04_f",
+   "to": "cluster_plug_2 3B",
+   "pages": [
+    3588
+   ]
+  },
+  "pwr_charge_lamp_em": {
+   "harness": "emission",
+   "colors": [
+    "BR/R"
+   ],
+   "od": 0.24,
+   "from": "pwr_pcm_plug (3U)",
+   "to": "pwr_x04_em",
+   "pages": [
+    3588,
+    2341
+   ]
+  }
+ }
+}

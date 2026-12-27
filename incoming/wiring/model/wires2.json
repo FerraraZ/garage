@@ -1,0 +1,310 @@
+{
+ "about": "Stage 2: power windows, central locking, mirrors. Same format as wires.json.",
+ "wires": {
+  "wire_f_window_feed": {
+   "harness": "front",
+   "colors": [
+    "B/R"
+   ],
+   "od": 0.32,
+   "from": "wire_x03",
+   "to": "wire_fuse_block",
+   "note": "30A P.WIND fuse, input side",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_power": {
+   "harness": "front",
+   "colors": [
+    "BR"
+   ],
+   "od": 0.32,
+   "from": "wire_fuse_block",
+   "to": "door_window_switch_connector",
+   "note": "30A P.WIND fuse, output side",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_ground": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.32,
+   "from": "door_window_switch_connector",
+   "to": "wire_ground_joint",
+   "note": "",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_left": {
+   "harness": "front",
+   "colors": [
+    "W/R",
+    "G/R"
+   ],
+   "od": 0.26,
+   "from": "door_window_switch_connector",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_window_right": {
+   "harness": "front",
+   "colors": [
+    "R/G",
+    "R/B"
+   ],
+   "od": 0.26,
+   "from": "door_window_switch_connector",
+   "to": "wire_x10_r",
+   "note": "",
+   "pages": [
+    3612
+   ]
+  },
+  "wire_f_lock_power": {
+   "harness": "front",
+   "colors": [
+    "O"
+   ],
+   "od": 0.22,
+   "from": "wire_fuse_block",
+   "to": "lock_module_plug",
+   "note": "10A D.LOCK fuse, output side. Fed inside the fuse block by the same R/G wire as AUDIO (wire_f_feed)",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_left": {
+   "harness": "front",
+   "colors": [
+    "LG",
+    "R/Y"
+   ],
+   "od": 0.22,
+   "from": "lock_module_plug",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_right": {
+   "harness": "front",
+   "colors": [
+    "L/Y",
+    "R/Y"
+   ],
+   "od": 0.22,
+   "from": "lock_module_plug",
+   "to": "wire_x10_r",
+   "note": "R/Y is a splice on the R/Y of wire_f_lock_left in the diagram; drawn as its own strand from the plug tail",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_signal": {
+   "harness": "front",
+   "colors": [
+    "V",
+    "R/L"
+   ],
+   "od": 0.18,
+   "from": "lock_module_plug",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_signal_right": {
+   "harness": "front",
+   "colors": [
+    "V"
+   ],
+   "od": 0.18,
+   "from": "lock_module_plug",
+   "to": "wire_x10_r",
+   "note": "V splice, drawn from the plug tail",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_lock_ground": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.22,
+   "from": "lock_module_plug",
+   "to": "wire_ground_joint",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_key_ground_right": {
+   "harness": "front",
+   "colors": [
+    "B"
+   ],
+   "od": 0.18,
+   "from": "wire_x10_r",
+   "to": "wire_ground_joint",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_f_mirror_left": {
+   "harness": "front",
+   "colors": [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   "od": 0.18,
+   "from": "wire_x05_f",
+   "to": "wire_x10",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_f_mirror_right": {
+   "harness": "front",
+   "colors": [
+    "LG/R",
+    "BR/B"
+   ],
+   "od": 0.18,
+   "from": "wire_x06_f",
+   "to": "wire_x10_r",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_f_mirror_common": {
+   "harness": "front",
+   "colors": [
+    "BR"
+   ],
+   "od": 0.18,
+   "from": "wire_x05_f",
+   "to": "wire_x10_r",
+   "note": "splice on the BR of wire_f_mirror_left; may start as a splice close to X-05",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_power": {
+   "harness": "dash",
+   "colors": [
+    "L/B"
+   ],
+   "od": 0.18,
+   "from": "wire_i_radio_key",
+   "to": "mirror_switch_connector",
+   "note": "starts as a splice (SPL) on wire_i_radio_key",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_ground": {
+   "harness": "dash",
+   "colors": [
+    "B"
+   ],
+   "od": 0.18,
+   "from": "mirror_switch_connector",
+   "to": "wire_ground_dash",
+   "note": "ground 7, second ring wire into the same lug or a splice on wire_i_relay_ground near it",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_left": {
+   "harness": "dash",
+   "colors": [
+    "G/B",
+    "BR/Y",
+    "BR"
+   ],
+   "od": 0.18,
+   "from": "mirror_switch_connector",
+   "to": "wire_x05_i",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_i_mirror_right": {
+   "harness": "dash",
+   "colors": [
+    "LG/R",
+    "BR/B"
+   ],
+   "od": 0.18,
+   "from": "mirror_switch_connector",
+   "to": "wire_x06_i",
+   "note": "",
+   "pages": [
+    3614
+   ]
+  },
+  "wire_d_lock": {
+   "harness": "door, both sides",
+   "colors": [
+    "LG",
+    "R/Y"
+   ],
+   "od": 0.22,
+   "from": "door_grommet",
+   "to": "lock_actuator_plug",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_d_key": {
+   "harness": "door, driver's side R/L and B; wire_d_key_r is its own mesh with V and B",
+   "colors": [
+    "R/L",
+    "B"
+   ],
+   "od": 0.18,
+   "from": "door_grommet",
+   "to": "lock_key_switch_plug",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  },
+  "wire_d_lock_switch": {
+   "harness": "door, driver's side only",
+   "colors": [
+    "V",
+    "B"
+   ],
+   "od": 0.18,
+   "from": "door_grommet",
+   "to": "lock_switch",
+   "note": "",
+   "pages": [
+    3613
+   ]
+  }
+ },
+ "not_modeled": {
+  "B/Y lock module to ground 1 (front right)": 3613,
+  "B driver's door connector to ground 3 (front left)": 3613,
+  "V and R/L to the keyless control module": 3606
+ }
+}

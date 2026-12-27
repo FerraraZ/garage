@@ -1,0 +1,358 @@
+{
+ "trim.scuff": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "face",
+  "at": [
+   66,
+   126.15,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   9,
+   94.3
+  ],
+  "src": "manual 4520 (clips A, C, pin B)",
+  "by": "itself",
+  "note": "ends at y 173.3: from there the floor climbs over the sill top; the foot of the quarter trim lies over the end"
+ },
+ "trim.scuff.clip_a4": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   168,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself",
+  "note": "3.5 in front of the edge of the floor sheet on the sill (y 172)"
+ },
+ "trim.scuff.clip_a1": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   92,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff.clip_a2": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   119,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff.clip_a3": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   146,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520, places estimate",
+  "by": "itself"
+ },
+ "trim.scuff.pin_b": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   98,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4520 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin"
+ },
+ "trim.scuff.clip_c": {
+  "a": "sill_left",
+  "b": "trim_scuff_plate",
+  "type": "plug",
+  "at": [
+   67.6,
+   82,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 4520 (clip C), place estimate",
+  "by": "itself",
+  "note": "hook clip under the raised front end"
+ },
+ "trim.quarter": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter",
+  "type": "face",
+  "at": [
+   66.05,
+   196,
+   -22.8
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   4,
+   3
+  ],
+  "src": "manual 4518",
+  "by": [
+   "trim_quarter_bolt",
+   "trim_quarter_fastener"
+  ],
+  "note": "flat back of the trim on the side wall. Moved down: at z -10 the trim already swings inboard to pass round the belt line ledge (x 57)"
+ },
+ "trim.quarter.clip_a2": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.05,
+   194.4,
+   -30.4
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4518 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip. z -40 is under the floor shelf (z -33.3)"
+ },
+ "trim.quarter.pin_b1": {
+  "a": "sill_left",
+  "b": "trim_quarter",
+  "type": "plug",
+  "at": [
+   66.7,
+   170.2,
+   -47.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.6,
+  "src": "manual 4518 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin, goes through a hole in the end of the scuff plate. At y 181 the floor lies over the sill top"
+ },
+ "trim.quarter_cover": {
+  "a": "trim_quarter",
+  "b": "trim_quarter_cover",
+  "type": "face",
+  "at": [
+   55,
+   213.4,
+   1
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   2.0,
+   3.4
+  ],
+  "src": "manual 4518 (cover), place estimate",
+  "by": "itself",
+  "note": "small cap over the bolt, 3.4 along y"
+ },
+ "trim.front_side": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "face",
+  "at": [
+   69.3,
+   74.6,
+   -37.8
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": [
+   0.3,
+   8.4
+  ],
+  "src": "manual 4516; place from pedal_firewall",
+  "by": [
+   "trim_front_side_fastener"
+  ],
+  "note": "standing rib of the panel on the flat rim of the pillar behind the pressed bead"
+ },
+ "trim.front_side.clip_a": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   75.0,
+   -36
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 4516 (clip A), place estimate",
+  "by": "itself",
+  "note": "moulded clip, on the flat rim"
+ },
+ "trim.front_side.pin_b1": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.66,
+   65.5,
+   -33
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4516 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin; in front of the interior fuse box"
+ },
+ "trim.front_side.pin_b2": {
+  "a": "front_pillar_left",
+  "b": "trim_front_side",
+  "type": "plug",
+  "at": [
+   69.3,
+   73.4,
+   -41.5
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.6,
+  "src": "manual 4516 (pin B), place estimate",
+  "by": "itself",
+  "note": "moulded pin, on the flat rim"
+ },
+ "trim.seaming_welt": {
+  "a": "rear_quarter_inner_left",
+  "b": "trim_seaming_welt",
+  "type": "face",
+  "at": [
+   69.75,
+   190.91,
+   -15
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 1,
+  "src": "manual 4518 step 3",
+  "by": "itself",
+  "note": "nose and lip on the edge of the quarter trim; its web runs back to the front face of the jamb (y 190.9). The metal has no flange along the edge of the trim"
+ },
+ "trim.seaming_welt_front": {
+  "a": "front_pillar_left",
+  "b": "trim_seaming_welt_front",
+  "type": "face",
+  "at": [
+   69.75,
+   77.5,
+   -26
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.8,
+  "src": "photos 057 059 111",
+  "by": "itself",
+  "note": "foot of the rubber on the rear face of the pillar; wraps round the corner, lip on the side trim"
+ },
+ "trim.seaming_welt.front": {
+  "a": "front_pillar_left",
+  "b": "trim_seaming_welt_front",
+  "type": "face",
+  "at": [
+   69.75,
+   77.5,
+   -26
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.8,
+  "src": "photos 057 059 111",
+  "by": "itself",
+  "note": "foot of the rubber on the rear face of the pillar; wraps round the corner, lip on the side trim"
+ }
+}

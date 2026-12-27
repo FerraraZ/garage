@@ -1,0 +1,422 @@
+{
+ "rear_subframe.body_front": {
+  "a": "rear_body",
+  "b": "rear_subframe",
+  "type": "face",
+  "at": [
+   40.0,
+   226.1,
+   -30.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 4,
+  "src": "manual 581394947",
+  "by": [
+   "rear_subframe_nuts"
+  ]
+ },
+ "rear_subframe.body_front_r": {
+  "a": "rear_body",
+  "b": "rear_subframe",
+  "type": "face",
+  "at": [
+   -40.0,
+   226.1,
+   -30.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 4,
+  "src": "manual 581394947",
+  "by": [
+   "rear_subframe_nuts"
+  ]
+ },
+ "rear_subframe.body_rear": {
+  "a": "rear_body",
+  "b": "rear_subframe",
+  "type": "face",
+  "at": [
+   39.6,
+   266.6,
+   -30.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 4,
+  "src": "manual 581394947",
+  "by": [
+   "rear_subframe_nuts"
+  ]
+ },
+ "rear_subframe.body_rear_r": {
+  "a": "rear_body",
+  "b": "rear_subframe",
+  "type": "face",
+  "at": [
+   -39.6,
+   266.6,
+   -30.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 4,
+  "src": "manual 581394947",
+  "by": [
+   "rear_subframe_nuts"
+  ]
+ },
+ "rear_subframe_nuts.studs": {
+  "a": "rear_body",
+  "b": "rear_subframe_nuts",
+  "type": "thread",
+  "at": [
+   40.0,
+   226.1,
+   -31.24
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.2,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_crossbar.floor": {
+  "a": "rear_body",
+  "b": "rear_crossbar",
+  "type": "face",
+  "at": [
+   29.0,
+   194.0,
+   -59.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.6,
+  "src": "manual 581394947",
+  "by": [
+   "rear_crossbar_bolts"
+  ]
+ },
+ "rear_crossbar.foot_front": {
+  "a": "rear_subframe",
+  "b": "rear_crossbar",
+  "type": "face",
+  "at": [
+   24.8,
+   231.6,
+   -61.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.6,
+  "src": "manual 581394947",
+  "by": [
+   "rear_crossbar_bolts"
+  ]
+ },
+ "rear_crossbar.foot_rear": {
+  "a": "rear_subframe",
+  "b": "rear_crossbar",
+  "type": "face",
+  "at": [
+   24.8,
+   263.6,
+   -61.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.6,
+  "src": "manual 581394947",
+  "by": [
+   "rear_crossbar_bolts"
+  ]
+ },
+ "rear_crossmember_bracket.floor": {
+  "a": "rear_body",
+  "b": "rear_crossmember_bracket",
+  "type": "face",
+  "at": [
+   21.3,
+   200.0,
+   -58.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.0,
+  "src": "manual 581561704",
+  "by": [
+   "rear_crossmember_bracket_bolts"
+  ]
+ },
+ "rear_crossbar.floor_r": {
+  "a": "rear_body",
+  "b": "rear_crossbar",
+  "type": "face",
+  "at": [
+   -29.0,
+   194.0,
+   -59.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.6,
+  "src": "manual 581394947",
+  "by": [
+   "rear_crossbar_bolts"
+  ]
+ },
+ "rear_crossbar.foot_front_r": {
+  "a": "rear_subframe",
+  "b": "rear_crossbar",
+  "type": "face",
+  "at": [
+   -24.8,
+   231.6,
+   -61.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.6,
+  "src": "manual 581394947",
+  "by": [
+   "rear_crossbar_bolts"
+  ]
+ },
+ "rear_crossbar.foot_rear_r": {
+  "a": "rear_subframe",
+  "b": "rear_crossbar",
+  "type": "face",
+  "at": [
+   -24.8,
+   263.6,
+   -61.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.6,
+  "src": "manual 581394947",
+  "by": [
+   "rear_crossbar_bolts"
+  ]
+ },
+ "rear_crossmember_bracket.floor_r": {
+  "a": "rear_body",
+  "b": "rear_crossmember_bracket",
+  "type": "face",
+  "at": [
+   -21.3,
+   200.0,
+   -58.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 2.0,
+  "src": "manual 581561704",
+  "by": [
+   "rear_crossmember_bracket_bolts"
+  ]
+ },
+ "rear_crossbar_bolts.subframe": {
+  "a": "rear_subframe",
+  "b": "rear_crossbar_bolts",
+  "type": "thread",
+  "at": [
+   24.8,
+   231.6,
+   -61.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.2,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_crossbar_bolts.body": {
+  "a": "rear_body",
+  "b": "rear_crossbar_bolts",
+  "type": "thread",
+  "at": [
+   29.0,
+   194.0,
+   -59.5
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.2,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_crossmember_bracket_bolts.body": {
+  "a": "rear_body",
+  "b": "rear_crossmember_bracket_bolts",
+  "type": "thread",
+  "at": [
+   21.3,
+   200.0,
+   -58.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.0,
+  "src": "manual 581561704",
+  "by": "itself"
+ },
+ "rear_brake_pipe.subframe": {
+  "a": "rear_subframe",
+  "b": "rear_brake_pipe",
+  "type": "clamp",
+  "at": [
+   9.0,
+   221.85,
+   -38.75
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 0.7,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "rear_brake_pipe.hose": {
+  "a": "rear_brake_hose",
+  "b": "rear_brake_pipe",
+  "type": "thread",
+  "at": [
+   49.0,
+   227.1,
+   -41.13
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_brake_pipe.joint": {
+  "a": "rear_brake_pipe_joint",
+  "b": "rear_brake_pipe",
+  "type": "thread",
+  "at": [
+   -36.1,
+   227.15,
+   -41.1
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_brake_pipe_joint.subframe": {
+  "a": "rear_subframe",
+  "b": "rear_brake_pipe_joint",
+  "type": "face",
+  "at": [
+   -37.0,
+   228.2,
+   -42.0
+  ],
+  "dir": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "size": 2.0,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_brake_pipe_joint.hose": {
+  "a": "rear_brake_hose_r",
+  "b": "rear_brake_pipe_joint",
+  "type": "thread",
+  "at": [
+   -49.0,
+   227.1,
+   -41.13
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.6,
+  "src": "manual 581394947",
+  "by": "itself"
+ },
+ "rear_brake_hose.subframe": {
+  "a": "rear_subframe",
+  "b": "rear_brake_hose",
+  "type": "clamp",
+  "at": [
+   49.0,
+   227.1,
+   -42.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.2,
+  "src": "manual 581394947",
+  "by": "itself"
+ }
+}

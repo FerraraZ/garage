@@ -1,0 +1,9 @@
+# Needs from others
+- **Clutch pedals:** agreed. pedal_carpet covers the driver's footwell up to y 84, trim_carpet starts behind it. The part to lift out in the mat steps is `floorMat` (node trim_floor_mat). The old pedal_carpet and pedal_firewall don't fit, only the second version.
+- **Wheels and underside:** agreed. Lever, boot and bolts are here (`trim_hbrake*`), the cable from the hole in the tunnel shoulder rearward is in `parking_brake`.
+- **Wiring:** agreed with incoming/wiring/with-cabin, which this file needs. Under the driver's scuff plate x 63.3 to 66.0, z -47.5 to -46.3, y 80 to 171 is free for the cabin harness (the two thin carpet tabs at y 106 and 160 lie flat under it). The driver's front side trim is open at the interior fuse box. Console ground and three harness clips lie up to .4 in the carpet, agreed to leave.
+- **Body or A/C pipes:** ac_cooler_pipe_2 comes .47 through the passenger's toe board at (-27.6, 54.2, -29.9).
+- **Rear body:** the two carpet fasteners on the tunnel are at y 130 and the rear one at (0, 195.7, -33.3). Holes there would be nice, they are hidden.
+- **Soft top latches:** the header trim has open notches for the strikers at x 45.1, y 134.2, z 36.6, both sides.
+- **Windbreaker:** speaker_deck must be out, it cuts the quarter trim.
+- **Starting, charging and light wiring:** done here: carpet hole 4.0 across at (-21.8, 191.5) with the cloth pressed flat under the battery cable, notch in trim_quarter_r where the cable enters the belt tower, fuse box opening from y 67.3, driver's carpet edge at x 63.5 from y 170.5 to 176, rear end of the scuff plates .4 higher. With the 11:30 files lamp_loom_cabin and its wires still lie up to .5 in the carpet and .3 in trim_quarter at y 175 to 183 (x 64), lamp_loom_rear .3 in trim_quarter at (63.7, 200.1, -10.2) and .2 in the hanging belt at (61.4, 204.9, -9.1).

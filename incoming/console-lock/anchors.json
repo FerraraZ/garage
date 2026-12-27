@@ -1,0 +1,926 @@
+{
+ "conlock.lid_hinge": {
+  "a": "dash_console",
+  "b": "conlock_hinge_pin",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -7.1,
+   153.3,
+   -23.7
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.6,
+  "src": "estimate",
+  "note": "axis of the lid, parallel y; the lid opens 88 degrees, driver side edge up"
+ },
+ "conlock.hinge_rear": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_hinge_pin",
+  "type": "bore",
+  "on": "conlock.lid_hinge",
+  "at": [
+   0.0,
+   -0.4,
+   0.0
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.62,
+  "sink": 2.9,
+  "src": "estimate"
+ },
+ "conlock.hinge_front": {
+  "a": "dash_console",
+  "b": "conlock_lid_inner",
+  "type": "bore",
+  "on": "conlock.lid_hinge",
+  "at": [
+   0.0,
+   -22.2,
+   0.0
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.6,
+  "sink": 0.6,
+  "src": "estimate"
+ },
+ "conlock.lid_rest": {
+  "a": "dash_console",
+  "b": "conlock_lid_outer",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   15.68,
+   -11.3,
+   0.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.2,
+  "pads": [
+   [
+    0.0,
+    -8.0,
+    0.0
+   ],
+   [
+    0.0,
+    8.0,
+    0.0
+   ]
+  ],
+  "note": "only the driver side edge rests on the rim; the roll on the other side hangs free round the hinge",
+  "src": "estimate"
+ },
+ "conlock.cushion.1": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_cushions",
+  "type": "plug",
+  "on": "conlock.lid_hinge",
+  "at": [
+   14.5,
+   -20.9,
+   0.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.9,
+  "src": "estimate"
+ },
+ "conlock.cushion_rest.1": {
+  "a": "dash_console",
+  "b": "conlock_cushions",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   14.5,
+   -20.9,
+   0.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.9,
+  "src": "estimate"
+ },
+ "conlock.cushion.2": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_cushions",
+  "type": "plug",
+  "on": "conlock.lid_hinge",
+  "at": [
+   14.5,
+   -1.7,
+   0.25
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.9,
+  "src": "estimate"
+ },
+ "conlock.cushion_rest.2": {
+  "a": "dash_console",
+  "b": "conlock_cushions",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   14.5,
+   -1.7,
+   0.2
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.9,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.1": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   15.3,
+   -19.7,
+   1.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.2": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   15.3,
+   -15.8,
+   1.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.3": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   15.3,
+   -6.8,
+   1.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.4": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   15.3,
+   -2.9,
+   1.0
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.5": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   -1.15,
+   -17.3,
+   0.28
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.6": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   -1.15,
+   -14.3,
+   0.28
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.7": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   -1.15,
+   -11.3,
+   0.28
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.8": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   -1.15,
+   -8.3,
+   0.28
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.lid_hook.9": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_lid_inner",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   -1.15,
+   -5.3,
+   0.28
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "estimate"
+ },
+ "conlock.latch_boss.1": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_latch_base",
+  "type": "face",
+  "on": "conlock.lid_hinge",
+  "at": [
+   12.3,
+   -13.0,
+   1.86
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.72,
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.latch_boss.2": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_latch_base",
+  "type": "face",
+  "on": "conlock.lid_hinge",
+  "at": [
+   12.3,
+   -9.6,
+   1.86
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.72,
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.latch_screw_post": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_latch_base",
+  "type": "face",
+  "on": "conlock.lid_hinge",
+  "at": [
+   12.3,
+   -11.3,
+   1.86
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.68,
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.latch_screw_thread": {
+  "a": "conlock_lid_outer",
+  "b": "conlock_latch_screw",
+  "type": "thread",
+  "on": "conlock.lid_hinge",
+  "at": [
+   12.3,
+   -11.3,
+   1.86
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.33,
+  "sink": 0.72,
+  "src": "estimate"
+ },
+ "conlock.latch_screw_head": {
+  "a": "conlock_latch_base",
+  "b": "conlock_latch_screw",
+  "type": "face",
+  "on": "conlock.lid_hinge",
+  "at": [
+   12.3,
+   -11.3,
+   1.66
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.94,
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.latch_eye.1": {
+  "a": "conlock_latch_base",
+  "b": "conlock_latch",
+  "type": "bore",
+  "on": "conlock.lid_hinge",
+  "at": [
+   13.55,
+   -13.15,
+   1.7
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.29,
+  "note": "turns on the rod",
+  "src": "estimate"
+ },
+ "conlock.latch_eye.2": {
+  "a": "conlock_latch_base",
+  "b": "conlock_latch",
+  "type": "bore",
+  "on": "conlock.lid_hinge",
+  "at": [
+   13.55,
+   -9.45,
+   1.7
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": 0.29,
+  "note": "turns on the rod",
+  "src": "estimate"
+ },
+ "conlock.latch_spring_plate": {
+  "a": "conlock_latch_base",
+  "b": "conlock_latch_spring",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   12.95,
+   -11.46,
+   1.86
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.1,
+  "src": "estimate"
+ },
+ "conlock.latch_spring_handle": {
+  "a": "conlock_latch",
+  "b": "conlock_latch_spring",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   14.1,
+   -11.14,
+   1.86
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.1,
+  "src": "estimate"
+ },
+ "conlock.latch_tongue": {
+  "a": "dash_console",
+  "b": "conlock_latch",
+  "type": "rest",
+  "on": "conlock.lid_hinge",
+  "at": [
+   14.7,
+   -11.3,
+   0.05
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   0.6,
+   1.5
+  ],
+  "note": "tongue goes through the slot, its nose catches under the box side edge of the slot",
+  "src": "estimate"
+ },
+ "conlock.lock.key_hole": {
+  "a": "dash_console",
+  "b": "conlock_lock_body",
+  "type": "bore",
+  "on": "",
+  "at": [
+   -1.3,
+   155.4,
+   -20.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 1.9,
+  "src": "estimate",
+  "note": "sleeve of the lock in the collar on the back of the deck; all joints of the lock are measured from here"
+ },
+ "conlock.lock.post.1": {
+  "a": "dash_console",
+  "b": "conlock_lock_body",
+  "type": "face",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   2.0,
+   -0.4,
+   -1.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.8,
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.lock.screw.1": {
+  "a": "dash_console",
+  "b": "conlock_lock_screws",
+  "type": "thread",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   2.0,
+   -0.4,
+   -1.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.31,
+  "src": "estimate"
+ },
+ "conlock.lock.screw_head.1": {
+  "a": "conlock_lock_body",
+  "b": "conlock_lock_screws",
+  "type": "rest",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   2.0,
+   -0.4,
+   -2.05
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.68,
+  "src": "estimate"
+ },
+ "conlock.lock.post.2": {
+  "a": "dash_console",
+  "b": "conlock_lock_body",
+  "type": "face",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -1.3,
+   0.7,
+   -1.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.8,
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.lock.screw.2": {
+  "a": "dash_console",
+  "b": "conlock_lock_screws",
+  "type": "thread",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -1.3,
+   0.7,
+   -1.75
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.31,
+  "src": "estimate"
+ },
+ "conlock.lock.screw_head.2": {
+  "a": "conlock_lock_body",
+  "b": "conlock_lock_screws",
+  "type": "rest",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -1.3,
+   0.7,
+   -2.05
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.68,
+  "src": "estimate"
+ },
+ "conlock.lock.barrel": {
+  "a": "conlock_lock_body",
+  "b": "conlock_lock_barrel",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.0,
+   0.0,
+   -0.4
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.35,
+  "sink": 2.4,
+  "src": "estimate"
+ },
+ "conlock.lock.key": {
+  "a": "conlock_lock_barrel",
+  "b": "conlock_key",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.0,
+   0.0,
+   -0.05
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   0.2,
+   0.72
+  ],
+  "sink": 2.4,
+  "src": "estimate"
+ },
+ "conlock.lock.cam": {
+  "a": "conlock_lock_barrel",
+  "b": "conlock_lock_pin",
+  "type": "rest",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.55,
+   0.55,
+   -3.95
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": 0.26,
+  "note": "turns with the barrel, 90 degrees clockwise seen from above; pushes the pin 1.1 along -y",
+  "src": "estimate"
+ },
+ "conlock.lock.pin_guide": {
+  "a": "conlock_lock_body",
+  "b": "conlock_lock_pin",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.6,
+   -1.45,
+   -3.95
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": [
+   0.7,
+   0.55
+  ],
+  "sink": 1.0,
+  "src": "estimate"
+ },
+ "conlock.lock.pin_hole": {
+  "a": "dash_console",
+  "b": "conlock_lock_pin",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.6,
+   -2.25,
+   -3.95
+  ],
+  "dir": [
+   0,
+   -1,
+   0
+  ],
+  "size": [
+   0.9,
+   0.8
+  ],
+  "open": true,
+  "src": "estimate"
+ },
+ "conlock.lock.pocket": {
+  "a": "conlock_stay",
+  "b": "conlock_lock_pin",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.6,
+   -2.5,
+   -3.95
+  ],
+  "dir": [
+   0,
+   1,
+   0
+  ],
+  "size": [
+   1.3,
+   1.0
+  ],
+  "open": true,
+  "note": "only when locked: the pin goes 0.8 in",
+  "src": "estimate"
+ },
+ "conlock.lock.stay": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_stay",
+  "type": "face",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   0.55,
+   -3.7,
+   -2.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": [
+   6.3,
+   2.0
+  ],
+  "open": false,
+  "src": "estimate"
+ },
+ "conlock.lock.stay_screw.1": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_stay_screws",
+  "type": "thread",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -1.2,
+   -3.7,
+   -2.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.38,
+  "src": "estimate"
+ },
+ "conlock.lock.stay_screw_head.1": {
+  "a": "conlock_stay",
+  "b": "conlock_stay_screws",
+  "type": "rest",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -1.2,
+   -3.7,
+   -2.8
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.84,
+  "src": "estimate"
+ },
+ "conlock.lock.stay_screw.2": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_stay_screws",
+  "type": "thread",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   2.6,
+   -3.7,
+   -2.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.38,
+  "src": "estimate"
+ },
+ "conlock.lock.stay_screw_head.2": {
+  "a": "conlock_stay",
+  "b": "conlock_stay_screws",
+  "type": "rest",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   2.6,
+   -3.7,
+   -2.8
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.84,
+  "src": "estimate"
+ },
+ "conlock.lock.stay_pin.1": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_stay",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -2.0,
+   -3.7,
+   -2.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.35,
+  "sink": 0.5,
+  "src": "estimate"
+ },
+ "conlock.lock.stay_pin.2": {
+  "a": "conlock_lid_inner",
+  "b": "conlock_stay",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   1.3,
+   -3.7,
+   -2.45
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 0.35,
+  "sink": 0.5,
+  "src": "estimate"
+ },
+ "conlock.lock.strap_slot": {
+  "a": "dash_console",
+  "b": "conlock_stay",
+  "type": "bore",
+  "on": "conlock.lock.key_hole",
+  "at": [
+   -1.97,
+   -3.5,
+   -3.7
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   1.3,
+   0.75
+  ],
+  "open": true,
+  "note": "the strap slides through; it turns with the lid round x -7.1, z -0.2",
+  "src": "estimate"
+ }
+}

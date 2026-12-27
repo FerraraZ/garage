@@ -1,0 +1,181 @@
+{
+ "body.radiator_mounts.1": {
+  "a": "body",
+  "b": "radiator_mounts",
+  "type": "face",
+  "on": "",
+  "at": [
+   29.599,
+   -36.526,
+   -15.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "radiator_mounts_nuts"
+  ],
+  "src": "manual 6219"
+ },
+ "body.radiator_mounts_nuts.1": {
+  "a": "body",
+  "b": "radiator_mounts_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   29.599,
+   -36.526,
+   -15.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 6219"
+ },
+ "radiator_mounts.radiator_mounts_nuts.1": {
+  "a": "radiator_mounts",
+  "b": "radiator_mounts_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   29.599,
+   -36.526,
+   -15.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.9,
+  "open": false,
+  "src": "manual 6219"
+ },
+ "radiator_mounts.radiator.1": {
+  "a": "radiator_mounts",
+  "b": "radiator",
+  "type": "face",
+  "on": "",
+  "at": [
+   29.599,
+   -29.6,
+   -16.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.2,
+  "open": false,
+  "by": "itself",
+  "src": "manual 6219"
+ },
+ "body.radiator_mounts.2": {
+  "a": "body",
+  "b": "radiator_mounts",
+  "type": "face",
+  "on": "",
+  "at": [
+   -33.4,
+   -36.05,
+   -15.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "radiator_mounts_nuts"
+  ],
+  "src": "manual 6219"
+ },
+ "body.radiator_mounts_nuts.2": {
+  "a": "body",
+  "b": "radiator_mounts_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -33.4,
+   -36.05,
+   -15.8
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 0.8,
+  "src": "manual 6219"
+ },
+ "radiator_mounts.radiator_mounts_nuts.2": {
+  "a": "radiator_mounts",
+  "b": "radiator_mounts_nuts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   -33.4,
+   -36.05,
+   -15.5
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 1.9,
+  "open": false,
+  "src": "manual 6219"
+ },
+ "radiator_mounts.radiator.2": {
+  "a": "radiator_mounts",
+  "b": "radiator",
+  "type": "face",
+  "on": "",
+  "at": [
+   -33.395,
+   -28.261,
+   -16.0
+  ],
+  "dir": [
+   0,
+   0,
+   -1
+  ],
+  "size": 2.2,
+  "open": false,
+  "by": "itself",
+  "src": "manual 6219"
+ },
+ "radiator_mounts.radiator.3": null,
+ "radiator.drain_plug": {
+  "a": "radiator",
+  "b": "radiator_drain_plug",
+  "type": "thread",
+  "on": "",
+  "at": [
+   27.0,
+   -24.0,
+   -57.5
+  ],
+  "dir": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": "itself",
+  "src": "estimate"
+ }
+}

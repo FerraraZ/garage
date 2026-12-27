@@ -1,0 +1,3132 @@
+{
+"shell_qseal": {
+"a": "door_shell",
+"b": "door_quarter_glass_weatherstrip",
+"type": "press",
+"at": [
+74.312,
+103.472,
+4.964
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+1.24,
+19
+],
+"src": "manual 4098"
+},
+"shell_qglass": {
+"a": "door_quarter_glass_weatherstrip",
+"b": "door_quarter_glass",
+"type": "press",
+"at": [
+74.209,
+103.472,
+5.514
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+0.4,
+18
+],
+"src": "manual 4098"
+},
+"shell_belt": {
+"a": "door_shell",
+"b": "door_belt_molding",
+"type": "press",
+"at": [
+75.6,
+149.568,
+5.546
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+0.5,
+60
+],
+"src": "estimate"
+},
+"shell_strip": {
+"a": "door_shell",
+"b": "door_weatherstrip",
+"type": "press",
+"at": [
+70.3,
+144.208,
+-44.704
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+1.0,
+1.0
+],
+"src": "manual 4098"
+},
+"shell_strip_plate": {
+"a": "door_shell",
+"b": "door_weatherstrip",
+"type": "face",
+"at": [
+70.3,
+183.872,
+-0.386
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2.4,
+2.4
+],
+"src": "manual 4098",
+"bolts": [
+"door_weatherstrip_clip"
+]
+},
+"shell_strip_clip": {
+"a": "door_shell",
+"b": "door_weatherstrip_clip",
+"type": "bolt",
+"at": [
+70.3,
+184.194,
+0.618
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.54,
+"src": "manual 4098"
+},
+"shell_strip_screw": {
+"a": "door_shell",
+"b": "door_weatherstrip_screw",
+"type": "bolt",
+"at": [
+64.517,
+117.323,
+37.267
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.34,
+"src": "manual 3076, 4098"
+},
+"shell_hinge_upper": {
+"a": "door_shell",
+"b": "door_hinge_upper",
+"type": "face",
+"at": [
+76.6,
+79.352,
+-9.551
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": [
+4.0,
+6.0
+],
+"src": "estimate",
+"bolts": [
+"door_hinge_bolts"
+]
+},
+"shell_hinge_bolts_upper": {
+"a": "door_hinge_upper",
+"b": "door_hinge_bolts",
+"type": "bolt",
+"at": [
+77.2,
+78.902,
+-7.457
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 0.66,
+"src": "estimate"
+},
+"shell_hinge_lower": {
+"a": "door_shell",
+"b": "door_hinge_lower",
+"type": "face",
+"at": [
+76.6,
+79.352,
+-33.551
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": [
+4.0,
+6.0
+],
+"src": "estimate",
+"bolts": [
+"door_hinge_bolts"
+]
+},
+"shell_hinge_bolts_lower": {
+"a": "door_hinge_lower",
+"b": "door_hinge_bolts",
+"type": "bolt",
+"at": [
+77.2,
+78.902,
+-31.457
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 0.66,
+"src": "estimate"
+},
+"shell_check": {
+"a": "door_shell",
+"b": "door_check",
+"type": "face",
+"at": [
+78.4,
+79.352,
+-22.551
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": [
+2.0,
+4.9
+],
+"src": "estimate",
+"bolts": [
+"door_check_bolts"
+]
+},
+"shell_check_bolts": {
+"a": "door_check",
+"b": "door_check_bolts",
+"type": "bolt",
+"at": [
+78.4,
+79.095,
+-20.704
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 0.56,
+"src": "estimate"
+},
+"shell_grommet_pillar": {
+"a": "door_grommet",
+"b": "door_pillar",
+"type": "press",
+"at": [
+77.4,
+74.099,
+-17.22
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": [
+1.0,
+2.6
+],
+"src": "estimate"
+},
+"shell_pillar_hinge_upper": {
+"a": "door_pillar",
+"b": "door_hinge_upper",
+"type": "face",
+"at": [
+74.6,
+74.099,
+-9.62
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": [
+4.0,
+5.8
+],
+"src": "estimate",
+"bolts": [
+"door_hinge_bolts"
+]
+},
+"shell_pillar_bolts_upper": {
+"a": "door_pillar",
+"b": "door_hinge_bolts",
+"type": "bolt",
+"at": [
+75.55,
+74.099,
+-7.87
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.66,
+"src": "estimate"
+},
+"shell_pillar_hinge_lower": {
+"a": "door_pillar",
+"b": "door_hinge_lower",
+"type": "face",
+"at": [
+74.6,
+74.099,
+-33.62
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": [
+4.0,
+5.8
+],
+"src": "estimate",
+"bolts": [
+"door_hinge_bolts"
+]
+},
+"shell_pillar_bolts_lower": {
+"a": "door_pillar",
+"b": "door_hinge_bolts",
+"type": "bolt",
+"at": [
+75.55,
+74.099,
+-31.87
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.66,
+"src": "estimate"
+},
+"shell_pillar_check": {
+"a": "door_pillar",
+"b": "door_check",
+"type": "face",
+"at": [
+78.4,
+74.099,
+-22.62
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": [
+1.5,
+3.8
+],
+"src": "estimate",
+"bolts": [
+"door_check_bolts"
+]
+},
+"shell_pillar_check_bolts": {
+"a": "door_pillar",
+"b": "door_check_bolts",
+"type": "bolt",
+"at": [
+78.4,
+74.099,
+-21.17
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.56,
+"src": "estimate"
+},
+"shell_grommet": {
+"a": "door_shell",
+"b": "door_grommet",
+"type": "press",
+"at": [
+77.4,
+79.352,
+-17.151
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 2.9,
+"src": "estimate"
+},
+"trim_hook": {
+"a": "door_shell",
+"b": "door_trim",
+"type": "hook",
+"at": [
+70.8,
+135.632,
+5.384
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+3.6,
+89
+],
+"src": "manual 4565, hooks over the panel top; tabs B 1-3 in the slots tab_1..3"
+},
+"trim_tab_1": {
+"a": "door_shell",
+"b": "door_trim",
+"type": "hook",
+"at": [
+69.0,
+164.576,
+2.962
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2.2,
+0.7
+],
+"src": "manual 4565 tab B"
+},
+"trim_tab_2": {
+"a": "door_shell",
+"b": "door_trim",
+"type": "hook",
+"at": [
+69.0,
+124.59,
+2.44
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2.2,
+0.7
+],
+"src": "manual 4565 tab B"
+},
+"trim_tab_3": {
+"a": "door_shell",
+"b": "door_trim",
+"type": "hook",
+"at": [
+69.0,
+96.075,
+2.067
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2.2,
+0.7
+],
+"src": "manual 4565 tab B"
+},
+"trim_clip_1": {
+"a": "door_trim",
+"b": "door_trim_clip_1",
+"type": "press",
+"at": [
+68.76,
+174.01,
+-8.515
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_1_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_1",
+"type": "press",
+"at": [
+69.0,
+174.01,
+-8.515
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_2": {
+"a": "door_trim",
+"b": "door_trim_clip_2",
+"type": "press",
+"at": [
+68.76,
+132.202,
+-24.661
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_2_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_2",
+"type": "press",
+"at": [
+69.0,
+132.202,
+-24.661
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_3": {
+"a": "door_trim",
+"b": "door_trim_clip_3",
+"type": "press",
+"at": [
+68.76,
+168.006,
+-33.393
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_3_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_3",
+"type": "press",
+"at": [
+69.0,
+168.006,
+-33.393
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_4": {
+"a": "door_trim",
+"b": "door_trim_clip_4",
+"type": "press",
+"at": [
+68.76,
+134.346,
+-40.833
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_4_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_4",
+"type": "press",
+"at": [
+69.0,
+134.346,
+-40.833
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_5": {
+"a": "door_trim",
+"b": "door_trim_clip_5",
+"type": "press",
+"at": [
+68.76,
+98.862,
+-41.296
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_5_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_5",
+"type": "press",
+"at": [
+69.0,
+98.862,
+-41.296
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_6": {
+"a": "door_trim",
+"b": "door_trim_clip_6",
+"type": "press",
+"at": [
+68.76,
+85.691,
+-40.266
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_6_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_6",
+"type": "press",
+"at": [
+69.0,
+85.691,
+-40.266
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_7": {
+"a": "door_trim",
+"b": "door_trim_clip_7",
+"type": "press",
+"at": [
+68.76,
+81.719,
+-20.019
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_7_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_7",
+"type": "press",
+"at": [
+69.0,
+81.719,
+-20.018
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_8": {
+"a": "door_trim",
+"b": "door_trim_clip_8",
+"type": "press",
+"at": [
+68.76,
+86.963,
+-7.452
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.78
+],
+"src": "manual 4565 clip A"
+},
+"trim_clip_8_panel": {
+"a": "door_shell",
+"b": "door_trim_clip_8",
+"type": "press",
+"at": [
+69.0,
+86.963,
+-7.452
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.85
+],
+"src": "manual 4565 clip A"
+},
+"trim_screw_pull": {
+"a": "door_shell",
+"b": "door_trim_screw_pull",
+"type": "screw",
+"at": [
+69.0,
+107.117,
+-8.788
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 4565"
+},
+"trim_pull_top": {
+"a": "door_trim",
+"b": "door_trim_handle_pull",
+"type": "seat",
+"at": [
+66.8,
+107.117,
+-8.788
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+3.4
+],
+"src": "manual 4565, 4566",
+"bolts": [
+"door_trim_screw_pull"
+]
+},
+"trim_pull_cover": {
+"a": "door_trim_handle_pull",
+"b": "door_trim_pull_cover",
+"type": "press",
+"at": [
+61.85,
+107.159,
+-8.78
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2.3
+],
+"src": "manual 4565"
+},
+"trim_pull_foot": {
+"a": "door_trim_switch_panel",
+"b": "door_trim_handle_pull",
+"type": "seat",
+"at": [
+64.6,
+114.085,
+-26.819
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+1.6,
+2.4
+],
+"src": "manual 4566"
+},
+"trim_screw_holder": {
+"a": "door_shell",
+"b": "door_trim_screw_holder",
+"type": "screw",
+"at": [
+69.0,
+108.403,
+-33.972
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 4565"
+},
+"trim_holder": {
+"a": "door_trim",
+"b": "door_trim_cup_holder",
+"type": "seat",
+"at": [
+63.35,
+105.187,
+-27.702
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+8.4
+],
+"src": "manual 4566",
+"bolts": [
+"door_trim_screw_holder"
+]
+},
+"trim_armrest": {
+"a": "door_trim",
+"b": "door_trim_armrest",
+"type": "seat",
+"at": [
+64.8,
+151.712,
+-26.226
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+4,
+42
+],
+"src": "manual 4566",
+"bolts": [
+"door_trim_screw_inner_1",
+"door_trim_screw_inner_2"
+]
+},
+"trim_switch_panel": {
+"a": "door_trim",
+"b": "door_trim_switch_panel",
+"type": "seat",
+"at": [
+64.8,
+121.696,
+-27.178
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+4,
+17
+],
+"src": "manual 4566",
+"bolts": [
+"door_trim_screw_inner_3"
+]
+},
+"trim_inner_1": {
+"a": "door_trim",
+"b": "door_trim_screw_inner_1",
+"type": "screw",
+"at": [
+65.0,
+142.707,
+-26.812
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+0.4
+],
+"src": "count manual 4566, place estimate"
+},
+"trim_inner_2": {
+"a": "door_trim",
+"b": "door_trim_screw_inner_2",
+"type": "screw",
+"at": [
+65.0,
+162.432,
+-26.186
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+0.4
+],
+"src": "count manual 4566, place estimate"
+},
+"trim_inner_3": {
+"a": "door_trim",
+"b": "door_trim_screw_inner_3",
+"type": "screw",
+"at": [
+65.0,
+120.195,
+-27.526
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+0.4
+],
+"src": "count manual 4566, place estimate"
+},
+"trim_grille": {
+"a": "door_trim",
+"b": "door_speaker_grille",
+"type": "press",
+"at": [
+66.2,
+88.25,
+-29.435
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+15.9
+],
+"src": "estimate"
+},
+"trim_handle": {
+"a": "door_shell",
+"b": "door_inner_handle",
+"type": "seat",
+"at": [
+69.0,
+112.584,
+-3.617
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+13.2,
+6.9
+],
+"src": "manual 3076 item 1",
+"bolts": [
+"door_inner_handle_screw"
+]
+},
+"trim_handle_screw": {
+"a": "door_inner_handle",
+"b": "door_inner_handle_screw",
+"type": "screw",
+"at": [
+68.55,
+107.974,
+-3.177
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 3076"
+},
+"trim_lever": {
+"a": "door_inner_handle",
+"b": "door_inner_handle_lever",
+"type": "pivot",
+"at": [
+68.0,
+114.835,
+-4.688
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+0.34
+],
+"src": "estimate",
+"range_deg": [
+0,
+-35
+]
+},
+"trim_knob": {
+"a": "door_inner_handle",
+"b": "door_inner_lock_knob",
+"type": "pivot",
+"at": [
+68.0,
+114.835,
+-2.488
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+0.34
+],
+"src": "estimate",
+"range_deg": [
+0,
+20
+]
+},
+"trim_handle_cover": {
+"a": "door_trim",
+"b": "door_inner_handle_cover",
+"type": "press",
+"at": [
+64.6,
+112.584,
+-3.617
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+13.2,
+6.3
+],
+"src": "manual 4565 tabs A and B",
+"bolts": [
+"door_trim_screw_handle"
+]
+},
+"trim_screw_handle": {
+"a": "door_inner_handle",
+"b": "door_trim_screw_handle",
+"type": "screw",
+"at": [
+66.85,
+111.137,
+-2.686
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.42
+],
+"src": "manual 4565"
+},
+"trim_screw_cover": {
+"a": "door_inner_handle_cover",
+"b": "door_trim_handle_screw_cover",
+"type": "press",
+"at": [
+66.4,
+111.137,
+-2.686
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+7.2,
+5.2
+],
+"src": "manual 4565"
+},
+"trim_speaker": {
+"a": "door_shell",
+"b": "door_speaker",
+"type": "seat",
+"at": [
+69.0,
+88.25,
+-29.435
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+16.1
+],
+"src": "manual 4613",
+"bolts": [
+"door_speaker_screw_1",
+"door_speaker_screw_2",
+"door_speaker_screw_3",
+"door_speaker_screw_4"
+]
+},
+"trim_speaker_1": {
+"a": "door_shell",
+"b": "door_speaker_screw_1",
+"type": "screw",
+"at": [
+69.0,
+94.26,
+-23.425
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 4613"
+},
+"trim_speaker_2": {
+"a": "door_shell",
+"b": "door_speaker_screw_2",
+"type": "screw",
+"at": [
+69.0,
+82.24,
+-23.425
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 4613"
+},
+"trim_speaker_3": {
+"a": "door_shell",
+"b": "door_speaker_screw_3",
+"type": "screw",
+"at": [
+69.0,
+94.26,
+-35.445
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 4613"
+},
+"trim_speaker_4": {
+"a": "door_shell",
+"b": "door_speaker_screw_4",
+"type": "screw",
+"at": [
+69.0,
+82.24,
+-35.445
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "manual 4613"
+},
+"trim_speaker_plug": {
+"a": "door_speaker",
+"b": "door_speaker_connector",
+"type": "connector",
+"at": [
+71.0,
+88.25,
+-34.605
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+1.84,
+1.25
+],
+"src": "manual 4613"
+},
+"trim_speaker_wire": {
+"a": "door_shell",
+"b": "door_speaker_connector",
+"type": "clip",
+"at": [
+69.17,
+90.85,
+-38.835
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+0.8
+],
+"src": "estimate"
+},
+"trim_pad_a": {
+"a": "door_shell",
+"b": "door_pad_a",
+"type": "seat",
+"at": [
+69.0,
+136.758,
+-32.589
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+13.599999999999994,
+8.899999999999999
+],
+"src": "manual 3076",
+"bolts": [
+"door_pad_a_bolt_1",
+"door_pad_a_bolt_2"
+]
+},
+"trim_pad_a_1": {
+"a": "door_shell",
+"b": "door_pad_a_bolt_1",
+"type": "bolt",
+"at": [
+69.0,
+138.419,
+-26.68
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "one drawn, two lugs drawn, manual 3076"
+},
+"trim_pad_a_2": {
+"a": "door_shell",
+"b": "door_pad_a_bolt_2",
+"type": "bolt",
+"at": [
+69.0,
+131.773,
+-36.466
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "one drawn, two lugs drawn, manual 3076"
+},
+"trim_pad_b": {
+"a": "door_shell",
+"b": "door_pad_b",
+"type": "seat",
+"at": [
+69.0,
+160.257,
+-34.194
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+14.200000000000017,
+11.0
+],
+"src": "manual 3076",
+"bolts": [
+"door_pad_b_bolt_1",
+"door_pad_b_bolt_2"
+]
+},
+"trim_pad_b_1": {
+"a": "door_shell",
+"b": "door_pad_b_bolt_1",
+"type": "bolt",
+"at": [
+69.0,
+150.211,
+-30.226
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "one drawn, two lugs drawn, manual 3076"
+},
+"trim_pad_b_2": {
+"a": "door_shell",
+"b": "door_pad_b_bolt_2",
+"type": "bolt",
+"at": [
+69.0,
+169.293,
+-29.976
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.5
+],
+"src": "one drawn, two lugs drawn, manual 3076"
+},
+"trim_screen": {
+"a": "door_shell",
+"b": "door_screen",
+"type": "glue",
+"at": [
+69.0,
+135.632,
+-19.816
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+76,
+43
+],
+"src": "manual 3076 item 2"
+},
+"trim_outer": {
+"a": "door_shell",
+"b": "door_outer_handle",
+"type": "seat",
+"at": [
+83.029,
+169.936,
+-7.968
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": [
+18.5,
+7.6
+],
+"src": "manual 3076 item 14",
+"bolts": [
+"door_outer_handle_nut_1",
+"door_outer_handle_nut_2"
+]
+},
+"trim_outer_lever": {
+"a": "door_outer_handle",
+"b": "door_outer_handle_lever",
+"type": "pivot",
+"at": [
+82.479,
+164.544,
+-5.988
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": [
+0.48
+],
+"src": "estimate"
+},
+"trim_outer_nut_1": {
+"a": "door_outer_handle",
+"b": "door_outer_handle_nut_1",
+"type": "nut",
+"at": [
+82.978,
+162.432,
+-8.066
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.6
+],
+"src": "manual 3076"
+},
+"trim_outer_nut_2": {
+"a": "door_outer_handle",
+"b": "door_outer_handle_nut_2",
+"type": "nut",
+"at": [
+82.538,
+177.76,
+-5.866
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+0.6
+],
+"src": "manual 3076"
+},
+"door.rail.upper": {
+"a": "door_regulator_rail",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+149.139,
+-0.14
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2.6,
+2.6
+],
+"src": "manual 4096",
+"bolts": [
+[
+-0.14,
+6.218,
+-0.418
+],
+[
+-0.14,
+-6.217,
+0.419
+]
+]
+},
+"door.rail.lower": {
+"a": "door_regulator_rail",
+"b": "door_shell",
+"type": "face",
+"at": [
+73.0,
+137.883,
+-46.147
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+1.7,
+8
+],
+"src": "manual 4096",
+"bolts": [
+[
+0.0,
+3.109,
+-0.099
+],
+[
+0.0,
+-3.109,
+-0.18
+]
+]
+},
+"door.rail.nut1": {
+"a": "door_regulator_nut_1",
+"b": "door_regulator_rail",
+"type": "thread",
+"at": [
+69.0,
+155.357,
+-0.558
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.8,
+"src": "manual 4096"
+},
+"door.rail.nut1.seat": {
+"a": "door_regulator_nut_1",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+155.357,
+-0.558
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.rail.nut2": {
+"a": "door_regulator_nut_2",
+"b": "door_regulator_rail",
+"type": "thread",
+"at": [
+69.0,
+142.922,
+0.279
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.8,
+"src": "manual 4096"
+},
+"door.rail.nut2.seat": {
+"a": "door_regulator_nut_2",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+142.922,
+0.279
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.rail.nut3": {
+"a": "door_regulator_nut_3",
+"b": "door_regulator_rail",
+"type": "thread",
+"at": [
+73.0,
+140.992,
+-46.246
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 4096"
+},
+"door.rail.nut3.seat": {
+"a": "door_regulator_nut_3",
+"b": "door_shell",
+"type": "seat",
+"at": [
+73.0,
+140.992,
+-46.246
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.rail.nut4": {
+"a": "door_regulator_nut_4",
+"b": "door_regulator_rail",
+"type": "thread",
+"at": [
+73.0,
+134.774,
+-46.327
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 4096"
+},
+"door.rail.nut4.seat": {
+"a": "door_regulator_nut_4",
+"b": "door_shell",
+"type": "seat",
+"at": [
+73.0,
+134.774,
+-46.327
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.carrier.slide": {
+"a": "door_regulator_carrier",
+"b": "door_regulator_rail",
+"type": "slide",
+"at": [
+73.439,
+147.348,
+-3.386
+],
+"dir": [
+-0.122,
+0.196,
+0.973
+],
+"size": [
+5.4,
+8.4
+],
+"src": "manual 4096"
+},
+"door.pulley": {
+"a": "door_regulator_rail",
+"b": "door_regulator_pulley",
+"type": "pivot",
+"at": [
+73.568,
+143.249,
+-0.623
+],
+"dir": [
+0.989,
+0.0,
+0.149
+],
+"size": 1.0,
+"src": "manual 4096, 677672901",
+"by": "itself"
+},
+"door.guide.upper": {
+"a": "door_regulator_upper_guide",
+"b": "door_regulator_rail",
+"type": "clip",
+"at": [
+73.63,
+140.129,
+-1.075
+],
+"dir": [
+0.989,
+0.0,
+0.147
+],
+"size": [
+1.0,
+0.7
+],
+"src": "manual 4096, 677672901"
+},
+"door.guide.lower": {
+"a": "door_regulator_lower_guide",
+"b": "door_regulator_rail",
+"type": "clip",
+"at": [
+74.012,
+135.239,
+-42.567
+],
+"dir": [
+0.995,
+0.0,
+-0.1
+],
+"size": [
+2.1,
+1.3
+],
+"src": "manual 4096, 677670345"
+},
+"door.motor.foot1": {
+"a": "door_window_motor",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.14,
+108.776,
+-19.119
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.44,
+"src": "manual 4096"
+},
+"door.motor.nut1": {
+"a": "door_motor_nut_1",
+"b": "door_window_motor",
+"type": "thread",
+"at": [
+69.0,
+108.776,
+-19.119
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "manual 4096"
+},
+"door.motor.nut1.seat": {
+"a": "door_motor_nut_1",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+108.776,
+-19.119
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.motor.foot2": {
+"a": "door_window_motor",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.14,
+97.581,
+-18.14
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.44,
+"src": "manual 4096"
+},
+"door.motor.nut2": {
+"a": "door_motor_nut_2",
+"b": "door_window_motor",
+"type": "thread",
+"at": [
+69.0,
+97.581,
+-18.14
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "manual 4096"
+},
+"door.motor.nut2.seat": {
+"a": "door_motor_nut_2",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+97.581,
+-18.14
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.motor.foot3": {
+"a": "door_window_motor",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.14,
+102.95,
+-27.44
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.44,
+"src": "manual 4096"
+},
+"door.motor.nut3": {
+"a": "door_motor_nut_3",
+"b": "door_window_motor",
+"type": "thread",
+"at": [
+69.0,
+102.95,
+-27.44
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "manual 4096"
+},
+"door.motor.nut3.seat": {
+"a": "door_motor_nut_3",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+102.95,
+-27.44
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4096"
+},
+"door.drum": {
+"a": "door_regulator_drum",
+"b": "door_window_motor",
+"type": "pivot",
+"at": [
+72.49,
+104.05,
+-21.84
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.3,
+"src": "manual 4096, 677675155"
+},
+"door.drum.cover": {
+"a": "door_regulator_drum_cover",
+"b": "door_window_motor",
+"type": "clip",
+"at": [
+75.07,
+104.05,
+-21.84
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 6.3,
+"src": "manual 4096, 677667251"
+},
+"door.adjuster.up": {
+"a": "door_regulator_adjuster_up",
+"b": "door_regulator_drum_cover",
+"type": "thread",
+"at": [
+73.54,
+109.592,
+-19.7
+],
+"dir": [
+0.0,
+0.682,
+0.731
+],
+"size": 0.86,
+"src": "manual 4096, 677684007"
+},
+"door.cable.up.cap": {
+"a": "door_regulator_cable_up",
+"b": "door_regulator_adjuster_up",
+"type": "plug",
+"at": [
+73.54,
+111.093,
+-18.091
+],
+"dir": [
+-0.0,
+-0.682,
+-0.731
+],
+"size": 0.6,
+"src": "manual 4096, 677684007"
+},
+"door.cable.up.drum": {
+"a": "door_regulator_cable_up",
+"b": "door_regulator_drum",
+"type": "hook",
+"at": [
+74.14,
+106.229,
+-20.478
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 0.36,
+"src": "manual 4096, 677675155"
+},
+"door.cable.up.carrier": {
+"a": "door_regulator_cable_up",
+"b": "door_regulator_carrier",
+"type": "hook",
+"at": [
+74.147,
+144.685,
+-4.804
+],
+"dir": [
+-0.122,
+0.196,
+0.973
+],
+"size": 0.38,
+"src": "manual 4096, 677679683"
+},
+"door.adjuster.down": {
+"a": "door_regulator_adjuster_down",
+"b": "door_regulator_drum_cover",
+"type": "thread",
+"at": [
+73.54,
+109.467,
+-24.491
+],
+"dir": [
+0.0,
+0.643,
+-0.766
+],
+"size": 0.86,
+"src": "manual 4096, 677684007"
+},
+"door.cable.down.cap": {
+"a": "door_regulator_cable_down",
+"b": "door_regulator_adjuster_down",
+"type": "plug",
+"at": [
+73.54,
+110.881,
+-26.177
+],
+"dir": [
+-0.0,
+-0.643,
+0.766
+],
+"size": 0.6,
+"src": "manual 4096, 677684007"
+},
+"door.cable.down.drum": {
+"a": "door_regulator_cable_down",
+"b": "door_regulator_drum",
+"type": "hook",
+"at": [
+73.09,
+101.721,
+-20.754
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 0.36,
+"src": "manual 4096, 677675155"
+},
+"door.cable.down.carrier": {
+"a": "door_regulator_cable_down",
+"b": "door_regulator_carrier",
+"type": "hook",
+"at": [
+74.241,
+144.551,
+-5.571
+],
+"dir": [
+0.122,
+-0.196,
+-0.973
+],
+"size": 0.38,
+"src": "manual 4096, 677679683"
+},
+"door.cable.up.pulley": {
+"a": "door_regulator_cable_up",
+"b": "door_regulator_pulley",
+"type": "rest",
+"at": [
+73.236,
+143.68,
+1.486
+],
+"dir": [
+-0.122,
+0.196,
+0.973
+],
+"size": 0.17,
+"src": "manual 4096"
+},
+"door.cable.up.guide": {
+"a": "door_regulator_cable_up",
+"b": "door_regulator_upper_guide",
+"type": "plug",
+"at": [
+73.63,
+140.338,
+-1.035
+],
+"dir": [
+-0.122,
+0.553,
+0.824
+],
+"size": 0.5,
+"src": "manual 4096"
+},
+"door.cable.down.guide": {
+"a": "door_regulator_cable_down",
+"b": "door_regulator_lower_guide",
+"type": "plug",
+"at": [
+74.697,
+134.124,
+-41.734
+],
+"dir": [
+0.122,
+-0.196,
+-0.973
+],
+"size": 0.5,
+"src": "manual 4096"
+},
+"door.cable.down.stay": {
+"a": "door_regulator_cable_down",
+"b": "door_regulator_rail",
+"type": "clip",
+"at": [
+75.416,
+136.836,
+-29.202
+],
+"dir": [
+-0.122,
+0.196,
+0.973
+],
+"size": 0.6,
+"src": "manual 3496"
+},
+"door.glass.carrier": {
+"a": "door_glass",
+"b": "door_regulator_carrier",
+"type": "face",
+"at": [
+75.557,
+148.21,
+-3.811
+],
+"dir": [
+-0.992,
+-0.0,
+-0.129
+],
+"size": [
+12,
+8
+],
+"src": "manual 4098, 3076",
+"bolts": [
+[
+0.316,
+-8.719,
+-2.428
+],
+[
+0.316,
+3.716,
+-2.265
+],
+[
+-0.633,
+5.003,
+4.694
+]
+]
+},
+"door.glass.bolt1": {
+"a": "door_glass_bolt_1",
+"b": "door_glass",
+"type": "thread",
+"at": [
+75.873,
+139.491,
+-6.239
+],
+"dir": [
+-0.993,
+-0.0,
+-0.115
+],
+"size": 0.58,
+"src": "manual 3076"
+},
+"door.glass.bolt1.seat": {
+"a": "door_glass_bolt_1",
+"b": "door_regulator_carrier",
+"type": "seat",
+"at": [
+75.715,
+139.491,
+-6.257
+],
+"dir": [
+-0.993,
+-0.0,
+-0.115
+],
+"size": 1.4,
+"src": "manual 3076"
+},
+"door.glass.bolt2": {
+"a": "door_glass_bolt_2",
+"b": "door_glass",
+"type": "thread",
+"at": [
+75.873,
+151.926,
+-6.076
+],
+"dir": [
+-0.993,
+-0.0,
+-0.115
+],
+"size": 0.58,
+"src": "manual 3076"
+},
+"door.glass.bolt2.seat": {
+"a": "door_glass_bolt_2",
+"b": "door_regulator_carrier",
+"type": "seat",
+"at": [
+75.715,
+151.926,
+-6.094
+],
+"dir": [
+-0.993,
+-0.0,
+-0.115
+],
+"size": 1.4,
+"src": "manual 3076"
+},
+"door.glass.bolt3": {
+"a": "door_glass_bolt_3",
+"b": "door_glass",
+"type": "thread",
+"at": [
+74.924,
+153.213,
+0.883
+],
+"dir": [
+-0.988,
+-0.0,
+-0.156
+],
+"size": 0.58,
+"src": "manual 3076"
+},
+"door.glass.bolt3.seat": {
+"a": "door_glass_bolt_3",
+"b": "door_regulator_carrier",
+"type": "seat",
+"at": [
+74.766,
+153.213,
+0.858
+],
+"dir": [
+-0.988,
+-0.0,
+-0.156
+],
+"size": 1.4,
+"src": "manual 3076"
+},
+"door.glass.pad.front": {
+"a": "door_glass_pad_front",
+"b": "door_glass",
+"type": "press",
+"at": [
+75.791,
+134.078,
+-5.61
+],
+"dir": [
+-0.993,
+-0.0,
+-0.119
+],
+"size": 0.8,
+"src": "manual 4098"
+},
+"door.glass.pad.rear": {
+"a": "door_glass_pad_rear",
+"b": "door_glass",
+"type": "press",
+"at": [
+75.791,
+167.846,
+-5.169
+],
+"dir": [
+-0.993,
+-0.0,
+-0.119
+],
+"size": 0.8,
+"src": "manual 4098"
+},
+"door.glass.bushing": {
+"a": "door_glass_guide_bushing",
+"b": "door_glass",
+"type": "seat",
+"at": [
+74.845,
+177.226,
+1.695
+],
+"dir": [
+-0.987,
+-0.0,
+-0.159
+],
+"size": 1.8,
+"src": "manual 4098"
+},
+"door.glass.bushing.bolt": {
+"a": "door_glass_guide_bushing_bolt",
+"b": "door_glass",
+"type": "thread",
+"at": [
+75.437,
+177.226,
+1.791
+],
+"dir": [
+-0.987,
+-0.0,
+-0.159
+],
+"size": 0.54,
+"src": "manual 4098, size estimate"
+},
+"door.glass.bushing.bolt.seat": {
+"a": "door_glass_guide_bushing_bolt",
+"b": "door_glass_guide_bushing",
+"type": "seat",
+"at": [
+74.233,
+177.226,
+1.597
+],
+"dir": [
+-0.987,
+-0.0,
+-0.159
+],
+"size": 1.2,
+"src": "estimate"
+},
+"door.cable.end.up": {
+"a": "door_regulator_cable_end_up",
+"b": "door_regulator_carrier",
+"type": "hook",
+"at": [
+74.071,
+144.867,
+-4.195
+],
+"dir": [
+-0.12,
+0.198,
+0.973
+],
+"size": 0.4,
+"src": "manual 4096, 677679683"
+},
+"door.cable.end.crimp.up": {
+"a": "door_regulator_cable_end_up",
+"b": "door_regulator_cable_up",
+"type": "press",
+"at": [
+74.151,
+144.68,
+-4.843
+],
+"dir": [
+-0.12,
+0.198,
+0.973
+],
+"size": 0.17,
+"src": "manual 4096, 677679683"
+},
+"door.cable.end.down": {
+"a": "door_regulator_cable_end_down",
+"b": "door_regulator_carrier",
+"type": "hook",
+"at": [
+74.312,
+144.438,
+-6.166
+],
+"dir": [
+0.12,
+-0.198,
+-0.973
+],
+"size": 0.4,
+"src": "manual 4096, 677679683"
+},
+"door.cable.end.crimp.down": {
+"a": "door_regulator_cable_end_down",
+"b": "door_regulator_cable_down",
+"type": "press",
+"at": [
+74.237,
+144.558,
+-5.532
+],
+"dir": [
+0.12,
+-0.198,
+-0.973
+],
+"size": 0.17,
+"src": "manual 4096, 677679683"
+},
+"door.glass.pad.guide": {
+"a": "door_glass_guide_bushing",
+"b": "door_rear_guide",
+"type": "slide",
+"at": [
+74.055,
+177.226,
+1.568
+],
+"dir": [
+-0.122,
+0.196,
+0.973
+],
+"size": 2.8,
+"src": "manual 4098"
+},
+"door.glass.run": {
+"a": "door_glass",
+"b": "door_front_guide_run",
+"type": "slide",
+"at": [
+72.427,
+119.552,
+13.974
+],
+"dir": [
+-0.122,
+0.196,
+0.973
+],
+"size": 0.5,
+"src": "manual 4098"
+},
+"door.frontguide.run": {
+"a": "door_front_guide_run",
+"b": "door_front_guide",
+"type": "press",
+"at": [
+75.352,
+115.729,
+-1.079
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": [
+1.2,
+73
+],
+"src": "estimate"
+},
+"door.frontguide.foot": {
+"a": "door_front_guide",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+109.261,
+-30.16
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+2,
+2.1
+],
+"src": "manual 4098",
+"bolts": [
+[
+-0.14,
+-0.0,
+-0.0
+]
+]
+},
+"door.frontguide.top": {
+"a": "door_front_guide",
+"b": "door_shell",
+"type": "face",
+"at": [
+63.725,
+120.656,
+37.388
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1.2,
+"src": "manual 4098",
+"bolts": [
+[
+0.01,
+0.0,
+0.0
+]
+]
+},
+"door.frontguide.bolt": {
+"a": "door_front_guide_bolt",
+"b": "door_front_guide",
+"type": "thread",
+"at": [
+69.24,
+109.261,
+-30.16
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "manual 4098"
+},
+"door.frontguide.bolt.seat": {
+"a": "door_front_guide_bolt",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+109.261,
+-30.16
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4098"
+},
+"door.frontguide.screw": {
+"a": "door_front_guide_screw",
+"b": "door_shell",
+"type": "thread",
+"at": [
+63.725,
+120.656,
+37.388
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.36,
+"src": "manual 4098"
+},
+"door.frontguide.screw.seat": {
+"a": "door_front_guide_screw",
+"b": "door_front_guide",
+"type": "seat",
+"at": [
+63.235,
+120.656,
+37.388
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.0,
+"src": "manual 4098"
+},
+"door.rearguide.upper": {
+"a": "door_rear_guide",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+177.118,
+1.226
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 2.1,
+"src": "manual 4098",
+"bolts": [
+[
+-0.14,
+0.0,
+-0.0
+]
+]
+},
+"door.rearguide.lower": {
+"a": "door_rear_guide",
+"b": "door_shell",
+"type": "face",
+"at": [
+75.0,
+167.406,
+-44.061
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+2.2,
+2.6
+],
+"src": "manual 4098",
+"bolts": [
+[
+0.0,
+0.0,
+-0.14
+]
+]
+},
+"door.rearguide.nut.upper": {
+"a": "door_rear_guide_nut_upper",
+"b": "door_rear_guide",
+"type": "thread",
+"at": [
+69.0,
+177.118,
+1.226
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.8,
+"src": "manual 4098"
+},
+"door.rearguide.nut.upper.seat": {
+"a": "door_rear_guide_nut_upper",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+177.118,
+1.226
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4098"
+},
+"door.rearguide.nut.lower": {
+"a": "door_rear_guide_nut_lower",
+"b": "door_rear_guide",
+"type": "thread",
+"at": [
+75.0,
+167.406,
+-44.201
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 4098"
+},
+"door.rearguide.nut.lower.seat": {
+"a": "door_rear_guide_nut_lower",
+"b": "door_shell",
+"type": "seat",
+"at": [
+75.0,
+167.406,
+-44.201
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 4098"
+},
+"door.stopper.front": {
+"a": "door_glass_stopper_front",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+135.096,
+-0.823
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 3.0,
+"src": "manual 4098, 3496",
+"bolts": [
+[
+-0.14,
+0.0,
+-0.0
+]
+]
+},
+"door.stopper.front.bolt": {
+"a": "door_glass_stopper_bolt_front",
+"b": "door_glass_stopper_front",
+"type": "thread",
+"at": [
+69.44,
+135.096,
+-0.823
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "manual 4098"
+},
+"door.stopper.front.bolt.seat": {
+"a": "door_glass_stopper_bolt_front",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+135.096,
+-0.823
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4098"
+},
+"door.stopper.front.pad": {
+"a": "door_glass_pad_front",
+"b": "door_glass_stopper_front",
+"type": "rest",
+"at": [
+74.997,
+134.078,
+-4.405
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.0,
+"src": "manual 3496"
+},
+"door.stopper.rear": {
+"a": "door_glass_stopper_rear",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+168.864,
+-0.382
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 3.0,
+"src": "manual 4098, 3496",
+"bolts": [
+[
+-0.14,
+0.0,
+0.0
+]
+]
+},
+"door.stopper.rear.bolt": {
+"a": "door_glass_stopper_bolt_rear",
+"b": "door_glass_stopper_rear",
+"type": "thread",
+"at": [
+69.44,
+168.864,
+-0.382
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 0.6,
+"src": "manual 4098"
+},
+"door.stopper.rear.bolt.seat": {
+"a": "door_glass_stopper_bolt_rear",
+"b": "door_shell",
+"type": "seat",
+"at": [
+69.0,
+168.864,
+-0.382
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": 1.6,
+"src": "manual 4098"
+},
+"door.stopper.rear.pad": {
+"a": "door_glass_pad_rear",
+"b": "door_glass_stopper_rear",
+"type": "rest",
+"at": [
+74.997,
+167.846,
+-3.964
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.0,
+"src": "manual 3496"
+},
+"door.motor.connector": {
+"a": "door_window_motor_connector",
+"b": "door_window_motor",
+"type": "plug",
+"at": [
+70.44,
+101.48,
+-32.24
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": [
+1.6,
+2.0
+],
+"src": "manual 4096, 772477956"
+},
+"door.harness.connector": {
+"a": "door_harness",
+"b": "door_window_motor_connector",
+"type": "plug",
+"at": [
+70.44,
+99.63,
+-32.24
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.64,
+"src": "estimate"
+},
+"door.harness.grommet": {
+"a": "door_harness",
+"b": "door_grommet",
+"type": "plug",
+"at": [
+76.28,
+83.458,
+-13.497
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.0,
+"src": "estimate"
+},
+"door.switch": {
+"a": "door_window_switch",
+"b": "dash_console",
+"type": "clip",
+"at": [
+0.0,
+139.0,
+-23.9
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": [
+6.4,
+6.0
+],
+"src": "manual 4102, size estimate"
+},
+"door.switch.connector": {
+"a": "door_window_switch_connector",
+"b": "door_window_switch",
+"type": "plug",
+"at": [
+0.0,
+139.0,
+-27.4
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": [
+2.4,
+1.4
+],
+"src": "manual 4102, shape estimate"
+},
+"door.grease.carrier": {
+"a": "door_grease_carrier",
+"b": "door_regulator_carrier",
+"type": "film",
+"at": [
+74.194,
+144.653,
+-5.181
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1,
+"src": "manual 4096, 677693426"
+},
+"door.grease": {
+"a": "door_grease",
+"b": "door_regulator_rail",
+"type": "film",
+"at": [
+74.5,
+143.2,
+-13.07
+],
+"dir": [
+1.0,
+0.0,
+0.0
+],
+"size": 1,
+"src": "manual 4096, 677693426"
+},
+"door.harness.clip_1": {
+"a": "door_harness",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+87.766,
+-17.279
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+1.6,
+1.2
+],
+"src": "estimate",
+"by": "itself"
+},
+"door.harness.clip_2": {
+"a": "door_harness",
+"b": "door_shell",
+"type": "face",
+"at": [
+69.14,
+96.494,
+-22.7
+],
+"dir": [
+-1.0,
+0.0,
+0.0
+],
+"size": [
+1.6,
+1.2
+],
+"src": "estimate",
+"by": "itself"
+}
+}

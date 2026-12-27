@@ -1,0 +1,1410 @@
+{
+"beam.top.d": {
+"a": "frame_rail_left",
+"b": "bumper_beam",
+"type": "face",
+"at": [
+41.8,
+-46.0,
+-29.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 4,
+"src": "manual 3058",
+"by": [
+"bumper_beam_bolts"
+]
+},
+"beam.bottom.d": {
+"a": "frame_rail_left",
+"b": "bumper_beam",
+"type": "face",
+"at": [
+41.8,
+-46.0,
+-36.0
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 4,
+"src": "manual 3058",
+"by": [
+"bumper_beam_bolts"
+]
+},
+"beam_bolts.top.d": {
+"a": "frame_rail_left",
+"b": "bumper_beam_bolts",
+"type": "thread",
+"at": [
+41.8,
+-46.0,
+-29.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"beam_bolts.bottom.d": {
+"a": "frame_rail_left",
+"b": "bumper_beam_bolts",
+"type": "thread",
+"at": [
+41.8,
+-46.0,
+-36.0
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper.ear.d": {
+"a": "radiator_support",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+31.0,
+-41.0,
+-20.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 2.2,
+"src": "manual 3058",
+"by": [
+"bumper_ear_bolts"
+]
+},
+"bumper_ear_bolts.d": {
+"a": "radiator_support",
+"b": "bumper_ear_bolts",
+"type": "thread",
+"at": [
+31.0,
+-41.0,
+-20.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.6,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper.beam.d": {
+"a": "bumper_beam",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+26.0,
+-50.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 2,
+"src": "manual 3058",
+"by": [
+"bumper_grille_bolts",
+"bumper_grille_clips"
+]
+},
+"bumper_grille_bolts.d": {
+"a": "bumper_beam",
+"b": "bumper_grille_bolts",
+"type": "thread",
+"at": [
+26.0,
+-50.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.6,
+"src": "manual 3058",
+"by": "itself"
+},
+"beam.top.p": {
+"a": "frame_rail_right",
+"b": "bumper_beam",
+"type": "face",
+"at": [
+-41.8,
+-46.0,
+-29.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 4,
+"src": "manual 3058",
+"by": [
+"bumper_beam_bolts"
+]
+},
+"beam.bottom.p": {
+"a": "frame_rail_right",
+"b": "bumper_beam",
+"type": "face",
+"at": [
+-41.8,
+-46.0,
+-36.0
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 4,
+"src": "manual 3058",
+"by": [
+"bumper_beam_bolts"
+]
+},
+"beam_bolts.top.p": {
+"a": "frame_rail_right",
+"b": "bumper_beam_bolts",
+"type": "thread",
+"at": [
+-41.8,
+-46.0,
+-29.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"beam_bolts.bottom.p": {
+"a": "frame_rail_right",
+"b": "bumper_beam_bolts",
+"type": "thread",
+"at": [
+-41.8,
+-46.0,
+-36.0
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper.ear.p": {
+"a": "radiator_support",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+-31.0,
+-41.0,
+-20.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 2.2,
+"src": "manual 3058",
+"by": [
+"bumper_ear_bolts"
+]
+},
+"bumper_ear_bolts.p": {
+"a": "radiator_support",
+"b": "bumper_ear_bolts",
+"type": "thread",
+"at": [
+-31.0,
+-41.0,
+-20.0
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 0.6,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper.beam.p": {
+"a": "bumper_beam",
+"b": "front_bumper_cover",
+"type": "face",
+"at": [
+-26.0,
+-50.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 2,
+"src": "manual 3058",
+"by": [
+"bumper_grille_bolts",
+"bumper_grille_clips"
+]
+},
+"bumper_grille_bolts.p": {
+"a": "bumper_beam",
+"b": "bumper_grille_bolts",
+"type": "thread",
+"at": [
+-26.0,
+-50.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.6,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_clips.1": {
+"a": "bumper_beam",
+"b": "bumper_grille_clips",
+"type": "plug",
+"at": [
+-13.0,
+-51.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_clips.2": {
+"a": "bumper_beam",
+"b": "bumper_grille_clips",
+"type": "plug",
+"at": [
+0.0,
+-51.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_grille_clips.3": {
+"a": "bumper_beam",
+"b": "bumper_grille_clips",
+"type": "plug",
+"at": [
+13.0,
+-51.0,
+-38.95
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.8,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.1": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-35.75,
+-50.79,
+-56.14
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.1": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+-35.75,
+-50.79,
+-56.14
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.2": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-12.17,
+-56.25,
+-56.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.2": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+-12.17,
+-56.25,
+-56.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.3": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-0.0,
+-57.49,
+-56.84
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.3": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+-0.0,
+-57.49,
+-56.84
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.4": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+12.17,
+-56.25,
+-56.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.4": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+12.17,
+-56.25,
+-56.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.screw.5": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+35.75,
+-50.79,
+-56.14
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "manual 3058",
+"by": [
+"bumper_lip_screws"
+]
+},
+"bumper_lip_screws.5": {
+"a": "front_bumper_cover",
+"b": "bumper_lip_screws",
+"type": "thread",
+"at": [
+35.75,
+-50.79,
+-56.14
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.d1": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+48.69,
+-46.64,
+-55.96
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.d1": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+48.69,
+-46.64,
+-55.96
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.d2": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+58.04,
+-38.58,
+-56.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.d2": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+58.04,
+-38.58,
+-56.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.d3": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+63.69,
+-24.72,
+-57.45
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.d3": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+63.69,
+-24.72,
+-57.45
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.p1": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-48.69,
+-46.64,
+-55.96
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.p1": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+-48.69,
+-46.64,
+-55.96
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.p2": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-58.04,
+-38.58,
+-56.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.p2": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+-58.04,
+-38.58,
+-56.51
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"lip.under.p3": {
+"a": "front_bumper_cover",
+"b": "front_lower_lip",
+"type": "face",
+"at": [
+-63.69,
+-24.72,
+-57.45
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.6,
+"src": "estimate",
+"by": [
+"bumper_under_screws"
+]
+},
+"bumper_under_screws.p3": {
+"a": "front_bumper_cover",
+"b": "bumper_under_screws",
+"type": "thread",
+"at": [
+-63.69,
+-24.72,
+-57.45
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"side_marker.d": {
+"a": "front_bumper_cover",
+"b": "side_marker",
+"type": "plug",
+"at": [
+70.08,
+-25.2,
+-33.69
+],
+"dir": [
+0.859,
+-0.505,
+0.082
+],
+"size": 3,
+"src": "photo",
+"by": "itself"
+},
+"front_emblem": {
+"a": "front_bumper_cover",
+"b": "front_emblem",
+"type": "plug",
+"at": [
+0.0,
+-51.21,
+-21.82
+],
+"dir": [
+0.0,
+-0.682,
+0.732
+],
+"size": 4,
+"src": "photo",
+"by": "itself"
+},
+"fog_lamp.d": {
+"a": "front_bumper_cover",
+"b": "fog_lamp",
+"type": "plug",
+"at": [
+54.5,
+-36.2,
+-47.0
+],
+"dir": [
+0.0,
+-1.0,
+0.0
+],
+"size": 9.4,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.d1": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+76.04,
+-4.41,
+-24.47
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.d2": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+74.92,
+-10.8,
+-34.04
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.d3": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+73.21,
+-13.66,
+-45.17
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.d1": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+68.18,
+-19.77,
+-21.64
+],
+"dir": [
+0,
+0,
+-1
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.d2": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+74.55,
+-2.9,
+-21.32
+],
+"dir": [
+0,
+0,
+-1
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.p1": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+-76.04,
+-4.41,
+-24.47
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.p2": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+-74.92,
+-10.8,
+-34.04
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_arch_clips.p3": {
+"a": "front_bumper_cover",
+"b": "bumper_arch_clips",
+"type": "plug",
+"at": [
+-73.21,
+-13.66,
+-45.17
+],
+"dir": [
+0.0,
+1.0,
+0.0
+],
+"size": 0.7,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.p1": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+-68.18,
+-19.77,
+-21.64
+],
+"dir": [
+0,
+0,
+-1
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"bumper_side_screws.p2": {
+"a": "front_bumper_cover",
+"b": "bumper_side_screws",
+"type": "thread",
+"at": [
+-74.55,
+-2.9,
+-21.32
+],
+"dir": [
+0,
+0,
+-1
+],
+"size": 0.5,
+"src": "manual 3058",
+"by": "itself"
+},
+"beam_bolts.top.d.seat": {
+"a": "bumper_beam",
+"b": "bumper_beam_bolts",
+"type": "rest",
+"at": [
+41.8,
+-46.0,
+-28.6
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"beam_bolts.top.p.seat": {
+"a": "bumper_beam",
+"b": "bumper_beam_bolts",
+"type": "rest",
+"at": [
+-41.8,
+-46.0,
+-28.6
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"beam_bolts.bottom.d.seat": {
+"a": "bumper_beam",
+"b": "bumper_beam_bolts",
+"type": "rest",
+"at": [
+41.8,
+-46.0,
+-36.4
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"beam_bolts.bottom.p.seat": {
+"a": "bumper_beam",
+"b": "bumper_beam_bolts",
+"type": "rest",
+"at": [
+-41.8,
+-46.0,
+-36.4
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_ear_bolts.d.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_ear_bolts",
+"type": "rest",
+"at": [
+31.0,
+-41.0,
+-19.7
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_ear_bolts.p.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_ear_bolts",
+"type": "rest",
+"at": [
+-31.0,
+-41.0,
+-19.7
+],
+"dir": [
+0.0,
+0.0,
+1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_bolts.d.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_bolts",
+"type": "rest",
+"at": [
+26.0,
+-50.0,
+-39.25
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_bolts.p.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_bolts",
+"type": "rest",
+"at": [
+-26.0,
+-50.0,
+-39.25
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_clips.1.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_clips",
+"type": "rest",
+"at": [
+-13.0,
+-51.0,
+-39.25
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_clips.2.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_clips",
+"type": "rest",
+"at": [
+0.0,
+-51.0,
+-39.25
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_grille_clips.3.seat": {
+"a": "front_bumper_cover",
+"b": "bumper_grille_clips",
+"type": "rest",
+"at": [
+13.0,
+-51.0,
+-39.25
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.1.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+-35.75,
+-50.79,
+-56.44
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.2.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+-12.17,
+-56.25,
+-57.05
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.3.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+0.0,
+-57.49,
+-57.14
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.4.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+12.17,
+-56.25,
+-57.05
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_lip_screws.5.seat": {
+"a": "front_lower_lip",
+"b": "bumper_lip_screws",
+"type": "rest",
+"at": [
+35.75,
+-50.79,
+-56.44
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.d1.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+48.69,
+-46.64,
+-56.26
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.d2.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+58.04,
+-38.58,
+-56.81
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.d3.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+63.69,
+-24.72,
+-57.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.p1.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+-48.69,
+-46.64,
+-56.26
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.p2.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+-58.04,
+-38.58,
+-56.81
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+},
+"bumper_under_screws.p3.seat": {
+"a": "front_lower_lip",
+"b": "bumper_under_screws",
+"type": "rest",
+"at": [
+-63.69,
+-24.72,
+-57.75
+],
+"dir": [
+0.0,
+0.0,
+-1.0
+],
+"size": 1.2,
+"src": "manual 3058",
+"by": "rests"
+}
+}

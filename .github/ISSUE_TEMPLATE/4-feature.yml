@@ -1,0 +1,26 @@
+name: Suggest a feature
+description: Something the app should do, or do differently.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you wanted to do with your car, and what the app didn't let you do.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: The simplest version that would help.
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: Other ways, and what it could break
+  - type: textarea
+    id: who
+    attributes:
+      label: Will you or your agent build it?

@@ -1,0 +1,433 @@
+{
+ "engine_block.ac_compressor_bracket": {
+  "a": "engine_block",
+  "b": "ac_compressor_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   10.4,
+   7.9,
+   -42.45
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": [
+   6.2,
+   3.9
+  ],
+  "open": false,
+  "by": [
+   "ac_compressor_bracket_bolts"
+  ],
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor",
+  "type": "face",
+  "on": "",
+  "at": [
+   12.38,
+   2.883,
+   -46.0
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 11.3,
+  "open": false,
+  "by": [
+   "ac_compressor_bolts"
+  ],
+  "src": "estimate"
+ },
+ "engine_block.ac_compressor_bracket_bolts.1": {
+  "a": "engine_block",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   10.4,
+   5.0,
+   -41.4
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.0,
+  "src": "estimate"
+ },
+ "ac_compressor_bracket.bolts.1": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   11.2,
+   5.0,
+   -41.4
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.7,
+  "open": false,
+  "by": "itself",
+  "src": "estimate"
+ },
+ "engine_block.ac_compressor_bracket_bolts.2": {
+  "a": "engine_block",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   10.4,
+   5.05,
+   -43.5
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.0,
+  "src": "estimate"
+ },
+ "ac_compressor_bracket.bolts.2": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   11.2,
+   5.05,
+   -43.5
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.7,
+  "open": false,
+  "by": "itself",
+  "src": "estimate"
+ },
+ "engine_block.ac_compressor_bracket_bolts.3": {
+  "a": "engine_block",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   10.4,
+   10.15,
+   -41.4
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.0,
+  "src": "estimate"
+ },
+ "ac_compressor_bracket.bolts.3": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   11.2,
+   10.15,
+   -41.4
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.7,
+  "open": false,
+  "by": "itself",
+  "src": "estimate"
+ },
+ "engine_block.ac_compressor_bracket_bolts.4": {
+  "a": "engine_block",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   10.4,
+   10.15,
+   -43.5
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.0,
+  "src": "estimate"
+ },
+ "ac_compressor_bracket.bolts.4": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bracket_bolts",
+  "type": "face",
+  "on": "",
+  "at": [
+   11.2,
+   10.15,
+   -43.5
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 1.7,
+  "open": false,
+  "by": "itself",
+  "src": "estimate"
+ },
+ "ac_compressor_bracket.ac_compressor.1": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor",
+  "type": "face",
+  "on": "",
+  "at": [
+   12.38,
+   -1.46,
+   -41.96
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "ac_compressor_bolts"
+  ],
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor_bolts.1": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   -1.46,
+   -41.96
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor.ac_compressor_bolts.1": {
+  "a": "ac_compressor",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   -1.46,
+   -41.96
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor.2": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor",
+  "type": "face",
+  "on": "",
+  "at": [
+   12.38,
+   -1.46,
+   -50.04
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "ac_compressor_bolts"
+  ],
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor_bolts.2": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   -1.46,
+   -50.04
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor.ac_compressor_bolts.2": {
+  "a": "ac_compressor",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   -1.46,
+   -50.04
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor.3": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor",
+  "type": "face",
+  "on": "",
+  "at": [
+   12.38,
+   7.28,
+   -41.96
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "ac_compressor_bolts"
+  ],
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor_bolts.3": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   7.28,
+   -41.96
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor.ac_compressor_bolts.3": {
+  "a": "ac_compressor",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   7.28,
+   -41.96
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor.4": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor",
+  "type": "face",
+  "on": "",
+  "at": [
+   12.38,
+   7.28,
+   -50.04
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 2.0,
+  "open": false,
+  "by": [
+   "ac_compressor_bolts"
+  ],
+  "src": "manual 2840"
+ },
+ "ac_compressor_bracket.ac_compressor_bolts.4": {
+  "a": "ac_compressor_bracket",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   7.28,
+   -50.04
+  ],
+  "dir": [
+   1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ },
+ "ac_compressor.ac_compressor_bolts.4": {
+  "a": "ac_compressor",
+  "b": "ac_compressor_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   12.38,
+   7.28,
+   -50.04
+  ],
+  "dir": [
+   -1,
+   0,
+   0
+  ],
+  "size": 0.8,
+  "src": "manual 2840"
+ }
+}

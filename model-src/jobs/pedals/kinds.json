@@ -1,0 +1,19 @@
+{
+ "solid": [
+  "lamp_brake_switch_plug", "pedal_accelerator", "pedal_accelerator_bracket", "pedal_bracket", "pedal_brake", "pedal_brake_bracket", "pedal_brake_pad",
+  "pedal_brake_switch", "pedal_carpet", "pedal_clevis", "pedal_clevis_spacer", "pedal_clevis_washer", "pedal_clutch", "pedal_clutch_switch",
+  "pedal_clutch_switch_plug", "pedal_column_support", "pedal_footrest", "pedal_footrest_support", "pedal_interlock_switch", "pedal_master_nose",
+  "pedal_master_piston", "pedal_pad", "pedal_pivot_spacer", "pedal_push_rod", "pedal_return_spring", "pedal_steering_boot", "pedal_stopper",
+  "pwr_interlock_plug"
+ ],
+ "set": [
+  "pedal_accelerator_hardware", "pedal_brake_hardware", "pedal_bushings", "pedal_interlock_spacers"
+ ],
+ "fastener": [
+  "pedal_clevis_clip", "pedal_clevis_pin", "pedal_clutch_switch_nut", "pedal_footrest_screws", "pedal_interlock_nuts", "pedal_pad_nuts",
+  "pedal_pivot_bolt", "pedal_pivot_nut", "pedal_push_rod_locknut"
+ ],
+ "soft": [
+  "pedal_accelerator_cable", "pedal_harness"
+ ]
+}

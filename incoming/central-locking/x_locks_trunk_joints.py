@@ -1,0 +1,47 @@
+"""Writes spec/anchors_locks_trunk.json (same format as spec/anchors.json). module.bracket keeps the place it has in that file; everything of the module is measured from it."""
+import json,os
+F=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/spec/anchors_locks_trunk.json'
+old=json.load(open(F)) if os.path.exists(F) else {}
+J={};B={};E='estimate';D='manual 4553, position estimate'
+def j(i,a,b,t,at,d,size,on='',src=D,pads=None):
+    B[i]=at;o=B.get(on,(0,0,0));J[i]=dict(a=a,b=b,type=t,on=on,at=[round(p-q,3) for p,q in zip(at,o)],dir=d,size=size,src=src)
+    if pads:J[i]['pads']=[[round(p-q,3) for p,q in zip(k,at)] for k in pads]
+p='trunk.panel';L='lock_trunk_'
+j(p,'body',L+'panel','weld',(0,322,-10),[0,-1,0],[60,28],src=E)
+j('trunk.lid','body',L+'lid','rest',(0,300.2,7.6),[0,0,1],[50,25],p,E)
+j('trunk.lid.striker',L+'lid',L+'striker','face',(.6,319.75,4.8875),[0,0,-1],[5.6,4.7],'trunk.lid','manual 4553',[(-.3,318,4.8875),(1.5,318,4.8875),(1.5,321.8,4.8875),(-.3,321.8,4.8875)])
+j('trunk.lid.striker_bolts',L+'striker',L+'striker_bolts','thread',(-1.35,319.75,4.7),[0,0,-1],1.3,'trunk.lid.striker',E,[(-.8,319.75,4.7),(-1.9,319.75,4.7),(2.0,319.75,4.7),(3.1,319.75,4.7)])
+j('trunk.lid.striker_bolts_lid',L+'lid',L+'striker_bolts','thread',(-1.35,319.75,5.3),[0,0,-1],.6,'trunk.lid.striker',E,[(-1.03,319.75,5.3),(2.87,319.75,5.3)])
+j('trunk.latch',L+'panel',L+'latch','face',(0,322,-.65),[0,-1,0],[10.6,4.7],p,'manual 4553, 4434; position estimate',[(-4.7,322,.9),(-4.7,322,-.6),(4.9,322,-.9),(4.9,322,-2.3)])
+j('trunk.latch.bolts',L+'latch',L+'bolts','thread',(4.3,321.81,-1.6),[0,-1,0],1.5,'trunk.latch',D,[(-3.25,321.81,.3),(-4.35,321.81,.3),(4.85,321.81,-1.6),(3.75,321.81,-1.6)])
+j('trunk.latch.bolts_panel',L+'panel',L+'bolts','thread',(4.3,322.4,-1.6),[0,-1,0],.6,'trunk.latch',D,[(4.61,322.4,-1.6),(-3.49,322.4,.3)])
+j('trunk.latch.claw',L+'latch',L+'claw','bore',(1.3,319.78,-1.35),[0,-1,0],.7,'trunk.latch',D,[(1.64,319.78,-1.35),(.96,319.78,-1.35)])
+j('trunk.striker.claw',L+'claw',L+'striker','rest',(.6,319.78,.98),[0,0,-1],.8,'trunk.latch',D)
+j('trunk.latch.actuator',L+'latch',L+'actuator','face',(-2.45,319.185,-3.2),[0,1,0],[.9,3.2],'trunk.latch','manual 4434',[(-2.45,319.185,-2.6),(-2.45,319.185,-3.8),(-2.2,319.185,-3.2)])
+j('trunk.latch.actuator_link',L+'latch',L+'actuator','bore',(-1.9,320.08,-3.2),[0,-1,0],.27,'trunk.latch',E,[(-1.77,320.08,-3.2)])
+j('trunk.actuator.plug',L+'actuator',L+'actuator_plug','plug',(-12.4,320.5,-3.35),[-1,0,0],[.8,1.1],'trunk.latch.actuator','manual 4557; position estimate',[(-12.4,320.12,-3.35),(-12.4,320.5,-3.88)])
+j('trunk.actuator.loom',L+'panel',L+'actuator_plug','clamp',(-17.5,322,-4.6),[0,-1,0],.5,p,E)
+j('trunk.latch.relay',L+'latch',L+'relay','bore',(1.5,319.09,-7.0),[0,0,-1],[1.4,.18],'trunk.latch','manual 4434',[(1.5,318.98,-7.2),(1.5,319.2,-7.2),(.78,319.09,-7.6),(2.22,319.09,-7.6)])
+j('trunk.relay.plug',L+'relay',L+'relay_plug','plug',(3.9,317.35,-8.825),[1,0,0],[1.8,1.85],'trunk.latch.relay','manual 4434',[(3.9,316.47,-8.825),(3.9,317.35,-9.72)])
+j('trunk.relay.loom',L+'panel',L+'relay_plug','clamp',(9,322,-10.5),[0,-1,0],.5,p,E)
+j('trunk.latch.cable',L+'latch',L+'cable','bore',(-5.67,320,-5.9),[-1,0,0],.62,'trunk.latch',D,[(-5.67,319.69,-5.9),(-5.67,320.31,-5.9)])
+j('trunk.latch.cable_ball',L+'latch',L+'cable','rest',(-1.6,320,-5.8),[1,0,0],.5,'trunk.latch',D)
+j('trunk.cable.clip_1',L+'panel',L+'cable','clamp',(4,322,-13.4),[0,-1,0],.5,p,E)
+j('trunk.cable.clip_2',L+'panel',L+'cable','clamp',(18,322,-13),[0,-1,0],.5,p,E)
+j('trunk.cable.grommet',L+'panel',L+'cable','bore',(27,308,-9),[0,-1,0],2,p,E,[(27.99,308,-9),(26.01,308,-9),(27,308,-8.01)])
+j('trunk.latch.rod',L+'latch',L+'rod','bore',(.2,320.56,-5.6),[0,1,0],.42,'trunk.latch',D,[(.4,320.56,-5.6)])
+j('trunk.key',L+'panel',L+'key_cylinder','face',(-20,322.12,-13),[0,1,0],[4.8,3.1],p,D,[(-21,322.12,-13),(-20,322.12,-14.2),(-20,322.12,-11.8),(-19,322.12,-13)])
+j('trunk.key.rod',L+'key_cylinder',L+'rod','bore',(-19,320.58,-11.7),[0,1,0],.42,'trunk.key',D,[(-18.8,320.58,-11.7)])
+j('trunk.key.bolts',L+'panel',L+'key_bolts','thread',(-21.75,322,-12.1),[0,-1,0],1.3,'trunk.key',D,[(-21.25,322,-12.1),(-18.75,322,-13.9)])
+j('trunk.key.bolts_cylinder',L+'key_cylinder',L+'key_bolts','thread',(-21.75,322.7,-12.1),[0,-1,0],.58,'trunk.key',D,[(-21.45,322.7,-12.1),(-17.95,322.7,-13.9)])
+j('trunk.trim',L+'panel',L+'trim','face',(0,322,2.85),[0,-1,0],[34,1.5],p,'manual 4521; size estimate',[(-15,322,2.85),(15,322,2.85),(-9,322,2.85),(9,322,2.85),(-13.8,322,-16),(13.8,322,-16)])
+j('trunk.trim.fasteners',L+'trim',L+'trim_fasteners','thread',(-12,321.735,2.85),[0,-1,0],1.9,'trunk.trim','manual 4521; places estimate',[(-11.5,321.735,2.85),(12.5,321.735,2.85),(-14.0,321.735,-16),(15.0,321.735,-16)])
+j('trunk.trim.fasteners_panel',L+'panel',L+'trim_fasteners','thread',(-12,322.06,2.85),[0,-1,0],.6,'trunk.trim',E,[(-11.73,322.06,2.85),(12.27,322.06,2.85),(-14.23,322.06,-16),(14.77,322.06,-16)])
+m='module.bracket';x,y,z=old.get(m,{}).get('at',(47,66,-14))
+j(m,'lock_module_bracket','lock_module','bore',(x,y,z),[0,1,0],[2.6,.15],'','manual 4437; position estimate',[(x-.95,y,z+.075),(x+.95,y,z+.075),(x-.95,y,z-.075),(x+.95,y,z-.075)])
+j('module.firewall','pedal_firewall','lock_module_bracket','face',(x,58.05,z-2.7),[0,1,0],1.2,m,E)
+j('module.bracket.bolt','lock_module_bracket','lock_module_bracket_bolt','thread',(x,59.21,z-2.7),[0,1,0],1.4,m,'manual 4437',[(x+.55,59.21,z-2.7),(x-.55,59.21,z-2.7)])
+j('module.firewall.bolt','pedal_firewall','lock_module_bracket_bolt','thread',(x,58.05,z-2.7),[0,1,0],.6,m,E)
+j('module.plug','lock_module','lock_module_plug','plug',(x,y,z-6.4),[0,0,-1],[3,1.6],m,'manual 4435, 4437',[(x-1.51,y,z-6.5),(x+1.51,y,z-6.5),(x,y-.81,z-6.5)])
+j('module.plug.loom','lock_module_bracket','lock_module_plug','clamp',(x,59.21,z-6),[0,1,0],.5,m,E)
+json.dump(J,open(F,'w'),indent=1);print(len(J),'joints')

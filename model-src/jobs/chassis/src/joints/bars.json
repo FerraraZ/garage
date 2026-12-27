@@ -1,0 +1,270 @@
+{
+ "bars.front_bracket": {
+  "a": "body",
+  "b": "front_stabilizer_bracket",
+  "type": "face",
+  "at": [
+   37.9,
+   -10.4,
+   -43.5
+  ],
+  "dir": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "size": 2.1,
+  "src": "manual 582564920",
+  "by": [
+   "front_stabilizer_bracket_bolts"
+  ]
+ },
+ "bars.front_bracket_bolts": {
+  "a": "body",
+  "b": "front_stabilizer_bracket_bolts",
+  "type": "thread",
+  "at": [
+   37.9,
+   -10.4,
+   -43.5
+  ],
+  "dir": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "size": 0.8,
+  "src": "manual 582564920",
+  "by": "itself"
+ },
+ "bars.front_bushing": {
+  "a": "front_stabilizer",
+  "b": "front_stabilizer_bushing",
+  "type": "clamp",
+  "at": [
+   37.9,
+   -12.9,
+   -45.4
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.3,
+  "src": "manual 582564920",
+  "by": "itself"
+ },
+ "bars.front_bar": {
+  "a": "front_stabilizer_bracket",
+  "b": "front_stabilizer",
+  "type": "clamp",
+  "at": [
+   37.9,
+   -12.9,
+   -45.4
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 2.3,
+  "src": "manual 582564920",
+  "by": [
+   "front_stabilizer_bracket_bolts"
+  ]
+ },
+ "bars.front_link_arm": {
+  "a": "front_lower_arm",
+  "b": "front_stabilizer_link",
+  "type": "bore",
+  "at": [
+   57.575,
+   9.6,
+   -55.6
+  ],
+  "dir": [
+   -1.0,
+   -0.0,
+   -0.0
+  ],
+  "size": 1.0,
+  "src": "manual 582564920",
+  "by": [
+   "front_stabilizer_link_nuts"
+  ]
+ },
+ "bars.front_link_bar": {
+  "a": "front_stabilizer",
+  "b": "front_stabilizer_link",
+  "type": "bore",
+  "at": [
+   54.3,
+   8.4,
+   -47.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 582564920",
+  "by": [
+   "front_stabilizer_link_nuts"
+  ]
+ },
+ "bars.front_link_nuts": {
+  "a": "front_stabilizer_link",
+  "b": "front_stabilizer_link_nuts",
+  "type": "thread",
+  "at": [
+   58.025,
+   9.6,
+   -55.6
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 582564920",
+  "by": "itself"
+ },
+ "bars.rear_bracket": {
+  "a": "rear_subframe",
+  "b": "rear_stabilizer_bracket",
+  "type": "face",
+  "at": [
+   33.0,
+   270.1,
+   -47.25
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   -0.0
+  ],
+  "size": 2.1,
+  "src": "estimate",
+  "by": [
+   "rear_stabilizer_bracket_bolts"
+  ]
+ },
+ "bars.rear_bracket_bolts": {
+  "a": "rear_subframe",
+  "b": "rear_stabilizer_bracket_bolts",
+  "type": "thread",
+  "at": [
+   33.0,
+   270.1,
+   -47.25
+  ],
+  "dir": [
+   -0.0,
+   1.0,
+   -0.0
+  ],
+  "size": 0.8,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "bars.rear_bushing": {
+  "a": "rear_stabilizer",
+  "b": "rear_stabilizer_bushing",
+  "type": "clamp",
+  "at": [
+   33.0,
+   271.5,
+   -50.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "bars.rear_bar": {
+  "a": "rear_stabilizer_bracket",
+  "b": "rear_stabilizer",
+  "type": "clamp",
+  "at": [
+   33.0,
+   271.5,
+   -50.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "rear_stabilizer_bracket_bolts"
+  ]
+ },
+ "bars.rear_link_arm": {
+  "a": "rear_lower_arm",
+  "b": "rear_stabilizer_link",
+  "type": "bore",
+  "at": [
+   50.7,
+   260.0,
+   -55.0
+  ],
+  "dir": [
+   -1.0,
+   -0.0,
+   -0.0
+  ],
+  "size": 1.0,
+  "src": "manual 584153706",
+  "by": [
+   "rear_stabilizer_link_nuts"
+  ]
+ },
+ "bars.rear_link_bar": {
+  "a": "rear_stabilizer",
+  "b": "rear_stabilizer_link",
+  "type": "bore",
+  "at": [
+   47.25,
+   261.0,
+   -47.8
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 584153706",
+  "by": [
+   "rear_stabilizer_link_nuts"
+  ]
+ },
+ "bars.rear_link_nuts": {
+  "a": "rear_stabilizer_link",
+  "b": "rear_stabilizer_link_nuts",
+  "type": "thread",
+  "at": [
+   51.1,
+   260.0,
+   -55.0
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 584153706",
+  "by": "itself"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "trim.hbrake": {
+  "a": "rear_floor",
+  "b": "trim_hbrake",
+  "type": "face",
+  "at": [
+   17.25,
+   159.5,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   5.3,
+   11.0
+  ],
+  "src": "metal from rear-body; lever plane from scan",
+  "by": [
+   "trim_hbrake_bolts"
+  ],
+  "note": "base plate of the pressed bracket on the flat tunnel shoulder, x 14.6..19.9; its step climbs over the inboard edge of the carpet opening (x 13.6) and on over the carpet to x 11.6"
+ },
+ "trim.hbrake_opening": {
+  "a": "trim_carpet",
+  "b": "trim_hbrake_boot",
+  "type": "rest",
+  "at": [
+   17.0,
+   159.25,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   6.8,
+   18.5
+  ],
+  "radius": 1.5,
+  "src": "photo 059: bound opening in the carpet; place from the tunnel shoulder",
+  "by": "rests",
+  "note": "opening x 13.6..20.4, y 150..168.5. Skirt and hem of the boot lie inside it. Along the inboard edge (x 13.6, y 153..168) the bracket and the cable pass over the carpet with little room: keep carpet and binding there at most 0.5 above the metal, rising to full thickness by x 13.2"
+ },
+ "trim.hbrake_boot.foot": {
+  "a": "rear_floor",
+  "b": "trim_hbrake_boot",
+  "type": "rest",
+  "at": [
+   17.0,
+   159.25,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": [
+   6.5,
+   18.2
+  ],
+  "src": "photo 059 060",
+  "by": "rests",
+  "note": "outboard hem of the boot stands on the shoulder just inside the carpet opening; the inboard hem lies on the carpet of the tunnel top, .3 clear of the console"
+ },
+ "trim.hbrake_cable": {
+  "a": "rear_floor",
+  "b": "trim_hbrake",
+  "type": "plug",
+  "at": [
+   18,
+   168.5,
+   -42.6
+  ],
+  "dir": [
+   0,
+   0,
+   1
+  ],
+  "size": 2.6,
+  "src": "estimate",
+  "by": "itself",
+  "note": "rubber grommet sits in the hole, the cable leaves through its nozzle at y 167.6"
+ },
+ "trim.hbrake_boot": {
+  "a": "trim_hbrake",
+  "b": "trim_hbrake_boot",
+  "type": "face",
+  "at": [
+   10.9092,
+   149.3757,
+   -27.026
+  ],
+  "dir": [
+   -0.05119,
+   0.97681,
+   -0.20791
+  ],
+  "size": 3.2,
+  "src": "photo 059 111: cuff meets the ring at the end of the grip",
+  "by": "itself",
+  "note": "cuff of the leather boot against the rear face of the grip ring; lever plane 1.5 further inboard than in round 2"
+ }
+}

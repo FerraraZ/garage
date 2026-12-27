@@ -1,0 +1,470 @@
+{
+ "fuel_tank.body": {
+  "a": "rear_body",
+  "b": "fuel_tank",
+  "type": "face",
+  "at": [
+   37.939,
+   205.961,
+   -27.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.4,
+  "src": "estimate",
+  "by": [
+   "fuel_tank_bolts"
+  ]
+ },
+ "fuel_tank_bolts.body": {
+  "a": "rear_body",
+  "b": "fuel_tank_bolts",
+  "type": "thread",
+  "at": [
+   38.939,
+   205.961,
+   -27.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 0.84,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_pump_cover.tank": {
+  "a": "fuel_tank",
+  "b": "fuel_pump_cover",
+  "type": "face",
+  "at": [
+   13.9,
+   214.6,
+   -20.31
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 7.0,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_pump_cover_screws"
+  ]
+ },
+ "fuel_pump_cover_screws.tank": {
+  "a": "fuel_tank",
+  "b": "fuel_pump_cover_screws",
+  "type": "thread",
+  "at": [
+   8.33,
+   220.291,
+   -20.31
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.4,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_filler_hose.tank": {
+  "a": "fuel_tank",
+  "b": "fuel_filler_hose",
+  "type": "nipple",
+  "at": [
+   44.1,
+   211.0,
+   -23.555
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 3.8,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_filler_hose_clamps"
+  ]
+ },
+ "fuel_filler_hose.pipe": {
+  "a": "fuel_filler_pipe",
+  "b": "fuel_filler_hose",
+  "type": "nipple",
+  "at": [
+   49.185,
+   212.54,
+   -23.391
+  ],
+  "dir": [
+   -0.858,
+   -0.503,
+   -0.103
+  ],
+  "size": 3.8,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_filler_hose_clamps"
+  ]
+ },
+ "fuel_breather_hose.tank": {
+  "a": "fuel_tank",
+  "b": "fuel_breather_hose",
+  "type": "nipple",
+  "at": [
+   43.0,
+   216.2,
+   -22.805
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_filler_hose_clamps"
+  ]
+ },
+ "fuel_breather_hose.pipe": {
+  "a": "fuel_filler_pipe",
+  "b": "fuel_breather_hose",
+  "type": "nipple",
+  "at": [
+   49.952,
+   215.839,
+   -19.889
+  ],
+  "dir": [
+   -0.437,
+   -0.861,
+   -0.26
+  ],
+  "size": 1.0,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_filler_hose_clamps"
+  ]
+ },
+ "fuel_filler_hose_clamps.hose": {
+  "a": "fuel_filler_hose",
+  "b": "fuel_filler_hose_clamps",
+  "type": "clamp",
+  "at": [
+   42.9,
+   210.997,
+   -23.556
+  ],
+  "dir": [
+   0.999,
+   -0.038,
+   -0.008
+  ],
+  "size": 4.6,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_filler_pipe.pocket": {
+  "a": "rear_fender",
+  "b": "fuel_filler_pipe",
+  "type": "face",
+  "at": [
+   59.969,
+   273.085,
+   4.503
+  ],
+  "dir": [
+   0.401,
+   0.09,
+   0.912
+  ],
+  "size": 2.0,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_filler_pipe_screws"
+  ]
+ },
+ "fuel_filler_pipe_screws.pocket": {
+  "a": "rear_fender",
+  "b": "fuel_filler_pipe_screws",
+  "type": "thread",
+  "at": [
+   57.341,
+   272.387,
+   5.727
+  ],
+  "dir": [
+   0.401,
+   0.09,
+   0.912
+  ],
+  "size": 0.5,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_filler_pipe.body": {
+  "a": "rear_body",
+  "b": "fuel_filler_pipe",
+  "type": "face",
+  "at": [
+   50.55,
+   219.651,
+   -24.135
+  ],
+  "dir": [
+   -0.116,
+   -0.239,
+   0.964
+  ],
+  "size": 1.0,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_filler_cap.pipe": {
+  "a": "fuel_filler_pipe",
+  "b": "fuel_filler_cap",
+  "type": "thread",
+  "at": [
+   60.942,
+   269.689,
+   6.715
+  ],
+  "dir": [
+   0.401,
+   0.09,
+   0.912
+  ],
+  "size": 4.4,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_filter.bracket": {
+  "a": "fuel_filter_bracket",
+  "b": "fuel_filter",
+  "type": "clamp",
+  "at": [
+   -55.0,
+   209.0,
+   -32.7
+  ],
+  "dir": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "size": 5.7,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_filter_bracket.body": {
+  "a": "rear_body",
+  "b": "fuel_filter_bracket",
+  "type": "face",
+  "at": [
+   -55.0,
+   214.15,
+   -27.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "size": 1.0,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.return": {
+  "a": "fuel_pump_cover",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   4.85,
+   210.4,
+   -18.31
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 450799994",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.feed": {
+  "a": "fuel_pump_cover",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   4.45,
+   214.6,
+   -18.31
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 450799994",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.filter_in": {
+  "a": "fuel_filter",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   -47.1,
+   209.0,
+   -30.2
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 0.8,
+  "src": "manual 450799994",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.filter_out": {
+  "a": "fuel_filter",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   -62.1,
+   207.556,
+   -34.084
+  ],
+  "dir": [
+   0.0,
+   -0.722,
+   -0.692
+  ],
+  "size": 0.8,
+  "src": "manual 450799994",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.vapor": {
+  "a": "fuel_tank",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   -18.9,
+   215.5,
+   -16.77
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.0,
+  "src": "manual 205415772",
+  "by": [
+   "fuel_tank_hose_clamps"
+  ]
+ },
+ "fuel_tank_hose_clamps.vapor": {
+  "a": "fuel_tank_hoses",
+  "b": "fuel_tank_hose_clamps",
+  "type": "clamp",
+  "at": [
+   -18.15,
+   215.5,
+   -16.77
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.36,
+  "src": "manual 205415772",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.pipe_filter": {
+  "a": "underbody_fuel_pipe",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   -30.0,
+   200.3,
+   -37.3
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 260333549",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.pipe_regulator": {
+  "a": "underbody_fuel_pipe",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   -30.0,
+   200.3,
+   -39.6
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 0.8,
+  "src": "manual 260333549",
+  "by": "itself"
+ },
+ "fuel_tank_hoses.canister": {
+  "a": "evap_hoses",
+  "b": "fuel_tank_hoses",
+  "type": "nipple",
+  "at": [
+   -21.6,
+   198.9,
+   -41.7
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.36,
+  "src": "manual 445172214",
+  "by": [
+   "fuel_tank_hose_clamps"
+  ]
+ },
+ "fuel_tank_hose_clamps.canister": {
+  "a": "fuel_tank_hoses",
+  "b": "fuel_tank_hose_clamps",
+  "type": "clamp",
+  "at": [
+   -22.55,
+   198.9,
+   -41.7
+  ],
+  "dir": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "size": 1.36,
+  "src": "manual 445172214",
+  "by": "itself"
+ }
+}

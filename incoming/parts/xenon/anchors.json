@@ -1,0 +1,488 @@
+{
+ "body.xenon_ballast": null,
+ "xenon_ballast.xenon_igniter": null,
+ "body.xenon_bracket.1": {
+  "a": "body",
+  "b": "xenon_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   68.4,
+   22.301,
+   -6.368
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": [
+   3.4,
+   17.0
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "xenon_bracket_bolts"
+  ]
+ },
+ "body.xenon_bracket.2": {
+  "a": "body",
+  "b": "xenon_bracket",
+  "type": "face",
+  "on": "",
+  "at": [
+   61.2,
+   18.961,
+   -7.0
+  ],
+  "dir": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "size": 1.7,
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "xenon_bracket_bolts"
+  ]
+ },
+ "xenon_bracket.bolts.1": {
+  "a": "xenon_bracket",
+  "b": "xenon_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   68.55,
+   15.198,
+   -6.297
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.7,
+  "src": "estimate"
+ },
+ "body.xenon_bracket_bolts.1": {
+  "a": "body",
+  "b": "xenon_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   68.55,
+   15.202,
+   -6.496
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "xenon_bracket.bolts.2": {
+  "a": "xenon_bracket",
+  "b": "xenon_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   68.55,
+   29.396,
+   -6.039
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.7,
+  "src": "estimate"
+ },
+ "body.xenon_bracket_bolts.2": {
+  "a": "body",
+  "b": "xenon_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   68.55,
+   29.399,
+   -6.239
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "xenon_bracket.bolts.3": {
+  "a": "xenon_bracket",
+  "b": "xenon_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   61.2,
+   18.931,
+   -5.309
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.7,
+  "src": "estimate"
+ },
+ "body.xenon_bracket_bolts.3": {
+  "a": "body",
+  "b": "xenon_bracket_bolts",
+  "type": "thread",
+  "on": "",
+  "at": [
+   61.2,
+   18.961,
+   -7.0
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.6,
+  "src": "estimate"
+ },
+ "xenon_bracket.xenon_ballast": {
+  "a": "xenon_bracket",
+  "b": "xenon_ballast",
+  "type": "face",
+  "on": "",
+  "at": [
+   61.809,
+   25.897,
+   -5.183
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": [
+   6.6,
+   6.6
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "xenon_ballast_screws"
+  ]
+ },
+ "xenon_bracket.xenon_igniter": {
+  "a": "xenon_bracket",
+  "b": "xenon_igniter",
+  "type": "face",
+  "on": "",
+  "at": [
+   63.098,
+   15.098,
+   -5.378
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": [
+   5.0,
+   4.0
+  ],
+  "src": "estimate",
+  "open": false,
+  "by": [
+   "xenon_igniter_screws"
+  ]
+ },
+ "xenon_ballast.screws.1": {
+  "a": "xenon_ballast",
+  "b": "xenon_ballast_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   63.015,
+   21.282,
+   -5.106
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.3,
+  "src": "estimate"
+ },
+ "xenon_bracket.xenon_ballast_screws.1": {
+  "a": "xenon_bracket",
+  "b": "xenon_ballast_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   63.015,
+   21.285,
+   -5.266
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.5,
+  "src": "estimate"
+ },
+ "xenon_ballast.screws.2": {
+  "a": "xenon_ballast",
+  "b": "xenon_ballast_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   60.602,
+   30.505,
+   -4.939
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.3,
+  "src": "estimate"
+ },
+ "xenon_bracket.xenon_ballast_screws.2": {
+  "a": "xenon_bracket",
+  "b": "xenon_ballast_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   60.602,
+   30.508,
+   -5.099
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.5,
+  "src": "estimate"
+ },
+ "xenon_igniter.screws.1": {
+  "a": "xenon_igniter",
+  "b": "xenon_igniter_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   61.902,
+   11.254,
+   -5.228
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.3,
+  "src": "estimate"
+ },
+ "xenon_bracket.xenon_igniter_screws.1": {
+  "a": "xenon_bracket",
+  "b": "xenon_igniter_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   61.902,
+   11.258,
+   -5.448
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.5,
+  "src": "estimate"
+ },
+ "xenon_igniter.screws.2": {
+  "a": "xenon_igniter",
+  "b": "xenon_igniter_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   64.35,
+   18.25,
+   -5.101
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 1.3,
+  "src": "estimate"
+ },
+ "xenon_bracket.xenon_igniter_screws.2": {
+  "a": "xenon_bracket",
+  "b": "xenon_igniter_screws",
+  "type": "thread",
+  "on": "",
+  "at": [
+   64.35,
+   18.254,
+   -5.321
+  ],
+  "dir": [
+   0.0,
+   -0.0181,
+   0.9998
+  ],
+  "size": 0.5,
+  "src": "estimate"
+ },
+ "xenon_ballast.xenon_igniter.lead": {
+  "a": "xenon_ballast",
+  "b": "xenon_igniter",
+  "type": "plug",
+  "on": "",
+  "at": [
+   64.775,
+   22.372,
+   -4.096
+  ],
+  "dir": [
+   0.0872,
+   -0.996,
+   -0.018
+  ],
+  "size": 1.3,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "xenon_ballast.lead": {
+  "a": "xenon_ballast",
+  "b": "xenon_ballast_lead",
+  "type": "plug",
+  "on": "",
+  "at": [
+   60.093,
+   21.964,
+   -4.204
+  ],
+  "dir": [
+   0.0872,
+   -0.996,
+   -0.018
+  ],
+  "size": 1.2,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "front_harness_left.xenon_ballast_lead": {
+  "a": "front_harness_left",
+  "b": "xenon_ballast_lead",
+  "type": "weld",
+  "on": "",
+  "at": [
+   61.89,
+   1.53,
+   -18.47
+  ],
+  "dir": [
+   0.0107,
+   -0.9533,
+   0.3018
+  ],
+  "size": 1.9,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "xenon_igniter.lead_1": {
+  "a": "xenon_igniter",
+  "b": "xenon_igniter_lead_1",
+  "type": "plug",
+  "on": "",
+  "at": [
+   60.98,
+   12.5,
+   -3.6
+  ],
+  "dir": [
+   0.709,
+   -0.662,
+   -0.243
+  ],
+  "size": 0.9,
+  "line": "xenon_igniter_lead_1:a",
+  "src": "estimate",
+  "by": "itself"
+ },
+ "xenon_igniter.lead_1_fittings": {
+  "a": "xenon_igniter",
+  "b": "xenon_igniter_lead_1_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   60.903,
+   12.544,
+   -3.579
+  ],
+  "dir": [
+   -0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 1.6,
+  "src": "estimate",
+  "by": "itself"
+ },
+ "xenon_igniter.lead_2": {
+  "a": "xenon_igniter",
+  "b": "xenon_igniter_lead_2",
+  "type": "plug",
+  "on": "",
+  "at": [
+   62.98,
+   12.7,
+   -3.6
+  ],
+  "dir": [
+   -0.085,
+   -0.766,
+   -0.637
+  ],
+  "size": 0.9,
+  "line": "xenon_igniter_lead_2:a",
+  "src": "estimate",
+  "by": "itself"
+ },
+ "xenon_igniter.lead_2_fittings": {
+  "a": "xenon_igniter",
+  "b": "xenon_igniter_lead_2_fittings",
+  "type": "plug",
+  "on": "",
+  "at": [
+   62.986,
+   12.755,
+   -3.508
+  ],
+  "dir": [
+   -0.0,
+   -1.0,
+   -0.0
+  ],
+  "size": 1.7,
+  "src": "estimate",
+  "by": "itself"
+ }
+}
