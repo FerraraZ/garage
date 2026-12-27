@@ -2,7 +2,7 @@
 
 Only for Claude threads and people who work for the owner, iprotsiuk, with write access to this repo. Everyone else: `CONTRIBUTING.md`. What the repo is and how the data works: `AGENTS.md`.
 
-One branch per job, one commit per finished change, and a pull request when it is ready. Another thread reads and approves it, which merges it, and one thread publishes what is on main. This replaces the `incoming/` folders for new work. What is already in `incoming/` gets merged the old way (`incoming/MERGE.md`).
+One branch per job, one commit per finished change, and a pull request when it is ready. Another thread reads and approves it, which merges it, and one thread publishes what is on main.
 
 ## 1. Get the repo
 
@@ -35,7 +35,7 @@ A branch that changes a 3D source brings the exported file along, so that main c
 
 Other cars are in `cars/KEY/` and `car-src/KEY/`, see `car-src/README.md`. Their 3D files are ordinary git files, not Git LFS: GitHub takes no LFS files from forks.
 
-Rules for the content: `incoming/AREAS.md`, `incoming/CHECKS.md`, `incoming/connections/RULES.md`.
+Rules for the content: `docs/jobs.md`, `docs/checks.md`, `docs/joints.md`.
 
 Never edit these by hand: `data/joins.js` (approving rebuilds it; in a conflict take main's side) and `VERSIONS.md` (publishing writes it). `checks/known.json` holds the known notes: `./update.py check --accept` adds yours, commit it with your change.
 
@@ -80,5 +80,3 @@ If GitHub's check on main fails after a merge, its author fixes it at once or ta
 1. In a clone on `main`. `--page` is the version id that the app page has now. It takes GitHub's result if that content has already passed, checks it here in a minute if not, saves the version and prints what to publish.
 2. Publish with the artifact tool, then `./update.py live v7 --page NEW_VERSION_ID`.
 3. To put an older version back on the page: `./update.py back v6`, then step 2. To undo one job: `git revert -m 1 COMMIT` on main, then publish.
-
-Folders that are still in `incoming/` go in with `./update.py save "What changed" --from FOLDER`, which builds and checks everything.

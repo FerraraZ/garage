@@ -4,15 +4,13 @@
   ./update.py check [--model]                     build and check, on any branch; nothing is committed or pushed
   ./update.py approve 7 COMMIT --read-by "Title"  for the thread that read pull request 7 at COMMIT: it goes into main as soon as GitHub's check has passed
   ./update.py publish "What changed" --page ID    main becomes the next version: print what to publish. Checks only what GitHub hasn't
-  ./update.py save "What changed" --from FOLDER   take over FOLDER, build, check, save as the next version on GitHub, print what to publish
-  ./update.py save "What changed"                 the same for changes made in this clone
+  ./update.py save "What changed"                 build and check the changes in this clone, save them on main as the next version, print what to publish
   ./update.py models [path ...]                   get the real 3D files for these paths (without paths: what the app loads, model/)
   ./update.py busy                                model files that open branches are changing
   ./update.py back v3                             print what to publish to get v3 back on the app page
   ./update.py live v3 --page ID                   after publishing: note in VERSIONS.md that v3 is on the app page, and the version id it got there
   ./update.py list                                versions, and which one is live
 
-FOLDER has the layout of garage-app/: app files at the top, model-src/, next-tools/, incoming/. What is missing there stays as it is here.
 --commit "What changed: path path"   put these paths in a commit of their own. Repeat it: one commit per job, fix or tool.
            What is left goes into the last commit, which carries the version
 --model    export the engine bay from model-src/ into model/ too (slow), otherwise model/ is taken as delivered
@@ -22,7 +20,7 @@ import argparse, base64, concurrent.futures as cf, datetime, hashlib, json, os, 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PAGE = {'slug': '341302d6-9b11-43c9-90df-47ff10bf3afe', 'artifact_title': 'Miata garage', 'shared_live': 'public'}
 APP = ['index.html', 'app.css', 'js', 'data', 'model', 'cars', 'lib']                # the first car is in data/ and model/, the others in cars/KEY/
-SYNCED = APP + ['model-src', 'next-tools', 'incoming']
+SYNCED = APP + ['model-src', 'next-tools']                                           # what the checks look at
 REPO, OWNER = 'iprotsiuk/garage', 'iprotsiuk'
 KNOWN = os.path.join(ROOT, 'checks', 'known.json')
 SHARED = os.environ.get('GARAGE_SHARED', '/mnt/project-files/garage-app')             # a folder with the same files, to save downloads
@@ -97,24 +95,10 @@ def push(app=True):
         return
     git('fetch', '-q', 'origin', 'main')                      # someone pushed while the checks ran
     theirs = git('diff', '--name-only', 'HEAD...origin/main').split()
-    if app and any(f.split('/')[0] in SYNCED[:-1] for f in theirs):
+    if app and any(f.split('/')[0] in SYNCED for f in theirs):
         stop('GitHub got app or model changes in the meantime. Your commits are safe in this clone: run "git pull --rebase", check, and "git push"')
     git('rebase', '-q', 'origin/main')
     git('push', '-q', 'origin', 'main')
-
-
-def mark():
-    """Remembers the state this command made, so that a second run may write over it but never over someone's edits."""
-    git('add', '-A')
-    open(f'{ROOT}/.git/update-made', 'w').write(git('write-tree'))
-
-
-def edited():
-    if not git('status', '--porcelain').strip():
-        return False
-    git('add', '-A')
-    p = f'{ROOT}/.git/update-made'
-    return not os.path.exists(p) or open(p).read() != git('write-tree')
 
 
 # ---- 3D files. Git LFS keeps them, a clone has only small pointers to them, and each download counts against 10 GB a month
@@ -173,45 +157,11 @@ def busy():
         print(f"{b[7:]}: {', '.join(names) or 'no model files'}")
 
 
-# ---- taking over a folder
-
-def take(src):
-    """Makes the synced folders here equal to src, without what .gitignore leaves out."""
-    tops = [n for n in SYNCED if os.path.exists(f'{src}/{n}')]
-    if not os.path.isfile(f'{src}/index.html'):
-        stop(f'no index.html in {src}')
-    files = [n for n in tops if os.path.isfile(f'{src}/{n}')]
-    for n in tops:
-        for d, dirs, names in os.walk(f'{src}/{n}'):
-            dirs[:] = [x for x in dirs if x not in ('node_modules', '__pycache__') and f'{d}/{x}' not in (f'{src}/model-src/built', f'{src}/model-src/work')]
-            files += [os.path.relpath(f'{d}/{x}', src) for x in names]
-    skip = set(git('check-ignore', '--no-index', '-z', '--stdin', input='\0'.join(files), ok=True).stdout.split('\0'))
-    files = [f for f in files if f not in skip]
-
-    def copy(f):
-        a, b = os.stat(f'{src}/{f}'), f'{ROOT}/{f}'
-        os.makedirs(os.path.dirname(b), exist_ok=True)
-        shutil.copyfile(f'{src}/{f}', b)
-        os.chmod(b, 0o755 if f.endswith('.sh') else 0o644)
-        z = os.stat(f'{src}/{f}')
-        return None if (a.st_size, a.st_mtime) == (z.st_size, z.st_mtime) and os.path.getsize(b) == a.st_size else f
-
-    with cf.ThreadPoolExecutor(16) as ex:
-        torn = [f for f in ex.map(copy, files) if f]
-    if torn:
-        stop('these files changed while they were copied, run it again: ' + ', '.join(torn[:8]))
-    keep = set(files)
-    for f in git('ls-files', '-z', '--', *tops).split('\0'):
-        if f and f not in keep and os.path.exists(f'{ROOT}/{f}'):
-            os.remove(f'{ROOT}/{f}')
-    print(f'took {len(files)} files from {src}')
-
-
 # ---- build
 
 def model_changed():
     git('add', '-A')
-    return bool(git('diff', '--cached', '--name-only', last(), '--', 'model-src').strip())
+    return bool(git('diff', '--cached', '--name-only', last(), '--', 'model-src', ':!*.md').strip())
 
 
 def build(model):
@@ -473,8 +423,7 @@ NOT_JOINS = ':!data/joins.js'
 def content(commit):
     """What GitHub's check depends on. The same content doesn't have to be checked twice."""
     lines = git('ls-tree', '-r', '--full-tree', commit).split('\n')
-    skip = ('incoming/', 'data/joins.js')
-    return hashlib.sha256('\n'.join(l for l in lines if l and not l.split('\t')[1].startswith(skip) and not l.endswith('.md')).encode()).hexdigest()
+    return hashlib.sha256('\n'.join(l for l in lines if l and l.split('\t')[1] != 'data/joins.js' and not l.endswith('.md')).encode()).hexdigest()
 
 
 def proof(commit):
@@ -529,7 +478,7 @@ def approve(number, read, reader):
         base = git('merge-base', 'origin/main', head).strip()
         changed = lambda to: set(git('diff', '--name-only', '--no-renames', base, to).split('\n')) - {''}
         ours, theirs = changed(head), changed('origin/main')
-        if any(not f.endswith('.md') and not f.startswith('incoming/') for f in ours) and c != 'success':
+        if any(not f.endswith('.md') for f in ours) and c != 'success':
             stop(f"GitHub's check of {head[:7]}: {c or 'there is none yet'}. It has to pass first")
         if any(f.startswith('model-src/') and not f.endswith('.md') for f in ours) and proof(head) not in (pr['body'] or ''):
             stop(f'GitHub cannot check model-src/. Run "./update.py check" on {head[:7]} and put the line it prints into the text of the pull request')
@@ -644,7 +593,6 @@ def main():
     a.add_argument('what', nargs='*')
     a.add_argument('--read-by', dest='reader', default='')
     a.add_argument('--page', default='')
-    a.add_argument('--from', dest='src')
     a.add_argument('--commit', action='append', default=[])
     a.add_argument('--model', action='store_true')
     a.add_argument('--accept', action='store_true')
@@ -686,7 +634,7 @@ def main():
         up_to_date(pull=a.do == 'live')
     for message, paths in parts:
         for p in paths:
-            if not os.path.exists(f'{a.src or ROOT}/{p}') and not git('ls-tree', 'HEAD', '--', p).strip():      # a deleted file is still in HEAD
+            if not os.path.exists(f'{ROOT}/{p}') and not git('ls-tree', 'HEAD', '--', p).strip():      # a deleted file is still in HEAD
                 stop(f'--commit "{message}": there is no {p}')
     if a.do == 'live':
         edit_versions(lambda t: re.sub(r'^Live: .*', f'Live: {a.what}' + f', page {a.page}' * bool(a.page), t, flags=re.M))
@@ -695,11 +643,6 @@ def main():
             commit(f'{a.what} is live')
             push(app=False)
         return print(f'{a.what} is noted as live')
-    if a.src:
-        if edited():
-            stop('there are edits in this clone, and --from would write over them')
-        take(os.path.abspath(a.src))
-        mark()
     git('add', '-A')
     early = check_files()[0] + check_cars()[0]               # the quick ones first, before minutes of building
     if not early:
@@ -711,17 +654,13 @@ def main():
         stop(f'{len(early)} errors\n' + '\n'.join(early[:30]))
     before = None if a.model else earlier()
     model = None if before else build(a.model)
-    if a.src:
-        mark()
     git('add', '-A')
     if not git('diff', '--cached', '--name-only', last(), '--', '.', ':!VERSIONS.md').strip():
         return print('nothing has changed since the last version')
     check(a.accept, model, before)
     if a.do == 'check':
         tree = git('write-tree').strip()
-        if a.src:
-            mark()
-        elif git('branch', '--show-current').strip() != 'main':
+        if git('branch', '--show-current').strip() != 'main':
             git('checkout', git('merge-base', 'HEAD', 'origin/main').strip(), '--', 'data/joins.js')      # "approve" rebuilds it
         print('all right. Nothing was saved; the changes are in this clone')
         if model is not None or before and before['model']:

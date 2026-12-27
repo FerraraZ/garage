@@ -1,0 +1,50 @@
+# How 3D parts join
+
+For the first car's sources in `model-src/`. Parts are the nodes of a graph, joints are the links, and the checks find what floats, pokes through or hangs on nothing. Other cars don't have these checks yet, but the rules in "What counts as attached" hold for them too.
+
+Run the commands in `model-src/`. Units there are cm: x to the driver's side, y to the rear, z up.
+
+## A joint
+
+In `spec/anchors.json` for the engine bay, in `jobs/JOB/anchors.json` for everything else:
+
+    "door.hinge.upper": { "a": "body", "b": "door_shell", "type": "face", "at": [x, y, z], "dir": [x, y, z], "size": 3, "src": "manual 4565", "by": ["door_hinge_bolts"] }
+
+- `a` carries `b`. `at` is the one point both share.
+- `type`: face, bore (also a ball or pin), nipple, plug (also a clip), thread, clamp, weld or rest.
+- `size`: rough width of the contact. It is compared exactly only with `pads` or `"open": true`.
+- `src` starts with `manual`, `photo` or `estimate`.
+- `by` says what holds it: a list of fasteners, which need a joint of their own; `"itself"` for what clips, screws or presses in; `"weld"`; or `"rests"`, which only touches and never holds.
+- Ids are unique in the whole car. Each joint is written once, by the job whose part is `b`. Write the left side only: `_r` parts get theirs by themselves.
+- A wire has a `plug` at each connector and a `thread` at a ground. Its name starts with `wire_`.
+
+## What counts as attached
+
+- One part is one connected piece, and every part has a chain of joints that hold, down to the body.
+- Mounted faces lie flat on each other. More than 0.15 cm into the neighbor is a fault.
+- A lever, plug or pin sits in the middle of its opening, to within 0.3 cm.
+- Hoses and wires hold only hoses, wires and clamps.
+- Set `at`, `dir` and `size` first and build the mesh to them. Measured off the finished part, they only confirm what you built.
+
+`kinds.json` beside each `anchors.json` names the kind of every part: `solid`, `set` (loose pieces under one name), `fastener`, `soft` (bends out of the way and holds nothing stiff), `soft set` or `clamp`. `python3 model/graph.py kinds FOLDER` writes a first guess. Read it through: a screw cover is no screw.
+
+## Everything hangs on a part
+
+- A script reads positions from the joints (`import anchors`, then `anchors.at('joint.id')` and `anchors.axis('joint.id')`) and never writes the same number again.
+- Look in `model/base.py` and `model/lib.py` for screws, clamps, hoses and shapes before you make one. Import them, don't copy the file. What a second job needs goes there.
+- What comes off, turns or is adjusted is its own object, down to each fastener. What never does is one object.
+- Textures up to 2048 px, up to 8 MB and about 700,000 triangles a file.
+
+## Change a part
+
+| You want to | Command |
+|---|---|
+| See all joints of a part | `python3 model/graph.py port PART` |
+| See what comes off with it | `python3 model/graph.py off PART` |
+| See what moves along | `python3 model/graph.py move PART 0,2,0.5` |
+| Move it with everything on it | `python3 model/move.py PART 0,2,0.5` |
+| Check one new job | `./check_all.sh --no-build --add FOLDER` |
+| Check a remodeled part | `./check_all.sh --no-build --with FILE.blend` |
+| Check everything | `./check_all.sh` |
+
+A better model of the same part keeps its object name, its origin and its joints. Another version that fits the same place, such as a second undertray, uses the same points with its own names. It has to end without NEW lines about your parts. Known faults are in `spec/known_failures.json` and may not get worse.

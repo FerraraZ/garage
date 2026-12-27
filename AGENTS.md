@@ -50,13 +50,13 @@ Changed what a step shows? Look at its pictures. A passing check doesn't mean th
 | `model/` | 3D files the app loads |
 | `model-src/` | Blender sources and model checks. Start with its README |
 | `next-tools/`, `update.py`, `checks/` | Tests and tools |
-| `incoming/` | Old notes and scripts. Add nothing here. Its rule files are still valid |
+| `docs/` | The rules for jobs, checks and 3D joints |
 
 Read the one that fits before you start:
 
-- Any job, part, view, tool or mod: `incoming/AREAS.md`, section 5. Its names of threads and its delivery steps are history: work directly in `data/`.
-- A job that starts with finding the cause: `incoming/CHECKS.md`
-- 3D models and how parts join: `model-src/README.md` and `incoming/connections/RULES.md`
+- Any job, part, view, tool or mod: `docs/jobs.md`
+- A job that finds the cause first, or has versions: `docs/checks.md`
+- 3D models and how parts join: `model-src/README.md` and `docs/joints.md`
 
 ## Add a car
 
@@ -80,7 +80,7 @@ Copy the pattern of a small one: `data/battery/` (steps) or `data/jacking/` (a c
 - **Mark what isn't confirmed on a real car**: `'check'` as the third entry of a spec, `?` after a tool id. The app then shows "Check on car".
 - Torques have both units: `['Torque', '28–38 ft-lb (38–51 N·m)']`.
 - One action per step, in short plain service-manual English with standard part names. No sources, chat or jokes in the app's text.
-- Coordinates belong to parts, so that they follow when a part moves (`was`, see `AREAS.md`).
+- Coordinates belong to parts, so that they follow when a part moves (`was`, see `docs/jobs.md`).
 
 ## Don't touch
 
