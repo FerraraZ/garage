@@ -534,8 +534,9 @@ def approve(number, read, reader):
             stop(f'pull request {number} is not open')
         if not head.startswith(read):
             stop(f'the branch is at {head[:7]} now, you read {read[:7]}. Read what is new: git diff {read[:7]} {head[:7]}')
-        if source != REPO and not owner_approved(number, head):       # merging runs scripts of the branch, so this comes before all of that
-            stop(f'pull request {number} comes from outside. {OWNER} has to approve {head[:7]} on GitHub first')
+        outside = source != REPO or pr['user']['login'] == 'dependabot[bot]'
+        if outside and not owner_approved(number, head):              # merging runs scripts of the branch, so this comes before all of that
+            stop(f'pull request {number} comes from outside or from Dependabot. {OWNER} has to approve {head[:7]} on GitHub first')
         c, tidy = checked(head), checked(head, 'layout')             # `layout` runs for texts too
         if 'running' not in (c, tidy):
             break
