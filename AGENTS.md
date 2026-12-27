@@ -40,7 +40,7 @@ Changed what a step shows? Look at its pictures. A passing check doesn't mean th
 
 | Path | What |
 |---|---|
-| `cars/KEY/`, `car-src/KEY/` | Every car but the first: what the app loads, and the scripts that build its 3D files. `cars/index.js` lists them |
+| `cars/KEY/`, `car-src/KEY/` | Every car but the first: what the app loads, and the scripts that build its 3D files. `cars/index.js` lists them. `cars/cover.png` is the picture that links to the app show |
 | `data/jobs.js`, `data/KEY/jobs.js` | Jobs: a name, the parts, and a list of procedures |
 | `data/procedures.js`, `data/KEY/procedures.js` | Procedures: reusable blocks of steps |
 | `data/parts.js`, `data/details.js`, and the same in `data/KEY/` | Parts with their 3D nodes and values, and what each one does |
