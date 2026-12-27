@@ -1,11 +1,11 @@
 name: Add a car
-description: Put your car in the garage. Scan it with your phone and start, no need to wait for an answer.
+description: Put your car in the garage. Scan it with your phone and start, or skip this and just send a pull request.
 labels: [enhancement]
 body:
   - type: markdown
     attributes:
       value: |
-        Great, another car! You can start right away, wherever you live. This issue only helps others with the same car find you.
+        Great, another car! You can start right away, wherever you live, and just send a pull request. This issue is optional: it helps others with the same car find you.
 
         1. **Scan it** with your phone: [Scaniverse](https://apps.apple.com/us/app/scaniverse-lidar-3d-scanner/id1541433223) on an iPhone Pro, [KIRI Engine](https://www.kiriengine.app/) on Android and other iPhones, or [another way](https://github.com/iprotsiuk/garage/blob/main/car-src/README.md#2-scan-the-car).
         2. **Give your coding agent** the prompt from [car-src/README.md](https://github.com/iprotsiuk/garage/blob/main/car-src/README.md). It builds the 3D model and leads you through the rest.
