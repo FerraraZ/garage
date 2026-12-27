@@ -1,2 +1,0 @@
-- center-trim: `dash_shell` with four round openings, 7.2 cm in a 0.3 cm panel, and on its back a seat for the two clips of each vent, 4.05 cm left and right of its middle. The vents look loose in the air until the dashboard is there.
-- job page and views: add `dash` to `files` of the job once that file exists. Then rerun the step pictures: the views were set without a dashboard.

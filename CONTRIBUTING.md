@@ -47,4 +47,4 @@ Use https://lemon-manuals.la/ to look up specs, torques and procedures for your 
 - 3D files of your own car go in `cars/KEY/` as ordinary git files, up to 24 MB each and 40 MB a car. New `.blend` files, and new 3D files for the first car, are in Git LFS, and GitHub is reported to refuse those from a fork (not tested here). For a change to one of them, open an issue instead.
 - No photos, scans, license plates, VINs, names, addresses or keys. Git keeps them forever.
 
-Found a security problem? Don't open an issue for it. Use "Report a vulnerability" on the Security tab if it is there, or ask the owner in an issue, without details, for a private way.
+Found a security problem? Don't open an issue for it, see `SECURITY.md`.

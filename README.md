@@ -105,7 +105,7 @@ Plain JavaScript and [three.js](https://threejs.org), with no framework. Jobs, p
 | `car-src/` | Guide and tools for adding a car, and the scripts that build each car's 3D files |
 | `data/`, `model/`, `model-src/` | The same for the Miata, which was here first: jobs and parts, 3D files, Blender sources |
 | `next-tools/`, `update.py`, `checks/` | Tests and tools |
-| `incoming/` | Older notes and scripts |
+| `docs/` | Rules for jobs, checks and 3D parts |
 
 What changed in each version: [VERSIONS.md](VERSIONS.md).
 

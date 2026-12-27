@@ -18,11 +18,3 @@ model-src/built/
 *.heic
 *.jpg
 *.jpeg
-/incoming/**/*.png
-
-# work in progress: scripts and notes only, models go to model-src/ once merged
-/incoming/**/*.blend
-/incoming/**/*.glb
-/incoming/**/*.glb.txt
-/incoming/**/*.tgz
-/incoming/**/*.xz

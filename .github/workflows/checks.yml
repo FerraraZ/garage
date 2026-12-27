@@ -4,9 +4,9 @@ name: Checks
 on:
   push:
     branches: [main]
-    paths-ignore: ['**.md', 'incoming/**']
+    paths-ignore: ['**.md']
   pull_request:
-    paths-ignore: ['**.md', 'incoming/**']
+    paths-ignore: ['**.md']
 permissions:
   contents: read
 concurrency:

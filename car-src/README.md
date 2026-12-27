@@ -94,7 +94,7 @@ Look up the job in the manual for your exact car, for example on https://lemon-m
 - One action per step. Every tightening step has a `Torque` in both units, or `No value given. Snug, by hand`.
 - A `?` after a tool, and `'check'` as the third entry of a spec, mean that it isn't confirmed on a real car.
 - A job under the car says how to lift this car and where the stands go. Take the points from its manual. No source for them, no job.
-- Safety texts go in `safety.js`, tools in `tools.js`. All fields: `incoming/AREAS.md`, section 5. For a job that has to find the cause first: `incoming/CHECKS.md`.
+- Safety texts go in `safety.js`, tools in `tools.js`. All fields: `docs/jobs.md`. For a job that has to find the cause first: `docs/checks.md`.
 - A step without a `view` is shown from its area's camera. To set your own, write `view: { from: [x, y, z], at: [x, y, z] }`.
 
 ## 8. Check and send

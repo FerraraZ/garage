@@ -1,8 +1,0 @@
-{
- "bleed_hose_front.bleeder": {"a": "front_bleeder", "b": "bleed_hose_front", "type": "nipple", "at": [62.6544, 28.9393, -39.3155], "dir": [-0.284, -0.2818, 0.9165], "size": 0.5, "src": "manual 5293", "by": "itself"},
- "bleed_wrench_front.bleeder": {"a": "front_bleeder", "b": "bleed_wrench_front", "type": "bore", "at": [62.8928, 29.1759, -40.0849], "dir": [-0.284, -0.2818, 0.9165], "size": 0.8, "src": "estimate", "by": "itself"},
- "bleed_bottle_front.hose": {"a": "bleed_hose_front", "b": "bleed_bottle_front", "type": "plug", "at": [55.0, 43.427, -59.101], "dir": [0.0, 0.0, 1.0], "size": 0.8, "src": "manual 5293", "by": "itself"},
- "bleed_hose_rear.bleeder": {"a": "rear_bleeder", "b": "bleed_hose_rear", "type": "nipple", "at": [64.0804, 235.5461, -40.2379], "dir": [-0.241, 0.216, 0.9462], "size": 0.5, "src": "manual 5293", "by": "itself"},
- "bleed_wrench_rear.bleeder": {"a": "rear_bleeder", "b": "bleed_wrench_rear", "type": "bore", "at": [64.3915, 235.2672, -41.4592], "dir": [-0.241, 0.216, 0.9462], "size": 0.866, "src": "estimate", "by": "itself"},
- "bleed_bottle_rear.hose": {"a": "bleed_hose_rear", "b": "bleed_bottle_rear", "type": "plug", "at": [55.1, 227.806, -59.097], "dir": [0.0, 0.0, 1.0], "size": 0.8, "src": "manual 5293", "by": "itself"}
-}
