@@ -252,7 +252,7 @@ def check_files():
 
 
 def tools():
-    if not os.path.isdir(f'{ROOT}/scripts/node_modules'):
+    if not os.path.isdir(f'{ROOT}/scripts/node_modules/eslint'):              # clones from before it was there get it too
         run('npm', 'install', '--no-audit', '--no-fund', '--no-package-lock', cwd=f'{ROOT}/scripts')
 
 
@@ -330,10 +330,22 @@ def check_cars():
     return bad, []
 
 
+def check_tidy():
+    """Every file in its place, and no faults in the code. A few seconds."""
+    bad = []
+    for cmd in (['node', 'scripts/check-layout.mjs'], ['node', 'scripts/node_modules/eslint/bin/eslint.js', '-c', 'scripts/eslint.config.mjs', 'js', 'data', 'cars', 'scripts']):
+        r = run(*cmd, ok=True)
+        if r.returncode:
+            wrong = [l for l in r.stdout.split('\n') if l.startswith('WRONG')]
+            bad += wrong or [r.stdout.strip()[-1500:]]
+    return bad
+
+
 def check_app():
-    """Data and every page of the cars that need it. -> (errors, notes)"""
+    """Tidiness, and the data and every page of the cars that need it. -> (errors, notes)"""
     tools()
     bad, notes = check_cars()
+    bad += check_tidy()
     if bad:
         return bad, notes
     n, which = page_parts(), cars_to_check()
@@ -438,9 +450,9 @@ def github(path):
     return json.loads(r.stdout)
 
 
-def checked(sha):
+def checked(sha, name='app'):
     """GitHub's check of a commit: 'success', 'failure', ..., 'running', or None if there was none."""
-    runs = [c for c in github(f'commits/{sha}/check-runs')['check_runs'] if c['name'] == 'app']
+    runs = [c for c in github(f'commits/{sha}/check-runs')['check_runs'] if c['name'] == name]
     return runs and (max(runs, key=lambda c: c['id'])['conclusion'] or 'running') or None
 
 
@@ -465,13 +477,15 @@ def approve(number, read, reader):
             stop(f'the branch is at {head[:7]} now, you read {read[:7]}. Read what is new: git diff {read[:7]} {head[:7]}')
         if source != REPO and not owner_approved(number, head):       # merging runs scripts of the branch, so this comes before all of that
             stop(f'pull request {number} comes from outside. {OWNER} has to approve {head[:7]} on GitHub first')
-        c = checked(head)
-        if c != 'running':
+        c, tidy = checked(head), checked(head, 'layout')             # `layout` runs for texts too
+        if 'running' not in (c, tidy):
             break
         if time.time() > end:
             stop('GitHub is still checking. Run it again in a few minutes')
         print("waiting for GitHub's check", flush=True)
         time.sleep(20)
+    if tidy not in (None, 'success'):                              # None: pushed before that check was there
+        stop(f"GitHub's layout check of {head[:7]}: {tidy}. It has to pass first")
     top = f'{ROOT}/.git/merging'
     for _ in range(3):
         git('fetch', '-q', 'origin', 'main', f'refs/pull/{number}/head')

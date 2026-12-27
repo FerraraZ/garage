@@ -40,3 +40,6 @@ jobs:
           path: .git/lfs/objects
           key: models-${{ steps.models.outputs.key }}
       - run: ./update.py ci
+      - run: node scripts/test-cars.mjs                  # a new car made with the guide's commands works
+        env:
+          APP: ${{ github.workspace }}

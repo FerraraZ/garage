@@ -104,7 +104,7 @@ const see = {
 const each = ['Do it', 'On both sides'], hand = [], sheet = ['Sheet in the box', 'If its torque differs, use that one'];
 const soft = ['softTop', 'softTopWindow'], arch = ['rearWheelhouse', 'rearWheelhouseR'], pillars = ['rearPillar', 'rearPillarR'], seatFaint = seatIds([...seat, ...seatBase]), wells = ['softTopWell', 'softTopWellR', 'quarterTrimCover', 'quarterTrim'];
 const rear = p => brakes[p].steps.filter(s => s.part.endsWith('Rear')); // the wheel steps of the brake fluid job, rear wheels only
-const up = [[0, 0.3, 0], [0, 2.2, 0]], inboard = [[-0.3, 0, 0], [-1.8, 0.6, 0.4]], trimOut = [[-0.3, 0, 0], [-0.8, 2.0, -0.8]], weltOut = [[-0.2, 0.1, 0], [-0.4, 1.8, 0]], forward = [[0, 0, 0.3], [0, 0, 1.6]], outboard = [[0.2, -0.3, 0], [2.2, -1.2, 0]];
+const up = [[0, 0.3, 0], [0, 2.2, 0]], trimOut = [[-0.3, 0, 0], [-0.8, 2.0, -0.8]], weltOut = [[-0.2, 0.1, 0], [-0.4, 1.8, 0]], forward = [[0, 0, 0.3], [0, 0, 1.6]], outboard = [[0.2, -0.3, 0], [2.2, -1.2, 0]];
 
 const procedures = {
   barStart: {

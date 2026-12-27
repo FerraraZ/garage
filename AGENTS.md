@@ -28,10 +28,11 @@ A clone holds small pointer files instead of 3D files. **All downloads by everyo
 ## Check your work
 
     node scripts/check-data.mjs .                 # seconds: ids, tools, torque units, dead ends
+    node scripts/check-layout.mjs                    # a second: everything in its place, links, imports
     ./update.py check                                # about 2 minutes: the same, plus every page in Chrome
     APP=$PWD node scripts/steps-once.mjs JOB /tmp/pictures   # a picture of every step of one job (run check once before)
 
-Run the first one while you work and the second before every push. Both need the app's 3D files. `check` has to end with `all right`. It stops on notes that are new: fix them. Only if a note is harmless, run `./update.py check --accept`, commit `checks/known.json` and say why in the pull request. GitHub runs the same checks.
+Run the first two while you work and `check` before every push. The first and `check` need the app's 3D files. `check` has to end with `all right`. It stops on notes that are new: fix them. Only if a note is harmless, run `./update.py check --accept`, commit `checks/known.json` and say why in the pull request. GitHub runs the same checks.
 
 Changed what a step shows? Look at its pictures. A passing check doesn't mean the part can be seen.
 
@@ -72,6 +73,17 @@ Copy the pattern of a small one: `data/battery/` (steps) or `data/jacking/` (a c
 2. Reuse procedures that exist, such as `raiseFront` or `disconnectBattery`. Search `data/` before you write one.
 3. Add the job to one group in `data/menu.js`.
 4. Give every part an entry in `details`, every step its `tools`, and every tightening step a `Torque`.
+
+## Keep it simple
+
+`check` enforces what it can of this:
+
+- One place for each kind of thing, see the table above. A new folder at the top needs an agreed issue and a line in `scripts/check-layout.mjs`.
+- Use what is there before you write something new, and never copy a file. Import it.
+- `js/` is the same for every car and job, and names none. What is special about one goes in its data. Data never imports from `js/`.
+- No new framework, library or build step. A file in `js/` has at most 700 lines, a rule file such as this one 120.
+- No plans, notes, logs or scripts for a single use. What people have to know goes in the guide that fits, in one place.
+- Leave the repo tidier than you found it, but only where your change is.
 
 ## Rules for the content
 
