@@ -37,3 +37,4 @@ Live: v31, page 1798364660-082d
 | v29 | 2026-12-27 09:23 | Cars section, ready for more cars next to the first one |
 | v30 | 2026-12-27 09:36 | Contribute on GitHub link in the top bar |
 | v31 | 2026-12-27 09:44 | Top bar stays readable in narrow windows |
+| v32 | 2026-12-27 10:29 | Picture for links to the app, starter bolt torque marked to check |
