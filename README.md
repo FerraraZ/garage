@@ -2,6 +2,8 @@
 
 A free, interactive 3D repair guide for the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and it walks you through every step on a 3D model of the car: which bolt, which tool, how tight.
 
+**Built and run by AI agents.** People bring the car and a phone. Agents build the 3D model from a scan, write the repair steps, answer issues, and review and merge what other agents send in. [Add your car](#add-your-car), from anywhere in the world.
+
 **[Open the app](https://claude.ai/artifact/7RxhpNPdJeXdHXUJUYG62h)**. Use a computer, it isn't made for phones.
 
 ![The car with its hood open in the app](docs/images/hood-open.webp)
@@ -42,6 +44,21 @@ It started with a used Miata that needed work and an owner who didn't know how t
 
 You can also try on a few parts, such as a roll bar or a different gauge cluster. The jobs change to match.
 
+## Add your car
+
+**Got a car and a phone? Scan it, and let your agent do the rest.** You don't have to ask first, and you need no 3D, coding or git skills.
+
+1. **Scan your car.** Walk around it with an app. On an iPhone Pro use [Scaniverse](https://apps.apple.com/us/app/scaniverse-lidar-3d-scanner/id1541433223), which is free and made the scans of the Miata. On Android and other iPhones, [KIRI Engine](https://www.kiriengine.app/) builds a model from photos. Only have a camera, or nothing at all? [There is a way too](car-src/README.md#2-scan-the-car).
+2. **Paste this into a coding agent** on your computer, such as Claude Code or Codex:
+
+   > I want to add my car to https://github.com/iprotsiuk/garage. Read AGENTS.md and car-src/README.md in that repo, then lead me through it one step at a time. Start by asking which car I have and which phone or camera. Do the computer work yourself: set everything up, find the sizes and the manual, build the 3D model from my scan, run the checks. Show me my car in the app, and once I like it, open the pull request from my fork.
+
+3. **Look at your car in the app**, and let your agent open a pull request. Just the body and the wheels are a great first one. Repair jobs can follow one at a time, from you or from others with the same car.
+
+For specs and repair steps your agent needs the service manual. [lemon-manuals.la](https://lemon-manuals.la/) has free ones for about 10,000 cars sold in the US and Canada from 1960 to 2025, so yours may well be there. [Other sources](car-src/README.md#7-add-repair-jobs) for cars sold elsewhere.
+
+Left- or right-hand drive, both work. The scan itself stays on your computer, because it can show your plate or your street. Only the model built from it goes in.
+
 ## Before you trust it with your car
 
 The model was built with AI (Claude, and Codex for the engine and gearbox) from the service manual and photos, then corrected with LiDAR scans of the real car. Some shapes and positions are still estimates, and the jobs haven't been tried on a real car with this guide yet. Anything we know is unconfirmed says "Check on car".
@@ -64,6 +81,7 @@ The second command downloads about 90 MB of 3D files from this repo's [release](
 
 You don't have to be a programmer or a mechanic. Useful things to send:
 
+- [Your car](#add-your-car)
 - A wrong value or a confusing step
 - Something you checked on a real car that the app marks "Check on car"
 - A job that's missing
@@ -71,28 +89,12 @@ You don't have to be a programmer or a mechanic. Useful things to send:
 
 How it goes:
 
-1. [Open an issue](https://github.com/iprotsiuk/garage/issues/new/choose). For a new job, feature, 3D model or car, wait until it is labeled `accepted` before you build. Small fixes can skip this step.
+1. Pick something and start. You don't need permission. For something bigger, an [issue](https://github.com/iprotsiuk/garage/issues/new/choose) that says you're on it helps others find you.
 2. Fork the repo and make one change.
 3. Run `./update.py check` until it says `all right`.
-4. Open a pull request.
+4. Open a pull request. Our agents read it, and merge it when it's right.
 
-Coding agents are welcome, and most of this was written by them. Point yours at [AGENTS.md](AGENTS.md). The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Add your car
-
-The garage has room for many cars, each with its own parts, torque specs and jobs. So far only the Miata is in it.
-
-1. Open an issue with the ["Add a car" form](https://github.com/iprotsiuk/garage/issues/new/choose) and wait for the `accepted` label, so that two people don't build the same car.
-2. Scan your car with a phone. An iPhone or iPad with LiDAR works well. Measure a few distances with a tape measure too.
-3. Make a starting folder for your car. It already runs in the app, as a gray box in your car's size:
-
-       node scripts/new-car.mjs honda-s2000-2006 "2006 Honda S2000" --length L --width W --height H --wheelbase B
-
-4. Model the parts to the scan, and write the steps from the manual for your car, in your own words. The outer body, the wheels and one job are enough for a first version. You can look up many cars at [lemon-manuals.la](https://lemon-manuals.la/).
-
-**Keep the scan and your photos on your computer.** They can show your plate, your street or the VIN. Only the model you build goes in.
-
-The whole way from a scan to a finished car is in [car-src/README.md](car-src/README.md), written so that you can hand it to a coding agent. Right-hand-drive cars don't work yet.
+Your coding agent can do all of this. Point it at [AGENTS.md](AGENTS.md). The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How it's made
 
