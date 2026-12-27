@@ -9,6 +9,8 @@ on:
     types: [closed]
     branches: [main]
     paths: ['**.blend', '**.glb.txt', '**.xz', .github/workflows/3d-files.yml]
+  schedule:
+    - cron: '23 11 * * 1'                                 # once a week, for anything the others missed
   workflow_dispatch:
 permissions:
   contents: write
