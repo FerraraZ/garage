@@ -45,5 +45,5 @@ Adding a file that someone sent in: open their `.blend` with scripts off (`blend
 ## Rules for the release
 
 - Never delete or replace a file in it, and leave "immutable releases" off in the repo's settings: older versions of the app need the old files, and new ones have to be added.
-- Is a file missing? Run the workflow "3D files" by hand on GitHub. It adds what isn't there and compares all checksums.
+- Is a file missing? The workflow "3D files" also runs once a week, and by hand on GitHub. It adds what isn't there and compares all checksums.
 - A release takes 1,000 files. `./update.py release` stops before that.
