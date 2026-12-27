@@ -1,7 +1,10 @@
 ## What changes for someone using the app
 
 ## Issue
-<!-- A new job, feature, 3D model or car needs one with the label "accepted": #123 -->
+<!-- #123, or "none" -->
+
+## What you decided yourself
+<!-- Open questions, and the way you chose. Write "nothing" if there were none. -->
 
 ## Where the values come from
 <!-- Torques, part numbers, sizes, fluids: name the source of each. Write "none" if there are none. -->
