@@ -1,6 +1,6 @@
 # Guide for agents
 
-An interactive 3D model of a 2005 Mazdaspeed MX-5 with step-by-step repair jobs. Plain JavaScript modules in the browser: no build step, no framework. People follow these steps with their hands in a real car, so a wrong torque or a skipped safety note can hurt someone.
+Interactive 3D cars with step-by-step repair jobs. The first is a 2005 Mazdaspeed MX-5. Plain JavaScript modules in the browser: no build step, no framework. People follow these steps with their hands in a real car, so a wrong torque or a skipped safety note can hurt someone.
 
 **Working for the owner, iprotsiuk, with write access?** Read `MAINTAINING.md` too. Its branch, review and publishing rules apply to you.
 **Everyone else:** work from a fork, as described here. Rules for what may be sent: `CONTRIBUTING.md`.
@@ -39,6 +39,7 @@ Changed what a step shows? Look at its pictures. A passing check doesn't mean th
 
 | Path | What |
 |---|---|
+| `cars/KEY/`, `car-src/KEY/` | Every car but the first: what the app loads, and the scripts that build its 3D files. `cars/index.js` lists them |
 | `data/jobs.js`, `data/KEY/jobs.js` | Jobs: a name, the parts, and a list of procedures |
 | `data/procedures.js`, `data/KEY/procedures.js` | Procedures: reusable blocks of steps |
 | `data/parts.js`, `data/details.js`, and the same in `data/KEY/` | Parts with their 3D nodes and values, and what each one does |
@@ -56,6 +57,12 @@ Read the one that fits before you start:
 - Any job, part, view, tool or mod: `incoming/AREAS.md`, section 5. Its names of threads and its delivery steps are history: work directly in `data/`.
 - A job that starts with finding the cause: `incoming/CHECKS.md`
 - 3D models and how parts join: `model-src/README.md` and `incoming/connections/RULES.md`
+
+## Add a car
+
+Follow `car-src/README.md`, from the 3D scan to the first job. You don't need the first car's 3D files for it: `./update.py check` looks only at the cars you changed.
+
+The paths below are those of the first car, in `data/`, `model/` and `model-src/`. Another car has the same data files in `cars/KEY/data/`.
 
 ## Add a job
 

@@ -31,9 +31,9 @@ Be kind and stay on the subject. The owner removes what isn't.
 
 ## Adding your car
 
-This is meant to become a garage of many cars, each built from a 3D scan by someone who has that car. So far it holds one, a 2005 Mazdaspeed MX-5, and the room for more is being built now. The guide from a scan to a finished car will be `car-src/README.md`. Until it is there, a pull request with another car can't go in.
+The garage holds many cars, each built from a 3D scan by someone who has that car, with its own parts, specs and repair jobs. Tell us about yours with the "Add a car" form first: one issue per car, so that two people don't build the same one.
 
-You can start today: tell us about yours with the "Add a car" form, scan it, and look up its values. Keep the scan itself out of the repo. It can show your plate, your street or the VIN, so only the model you build from it goes in. One issue per car, so that two people don't build the same one.
+`car-src/README.md` leads you and your agent from the scan to a finished car with its first job. Keep the scan itself out of the repo. It can show your plate, your street or the VIN, so only the model you build from it goes in.
 
 ## Details on your car
 
@@ -44,6 +44,7 @@ Use https://lemon-manuals.la/ to look up specs, torques and procedures for your 
 - Only what you made yourself or may pass on under the MIT license in `LICENSE`. By opening a pull request you agree that it is published under that license.
 - No pages, drawings or copied sentences from service manuals. Values such as torques are fine: write the step in your own words and name the source in the pull request.
 - No 3D models, textures or fonts from elsewhere, unless their license allows it. Name the license and add it to `THIRD-PARTY.md`.
+- 3D files of your own car go in `cars/KEY/` as ordinary git files, up to 24 MB each and 40 MB a car. New `.blend` files, and new 3D files for the first car, are in Git LFS, and GitHub is reported to refuse those from a fork (not tested here). For a change to one of them, open an issue instead.
 - No photos, scans, license plates, VINs, names, addresses or keys. Git keeps them forever.
 
 Found a security problem? Don't open an issue for it. Use "Report a vulnerability" on the Security tab if it is there, or ask the owner in an issue, without details, for a private way.

@@ -3,8 +3,7 @@ import { OrbitControls } from '../lib/OrbitControls.js';
 import { MeshBVH, acceleratedRaycast } from '../lib/three-mesh-bvh.module.js';
 import * as F from './fade.js';
 import * as places from './places.js';
-import { bodyPanels } from '../data/sets.js';
-import { hood, together, isWiring } from '../data/groups.js';
+import { bodyPanels, hood, together, isWiring } from './car.js';
 
 const V = a => new THREE.Vector3(...a);
 const ease = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;

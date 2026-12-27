@@ -12,8 +12,8 @@ body:
   - type: textarea
     id: same
     attributes:
-      label: What it shares with the 2005 Mazdaspeed MX-5
-      description: For example the same body with another engine, or nothing.
+      label: What it shares with a car that is already in the garage
+      description: For example the same body with another engine, or nothing. Say if it is right-hand drive, the app can't show that yet.
     validations:
       required: true
   - type: textarea

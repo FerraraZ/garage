@@ -33,6 +33,8 @@ A branch that changes a 3D source brings the exported file along, so that main c
 | Its 3D model for the app | `model/KEY.glb.txt`, listed in `data/areas.js` |
 | Its sources and joints | `model-src/jobs/KEY/` |
 
+Other cars are in `cars/KEY/` and `car-src/KEY/`, see `car-src/README.md`. Their 3D files are ordinary git files, not Git LFS: GitHub takes no LFS files from forks.
+
 Rules for the content: `incoming/AREAS.md`, `incoming/CHECKS.md`, `incoming/connections/RULES.md`.
 
 Never edit these by hand: `data/joins.js` (approving rebuilds it; in a conflict take main's side) and `VERSIONS.md` (publishing writes it). `checks/known.json` holds the known notes: `./update.py check --accept` adds yours, commit it with your change.
