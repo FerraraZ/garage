@@ -18,7 +18,6 @@ import windows from './windows/procedures.js';
 // Step fields: part (what lights up), with (parts that move along), do, specs, stuck, view, seeThrough, motion.
 // `removes` and `fits` on a step tell the 3D view what is on the car from then on.
 
-const frontJack = { from: [3.4, -11.5, 8.4], at: [0, -5.6, 0.4] };
 const fillView = { from: [4.7, -7.9, -5.6], at: [0.8, -4.8, -6.2] };
 const drainView = { from: [4.1, -7.7, -5.2], at: [0.7, -5.1, -6.6] };
 const clear = ['catalyticConverter', 'oxygenSensorFront', 'oxygenSensorRear', ...crossmemberSet, ...bodyPanels];

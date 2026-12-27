@@ -6,7 +6,7 @@ const W=ms=>new Promise(r=>setTimeout(r,ms)),K=async k=>{await g.keyboard.press(
 await g.evaluate(()=>garage.debug.stop());await g.waitForFunction("garage.hasNode('wire_amp')&&garage.ready()",{timeout:60000});await new Promise(r=>setTimeout(r,500));await g.evaluate(()=>garage.debug.stop());
 // draw by hand: the page's own loop is far too slow without a graphics card
 const D=()=>g.evaluate(()=>{garage.debug.set(2.6)});await W(500);await D();
-let xy=await g.evaluate(()=>{const {camera,cloudsOf,nodes,at}=garage.debug,c=garage.debug.renderer.domElement;const r=c.getBoundingClientRect();const v=garage.debug.middle.valveCover.clone().project(camera);return[r.left+(v.x+1)/2*r.width,r.top+(1-v.y)/2*r.height]});
+let xy=await g.evaluate(()=>{const {camera}=garage.debug,c=garage.debug.renderer.domElement;const r=c.getBoundingClientRect();const v=garage.debug.middle.valveCover.clone().project(camera);return[r.left+(v.x+1)/2*r.width,r.top+(1-v.y)/2*r.height]});
 const t0=await g.evaluate(()=>{const c=garage.debug.renderer.domElement,t=performance.now();for(let i=0;i<10;i++)garage.debug.at(c.clientWidth*(.3+i*.04),c.clientHeight*.55);return (performance.now()-t)/10});console.log('one look under the pointer',t0.toFixed(1),'ms');
 await g.mouse.move(...xy);await W(600);let s=await st();ok('hover shows the name',!!s.tip,s.tip);
 const c0=s.cam;await g.mouse.click(...xy);await W(300);await D();s=await st();ok('click opens details',s.det&&s.part,s.part);ok('view stays put',same(c0,s.cam));
@@ -19,7 +19,7 @@ if(far){await g.mouse.click(...far);await W(300);await D();const q=await g.evalu
 await g.mouse.move(700,400);await g.mouse.wheel({deltaY:-300});await W(100);await D();s=await st();ok('wheel zooms',!same(c0,s.cam));await K('r');await D();
 let a=(await st()).cam;await g.mouse.move(700,400);await g.mouse.down({button:'middle'});await g.mouse.move(800,450,{steps:4});await g.mouse.up({button:'middle'});await D();s=await st();ok('middle-drag moves',!same(a,s.cam)&&!s.det);await K('r');await D();
 await g.mouse.click(...xy,{count:2});await W(300);await D();s=await st();ok('double-click zooms',s.det&&!same(c0,s.cam),s.part);
-await g.evaluate(()=>garage.guide('psBelt',3));await W(200);await D();await g.mouse.click(900,420);await W(200);s=await st();console.log('   in step 4 clicked',s.part,s.count);const had=s.part;
+await g.evaluate(()=>garage.guide('psBelt',3));await W(200);await D();await g.mouse.click(900,420);await W(200);s=await st();console.log('   in step 4 clicked',s.part,s.count);
 ok('step stays while details are open',s.count==='Step 4 of 25'&&await g.evaluate(()=>!!document.getElementById('do')));await K('ArrowRight');s=await st();ok('right arrow: next step, details close',s.count==='Step 5 of 25'&&!s.det);await K('ArrowLeft');s=await st();ok('left arrow',s.count==='Step 4 of 25');
 await K('/');s=await st();ok('/ goes to the search field',await g.evaluate(()=>document.activeElement.id==='search'));await g.keyboard.type('oil');s=await st();ok('typing finds jobs and parts',s.mode==='find'&&await g.evaluate(()=>document.querySelectorAll('#sheet .row').length>0));ok('typing does not press shortcuts',s.body.startsWith('Hide body'));await K('Escape');s=await st();ok('Esc goes back to the step',s.count==='Step 4 of 25');
 await g.evaluate(()=>{garage.check('mirrors')});await W(200);await K('2');s=await st();ok('number key answers',s.count==='Check 2'||s.mode==='job',s.count+s.mode);

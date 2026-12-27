@@ -14,7 +14,7 @@ const doorRegulator = ['door_regulator', 'door_regulator_carrier', 'door_regulat
 // the regulator in front of the door, turned so that the drum faces you
 const doorOut = (parts, extra = [0, 0, 0], home) => ({ parts, pivot: [7.35, -2.196, -12.681], axis: [0, 1, 0], deg: home ? 0 : 180, move: home ? [0, 0, 0] : [-3.2 + extra[0], extra[1], extra[2]] });
 const pullIn = (a = 0.4, b = 1.8) => [[-a, 0, 0], [-b, 0.1, 0]];
-const trimOut = [[-0.05, 0.45, 0], [-2.6, 0.6, 0]], screenOut = [[-0.35, 0, 0], [-2.4, 0.2, 0]];
+const screenOut = [[-0.35, 0, 0], [-2.4, 0.2, 0]];
 const frontGuideOut = [[-0.0, -0.4, 0.1], [-2.6, -1.0, 0.4]], rearGuideOut = [[0.2, -0.3, 0.1], [-2.8, -0.5, 0.5]];
 const switchUp = deg => ({ parts: ['door_window_switch', 'door_window_switch_connector'], pivot: [0, -2.39, -13.9], axis: [1, 0, 0], deg, move: deg ? [0, 0.5, 0] : [0, 0, 0] });
 const switchView = { from: [1.6, 0.71, -16.6], at: [0, -2.39, -13.9] };

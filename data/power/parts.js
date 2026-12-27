@@ -2,7 +2,7 @@ export default {
   // starter
   pwrStarter: { name: 'Starter', file: 'power', nodes: ['pwr_starter'], specs: [['Location', 'Passenger’s side of the engine, below the intake manifold'], ['Held by', '3 bolts']] },
   pwrStarterHousing: { name: 'Starter mount', file: 'power', nodes: ['pwr_starter_housing'] },
-  pwrStarterBolts: { name: 'Starter bolts', file: 'power', nodes: ['pwr_starter_bolts'], specs: [['Bolts', '3'], ['Torque', '32–44 ft-lb (44–60 N·m)']] },
+  pwrStarterBolts: { name: 'Starter bolts', file: 'power', nodes: ['pwr_starter_bolts'], specs: [['Bolts', '3'], ['Torque', '32–44 ft-lb (44–60 N·m)', 'check']] },
   pwrStarterBoltNut: { name: 'Lower starter bolt nut', file: 'power', nodes: ['pwr_starter_bolt_nut'], axis: [0, 0, -1] },
   pwrStarterNut: { name: 'Starter terminal nut', file: 'power', nodes: ['pwr_starter_nut'], axis: [0, 0, 1], specs: [['Terminal', 'B'], ['Torque', '87–104 in-lb (9.9–11.7 N·m)']] },
   pwrStarterBoot: { name: 'Starter cable end', file: 'power', nodes: ['pwr_starter_boot'], specs: [['Cables', '2, on one ring']] },

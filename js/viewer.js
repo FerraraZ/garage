@@ -119,7 +119,6 @@ export async function createViewer(canvas, { paths, parts, areas, files, onFrame
   const shells = () => { const known = {}; shell.clear(); for (const n in nodes) if (owner[n] && (known[owner[n]] ??= onShell(owner[n]))) shell.add(n); }; shells();
   // a job on the body itself keeps it on
   const onBody = () => { const id = step?.part || focus?.id; return !!id && list(id).some(n => shell.has(n)); }, stripped = () => bare && !onBody();
-  const shut = () => !raise.to && !raise.k && [...lid].some(n => nodes[n] && shown(n) && !faint(n));
   const mine = n => !!sel && list(sel.id).includes(n) || !!pre && list(pre.id).includes(n);
   const shown = n => mine(n) || need.has(n) && !away?.has(n) || !away?.has(n) && !gone.has(n) && !(lid.has(n) && lidOff()) && !(stripped() && shell.has(n) && !stay.has(n)) && (away || !spare(n)); // a spare part is not on the car until a step fits it
   // bring every object in line with what is hidden and faint; `now` skips the fade
