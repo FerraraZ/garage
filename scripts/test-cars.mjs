@@ -1,15 +1,15 @@
 // Several cars side by side: a new one from new-car.mjs opens, the choice is kept, and neither car sees what is saved for the other.
-// APP=app node cars.mjs [picture folder]   Works in a copy, about 20 seconds. The first car's 3D files are left out: only its lists are looked at.
+// APP=app node scripts/test-cars.mjs [picture folder]   Works in a copy, about 20 seconds. The first car's 3D files are left out: only its lists are looked at.
 import fs from 'fs';import os from 'os';import path from 'path';import {execFileSync} from 'child_process';
 const A=path.resolve(process.env.APP),pics=process.argv[2],T=fs.mkdtempSync(path.join(os.tmpdir(),'cars-'));
-for(const d of ['index.html','app.css','js','data','cars','lib'])fs.cpSync(`${A}/${d}`,`${T}/${d}`,{recursive:true});fs.mkdirSync(T+'/next-tools');fs.mkdirSync(T+'/model');fs.copyFileSync(A+'/model/paths.json',T+'/model/paths.json');for(const f of ['new-car.mjs','put-model.mjs'])fs.copyFileSync(`${A}/next-tools/${f}`,`${T}/next-tools/${f}`);
-const run=(...a)=>execFileSync('node',a,{cwd:T,encoding:'utf8'});run('next-tools/new-car.mjs','test-car','2000 Test’s Car','--length','400','--width','170','--height','125','--wheelbase','233');
+for(const d of ['index.html','app.css','js','data','cars','lib'])fs.cpSync(`${A}/${d}`,`${T}/${d}`,{recursive:true});fs.mkdirSync(T+'/scripts');fs.mkdirSync(T+'/model');fs.copyFileSync(A+'/model/paths.json',T+'/model/paths.json');for(const f of ['new-car.mjs','put-model.mjs'])fs.copyFileSync(`${A}/scripts/${f}`,`${T}/scripts/${f}`);
+const run=(...a)=>execFileSync('node',a,{cwd:T,encoding:'utf8'});run('scripts/new-car.mjs','test-car','2000 Test’s Car','--length','400','--width','170','--height','125','--wheelbase','233');
 // a part and a job, as a contributor would add them
 const put=(f,s)=>fs.writeFileSync(`${T}/cars/test-car/data/${f}.js`,s);
 put('procedures',"export default { washIt: { name: 'Wash the car', steps: [{ part: 'placeholder', do: 'Rinse the car.', tools: [] }, { part: 'placeholder', do: 'Dry the car.', tools: ['rags'] }] } };");put('jobs',"export default { wash: { name: 'Wash', part: 'placeholder', parts: [], procedures: ['washIt'] } };");put('menu',"export default [['Outside', ['wash']]];");
 put('tools',fs.readFileSync(T+'/cars/test-car/data/tools.js','utf8').replace('use = []',"use = ['rags']"));
 let bad=0;const ok=(what,yes,more='')=>{if(!yes)bad++;console.log(yes?'ok   ':'WRONG',what,yes?'':more)};
-let out='';try{out=execFileSync('node',[A+'/next-tools/check-data.mjs',T+'/cars/test-car'],{encoding:'utf8'})}catch(e){out=e.stdout}
+let out='';try{out=execFileSync('node',[A+'/scripts/check-data.mjs',T+'/cars/test-car'],{encoding:'utf8'})}catch(e){out=e.stdout}
 ok('the only thing wrong with a new car is its gray box',out.split('\n').filter(l=>l.startsWith('WRONG')).length===1&&/placeholder is still/.test(out),out);
 process.env.APP=T;const {start}=await import('./serve.mjs');const {g,end}=await start(1280,720,false,{car:'test-car'});await g.waitForFunction('garage.loaded()',{timeout:60000});
 const brand=()=>g.evaluate(()=>document.getElementById('brand').textContent),W=t=>new Promise(r=>setTimeout(r,t)),key=k=>g.evaluate(k=>localStorage[k]??null,k);

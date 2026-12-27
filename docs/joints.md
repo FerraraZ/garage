@@ -33,6 +33,8 @@ In `spec/anchors.json` for the engine bay, in `jobs/JOB/anchors.json` for everyt
 - A script reads positions from the joints (`import anchors`, then `anchors.at('joint.id')` and `anchors.axis('joint.id')`) and never writes the same number again.
 - Look in `model/base.py` and `model/lib.py` for screws, clamps, hoses and shapes before you make one. Import them, don't copy the file. What a second job needs goes there.
 - What comes off, turns or is adjusted is its own object, down to each fastener. What never does is one object.
+- No cuts in `body`, and nothing may stick through it.
+- Parts that come off before others carry `o['late'] = 1, 2, ...`, the highest first. Otherwise what sits under them is baked black.
 - Textures up to 2048 px, up to 8 MB and about 700,000 triangles a file.
 
 ## Change a part

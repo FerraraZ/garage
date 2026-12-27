@@ -1,4 +1,4 @@
-// What is on the car: the list, the 3D view, steps that follow the fitted part, and resets that leave it alone. APP=app node fitted.mjs
+// What is on the car: the list, the 3D view, steps that follow the fitted part, and resets that leave it alone. APP=app node scripts/test-fitted.mjs
 import {start} from './serve.mjs';
 const {g,end}=await start(1280,720,false);let bad=0;const ok=(n,v,x='')=>{if(!v)bad++;console.log(v?'ok  ':'FAIL',n,x)};
 await g.evaluate(()=>garage.debug.stop());await g.waitForFunction("garage.hasNode('wire_amp')&&garage.ready()",{timeout:290000});await g.evaluate(()=>garage.debug.stop());

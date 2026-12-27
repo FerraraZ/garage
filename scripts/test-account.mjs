@@ -1,4 +1,4 @@
-// Saving to the account: two browsers that take turns, a cleared browser, an account that doesn't answer. APP=app node account.mjs
+// Saving to the account: two browsers that take turns, a cleared browser, an account that doesn't answer. APP=app node scripts/test-account.mjs
 // The page's database is played by a small stand-in here
 import {start} from './serve.mjs';const {files}=await import((await import('path')).resolve(process.env.APP)+'/data/areas.js');
 let bad=0;const ok=(n,v,x='')=>{if(!v)bad++;console.log(v?'ok  ':'FAIL',n,x)},W=ms=>new Promise(r=>setTimeout(r,ms));

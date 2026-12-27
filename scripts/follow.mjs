@@ -1,5 +1,5 @@
 // Stamps every step, job, cause and part label with the place of its part, so that views, labels and turning points move with the part.
-//   node follow.mjs APP [BASE] [--dry]      needs: npm i acorn acorn-walk
+//   node follow.mjs APP [BASE] [--dry]
 // APP   the app folder to write to.  BASE  the last app folder whose views fitted its parts.
 // What is the same in both is measured in BASE, so it follows the parts to where they are in APP. What was changed or added in APP is measured in APP.
 // What already has a `was` is left alone. After changing a view by hand, delete the `was` beside it and run this again.

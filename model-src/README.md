@@ -20,4 +20,5 @@ One set of parts, one coordinate system (cm: x driver's side, y rearward, z up).
 - Change a finished mesh: `model/part.py`.
 - `built/` holds the result of the last build. Copy its files to `work/` and you can check or add parts without building first.
 - Some older scripts in `body/` and `jobs/` read from `/mnt/project-files/`, a private folder. They show how a part was made but don't run for others. The finished `.blend` beside them is the source; don't copy this into new scripts.
+- READMEs in `jobs/` were written when a part was built. Their merge steps are done, and folders they name, such as `incoming/` and `next-tools/`, are gone.
 - Hidden sets in check.py need the app: run in `model-src/`, or set `APP=folder`.

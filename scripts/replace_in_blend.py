@@ -1,4 +1,4 @@
-"""Puts finished objects into a big .blend: same name = replaced, new name = added.   python3 next-tools/replace_in_blend.py BIG.blend NEW.blend [NEW2.blend ...]
+"""Puts finished objects into a big .blend: same name = replaced, new name = added.   python3 scripts/replace_in_blend.py BIG.blend NEW.blend [NEW2.blend ...]
 Shared materials stay one copy, and a replaced object keeps its custom properties (bake order and so on)."""
 import bpy,os,re,sys
 base=lambda n:re.sub(r'\.\d{3}$','',n)

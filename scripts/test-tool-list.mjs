@@ -1,4 +1,4 @@
-// The tool list of a job, with a real mouse and keyboard: APP=app node tool-list.mjs OUT
+// The tool list of a job, with a real mouse and keyboard: APP=app node scripts/test-tool-list.mjs OUT
 import fs from 'fs';import {start} from './serve.mjs';
 const out=process.argv[2];fs.mkdirSync(out,{recursive:true});const {g,end}=await start(1440,820,process.env.DARK==='1',{dpr:+process.env.DPR||1});let bad=0;
 const ok=(n,v,x='')=>{if(!v)bad++;console.log(v?'ok  ':'FAIL',n,x)},W=ms=>new Promise(r=>setTimeout(r,ms));

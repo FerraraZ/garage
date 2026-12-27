@@ -1,4 +1,4 @@
-// unique steps and checks of a job into OUT: node uniq.mjs JOB OUT [side]
+// unique steps and checks of a job into OUT: APP=app node scripts/steps-once.mjs JOB OUT [side]
 import fs from 'fs';import {start} from './serve.mjs';
 const [job,out,side='driver']=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});const {g,end}=await start(1280,720,false);
 await g.waitForFunction("garage.hasNode('door_shell_r')&&garage.hasNode('roof_fabric')&&garage.hasNode('lock_trunk_lid')&&garage.hasNode('front_bumper_cover')&&garage.ready()",{timeout:90000}).catch(()=>console.log('files not all in'));
