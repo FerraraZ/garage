@@ -34,3 +34,4 @@ Live: v28, page 1798348804-d67a
 | v26 | 2026-12-27 04:33 | Wiring shows every wire of the car, with the rest see-through |
 | v27 | 2026-12-27 04:41 | Wiring also shows the clutch switch cable, the trunk relay plug and the cable ends |
 | v28 | 2026-12-27 05:19 | Roll bar at the height measured on the car |
+| v29 | 2026-12-27 09:23 | Cars section, ready for more cars next to the first one |
