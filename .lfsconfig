@@ -1,3 +1,3 @@
-# Do not download 3D files on clone, pull or checkout: 10 GB a month is all there is.
+# Do not download 3D files on clone, pull or checkout: ./update.py models gets them from the release (docs/3d-files.md)
 [lfs]
 	fetchexclude = *

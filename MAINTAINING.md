@@ -11,13 +11,13 @@ One branch per job, one commit per finished change, and a pull request when it i
 
 Name the branch `job/`, `fix/` or `tool/` and what it is about. One thread per branch.
 
-**3D files are not downloaded.** Git LFS holds `.blend`, `.glb.txt` and `.xz` files, and all downloads together may be 10 GB a month. A clone has small pointers in their place. Get only what you need:
+**3D files are not downloaded.** A clone has small pointers in their place. Get only what you need:
 
     ./update.py models                                      # what the app loads, to run or check it
     ./update.py models model-src/jobs/pedals                # sources of one job
     ./update.py models model-src                            # all sources, for the model checks
 
-The command copies from the shared project folder first and downloads only what isn't there. Never run `git lfs pull` for everything, and leave `.lfsconfig` as it is.
+The command copies from the shared project folder first and downloads the rest from the release `3d-files`. Where the files are, how a new one gets there, and what to do with one from outside: `docs/3d-files.md`. Never run `git lfs pull`, and leave `.lfsconfig` as it is.
 
 ## 2. Model files have one owner at a time
 

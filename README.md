@@ -50,7 +50,7 @@ Compare torques and safety steps with the service manual for your car. If you fi
 
 ## Run it yourself
 
-You need git with Git LFS, Python 3.11 or newer and a browser.
+You need git with Git LFS, Python 3.11 or newer, curl and a browser.
 
     git clone --filter=blob:none https://github.com/iprotsiuk/garage && cd garage
     ./update.py models
@@ -58,7 +58,7 @@ You need git with Git LFS, Python 3.11 or newer and a browser.
 
 Then open http://localhost:8000. There is nothing to build.
 
-The second command downloads about 90 MB of 3D files. **Please run it only once and keep your copy.** Everyone shares 10 GB of downloads a month, and when that runs out nobody gets the 3D files until the next month.
+The second command downloads about 90 MB of 3D files from this repo's [release](https://github.com/iprotsiuk/garage/releases/tag/3d-files). How they are stored, and how to send in a new or changed one: [docs/3d-files.md](docs/3d-files.md).
 
 ## Help out
 

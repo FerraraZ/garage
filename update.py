@@ -6,6 +6,7 @@
   ./update.py publish "What changed" --page ID    main becomes the next version: print what to publish. Checks only what GitHub hasn't
   ./update.py save "What changed"                 build and check the changes in this clone, save them on main as the next version, print what to publish
   ./update.py models [path ...]                   get the real 3D files for these paths (without paths: what the app loads, model/)
+  ./update.py release                             on GitHub, after each merge: copy new 3D files from Git LFS to the release that everyone downloads from
   ./update.py busy                                model files that open branches are changing
   ./update.py back v3                             print what to publish to get v3 back on the app page
   ./update.py live v3 --page ID                   after publishing: note in VERSIONS.md that v3 is on the app page, and the version id it got there
@@ -25,6 +26,8 @@ REPO, OWNER = 'iprotsiuk/garage', 'iprotsiuk'
 KNOWN = os.path.join(ROOT, 'checks', 'known.json')
 SHARED = os.environ.get('GARAGE_SHARED', '/mnt/project-files/garage-app')             # a folder with the same files, to save downloads
 LFS = ('.blend', '.glb.txt', '.xz')                                                  # as in .gitattributes
+RELEASE = '3d-files'                                                                 # the GitHub release with a copy of each 3D file, named by its checksum
+FILES = f'https://github.com/{REPO}/releases/download/{RELEASE}/'
 MB = 1024 * 1024
 CAR_FILE, CAR_ALL = 24, 40                                                           # MB, the 3D files of a car in cars/: one, and all together. They stay in the history of every clone
 TRAILERS = [l for l in os.environ.get('GARAGE_TRAILERS', '').split('|') if l]        # lines for the end of each commit message
@@ -101,13 +104,15 @@ def push(app=True):
     git('push', '-q', 'origin', 'main')
 
 
-# ---- 3D files. Git LFS keeps them, a clone has only small pointers to them, and each download counts against 10 GB a month
+# ---- 3D files: docs/3d-files.md. A clone has only small pointers to them. Downloads from the release are free, those from Git LFS count against 10 GB a month
 
 def pointer(p):
     """(sha256, size) if the file is only a pointer."""
-    if os.path.getsize(p) > 400:
-        return None
-    m = re.match(rb'version https://git-lfs[^\n]*\noid sha256:(\w+)\nsize (\d+)', open(p, 'rb').read())
+    return None if os.path.getsize(p) > 400 else read_pointer(open(p, 'rb').read())
+
+
+def read_pointer(text):
+    m = re.match(rb'version https://git-lfs[^\n]*\noid sha256:(\w+)\nsize (\d+)', text)
     return m and (m[1].decode(), int(m[2]))
 
 
@@ -116,30 +121,50 @@ def sha(p):
         return hashlib.file_digest(f, 'sha256').hexdigest()
 
 
-def fill(top, files):
-    """Puts the real files in place of the pointers: from this clone, from the shared folder, and only then from GitHub."""
-    need = {f: q for f in files if (q := pointer(f'{top}/{f}'))}
-    store = lambda oid: f'{ROOT}/.git/lfs/objects/{oid[:2]}/{oid[2:4]}/{oid}'
-    for f, (oid, size) in need.items():
+def stored(oid):
+    return f'{ROOT}/.git/lfs/objects/{oid[:2]}/{oid[2:4]}/{oid}'
+
+
+def keep(oid, get):
+    """Stores what get(path) writes, if it is the right file."""
+    os.makedirs(os.path.dirname(stored(oid)), exist_ok=True)
+    part = stored(oid) + '.part'
+    if get(part) and os.path.exists(part) and sha(part) == oid:
+        os.replace(part, stored(oid))
+    elif os.path.exists(part):
+        os.remove(part)
+
+
+def fetch(need, commit):
+    """Gets {file: (sha256, size)} into this clone: from the shared folder, from the release, and only then from Git LFS."""
+    missing = lambda: {f: q for f, q in need.items() if not os.path.exists(stored(q[0]))}
+    for f, (oid, size) in missing().items():
         s = f'{SHARED}/{f}'
-        if not os.path.exists(store(oid)) and os.path.isfile(s) and os.path.getsize(s) == size:
-            os.makedirs(os.path.dirname(store(oid)), exist_ok=True)
-            shutil.copyfile(s, store(oid) + '.part')
-            if sha(store(oid) + '.part') == oid:
-                os.replace(store(oid) + '.part', store(oid))
-            else:
-                os.remove(store(oid) + '.part')
-    far = [f for f, (oid, _) in need.items() if not os.path.exists(store(oid))]
-    if far:
-        print(f'downloading {len(far)} 3D files from GitHub, {sum(need[f][1] for f in far) / MB:.0f} MB', flush=True)
-        git('lfs', 'install', '--local', '--skip-smudge')
-        for f in far:
-            r = git('lfs', 'fetch', 'origin', FILL_FROM[0], '-I', f, '-X', '', ok=True)
-            if not os.path.exists(store(need[f][0])):
+        if os.path.isfile(s) and os.path.getsize(s) == size:
+            keep(oid, lambda part: shutil.copyfile(s, part))
+    if far := missing():
+        print(f'downloading {len(far)} 3D files from GitHub, {sum(size for _, size in far.values()) / MB:.0f} MB', flush=True)
+        curl = lambda oid: keep(oid, lambda part: run('curl', '-fsSL', '--retry', '3', '--connect-timeout', '30', '-o', part, FILES + oid, ok=True).returncode == 0)
+        with cf.ThreadPoolExecutor(4) as ex:
+            list(ex.map(curl, {oid for oid, _ in far.values()}))
+    if new := missing():                                         # not merged yet, or merged a minute ago
+        print(f'{len(new)} of them are not in the release yet: getting them from Git LFS', flush=True)
+        for f, (oid, _) in new.items():
+            r = git('lfs', 'fetch', 'origin', commit, '-I', f, '-X', '', ok=True)
+            if not os.path.exists(stored(oid)):
                 stop(f'could not get {f}: {r.stdout[-300:]}')
+
+
+def fill(top, files):
+    """Puts the real files in place of the pointers."""
+    need = {f: q for f in files if (q := pointer(f'{top}/{f}'))}
+    if not need:
+        return
+    git('lfs', 'install', '--local', '--skip-smudge')            # without it git would take the real files for changes
+    fetch(need, FILL_FROM[0])
     for f, (oid, _) in need.items():
-        shutil.copyfile(store(oid), f'{top}/{f}')
-    if need and top == ROOT:
+        shutil.copyfile(stored(oid), f'{top}/{f}')
+    if top == ROOT:
         git('add', '--', *need)                                  # the same content for git; this only refreshes its index
 
 
@@ -148,6 +173,40 @@ FILL_FROM = ['HEAD']
 
 def models(paths):
     fill(ROOT, [f for f in git('ls-files', '-z', '--', *paths).split('\0') if f.endswith(LFS) and os.path.exists(f'{ROOT}/{f}')])
+
+
+def release():
+    """Adds each 3D file that was ever on main to the release. Runs in .github/workflows/3d-files.yml."""
+    want = {}
+    commit = None
+    for l in git('log', '--first-parent', '-m', '--no-renames', '--raw', '--no-abbrev', '--format=%H', '--', *(f'*{x}' for x in LFS)).split('\n'):
+        if not l.startswith(':'):
+            commit = l or commit
+        elif (blob := l.split()[3]).strip('0') and (q := read_pointer(subprocess.run(['git', 'cat-file', 'blob', blob], cwd=ROOT, stdout=subprocess.PIPE, check=True).stdout[:400])):
+            want[q[0]] = (l.split('\t')[1], commit, q[1])
+    if run('gh', 'release', 'view', RELEASE, '--repo', REPO, ok=True).returncode:
+        run('gh', 'release', 'create', RELEASE, '--repo', REPO, '--latest=false', '--title', '3D files',
+            '--notes', f'Every version of the 3D files, named by checksum. `./update.py models` downloads the ones you need: https://github.com/{REPO}/blob/main/docs/3d-files.md')
+    there = released()
+    new = {oid: x for oid, x in want.items() if there.get(oid) != f'sha256:{oid}'}
+    if len(there) + len(new) > 1000:
+        stop('a release takes 1,000 files. Start a second one')
+    for oid, (f, at, size) in new.items():
+        fetch({f: (oid, size)}, at)
+        run('gh', 'release', 'upload', RELEASE, stored(oid), '--repo', REPO, '--clobber')      # replaces only what arrived damaged
+    there = released()
+    if wrong := [x[0] for oid, x in want.items() if there.get(oid) != f'sha256:{oid}']:
+        stop(f'not in the release, or damaged there: {", ".join(wrong)}')
+    print(f'{len(new)} new 3D files in the release, {len(want)} in all')
+
+
+def released():
+    """{name: checksum} of the files in the release."""
+    number, out, page = github(f'releases/tags/{RELEASE}')['id'], {}, 1
+    while more := github(f'releases/{number}/assets?per_page=100&page={page}'):
+        out |= {a['name']: a['digest'] for a in more if a['state'] == 'uploaded'}
+        page += 1
+    return out
 
 
 def busy():
@@ -603,7 +662,7 @@ def publish_list(v):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument('do', choices=['check', 'approve', 'publish', 'save', 'models', 'busy', 'back', 'live', 'list', 'ci'])
+    a.add_argument('do', choices=['check', 'approve', 'publish', 'save', 'models', 'release', 'busy', 'back', 'live', 'list', 'ci'])
     a.add_argument('what', nargs='*')
     a.add_argument('--read-by', dest='reader', default='')
     a.add_argument('--page', default='')
@@ -613,6 +672,8 @@ def main():
     a = a.parse_args()
     if a.do == 'models':
         return models(a.what or ['model'])
+    if a.do == 'release':
+        return release()
     if a.do == 'busy':
         return busy()
     if a.do == 'ci':

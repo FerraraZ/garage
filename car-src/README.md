@@ -51,7 +51,7 @@ It prints what to compare with the tape measure. For the engine bay, cabin and t
 
 ## 5. Model the parts
 
-- Import `/tmp/car.glb` in Blender as a reference and build each part to it. Write the parts as Python scripts for `bpy` in `car-src/KEY/`, so that others can change them. Blender files aren't taken: GitHub accepts no Git LFS files from forks.
+- Import `/tmp/car.glb` in Blender as a reference and build each part to it. Write the parts as Python scripts for `bpy` in `car-src/KEY/`, so that others can change them. Blender files aren't taken: they are stored in Git LFS, and GitHub accepts none from forks. How 3D files are stored: `docs/3d-files.md`.
 - Every part that comes off, turns or is adjusted in a step is its own object with its own name, down to each group of bolts. What never comes off can be one object.
 - The number of bolts, nuts and clamps has to be right. A shape can be an estimate; then say so in your README.
 - Nothing floats and nothing ends in the air: a hose reaches both of its fittings.
