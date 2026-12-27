@@ -1,11 +1,11 @@
 # After a merge: copies new 3D files from Git LFS to the release that ./update.py models downloads from. See docs/3d-files.md
-# It only ever runs what is already on main, so a pull request can't use its right to write.
+# It only ever runs what is already on main. Pull requests from forks get no right to write.
 name: 3D files
 on:
   push:
     branches: [main]
     paths: ['**.blend', '**.glb.txt', '**.xz', .github/workflows/3d-files.yml]
-  pull_request_target:                                   # merges made by ./update.py approve say [skip ci], which skips `push`
+  pull_request:                                          # merges made by ./update.py approve say [skip ci], which skips `push`
     types: [closed]
     branches: [main]
     paths: ['**.blend', '**.glb.txt', '**.xz', .github/workflows/3d-files.yml]
@@ -16,7 +16,7 @@ concurrency:
   group: 3d-files
 jobs:
   release:
-    if: github.repository == 'iprotsiuk/garage' && (github.event_name != 'pull_request_target' || github.event.pull_request.merged)
+    if: github.repository == 'iprotsiuk/garage' && (github.event_name != 'pull_request' || github.event.pull_request.merged)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
