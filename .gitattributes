@@ -3,6 +3,9 @@
 *.glb.txt filter=lfs diff=lfs merge=lfs -text
 *.xz filter=lfs diff=lfs merge=lfs -text
 
+# models of the cars in cars/ are ordinary files: GitHub takes no Git LFS files from forks, and these don't count against the 10 GB a month
+cars/**/*.glb.txt -filter -diff -merge -text
+
 # written by a script
 data/joins.js linguist-generated
 

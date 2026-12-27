@@ -1,14 +1,4 @@
-import car from '../data/car.js';
-import parts from '../data/parts.js';
-import procedures from '../data/procedures.js';
-import jobs from '../data/jobs.js';
-import menu from '../data/menu.js';
-import checks from '../data/checks.js';
-import safety from '../data/safety.js';
-import toolbox from '../data/tools.js';
-import places from '../data/fitted.js';
-import circuits, { colors } from '../data/circuits.js';
-import { areas, files, first } from '../data/areas.js';
+import { cars, shown, show as showCar, car, parts, procedures, jobs, menu, checks, safety, toolbox, places, circuits, colors, areas, files, first, pathsFile } from './car.js';
 import { createViewer } from './viewer.js';
 import { store, savedIn, connect } from './saved.js';
 
@@ -245,6 +235,13 @@ function openWiring() {
   leave();
   screen = openWiring; const systems = [...new Set(Object.values(circuits).map(c => c.system))];
   openList('wiring', 'Wiring', el('div', { className: 'folds' }, ...systems.map(s => { const ids = Object.keys(circuits).filter(c => circuits[c].system === s); return fold('wiring ' + s, s, ids.length, rows(ids.map(circuitRow))); })));
+}
+// the cars in the garage. Another one starts the page again; what is saved for each stays
+function openCars() {
+  leave();
+  screen = openCars;
+  openList('cars', 'Cars', block('In the garage', rows(cars.map(c => row(c.name, c === shown ? 'On show' : '', () => c === shown ? home() : showCar(c.id))))),
+    block('Add your car', el('p', {}, 'Build your car from a 3D scan and add its repair jobs. ', el('a', { href: 'https://github.com/iprotsiuk/garage#readme', target: '_blank', rel: 'noopener', textContent: 'See how on GitHub' }))));
 }
 // clears every job, after asking once
 function resetAll() {
@@ -565,8 +562,8 @@ $('keyList').append(...list.map(([k, v]) => el('div', {}, el('dt', { textContent
 const showKeys = on => { $('keyList').hidden = !on; $('keys').setAttribute('aria-expanded', String(on)); };
 $('keys').onclick = () => showKeys($('keyList').hidden);
 $('search').oninput = e => find(e.target.value); $('search').onkeydown = e => { if (e.key === 'Enter') $('sheet').querySelector('.row')?.click(); };
-$('brand').textContent = car.name; $('brand').onclick = home;
-const sections = { jobs: openJobs, car: openFitted, wiring: openWiring }; for (const b of $('sections').children) b.onclick = sections[b.dataset.section];
+$('brand').textContent = car.name; $('sections').querySelector('[data-section=wiring]').hidden = !Object.keys(circuits).length; $('brand').onclick = home;
+const sections = { jobs: openJobs, car: openFitted, wiring: openWiring, cars: openCars }; if (shown !== cars[0]) document.title = shown.name; for (const b of $('sections').children) b.onclick = sections[b.dataset.section];
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return; const typing = e.target.matches?.('input:not([type=checkbox]):not([type=radio]),textarea');
   if (e.key === 'Escape') { if (!$('keyList').hidden) showKeys(false); else if (typing) { e.target.value = ''; find(''); e.target.blur(); } else if (shownTool) hideNeeds(); else closePart(); return; }
@@ -601,7 +598,7 @@ connect(changed => {
 });
 try {
   store.set('version', null); // left over from when there were two sets of parts
-  const paths = await (await fetch('model/paths.json')).json();
+  const paths = await (await fetch(pathsFile)).json();
   view = await createViewer($('gl'), { paths, parts, areas, files, absent, resting: atRest, onPeel: peel, onFrame: callout, onMoved: () => { $('reset').hidden = false; }, onHover: hover, onPick: (id, point) => id ? openPart(id, point) : closePart() });
-  $('view').classList.add('ready'); redraw(); window.garage = { ...view, guide, openJob, openJobs, openWiring, openFitted, find, openCircuit, openPart, closePart, home, plan, check: runCheck, finish, ready: () => $('load').hidden };
+  $('view').classList.add('ready'); redraw(); window.garage = { ...view, guide, openJob, openJobs, openWiring, openFitted, openCars, at: shown.at, find, openCircuit, openPart, closePart, home, plan, check: runCheck, finish, ready: () => $('load').hidden, loaded: () => !busy && $('load').hidden && here.size > 0 };
 } catch (e) { console.error(e); $('load').textContent = 'The 3D view didn’t load. Reload the page to try again.'; }

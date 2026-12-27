@@ -1,7 +1,7 @@
 // What the app remembers: the user's car, finished jobs, and where each job stands.
 // It is written to this browser at once, and to the user's own part of the page's database (private to their Claude account) when there is one.
 // Every value has the time it was changed, and the newest wins, so two browsers can be used in turn. A removed value stays as null, so that it goes everywhere.
-import car from '../data/car.js';
+import { car, prefix } from './car.js';
 
 const PRE = 'garage-', TIMES = 'saved-at';
 const read = k => { try { return JSON.parse(localStorage.getItem(PRE + k)); } catch { return null; } };
@@ -12,6 +12,9 @@ const toId = k => k.replaceAll('/', ':'), fromId = id => id.replaceAll(':', '/')
 
 // the car itself: its parts, the finished jobs, and 'moved', which goes with them. With `saveCar` off these are kept here, not in the browser or the account
 const passing = new Map(), only = k => !car.saveCar && /^(fit|done|log)-|^moved$/.test(k);
+// All cars are kept side by side, each with its `prefix`. Below, `full` is a key with the prefix and `k` one without. A key of another car has no `k`: it is left alone
+const strip = full => prefix ? full.startsWith(prefix) ? full.slice(prefix.length) : null : full.includes('~') ? null : full;
+const ours = full => { const k = strip(full); return k != null && !only(k); };
 
 let mine = null, state = 'browser'; const waiting = new Set(); let busy = false, told = () => {};
 const tell = (s, changed = false) => { if (s === state && !changed) return; state = s; told(changed); };
@@ -24,10 +27,10 @@ async function send() {
 }
 
 export const store = {
-  get: k => only(k) ? passing.get(k) ?? null : read(k),
-  keys: () => [...keys().filter(k => !only(k)), ...passing.keys()],
+  get: k => only(k) ? passing.get(k) ?? null : read(prefix + k),
+  keys: () => [...keys().filter(ours).map(strip), ...passing.keys()],
   // `t`: only for values made from older ones, so that they never win over a real change
-  set(k, v, t = Date.now()) { if (only(k)) { v == null ? passing.delete(k) : passing.set(k, v); return; } if (v == null && read(k) == null) return; write(k, v); stamp(k, t); waiting.add(k); send(); },
+  set(k, v, t = Date.now()) { if (only(k)) { v == null ? passing.delete(k) : passing.set(k, v); return; } const full = prefix + k; if (v == null && read(full) == null) return; write(full, v); stamp(full, t); waiting.add(full); send(); },
 };
 // 'account': saved in the user's Claude account too. 'browser': only here
 export const savedIn = () => state;
@@ -38,9 +41,9 @@ export async function connect(onChange) {
   try { const [db, user] = await Promise.all(['db', 'user'].map(n => window.claude?.use(n))), id = db && await user?.id(); if (!id) return; col = db.collection('data/users/' + id); } catch { return; }
   col.onSnapshot(snap => {
     if (snap.metadata.fromCache) return; const at = times(), there = new Map(snap.docs.map(d => [fromId(d.id), d.data()])); let changed = false;
-    for (const [k, { v, t }] of there) if (!only(k) && t > (at[k] || 0)) { write(k, v); at[k] = t; changed = true; }
+    for (const [k, { v, t }] of there) if (ours(k) && t > (at[k] || 0)) { write(k, v); at[k] = t; changed = true; }
     write(TIMES, at);
-    if (!mine) { mine = col; for (const k of new Set([...keys(), ...Object.keys(at)])) if (!only(k) && (!there.has(k) || (at[k] || 0) > there.get(k).t)) waiting.add(k); if (!waiting.size) tell('account'); }
+    if (!mine) { mine = col; for (const k of new Set([...keys(), ...Object.keys(at)])) if (ours(k) && (!there.has(k) || (at[k] || 0) > there.get(k).t)) waiting.add(k); if (!waiting.size) tell('account'); }
     if (changed) tell(state, true); send();
   }, e => { mine = null; console.warn('Account storage stopped:', e?.code); tell('browser'); });
 }

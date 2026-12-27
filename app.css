@@ -1,7 +1,7 @@
 /* Factory manual page beside a live 3D plate, for a computer screen. Yellow is the paint mark: it only ever means "this one, now". */
 :root{color-scheme:light dark;--sheet:light-dark(#f4f5f4,#202325);--over:light-dark(#e4e7e7,#2d3235);--ink:light-dark(#111315,#f3f4f2);--soft:light-dark(#50565a,#b3b9bb);--line:light-dark(#111315,#5c6366);--hair:light-dark(#c3c8c9,#43494c);--stage1:light-dark(#dfe3e4,#5b6265);--stage2:light-dark(#aab1b4,#2e3335);--mark:#ffc800}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}a{color:inherit;text-underline-offset:3px}
 html,body{height:100%;margin:0}
 body{display:grid;grid-template:auto minmax(0,1fr)/auto minmax(0,1fr);background:var(--sheet);color:var(--ink);font:500 17px/1.4 Barlow,"Helvetica Neue",Arial,sans-serif;overflow:hidden}
 button,input{font:600 17px/1.25 Barlow,"Helvetica Neue",Arial,sans-serif;border-radius:3px;border:1.5px solid var(--line);background:transparent;color:var(--ink)}

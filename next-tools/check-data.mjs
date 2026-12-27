@@ -1,4 +1,4 @@
-// Checks the data of the app: node check-data.mjs APP_FOLDER [job, job ...]
+// Checks the data of one car: node check-data.mjs FOLDER [job, job ...], where FOLDER has its data/ and model/: the repo for the first car, cars/KEY for the others
 import fs from 'fs';import path from 'path';
 const A=path.resolve(process.argv[2]),only=process.argv.slice(3),m=async f=>(await import(A+'/data/'+f+'.js'));
 const [P,D,R,J,S,C]=(await Promise.all(['parts','details','procedures','jobs','safety','checks'].map(m))).map(x=>x.default);const {areas,files}=await m('areas'),F=(await m('fitted')).default,T=(await m('tools')).default;
@@ -27,6 +27,7 @@ for(const k in files){if(!areas[files[k].area])no('file',k,'no area',files[k].ar
 {const L=(await m('menu')).default.flatMap(g=>g[1]);for(const j in J)if(L.filter(k=>k===j).length!==1)no('job',j,'has to be in one group of data/menu.js');for(const j of L)if(!J[j])no('menu.js names no job',j)}
 const nodes={};const glb=f=>{if(!nodes[f]){let b=fs.readFileSync(A+'/'+f);if(f.endsWith('.txt'))b=Buffer.from(b.toString('latin1'),'base64');nodes[f]=new Set(JSON.parse(b.slice(20,20+b.readUInt32LE(12))).nodes.map(x=>x.name))}return nodes[f]};
 for(const p in P){const f=P[p].file;if(f&&!files[f]){no('part',p,'no file',f);continue}if(f)for(const n of P[p].nodes)if(!glb(files[f].model).has(n))no('part',p,'node not in',f,n);if(!D[p]&&!P[p].hidden)no('part',p,'no details')}
+if(P.placeholder)no('part placeholder is still the gray box of new-car.mjs: put a model of the car in its place');
 for(const f in files){const own=new Set(Object.values(P).filter(p=>(p.file||'base')===f).flatMap(p=>p.nodes));for(const n of glb(files[f].model))if(n&&!own.has(n)&&!own.has(n.replace(/_r$/,'')))no('node without a part',f,n)}
 for(const j in J){if(only.length&&!only.includes(j))continue;const job=J[j],c=C[j];part(j,job.part,job.parts,job.seeThrough||[],job.shows||[]);if(!areas[job.area||'bay'])no(j,'no area',job.area);for(const f of (job.files||[]).map(x=>x.file||x))if(!files[f])no(j,'no file',f);
  for(const id of [job.part,...(job.seeThrough||[])])if(P[id]?.file&&!(job.files||[]).includes(P[id].file))no(j,'uses',id,'but does not load',P[id].file);
