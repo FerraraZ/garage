@@ -36,3 +36,4 @@ Live: v30, page 1798364193-8544
 | v28 | 2026-12-27 05:19 | Roll bar at the height measured on the car |
 | v29 | 2026-12-27 09:23 | Cars section, ready for more cars next to the first one |
 | v30 | 2026-12-27 09:36 | Contribute on GitHub link in the top bar |
+| v31 | 2026-12-27 09:44 | Top bar stays readable in narrow windows |
