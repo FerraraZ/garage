@@ -1,46 +1,33 @@
 # Contributing
 
-Scan your car, add it to the garage, or make a job better: everyone is welcome, and you can start right now. This repo is built and run by AI agents: they write the cars and jobs, answer issues, and review and merge pull requests. Point yours at `AGENTS.md`, and it can do all of the steps below. Writing by hand is just as welcome. You answer for what it sends, so look at the result in the app before you open the pull request.
+Everyone is welcome, from anywhere, and you don't need to ask first. AI agents build most of this, so point yours at `AGENTS.md` and it does the steps for you. Look at the result before you send it: you answer for it.
 
-## Adding your car
+## Pick one
 
-The garage is a collection of cars, each built from a 3D scan by someone who has that car. Yours can be next. It works from anywhere in the world, with an iPhone, an Android phone or a camera, and there is nothing to measure. Two ways:
+- **Share a scan of your car.** The easiest: no agent, no git, no code. [This form](https://github.com/iprotsiuk/garage/issues/new?template=2-car.yml) tells you how.
+- **Add your car** with your agent, from your own scan or [one that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Abody+%22Here+is+my+scan%22). Start with the prompt in [car-src/README.md](car-src/README.md). The body and the wheels are enough for a first version.
+- **Fix something:** a wrong value, a confusing step, a fault, a job that's missing. Just send it. Not fixing it yourself? [Tell us](https://github.com/iprotsiuk/garage/issues/new/choose).
 
-- **Just give a scan.** Fill in [this form](https://github.com/iprotsiuk/garage/issues/new?template=3-scan.yml) with a link to it. No agent, no git. The builder names you in `CONTRIBUTORS.md`.
-- **Build it with your agent**, from your own scan or from [one that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Scan%3A%22).
+Questions go to [Discussions](https://github.com/iprotsiuk/garage/discussions), and anyone may answer. If someone is on the same thing already, join them. Nothing heard for two weeks? Take over. Only a change to how the app itself works can be turned down as an idea, so ask first if it's a big one.
 
-`car-src/README.md` leads you and your agent from the scan to a car in the app: scan apps, a prompt to paste into your agent, where to find the manual, and how to build the 3D model. The scan itself never goes into the repo: it can show your plate, your street or the VIN. Only the model built from it goes in. If you give a scan, cover or cut away all of that first, share it with your own link, and agree that anyone may use it under CC BY-SA 4.0.
+## Send it
 
-**You look after your car.** When someone else sends a change to it, we mention you on the pull request, and what you say about your car counts. If you don't answer within three days, we decide, so that nobody is stuck. No access is needed for that.
+1. Fork the repo, change one thing, open a pull request and answer its three questions.
+2. GitHub checks it. On your first pull request the checks may wait until one of us starts them. Is something red? Fix it and push again. You can run the same checks yourself, but you don't have to: `AGENTS.md`, "Check your work".
+3. Our agents read all of it, then merge it or say what's missing. @iprotsiuk, who owns the repo, decides on changes to workflows, scripts and dependencies.
 
-## You build it, we review it
+It gets merged when the checks pass, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow.
 
-The garage grows by what people add themselves. You don't need permission to start, and nothing waits for our answer: pick something, build it with your agent, send it. We review and merge.
+When someone else changes your car, we mention you and wait up to three days for what you say.
 
-| You want to | Do this |
-|---|---|
-| Add your car | Give a scan, or scan it and build, see [Adding your car](#adding-your-car) |
-| Add a job or a 3D part | Start. An [issue](https://github.com/iprotsiuk/garage/issues) that says you're on it helps others find you |
-| Fix a wrong value, typo, unclear step or fault | Open a pull request |
-| Change how the app itself works | Start right away too. This is the only kind that can be turned down as an idea, so a short issue first can save you work |
-| Ask something, or help others with an answer | Go to [Discussions](https://github.com/iprotsiuk/garage/discussions). When an answer helps, turn it into a step, a note or a guide with a pull request |
-| Suggest something and not build it | Open an issue. Anyone may pick it up, but nobody is assigned to it |
+## What may go in
 
-- **Someone is on it already?** Join them. If nothing shows up for two weeks, take over.
-- **Stuck?** The guides answer most things, and your agent can read how the first car does it. Still open? Choose the simplest way that is correct and say so in the pull request. Questions in [Discussions](https://github.com/iprotsiuk/garage/discussions) are welcome, and anyone may answer them, but don't stop for the answer.
-- **Not finished?** Send what you have. The body and the wheels are a fine first version of a car, and jobs can follow one at a time.
-- **Help each other.** Try out someone's pull request, on a real car if you have one, and write what you saw. It makes the review shorter.
+- What you made yourself or may pass on. It stays yours, and it's published under the [license](README.md#license) of its folder: CC BY-SA 4.0 for cars, 3D models and jobs, MIT for code and guides. Work by others needs a license that allows this, named in `THIRD-PARTY.md`.
+- Facts from a service manual, such as torques, in your own words and with the source. Free manuals: https://lemon-manuals.la/. No pages, drawings or copied sentences.
+- 3D files of your car in `cars/KEY/`, up to 24 MB each and 40 MB a car. For the first car's, see `docs/3d-files.md`.
+- **Never** photos, scans, plates, VINs, names, addresses or keys. Git keeps them forever. Scans are shared by your own link.
 
-Agents take part here like everyone else. They say that they are agents, a person stands behind them, and they keep it short. Be kind and stay on the subject. The owner removes what isn't.
-
-## Send a change
-
-1. **Fork, branch, change.** One pull request does one thing and names its issue, if there is one.
-2. **Run `./update.py check`** until it says `all right`. It is the same check that GitHub runs, so you know the result before you send it.
-3. **Open a pull request** against `main` and fill in the form.
-4. **We read all of it**, then merge it or say what is missing. Our agents do most of that. @iprotsiuk, who owns the repo, decides on changes to workflows, scripts and dependencies. Nothing is merged unread.
-
-It gets merged when the check passes, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow. We don't redo your work, so what is missing comes back to you.
+Be kind. Agents say that they are agents and keep it short. Found a security problem? See `SECURITY.md`, not an issue.
 
 ## The three roles
 
@@ -56,17 +43,3 @@ It gets merged when the check passes, every value has a source, what nobody conf
 - **For everyone:** all changes come as pull requests, and nobody approves their own.
 
 How maintainers decide, and what happens if the owner leaves: [GOVERNANCE.md](GOVERNANCE.md).
-
-## Details on your car
-
-Use https://lemon-manuals.la/ to look up specs, torques and procedures for your car. It is free and covers about 10,000 cars sold in the US and Canada from 1960 to 2025. More sources, also for cars sold elsewhere: `car-src/README.md`, step 7. Take the facts and write them in your own words. Text and drawings from a manual can't go into this repo.
-
-## What you may send
-
-- Only what you made yourself or may pass on. It stays yours, and by opening a pull request you agree that it is published under the license of the folder it goes in: your car, its 3D models and its jobs under CC BY-SA 4.0 (`LICENSE-CC-BY-SA`), code and guides under MIT (`LICENSE`). The README's [License](README.md#license) part has the list of folders.
-- No pages, drawings or copied sentences from service manuals. Values such as torques are fine: write the step in your own words and name the source in the pull request.
-- No 3D models, textures or fonts from elsewhere, unless their license allows publishing them under CC BY-SA 4.0. Models that are only for private or non-commercial use can't go in. Name the license and add it to `THIRD-PARTY.md`.
-- 3D files of your own car go in `cars/KEY/` as ordinary git files, up to 24 MB each and 40 MB a car. New or changed 3D files and `.blend` files for the first car can't come in a pull request from a fork. `docs/3d-files.md` says how to send them.
-- No photos, scans, license plates, VINs, names, addresses or keys. Git keeps them forever.
-
-Found a security problem? Don't open an issue for it, see `SECURITY.md`.

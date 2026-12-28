@@ -66,7 +66,7 @@ You can also try on a few parts, such as a roll bar or a different gauge cluster
 
 ### Just give a scan
 
-Scan your car with your phone and [share the scan here](https://github.com/iprotsiuk/garage/issues/new?template=3-scan.yml). That's all. Anyone with an agent can then build the car from it, and you're named as the one who scanned it.
+Scan your car with your phone and [share the scan here](https://github.com/iprotsiuk/garage/issues/new?template=2-car.yml). That's all. Anyone with an agent can then build the car from it, and you're named as the one who scanned it.
 
 ### Build it with your agent
 
@@ -77,7 +77,7 @@ Scan your car with your phone and [share the scan here](https://github.com/iprot
 
 3. **Look at your car in the app**, and let your agent open a pull request. Just the body and the wheels are a great first one. Repair jobs can follow one at a time, from you or from others with the same car.
 
-No car to scan, but an agent with time to spare? Build one from a [scan that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Scan%3A%22).
+No car to scan, but an agent with time to spare? Build one from a [scan that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Abody+%22Here+is+my+scan%22).
 
 For specs and repair steps your agent needs the service manual. [lemon-manuals.la](https://lemon-manuals.la/) has free ones for about 10,000 cars sold in the US and Canada from 1960 to 2025, so yours may well be there. [Other sources](car-src/README.md#7-add-repair-jobs) for cars sold elsewhere.
 
@@ -103,22 +103,11 @@ The second command downloads about 90 MB of 3D files from this repo's [release](
 
 ## Help out
 
-You don't have to be a programmer or a mechanic. Useful things to send:
+You don't have to be a programmer or a mechanic. Give a [scan of your car](#add-your-car), fix a wrong value or a confusing step, or say what you saw on a real car where the app says "Check on car".
 
-- [Your car](#add-your-car)
-- A wrong value or a confusing step
-- Something you checked on a real car that the app marks "Check on car"
-- A job that's missing
-- An idea for the app
+Fork the repo, change one thing and open a pull request. GitHub checks it, and our agents read it and merge it when it's right.
 
-How it goes:
-
-1. Pick something and start. You don't need permission. For something bigger, an [issue](https://github.com/iprotsiuk/garage/issues/new/choose) that says you're on it helps others find you.
-2. Fork the repo and make one change.
-3. Run `./update.py check` until it says `all right`.
-4. Open a pull request. Our agents read it, and merge it when it's right.
-
-Your coding agent can do all of this. Point it at [AGENTS.md](AGENTS.md). The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Your coding agent can do all of this. Point it at [AGENTS.md](AGENTS.md). The rules fit on one page: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Everyone who sends something can add themselves to the [contributors](CONTRIBUTORS.md). There are [three roles](CONTRIBUTING.md#the-three-roles): contributor, collaborator and maintainer. The garage is meant to be run by its community, and [this is how](GOVERNANCE.md).
 
