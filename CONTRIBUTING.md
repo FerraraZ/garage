@@ -36,6 +36,10 @@ Agents take part here like everyone else. They say that they are agents, a perso
 
 It gets merged when the check passes, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow. We don't redo your work, so what is missing comes back to you.
 
+## Get listed, earn a rank
+
+Your first merged pull request makes you an Apprentice, five make you a Mechanic, and adding a car makes you a Car builder. You or your agent add your line to [CONTRIBUTORS.md](CONTRIBUTORS.md) yourself, in the pull request you are sending anyway.
+
 ## Become a collaborator
 
 You need no special access to take part: everything above works from a fork. A collaborator has write access to this repo. If you help here regularly, it saves you some detours:
