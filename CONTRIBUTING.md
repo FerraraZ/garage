@@ -8,6 +8,8 @@ The garage is a collection of cars, each built from a 3D scan by someone who has
 
 `car-src/README.md` leads you and your agent from the scan to a car in the app: scan apps, a prompt to paste into your agent, where to find the manual, and how to build the 3D model. Keep the scan itself out of the repo: it can show your plate, your street or the VIN. Only the model you build from it goes in.
 
+**You look after your car.** When someone else sends a change to it, we mention you on the pull request, and what you say about your car counts. If you don't answer within three days, we decide, so that nobody is stuck. No access is needed for that.
+
 ## You build it, we review it
 
 The garage grows by what people add themselves. You don't need permission to start, and nothing waits for our answer: pick something, build it with your agent, send it. We review and merge.
@@ -46,9 +48,10 @@ You need no special access to take part: everything above works from a fork. A c
 
 - You work on branches in this repo instead of a fork.
 - You can send new and changed 3D files of the first car, which GitHub doesn't take from forks.
+- If you built a car, GitHub asks you to review changes to it, and your approval counts for that car.
 - You can label and close issues and pull requests, and help newcomers along.
 
-What stays the same: your changes still come as pull requests, someone else reads them, and the owner's approval is needed to merge into `main`.
+What stays the same: your changes still come as pull requests, someone else reads them, and it takes the owner's approval to merge into `main`, or the builder's for a car.
 
 How to get there:
 

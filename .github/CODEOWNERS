@@ -1,2 +1,7 @@
-# With the rule on main, only the owner's approval counts
+# With the rule on main, only an owner's approval counts: this line, or a car's own line below
 * @iprotsiuk
+
+# A car's builder is asked to review changes to that car. They need write access first, or GitHub ignores the name.
+# Keep @iprotsiuk on every line: one approval of the two is enough, so nobody has to wait for a builder. The last line that fits counts.
+# cars/KEY/     @BUILDER @iprotsiuk
+# car-src/KEY/  @BUILDER @iprotsiuk
