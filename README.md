@@ -117,4 +117,15 @@ What changed in each version: [VERSIONS.md](VERSIONS.md).
 
 ## License
 
-[MIT](LICENSE). Libraries and fonts by others keep their own licenses, listed in [THIRD-PARTY.md](THIRD-PARTY.md). Not connected with Mazda.
+Two licenses, split by folder:
+
+| What | Folders | License |
+|---|---|---|
+| **The library**: 3D models with the files that build them, jobs, parts and values, pictures | `data/`, `cars/`, `model/`, `model-src/`, `docs/images/`, and each car's folder in `car-src/` | [CC BY-SA 4.0](LICENSE-CC-BY-SA) |
+| **The code**: the app, tools and guides | Everything else | [MIT](LICENSE) |
+
+Use the library for anything, also in something you sell. Name the project, link to it and to the license, say what you changed, and share your version under the same license. That way an improved car can come back to everyone. For example: "Garage by iprotsiuk and contributors, https://github.com/iprotsiuk/garage, CC BY-SA 4.0, changed".
+
+This holds from 2026-12-28. The library up to and including v33 was published under MIT, and those versions stay usable under MIT.
+
+Libraries and fonts by others keep their own licenses, listed in [THIRD-PARTY.md](THIRD-PARTY.md). Not connected with Mazda.

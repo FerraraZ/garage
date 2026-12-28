@@ -18,4 +18,4 @@
 - [ ] `./update.py check` ends with `all right`
 - [ ] One change only, and no edits to `data/joins.js` or `VERSIONS.md`
 - [ ] No photos, scans, manual pages, copied text, VINs, plates or keys
-- [ ] I made this or may share it, and it may be published under the MIT license
+- [ ] I made this or may share it, and it may be published under the license of its folder: CC BY-SA 4.0 for cars, 3D models and jobs, MIT for code and guides

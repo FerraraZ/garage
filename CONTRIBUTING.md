@@ -65,9 +65,9 @@ Use https://lemon-manuals.la/ to look up specs, torques and procedures for your 
 
 ## What you may send
 
-- Only what you made yourself or may pass on under the MIT license in `LICENSE`. By opening a pull request you agree that it is published under that license.
+- Only what you made yourself or may pass on. It stays yours, and by opening a pull request you agree that it is published under the license of the folder it goes in: your car, its 3D models and its jobs under CC BY-SA 4.0 (`LICENSE-CC-BY-SA`), code and guides under MIT (`LICENSE`). The README's [License](README.md#license) part has the list of folders.
 - No pages, drawings or copied sentences from service manuals. Values such as torques are fine: write the step in your own words and name the source in the pull request.
-- No 3D models, textures or fonts from elsewhere, unless their license allows it. Name the license and add it to `THIRD-PARTY.md`.
+- No 3D models, textures or fonts from elsewhere, unless their license allows publishing them under CC BY-SA 4.0. Models that are only for private or non-commercial use can't go in. Name the license and add it to `THIRD-PARTY.md`.
 - 3D files of your own car go in `cars/KEY/` as ordinary git files, up to 24 MB each and 40 MB a car. New or changed 3D files and `.blend` files for the first car can't come in a pull request from a fork. `docs/3d-files.md` says how to send them.
 - No photos, scans, license plates, VINs, names, addresses or keys. Git keeps them forever.
 
