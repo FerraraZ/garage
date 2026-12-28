@@ -45,7 +45,7 @@ body:
   - type: checkboxes
     id: agree
     attributes:
-      label: If I give a scan
+      label: About the scan
       options:
-        - label: I made it, it shows no plate, VIN, person, street or anything else private, and anyone may see and use it under CC BY-SA 4.0
+        - label: "I'm not giving a scan, or: I made it, it shows no plate, VIN, person, street or anything else private, and anyone may see and use it under CC BY-SA 4.0"
           required: true
