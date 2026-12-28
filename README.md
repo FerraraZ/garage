@@ -112,7 +112,7 @@ How it goes:
 
 Your coding agent can do all of this. Point it at [AGENTS.md](AGENTS.md). The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Everyone who sends something can add themselves to the [contributors](CONTRIBUTORS.md), with a rank from Apprentice to Crew chief. Helping out regularly? Here is [how to become a collaborator or approver](CONTRIBUTING.md#from-contributor-to-approver), and [how the project is run](GOVERNANCE.md), also without its owner one day.
+Everyone who sends something can add themselves to the [contributors](CONTRIBUTORS.md). There are [three roles](CONTRIBUTING.md#the-three-roles): contributor, collaborator and maintainer. The garage is meant to be run by its community, and [this is how](GOVERNANCE.md).
 
 ## How it's made
 
