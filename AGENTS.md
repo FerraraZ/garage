@@ -67,7 +67,7 @@ Read the one that fits before you start:
 
 ## Add a car
 
-Follow `car-src/README.md`, from the 3D scan to the first job. It has scan apps for every phone, where to find the manual, and the tools that build the 3D model. You don't need the first car's 3D files for it: `./update.py check` looks only at the cars you changed.
+Follow `car-src/README.md`, from the 3D scan to the first job. No car of your own? Take a [scan that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Scan%3A%22). The guide has scan apps for every phone, where to find the manual, and the tools that build the 3D model. You don't need the first car's 3D files for it: `./update.py check` looks only at the cars you changed.
 
 The paths below are those of the first car, in `data/`, `model/` and `model-src/`. Another car has the same data files in `cars/KEY/data/`.
 

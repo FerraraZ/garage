@@ -4,9 +4,12 @@ Scan your car, add it to the garage, or make a job better: everyone is welcome, 
 
 ## Adding your car
 
-The garage is a collection of cars, each built from a 3D scan by someone who has that car. Yours can be next. It works from anywhere in the world, with an iPhone, an Android phone or a camera, and there is nothing to measure.
+The garage is a collection of cars, each built from a 3D scan by someone who has that car. Yours can be next. It works from anywhere in the world, with an iPhone, an Android phone or a camera, and there is nothing to measure. Two ways:
 
-`car-src/README.md` leads you and your agent from the scan to a car in the app: scan apps, a prompt to paste into your agent, where to find the manual, and how to build the 3D model. Keep the scan itself out of the repo: it can show your plate, your street or the VIN. Only the model you build from it goes in.
+- **Just give a scan.** Fill in [this form](https://github.com/iprotsiuk/garage/issues/new?template=3-scan.yml) with a link to it. No agent, no git. The builder names you in `CONTRIBUTORS.md`.
+- **Build it with your agent**, from your own scan or from [one that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Scan%3A%22).
+
+`car-src/README.md` leads you and your agent from the scan to a car in the app: scan apps, a prompt to paste into your agent, where to find the manual, and how to build the 3D model. The scan itself never goes into the repo: it can show your plate, your street or the VIN. Only the model built from it goes in. If you give a scan, cover or cut away all of that first, share it with your own link, and agree that anyone may use it under CC BY-SA 4.0.
 
 **You look after your car.** When someone else sends a change to it, we mention you on the pull request, and what you say about your car counts. If you don't answer within three days, we decide, so that nobody is stuck. No access is needed for that.
 
@@ -16,7 +19,7 @@ The garage grows by what people add themselves. You don't need permission to sta
 
 | You want to | Do this |
 |---|---|
-| Add your car | Scan it and start, see [Adding your car](#adding-your-car) |
+| Add your car | Give a scan, or scan it and build, see [Adding your car](#adding-your-car) |
 | Add a job or a 3D part | Start. An [issue](https://github.com/iprotsiuk/garage/issues) that says you're on it helps others find you |
 | Fix a wrong value, typo, unclear step or fault | Open a pull request |
 | Change how the app itself works | Start right away too. This is the only kind that can be turned down as an idea, so a short issue first can save you work |

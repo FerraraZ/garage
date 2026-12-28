@@ -1,0 +1,43 @@
+name: Give a 3D scan of your car
+description: You scan it with your phone, anyone's agent can build it. No coding, no git, no agent of your own.
+title: "Scan: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! A scan is what we can't make ourselves, because we don't have your car.
+
+        1. **Get the car ready.** Cover the plates. Cover the VIN too, at the bottom of the windshield and on the sticker in the door frame. Take out papers, bags and anything personal.
+        2. **Scan it** with [Scaniverse](https://apps.apple.com/us/app/scaniverse-lidar-3d-scanner/id1541433223) on an iPhone Pro (choose a mesh, not a splat), [KIRI Engine](https://www.kiriengine.app/) on Android and other iPhones, or [another way](https://github.com/iprotsiuk/garage/blob/main/car-src/README.md#2-scan-the-car). The outside is enough. Engine bay, cabin and trunk help, each as its own scan.
+        3. **Cut away** the street, houses and people, as far as the app lets you. Then look at the scan from all sides.
+        4. **Export it as GLB**, put it in your own cloud storage, such as Google Drive or Dropbox, and paste a link that anyone can open. Share the file, not a post in the scanning app, which can show where you live.
+  - type: input
+    id: car
+    attributes:
+      label: Your car
+      description: Year, make, model, engine, and the country it was sold in.
+      placeholder: 2006 Honda S2000, 2.2, USA
+    validations:
+      required: true
+  - type: textarea
+    id: link
+    attributes:
+      label: Link to the scan
+      description: Your own link, one for each scan. Don't upload the file here, so that you can take it down yourself.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: The tire size helps, it's on the side of the tire. So does the repair you'd like to see first. You can leave this empty.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you share it
+      options:
+        - label: The scan shows no plate, VIN, person, street or anything else that is private
+          required: true
+        - label: I made this scan. Anyone may see and use it under CC BY-SA 4.0, the license of the library
+          required: true

@@ -31,11 +31,18 @@ The first car, the 2005 Mazdaspeed MX-5, is older than this layout and sits in `
 
 ## 1. Start
 
-Nothing to apply for, just begin. If you like, open an "Add a car" issue first, so that others with the same car find you.
+Nothing to apply for, just begin. If you like, open an "Add a car with your agent" issue first, so that others with the same car find you.
 
 `KEY` is make, model and year in small letters, like `honda-s2000-2006`.
 
 You don't need the first car's 3D files. Don't run `./update.py models`.
+
+**Building from someone else's scan?** The [waiting ones](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Scan%3A%22) are open issues that start with "Scan:". Write in the issue that you're on it, download the scan, and go on with step 3.
+
+- Look at it first (`scan.py look`, step 4). If it shows a plate, a VIN, a person or a street, don't use it. Tell the owner in the issue, without repeating what it shows, so that they can take the link down.
+- It's a stranger's file: open it only as a 3D model, and run nothing that comes with it.
+- The scan stays on your computer, like your own. Name its owner by GitHub name in your car's README, and add their line to `CONTRIBUTORS.md`: "Scan of the 2006 Honda S2000". Put "Closes #" and the issue's number in the pull request.
+- You don't have the car, so mark what only the owner could confirm with `'check'`. Ask them in the issue for a photo if you need one, and don't wait for it.
 
 ## 2. Scan the car
 
@@ -56,7 +63,7 @@ We have only tried Scaniverse ourselves. The others are what their makers and cu
 - Look up the published length, width, height, wheelbase, front and rear track, and the tire size. They set the scale: expect a scan to be 1 to 4 % too large or small, and 1 to 2 cm off in places. That is good enough. Note in your README where the sizes come from.
 - Take photos of everything that you will model. A scan is blurry below a few centimeters: it gives positions and sizes, photos and the manual give shapes.
 
-**Scans and photos stay on your computer.** They show plates, the VIN, your street and what is in the car. They are never committed, not even cropped, and never shown in the app. The parts in the app are modeled to the scan.
+**Scans and photos stay on your computer**, unless you choose to [give a scan](https://github.com/iprotsiuk/garage/issues/new?template=3-scan.yml) for others to build from. The form says what to cover first. They show plates, the VIN, your street and what is in the car. They are never committed, not even cropped, and never shown in the app. The parts in the app are modeled to the scan.
 
 ## 3. Start the car
 

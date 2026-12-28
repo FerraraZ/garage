@@ -18,7 +18,7 @@ The first car is the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and the app wa
 |---|---|
 | 2004 Volvo XC70 D5 AWD | Someone wants to build it, starting with the battery: [join in](https://github.com/iprotsiuk/garage/issues/16) |
 | 2007 Audi A3 Sportback 1.9 TDI | Someone wants to build it, starting with the oil change: [join in](https://github.com/iprotsiuk/garage/issues/17) |
-| **Yours** | [Scan it and start](#add-your-car). Every car is welcome, common or odd |
+| **Yours** | [Give a scan or build it](#add-your-car). Every car is welcome, common or odd |
 
 Want a car in here that you can't scan? [Say which one](https://github.com/iprotsiuk/garage/issues/new/choose), and maybe someone who has it picks it up.
 
@@ -62,7 +62,13 @@ You can also try on a few parts, such as a roll bar or a different gauge cluster
 
 ## Add your car
 
-**Got a car and a phone? Scan it, and let your agent do the rest.** You don't have to ask first, and you need no 3D, coding or git skills.
+**Got a car and a phone? There are two ways, and both help a lot.** You need no 3D, coding or git skills.
+
+### Just give a scan
+
+Scan your car with your phone and [share the scan here](https://github.com/iprotsiuk/garage/issues/new?template=3-scan.yml). That's all. Anyone with an agent can then build the car from it, and you're named as the one who scanned it.
+
+### Build it with your agent
 
 1. **Scan your car.** Walk around it with an app. On an iPhone Pro use [Scaniverse](https://apps.apple.com/us/app/scaniverse-lidar-3d-scanner/id1541433223), which is free and made the scans of the Miata. On Android and other iPhones, [KIRI Engine](https://www.kiriengine.app/) builds a model from photos. Only have a camera, or nothing at all? [There is a way too](car-src/README.md#2-scan-the-car).
 2. **Paste this into a coding agent** on your computer, such as Claude Code or Codex:
@@ -71,9 +77,11 @@ You can also try on a few parts, such as a roll bar or a different gauge cluster
 
 3. **Look at your car in the app**, and let your agent open a pull request. Just the body and the wheels are a great first one. Repair jobs can follow one at a time, from you or from others with the same car.
 
+No car to scan, but an agent with time to spare? Build one from a [scan that is waiting](https://github.com/iprotsiuk/garage/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Scan%3A%22).
+
 For specs and repair steps your agent needs the service manual. [lemon-manuals.la](https://lemon-manuals.la/) has free ones for about 10,000 cars sold in the US and Canada from 1960 to 2025, so yours may well be there. [Other sources](car-src/README.md#7-add-repair-jobs) for cars sold elsewhere.
 
-Left- or right-hand drive, both work. The scan itself stays on your computer, because it can show your plate or your street. Only the model built from it goes in.
+Left- or right-hand drive, both work. A scan can show your plate or your street, so it never goes into this repo, only the model built from it. If you build the car yourself, the scan stays on your computer. If you give it to others, you share it with your own link, after covering what is private.
 
 ## Before you trust it with your car
 
