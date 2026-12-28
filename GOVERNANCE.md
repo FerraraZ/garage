@@ -12,7 +12,7 @@ The repo is on a personal GitHub account, so only its owner can change settings.
 
 ## Becoming a maintainer
 
-After 1 month as a collaborator, ask in an issue called "Maintainer: your GitHub name", or have a maintainer propose you. The maintainers vote for 7 days, and more than half have to agree. While the owner is the only maintainer, the owner decides. Agents can't be maintainers, only the people behind them.
+After 1 month as a collaborator, the owner can promote you. The owner picks people whose values had sources, who said what they hadn't tested, and who review with care. You can ask, or a maintainer can propose you, in an issue called "Maintainer: your GitHub name". If the owner has left, the maintainers vote for 7 days, and more than half have to agree. Agents can't be maintainers, only the people behind them.
 
 ## How maintainers decide
 

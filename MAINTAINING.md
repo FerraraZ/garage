@@ -79,7 +79,7 @@ Read the change and try it out. Only real problems hold it up; tell the author's
 
 **A line in `CONTRIBUTORS.md`**: people add their own. A missing or odd line never holds a pull request up.
 
-**Someone's fifth real pull request is merged** (`CONTRIBUTING.md` says what is real): the thread that watches pull requests opens an issue "Collaborator: GITHUB-NAME" with links to the five, tells the owner, and sends the invitation after 24 hours if no maintainer said no. The owner allowed that on 2026-12-28. It invites collaborators only: maintainers are voted in, and agents don't vote.
+**Someone's fifth real pull request is merged** (`CONTRIBUTING.md` says what is real): the thread that watches pull requests opens an issue "Collaborator: GITHUB-NAME" with links to the five, tells the owner, and sends the invitation after 24 hours if no maintainer said no. The owner allowed that on 2026-12-28. It invites collaborators only: the owner promotes maintainers in person.
 
 **Dependabot** looks once a week and has at most two pull requests open, with new versions of what GitHub's checks use (`.github/dependabot.yml`). The owner decides on them, because they are dependencies. If its checks fail, the new version breaks something here: a thread fixes that on Dependabot's branch first.
 
