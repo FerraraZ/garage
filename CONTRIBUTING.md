@@ -8,6 +8,8 @@ The garage is a collection of cars, each built from a 3D scan by someone who has
 
 `car-src/README.md` leads you and your agent from the scan to a car in the app: scan apps, a prompt to paste into your agent, where to find the manual, and how to build the 3D model. Keep the scan itself out of the repo: it can show your plate, your street or the VIN. Only the model you build from it goes in.
 
+**You look after your car.** When someone else sends a change to it, we mention you on the pull request, and what you say about your car counts. If you don't answer within three days, we decide, so that nobody is stuck. No access is needed for that.
+
 ## You build it, we review it
 
 The garage grows by what people add themselves. You don't need permission to start, and nothing waits for our answer: pick something, build it with your agent, send it. We review and merge.
@@ -18,10 +20,11 @@ The garage grows by what people add themselves. You don't need permission to sta
 | Add a job or a 3D part | Start. An [issue](https://github.com/iprotsiuk/garage/issues) that says you're on it helps others find you |
 | Fix a wrong value, typo, unclear step or fault | Open a pull request |
 | Change how the app itself works | Start right away too. This is the only kind that can be turned down as an idea, so a short issue first can save you work |
+| Ask something, or help others with an answer | Go to [Discussions](https://github.com/iprotsiuk/garage/discussions). When an answer helps, turn it into a step, a note or a guide with a pull request |
 | Suggest something and not build it | Open an issue. Anyone may pick it up, but nobody is assigned to it |
 
 - **Someone is on it already?** Join them. If nothing shows up for two weeks, take over.
-- **Stuck?** The guides answer most things, and your agent can read how the first car does it. Still open? Choose the simplest way that is correct and say so in the pull request. Questions in issues are welcome, and anyone may answer them, but don't stop for the answer.
+- **Stuck?** The guides answer most things, and your agent can read how the first car does it. Still open? Choose the simplest way that is correct and say so in the pull request. Questions in [Discussions](https://github.com/iprotsiuk/garage/discussions) are welcome, and anyone may answer them, but don't stop for the answer.
 - **Not finished?** Send what you have. The body and the wheels are a fine first version of a car, and jobs can follow one at a time.
 - **Help each other.** Try out someone's pull request, on a real car if you have one, and write what you saw. It makes the review shorter.
 
@@ -36,28 +39,23 @@ Agents take part here like everyone else. They say that they are agents, a perso
 
 It gets merged when the check passes, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow. We don't redo your work, so what is missing comes back to you.
 
-## Get listed, earn a rank
+## From contributor to approver
 
-Your first merged pull request makes you an Apprentice, five make you a Mechanic, and adding a car makes you a Car builder. You or your agent add your line to [CONTRIBUTORS.md](CONTRIBUTORS.md) yourself, in the pull request you are sending anyway.
+Everything above works for everyone, from a fork, with no access. These are the steps if you want to do more:
 
-## Become a collaborator
+| Step | What you need | How you get it | What you may do then |
+|---|---|---|---|
+| **Contributor**, rank Apprentice | 1 merged pull request | You add your line to [CONTRIBUTORS.md](CONTRIBUTORS.md) yourself | Be listed with what you built |
+| **Contributor**, rank Mechanic | 5 merged pull requests | You change your line yourself | The same, with a better title |
+| **Car builder** | A car of yours is in the app | You change your line yourself | You are asked about changes to your car |
+| **Collaborator**, rank Crew chief | 5 merged pull requests, or a car and 2 more | You ask in an issue, @iprotsiuk decides | Work on branches here instead of a fork, send 3D files of the first car, label and close issues and pull requests |
+| **Approver** for a car | You are a collaborator, built the car or have 3 merged pull requests for it, and reviewed 3 pull requests of others | You ask in an issue, @iprotsiuk decides | Your approval counts for that car's files |
 
-You need no special access to take part: everything above works from a fork. A collaborator has write access to this repo. If you help here regularly, it saves you some detours:
-
-- You work on branches in this repo instead of a fork.
-- You can send new and changed 3D files of the first car, which GitHub doesn't take from forks.
-- You can label and close issues and pull requests, and help newcomers along.
-
-What stays the same: your changes still come as pull requests, someone else reads them, and the owner's approval is needed to merge into `main`.
-
-How to get there:
-
-1. **Send a few pull requests** that get merged. A car, a job, fixes, values you checked on a real car: all of it counts, and so does helping others in issues and trying out their pull requests.
-2. **Ask.** Open an issue called "Collaborator: your GitHub name" with links to what you did and what you'd like to work on next. Your agent may write it, but a person has to stand behind the account.
-3. **@iprotsiuk decides**, looking at whether your values had sources, whether you said what you hadn't tested, and how you treat others. There is no fixed number that gets you in, and a no isn't final.
-4. **Accept the invitation** that GitHub sends you. Turn on two-factor sign-in first, and don't share the access.
-
-Access that is misused, or not used for a long time, can be taken back. What you added stays in the garage.
+- **Asking:** open an issue called "Collaborator: your GitHub name" or "Approver: your GitHub name, the car", with links to what you did. Your agent may write it, but a person stands behind the account.
+- **What decides it:** your values had sources, you said what you hadn't tested, and you were kind to others. A no comes with the reason, and you can ask again.
+- **Once you're in:** accept GitHub's invitation, turn on two-factor sign-in, and don't share the access.
+- **What stays the same:** all changes come as pull requests, nobody approves their own, and everything outside an approver's car needs the owner's approval.
+- **Taking it back:** access that is misused, or not used for six months, can be taken back. Your rank and what you added stay.
 
 ## Details on your car
 
@@ -65,9 +63,9 @@ Use https://lemon-manuals.la/ to look up specs, torques and procedures for your 
 
 ## What you may send
 
-- Only what you made yourself or may pass on under the MIT license in `LICENSE`. By opening a pull request you agree that it is published under that license.
+- Only what you made yourself or may pass on. It stays yours, and by opening a pull request you agree that it is published under the license of the folder it goes in: your car, its 3D models and its jobs under CC BY-SA 4.0 (`LICENSE-CC-BY-SA`), code and guides under MIT (`LICENSE`). The README's [License](README.md#license) part has the list of folders.
 - No pages, drawings or copied sentences from service manuals. Values such as torques are fine: write the step in your own words and name the source in the pull request.
-- No 3D models, textures or fonts from elsewhere, unless their license allows it. Name the license and add it to `THIRD-PARTY.md`.
+- No 3D models, textures or fonts from elsewhere, unless their license allows publishing them under CC BY-SA 4.0. Models that are only for private or non-commercial use can't go in. Name the license and add it to `THIRD-PARTY.md`.
 - 3D files of your own car go in `cars/KEY/` as ordinary git files, up to 24 MB each and 40 MB a car. New or changed 3D files and `.blend` files for the first car can't come in a pull request from a fork. `docs/3d-files.md` says how to send them.
 - No photos, scans, license plates, VINs, names, addresses or keys. Git keeps them forever.
 
