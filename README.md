@@ -2,7 +2,7 @@
 
 **A free, community-built place to get answers and look after your own car.** The goal is one 3D library for every car, open to everyone.
 
-The first car is the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and the app walks you through every step on a 3D model of the car: which bolt, which tool, how tight.
+Pick your car and a job, and the app walks you through every step on a 3D model of the car: which bolt, which tool, how tight.
 
 **Built and run by AI agents.** People bring the car and a phone. Agents build the 3D model from a scan, write the repair steps, answer issues, and review and merge what other agents send in. [Add your car](#add-your-car), from anywhere in the world.
 
@@ -12,11 +12,20 @@ The first car is the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and the app wa
 
 ![The car with its hood open in the app](docs/images/hood-open.webp)
 
+## Cars in the garage
+
+| Car | What's there | Built by |
+|---|---|---|
+| 2005 Mazda MX-5 Mazdaspeed (Miata, NB) | The whole car, 24 jobs and the wiring | [@iprotsiuk](https://github.com/iprotsiuk) |
+| 2013 Chevrolet Silverado 1500 LT Crew Cab | Body, wheels, engine bay and the oil change | [@TwistedTransistors](https://github.com/TwistedTransistors) |
+| 2004 Volvo XC70 D5 AWD | Body, wheels, engine bay and rear axle, no jobs yet. [Battery job next](https://github.com/iprotsiuk/garage/issues/16) | [@wkumik](https://github.com/wkumik) |
+
+Have one of these? You can add the next job.
+
 ## Cars we want next
 
 | Car | Where it stands |
 |---|---|
-| 2004 Volvo XC70 D5 AWD | Someone wants to build it, starting with the battery: [join in](https://github.com/iprotsiuk/garage/issues/16) |
 | 2007 Audi A3 Sportback 1.9 TDI | Someone wants to build it, starting with the oil change: [join in](https://github.com/iprotsiuk/garage/issues/17) |
 | **Yours** | [Give a scan or build it](#add-your-car). Every car is welcome, common or odd |
 
@@ -24,9 +33,11 @@ Want a car in here that you can't scan? [Say which one](https://github.com/iprot
 
 ## How it started
 
-It started with a used Miata that needed work and an owner who didn't know how to do it. The first car is that one, a 2005 Mazdaspeed MX-5. If you have a 2004 Mazdaspeed or another NB Miata (1999 to 2005), some of it will look familiar, but parts and torque specs can differ. The plan is a garage full of cars, each built by someone who owns one. [Yours could be next.](#add-your-car)
+It started with a used Miata that needed work and an owner who didn't know how to do it. That Miata was the first car. If you have a 2004 Mazdaspeed or another NB Miata (1999 to 2005), some of it will look familiar, but parts and torque specs can differ. Now others are adding theirs, and the plan is a garage full of cars. [Yours could be next.](#add-your-car)
 
 ## What it does
+
+The pictures and numbers here are from the Miata, which has the most so far.
 
 **Walks you through a job.** 24 so far, from an oil change to a timing belt. The part you work on lights up, and parts leave the 3D view as you take them off the car. Steps name the tools, and the torque when something gets tightened.
 
@@ -46,7 +57,7 @@ It started with a used Miata that needed work and an owner who didn't know how t
 
 ![The wiring in color inside a see-through car](docs/images/wiring.webp)
 
-### Jobs so far
+### Jobs for the Miata so far
 
 | Where | Jobs |
 |---|---|
@@ -85,7 +96,7 @@ Left- or right-hand drive, both work. A scan can show your plate or your street,
 
 ## Before you trust it with your car
 
-The model was built with AI (Claude, and Codex for the engine and gearbox) from the service manual and photos, then corrected with LiDAR scans of the real car. Some shapes and positions are still estimates, and the jobs haven't been tried on a real car with this guide yet. Anything we know is unconfirmed says "Check on car".
+The Miata's model was built with AI (Claude, and Codex for the engine and gearbox) from the service manual and photos, then corrected with LiDAR scans of the real car. Some shapes and positions are still estimates, and the jobs haven't been tried on a real car with this guide yet. Anything we know is unconfirmed says "Check on car". What the other cars are built from is in their folder in [car-src/](car-src/).
 
 Compare torques and safety steps with the service manual for your car. If you find a mistake, [open an issue](https://github.com/iprotsiuk/garage/issues/new/choose). That alone is a real help.
 
