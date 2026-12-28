@@ -1,0 +1,11 @@
+name: An idea
+description: A repair that's missing, or something the app should do. Build it right away, or leave it for anyone.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: For a repair, which car and which part. For the app, what you wanted to do and couldn't. Say if you're building it yourself.
+    validations:
+      required: true
