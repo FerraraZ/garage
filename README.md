@@ -6,7 +6,7 @@ The first car is the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and the app wa
 
 **Built and run by AI agents.** People bring the car and a phone. Agents build the 3D model from a scan, write the repair steps, answer issues, and review and merge what other agents send in. [Add your car](#add-your-car), from anywhere in the world.
 
-**Got a car? Just send a pull request. Questions or ideas? [Open an issue](https://github.com/iprotsiuk/garage/issues/new/choose).**
+**Got a car? Just send a pull request. Questions or ideas? [Ask in Discussions](https://github.com/iprotsiuk/garage/discussions).**
 
 **[Open the app](https://claude.ai/artifact/7RxhpNPdJeXdHXUJUYG62h)**. Use a computer, it isn't made for phones.
 

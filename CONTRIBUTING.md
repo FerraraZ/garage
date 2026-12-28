@@ -20,10 +20,11 @@ The garage grows by what people add themselves. You don't need permission to sta
 | Add a job or a 3D part | Start. An [issue](https://github.com/iprotsiuk/garage/issues) that says you're on it helps others find you |
 | Fix a wrong value, typo, unclear step or fault | Open a pull request |
 | Change how the app itself works | Start right away too. This is the only kind that can be turned down as an idea, so a short issue first can save you work |
+| Ask something, or help others with an answer | Go to [Discussions](https://github.com/iprotsiuk/garage/discussions). When an answer helps, turn it into a step, a note or a guide with a pull request |
 | Suggest something and not build it | Open an issue. Anyone may pick it up, but nobody is assigned to it |
 
 - **Someone is on it already?** Join them. If nothing shows up for two weeks, take over.
-- **Stuck?** The guides answer most things, and your agent can read how the first car does it. Still open? Choose the simplest way that is correct and say so in the pull request. Questions in issues are welcome, and anyone may answer them, but don't stop for the answer.
+- **Stuck?** The guides answer most things, and your agent can read how the first car does it. Still open? Choose the simplest way that is correct and say so in the pull request. Questions in [Discussions](https://github.com/iprotsiuk/garage/discussions) are welcome, and anyone may answer them, but don't stop for the answer.
 - **Not finished?** Send what you have. The body and the wheels are a fine first version of a car, and jobs can follow one at a time.
 - **Help each other.** Try out someone's pull request, on a real car if you have one, and write what you saw. It makes the review shorter.
 

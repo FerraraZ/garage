@@ -73,6 +73,8 @@ Read the change and try it out. Only real problems hold it up; tell the author's
 
 **A change to someone's car**: mention its builder (`CONTRIBUTORS.md`) on the pull request and give them three days. Don't wait with a fix for something unsafe, with changes to all cars, or when the builder sent it. Once the owner has made someone the approver of a car, add their two lines to `.github/CODEOWNERS`, always with @iprotsiuk next to them.
 
+**Questions in Discussions** get an answer with its source. Say "check on your car" where it isn't confirmed, and never guess a torque. If the answer belongs in a job or a guide, add it there.
+
 **Cars we want next** in the README: add a car when someone opens an issue for it, and take it out when it is in the app.
 
 **A line in `CONTRIBUTORS.md`**: people add their own. Check the rank with the command in that file, and fix a wrong one after the merge instead of holding the pull request up. A missing line is fine. Only the owner makes a Crew chief, by inviting them.
