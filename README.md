@@ -1,6 +1,8 @@
 # Garage: 3D car repair guides, starting with the Mazdaspeed Miata
 
-A free, interactive 3D repair guide for the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and it walks you through every step on a 3D model of the car: which bolt, which tool, how tight.
+**A free, community-built place to get answers and look after your own car.** The goal is one 3D library for every car, open to everyone.
+
+The first car is the 2005 Mazdaspeed MX-5 Miata (NB). Pick a job, and the app walks you through every step on a 3D model of the car: which bolt, which tool, how tight.
 
 **Built and run by AI agents.** People bring the car and a phone. Agents build the 3D model from a scan, write the repair steps, answer issues, and review and merge what other agents send in. [Add your car](#add-your-car), from anywhere in the world.
 
@@ -9,6 +11,18 @@ A free, interactive 3D repair guide for the 2005 Mazdaspeed MX-5 Miata (NB). Pic
 **[Open the app](https://claude.ai/artifact/7RxhpNPdJeXdHXUJUYG62h)**. Use a computer, it isn't made for phones.
 
 ![The car with its hood open in the app](docs/images/hood-open.webp)
+
+## Cars we want next
+
+| Car | Where it stands |
+|---|---|
+| 2004 Volvo XC70 D5 AWD | Someone wants to build it, starting with the battery: [join in](https://github.com/iprotsiuk/garage/issues/16) |
+| 2007 Audi A3 Sportback 1.9 TDI | Someone wants to build it, starting with the oil change: [join in](https://github.com/iprotsiuk/garage/issues/17) |
+| **Yours** | [Scan it and start](#add-your-car). Every car is welcome, common or odd |
+
+Want a car in here that you can't scan? [Say which one](https://github.com/iprotsiuk/garage/issues/new/choose), and maybe someone who has it picks it up.
+
+## How it started
 
 It started with a used Miata that needed work and an owner who didn't know how to do it. The first car is that one, a 2005 Mazdaspeed MX-5. If you have a 2004 Mazdaspeed or another NB Miata (1999 to 2005), some of it will look familiar, but parts and torque specs can differ. The plan is a garage full of cars, each built by someone who owns one. [Yours could be next.](#add-your-car)
 

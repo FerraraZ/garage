@@ -9,7 +9,7 @@ Everyone who built a piece of the garage. Add yourself: nobody hands out the ran
 | **Car builder** | a car you added |
 | **Crew chief** | write access to this repo, see [Become a collaborator](CONTRIBUTING.md#become-a-collaborator) |
 
-The highest one in the table counts. Ranks are a thank-you: they open no doors and close none. Everyone may build anything, and every pull request is read the same way. A rank stays yours.
+The last one that fits you counts. Ranks are a thank-you: they open no doors and close none. Everyone may build anything, and every pull request is read the same way. A rank stays yours.
 
 ## Who built what
 
