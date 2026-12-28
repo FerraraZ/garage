@@ -1,0 +1,23 @@
+// What each part does, in a sentence or two: partId: { does: '...' }. Every part needs one.
+export default {
+  body: { does: 'The painted outer skin from the grille to the back of the cab.' },
+  cab: { does: 'The upper part of the four-door cab with the roof and the window frames.' },
+  windshield: { does: 'The front window. It is bonded to the cab.' },
+  rearWindow: { does: 'The window between the cab and the bed.' },
+  frontDoorGlass: { does: 'The windows of the front doors.' },
+  rearDoorGlass: { does: 'The windows of the rear doors.' },
+  mirrors: { does: 'Show what is behind and beside the truck.' },
+  doorHandles: { does: 'Open the four doors from outside.' },
+  sideMoldings: { does: 'Protect the doors from dents.' },
+  runningBoards: { does: 'Tubes with a step under each door.' },
+  grille: { does: 'Lets air through to the radiator.' },
+  headlights: { does: 'Light the road. The amber part holds the turn signal.' },
+  frontBumper: { does: 'Takes light impacts at the front.' },
+  bed: { does: 'The open cargo box behind the cab.' },
+  tailgate: { does: 'Closes the bed at the rear and folds down for loading.' },
+  taillights: { does: 'Tail, brake, turn and backup lights.' },
+  rearBumper: { does: 'Takes light impacts at the rear and serves as a step.' },
+  underbody: { does: 'Carries the cab, the bed, the engine and the axles. Only its outline is modeled so far.' },
+  frontWheels: { does: 'Steer the truck.' },
+  rearWheels: { does: 'Drive the truck. This one has rear-wheel drive.' },
+};

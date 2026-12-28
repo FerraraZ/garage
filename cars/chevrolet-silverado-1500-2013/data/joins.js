@@ -1,0 +1,22 @@
+// What is joined to what: partId: { ends: [...], on: [...], through: [...], holds: [...], around: [...] }. Write each join once, the app shows it on both parts.
+export default {
+  cab: { on: ['body'] },
+  windshield: { on: ['cab'] },
+  rearWindow: { on: ['cab'] },
+  frontDoorGlass: { on: ['cab'] },
+  rearDoorGlass: { on: ['cab'] },
+  mirrors: { on: ['body'] },
+  doorHandles: { on: ['body'] },
+  sideMoldings: { on: ['body'] },
+  runningBoards: { on: ['underbody'] },
+  grille: { on: ['body'] },
+  headlights: { on: ['body'] },
+  frontBumper: { on: ['underbody'] },
+  bed: { on: ['underbody'] },
+  tailgate: { on: ['bed'] },
+  taillights: { on: ['bed'] },
+  rearBumper: { on: ['underbody'] },
+  underbody: { on: ['body'] },
+  frontWheels: { on: ['underbody'] },
+  rearWheels: { on: ['underbody'] },
+};
