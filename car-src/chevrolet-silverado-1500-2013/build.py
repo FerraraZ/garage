@@ -106,6 +106,31 @@ for s in (1, -1):
     tools += groove([(-26.3, 4.9), (-5.9, 4.9)], s)
 cut(body, tools)
 
+# ---- the hood: a panel of its own, taken from the top of the body, with the engine bay hollow under it
+def panel(half, back, inset, top, bottom, cols=25, rows=25):
+    """A block between two heights, given as functions of x and z, that ends in front along the line of the nose."""
+    grid = [[(x, back + (float(np.interp(abs(x), *zip(*FRONT))) - inset - back) * v) for x in np.linspace(-half, half, cols)] for v in np.linspace(0, 1, rows)]
+    v = [m.at(x, f(x, z), z) for f in (top, bottom) for r in grid for x, z in r]
+    n, i = cols * rows, lambda r, c: r * cols + c
+    f = [q for r in range(rows - 1) for c in range(cols - 1) for q in ((i(r, c), i(r, c + 1), i(r + 1, c + 1), i(r + 1, c)), (n + i(r, c), n + i(r + 1, c), n + i(r + 1, c + 1), n + i(r, c + 1)))]
+    edge = [i(0, c) for c in range(cols)] + [i(r, cols - 1) for r in range(1, rows)] + [i(rows - 1, c) for c in range(cols - 2, -1, -1)] + [i(r, 0) for r in range(rows - 2, 0, -1)]
+    f += [(a, n + a, n + b, b) for a, b in zip(edge, edge[1:] + edge[:1])]
+    return v, f
+
+
+skin = {}
+def height(x, z):
+    if (x, z) not in skin:
+        hit = body.ray_cast(m.at(x, 30, z), (0, 0, -1))
+        skin[x, z] = hit[1].z if hit[0] else at(z, HOOD) - .6
+    return skin[x, z]
+
+
+hood_top, hood_under = panel(8.3, -4.65, 1.3, height, lambda x, z: height(x, z) - .2), panel(8.36, -4.7, 1.24, lambda x, z: 16, lambda x, z: height(x, z) - .24)
+low, wide_bay = panel(6.3, -4.3, 1.75, lambda x, z: 16, lambda x, z: 4, 9, 9), panel(7.8, -4.2, 1.65, lambda x, z: 16.5, lambda x, z: 9.5, 9, 9)     # wider over the wheel housings
+cut(body, [m.add('tool', *hood_under, dark), m.add('tool', *low, dark), m.add('tool', *wide_bay, dark)])
+shade(m.add('hood', *hood_top, paint))
+
 # ---- the hood's nose, grille and lights follow one line around the front
 nose = mirror(FRONT[::-1])
 sweep('nose', nose, [(-1.3, 7), (-.12, 7), (-.12, 10.3), (-.2, 10.6), (-.55, 10.85), (-1.3, 11.15)], paint)
@@ -189,7 +214,141 @@ join('rear_bumper', [sweep('r', rear, [(-1.1, 5.7), (-.15, 5.6), (0, 6), (0, 7.4
                      box('r', (-1.6, 1.6), (6.1, 7.3), (-48.44, -48.2), dark), box('r', (-.35, .35), (4.5, 5.2), (-48, -45), dark), box('r', (-6, 6), (5.2, 5.7), (-47.6, -45), dark)])
 
 # ---- under the truck: only a dark block, an estimate, so that nobody looks through it
-join('underbody', [box('u', (-6.8, 6.8), (3.6, 8), (-46, 7.8), dark)] + [box('u', (s * 4.2 - .4, s * 4.2 + .4), (3, 4.4), (-46.5, 7), dark) for s in (1, -1)] + [box('u', (-8, 8), (3.6, 4.3), (z - .35, z + .35), dark) for z in (0, -36.45)])
+join('underbody', [box('u', (-6.8, 6.8), (3.6, 8), (-46, -4.6), dark), box('u', (-7.6, 7.6), (3.5, 4.1), (-4.8, -4.15), dark)] + [box('u', (s * 4.2 - .4, s * 4.2 + .4), (3, 4.4), (-46.5, 7), dark) for s in (1, -1)] + [box('u', (-8, 8), (3.6, 4.3), (z - .35, z + .35), dark) for z in (0, -36.45)])
+
+# ---- engine bay. Places of what is seen from above: the owner's scan of the bay. Oil pan, filter and drain plug: the drawings in the manual, their exact places are estimates
+alloy, black, steel = m.material('alloy', (.42, .43, .45), .6, .45), m.material('plastic', (.035, .037, .042), 0, .55), m.material('steel', (.5, .5, .52), .9, .3)
+yellow, white, crimson = m.material('yellow', (.85, .6, .03), 0, .4), m.material('filter_white', (.75, .76, .78), .1, .35), m.material('red_cover', (.55, .02, .02), 0, .4)
+CX, CRANK = -.9, 6                                                                 # the middle of the engine, and the height of its crankshaft
+
+
+def tube(name, path, radius, mat, n=14):
+    """A round solid along points, with one radius or one for each point."""
+    p, rings = np.array(path, float), []
+    rad = radius if hasattr(radius, '__len__') else [radius] * len(p)
+    side = None
+    for i in range(len(p)):
+        d = p[min(i + 1, len(p) - 1)] - p[max(i - 1, 0)]
+        d /= np.linalg.norm(d)
+        a = np.cross(d, (0, 0, 1) if abs(d[2]) < .8 else (1, 0, 0)) if side is None else side - d * (side @ d)
+        side = a / np.linalg.norm(a)
+        b = np.cross(d, side)
+        rings.append([tuple(p[i] + rad[i] * (side * math.cos(t) + b * math.sin(t))) for t in np.linspace(0, 2 * math.pi, n, endpoint=False)])
+    return loft(name, rings, mat)
+
+
+def lathe(name, x, y, profile, mat, n=32, teeth=1):
+    """A round part on an axis that points forward: (z, radius) along its outline. `teeth` below 1 cuts slots into it."""
+    return loft(name, [[(x + r * k * math.cos(t), y + r * k * math.sin(t), z) for t, k in ((2 * math.pi * i / n, 1 if i % 4 < 2 else teeth) for i in range(n))] for z, r in profile], mat)
+
+
+def pulley(name, x, y, z, r, mat, wide=.26):
+    return lathe(name, x, y, [(z - wide / 2, r * .5), (z - wide / 2, r), (z + wide / 2, r), (z + wide / 2, r * .84), (z, r * .78), (z, r * .34), (z + wide / 2 + .06, r * .3), (z + wide / 2 + .06, r * .1)], mat, 40)
+
+
+def smooth(points, per=6):
+    """A curve through the points."""
+    q = np.array(points, float)
+    q = np.vstack([2 * q[0] - q[1], q, 2 * q[-1] - q[-2]])
+    out = [.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t ** 2 + (3 * b - a - 3 * c + d) * t ** 3) for a, b, c, d in zip(q, q[1:], q[2:], q[3:]) for t in np.arange(per) / per]
+    return out + [q[-2]]
+
+
+def hose(points, radius, mat, clamps=()):
+    """A bent hose or cable, with a clamp near the ends named in `clamps` (0 and -1)."""
+    path = smooth(points)
+    ends = {0: (path[1], path[2]), -1: (path[-2], path[-3])}
+    return [tube('h', path, radius, mat, 12)] + [tube('h', [ends[c][0], ends[c][0] + (ends[c][1] - ends[c][0]) * .5], radius * 1.14, steel, 12) for c in clamps]
+
+
+def belt(name, z, wide, wheels, mat, thick=.07):
+    """A belt around (x, y, radius, turn): turn is -1 where its ribs run on the pulley, 1 where its back does."""
+    runs = []
+    for (x0, y0, r0, s0), (x1, y1, r1, s1) in zip(wheels, wheels[1:] + wheels[:1]):
+        r0, r1, d = r0 + thick / 2, r1 + thick / 2, np.array([x1 - x0, y1 - y0])
+        a = math.atan2(d[1], d[0]) - math.asin((s1 * r1 - s0 * r0) / np.linalg.norm(d))
+        normal = np.array([-math.sin(a), math.cos(a)])
+        runs.append((a, np.array([x0, y0]) - normal * s0 * r0, np.array([x1, y1]) - normal * s1 * r1))
+    path = []
+    for k, (x, y, r, s) in enumerate(wheels):
+        a, b = runs[k - 1][0], runs[k][0]
+        turn = (b - a) % (2 * math.pi) if s > 0 else -((a - b) % (2 * math.pi))
+        steps = max(2, int(abs(turn) / .16))
+        path += [(x + s * (r + thick / 2) * math.sin(v), y - s * (r + thick / 2) * math.cos(v), v) for v in np.linspace(a, a + turn, steps)]
+    path.append(path[0])
+    h, w = thick / 2, wide / 2
+    return loft(name, [[(x - u * math.sin(v), y + u * math.cos(v), z + q) for u, q in ((-h, -w), (h, -w), (h, w), (-h, w))] for x, y, v in path], mat)
+
+
+def rounded(x0, x1, z0, z1, r, y):
+    """One level of a box with round corners."""
+    return [(cx + r * math.cos(t), y, cz + r * math.sin(t)) for cx, cz, a in ((x1 - r, z1 - r, 0), (x0 + r, z1 - r, 90), (x0 + r, z0 + r, 180), (x1 - r, z0 + r, 270)) for t in np.radians(np.linspace(a, a + 90, 6))]
+
+
+def case(x, y, z, mat, r=.18):
+    """A box with round corners and a softer top edge."""
+    return loft('c', [rounded(x[0] + d, x[1] - d, z[0] + d, z[1] - d, r, h) for h, d in ((y[0], 0), (y[1] - .07, 0), (y[1] - .02, .03), (y[1], .08))], mat)
+
+
+def bank(s, d0, d1, w0, w1, z0, z1, mat):
+    """A block on one side of the V, between two distances from the crankshaft."""
+    q = math.sqrt(.5)
+    ring = [(CX + s * (d * q + w * q), CRANK + d * q - w * q) for d, w in ((d0, -w0), (d1, -w1), (d1, w1), (d0, w0))]
+    return loft('e', [[(x, y, z) for x, y in ring] for z in (z0, z1)], mat)
+
+
+block = [(1.25, 5.45), (1.45, 6), (2.55, 7.05), (1.2, 8.5), (-1.2, 8.5), (-2.55, 7.05), (-1.45, 6), (-1.25, 5.45)]
+join('engine', [loft('e', [[(CX + x, y, z) for x, y in block] for z in (-4.15, 1)], alloy)] +
+     [bank(s, 2.3, 3.5, .85, .8, -4.05, .9, alloy) for s in (1, -1)] + [bank(s, 3.5, 4.1, .72, .55, -3.95, .8, black) for s in (1, -1)] +
+     [box('e', (CX - .95, CX + .95), (8.5, 10.6), (-3.8, .7), black), case((CX - .95, CX + .95), (10.6, 11.05), (-3.8, .6), black)] +
+     [bank(s, 4.1, 4.42, .3, .26, z - .32, z + .32, black) for s in (1, -1) for z in (-3.4, -2.35, -1.05, 0)] +
+     [tube('e', smooth([(CX + s * .55, 10.72, z), (CX + s * 1.05, 10.68, z), (CX + s * 1.38, 10.2, z), (CX + s * 1.4, 9.5, z), (CX + s * 1.25, 8.75, z)], 4), .25, black) for s in (1, -1) for z in (-3.35, -2.75, -2.15, -1.55, -.95, -.35, .2)] +
+     [box('e', (CX - .95, CX + .95), (5.2, 9), (1, 1.15), alloy), lathe('e', CX, CRANK, [(1, .3), (1.7, .3)], steel)] +
+     [tube('e', [(CX, 9.6, .7), (CX, 9.7, 1.2), (CX - .1, 10.4, 1.5)], [.55, .55, .5], alloy, 20)] +
+     [box('e', sorted((CX + s * 1.4, s * 4.2)), (5.6, 6), (-1.7, -1), dark) for s in (1, -1)] + [box('e', (s * 4.2 - .3, s * 4.2 + .3), (4.4, 6), (-1.7, -1), dark) for s in (1, -1)] +
+     [tube('e', [(CX - 2.75, 8.8, -.2), (-3.55, 9.6, -.2), (-3.55, 10.4, -.2)], [.36, .22, .22], black)])
+# front of the engine: the belt and what it turns. Order and routing: the manual. Alternator, power steering and water pump: the scan. The others are placed by the manual's drawing
+BELT, TENS, IDLE, ALT, STEER, PUMP = 2.1, (-2.4, 8.4), (-.2, 9), (1.05, 10.4), (1.25, 7.2), (CX, 7.75)
+AC = (-3, 5.9)
+join('crank_pulley', [pulley('c', CX, CRANK, 1.97, .9, steel, .62)])
+join('alternator', [lathe('a', *ALT, [(.42, .5), (.45, .62), (.8, .66)], alloy, 128, .93), lathe('a', *ALT, [(.8, .7), (1.3, .7)], alloy, 48), lathe('a', *ALT, [(1.3, .66), (1.62, .62), (1.7, .5)], alloy, 128, .93), lathe('a', *ALT, [(1.68, .42), (1.72, .4)], dark), lathe('a', *ALT, [(1.6, .12), (2.05, .12)], steel), pulley('a', *ALT, BELT, .3, steel)] +
+     [box('a', sorted((ALT[0] + s * .5, ALT[0] + s * .85)), (9.55, 10.15), (.85, 1.2), alloy) for s in (1, -1)])
+join('accessory_bracket', [box('b', (.1, 2), (8, 9.65), (.85, 1.2), alloy), box('b', (.45, 1.9), (6.6, 8.05), (.85, 1.05), alloy), lathe('b', *IDLE, [(1, .16), (2, .16)], alloy), box('b', (-.3, .3), (8.85, 9.15), (1, 1.2), alloy)])
+join('idler_pulley', [pulley('i', *IDLE, BELT, .38, black)])
+join('power_steering_pump', [lathe('p', *STEER, [(1, .5), (1.45, .52), (1.6, .3), (2.05, .14)], alloy), box('p', (1.5, 2.15), (7.2, 8.2), (.9, 1.6), black), tube('p', [(1.85, 8.2, 1.25), (1.85, 8.45, 1.25)], .24, black, 20), pulley('p', *STEER, BELT, .75, steel)])
+join('water_pump', [box('w', (-1.75, -.1), (7.2, 9.05), (1.1, 1.6), alloy), lathe('w', *PUMP, [(1.55, .45), (1.8, .3), (2.05, .15)], alloy), pulley('w', *PUMP, BELT, .75, steel)] + [tube('w', [(-1.7, y, 1.35), (-2, y, 1.35)], r, alloy) for y, r in ((8.8, .2), (7.42, .2), (8.42, .09), (8.16, .09), (7.86, .13))])
+join('belt_tensioner', [pulley('t', *TENS, BELT, .38, black), lathe('t', *TENS, [(1.65, .3), (2.05, .14)], alloy), tube('t', [(-2.4, 8.4, 1.75), (-1.95, 7.9, 1.7), (-1.6, 7.62, 1.4)], .17, alloy)])
+join('ac_compressor', [lathe('k', *AC, [(-.1, .45), (-.05, .55), (1.3, .55), (1.35, .4), (1.5, .4)], alloy), pulley('k', *AC, 1.79, .6, steel, .22), lathe('k', *AC, [(1.8, .4), (1.98, .4), (2, .3)], black), box('k', (-2.7, CX - 1.1), (5.5, 6.3), (.1, .9), alloy)])
+belt('drive_belt', BELT, .24, [(CX, CRANK, .9, -1), (*TENS, .38, -1), (*IDLE, .38, 1), (*ALT, .3, -1), (*STEER, .75, -1), (*PUMP, .75, 1)], dark)
+belt('ac_belt', 1.79, .18, [(CX, CRANK, .9, -1), (*AC, .6, -1)], dark)
+join('oil_pan', [loft('p', [[(CX + s * w, y, z) for w, y, s in ((1.3, 5.45, 1), (1.3, 5.3, 1), (b, d, 1), (b, d, -1), (1.3, 5.3, -1), (1.3, 5.45, -1))] for z, b, d in ((-4.1, 1.15, 3.75), (-2.1, 1.15, 3.7), (-1.5, 1.05, 4.75), (.95, 1, 4.85))], alloy),
+                 box('p', (CX + 1.1, CX + 2.3), (5.2, 5.45), (-4.05, -3.1), alloy), tube('p', [(CX - .9, 4.05, -3.65), (CX - 1.3, 4.05, -3.65)], .26, alloy)])
+join('oil_drain_plug', [tube('d', [(CX - u, 4.05, -3.65) for u in (.95, 1.3, 1.301, 1.36, 1.361, 1.5)], [.08, .08, .2, .2, .13, .13], steel, 6)])
+join('oil_filter', [tube('f', [(CX + 1.75, y, -3.58) for y in (5.2, 5.12, 4.35, 4.25)], [.36, .39, .39, .3], white, 28)])
+join('oil_cap', [tube('c', [(-3.55, y, -.2) for y in (10.3, 10.38, 10.64, 10.7)], [.27, .3, .3, .26], black, 24), box('c', (-3.78, -3.32), (10.69, 10.8), (-.26, -.14), black)])
+join('dipstick', [tube('s', [(-4.05 + .17 * math.cos(a), 10.24 + .17 * math.sin(a), .04) for a in np.linspace(-.5 * math.pi, 1.49 * math.pi, 20)], .045, yellow, 8), tube('s', [(-4.05, 10.08, .04), (-4.05, 9.8, .04)], .07, yellow)])
+tube('dipstick_tube', [(-4.05, 9.8, .04), (-4.02, 9, -.1), (-3.75, 7.6, -.5), (-3.1, 6.4, -.8), (CX - 1.45, 6.1, -.9)], .055, steel, 10)
+duct = [(-5.7, 10.4, 2.7), (-4.8, 10.55, 2.5), (-3.6, 10.95, 1.95), (-2.5, 11.15, 1.65), (-1.5, 11.15, 1.6), (CX - .1, 10.85, 1.55), (CX - .1, 10.3, 1.5)]
+join('intake_duct', [tube('i', smooth(duct), .5, black, 20), case( (-2.45, -1.4), (11.05, 11.65), (-2.2, 1.3), black), case( (-2.7, -.85), (10.9, 11.6), (2, 3.35), black)] + [tube('i', smooth(duct, 12)[k:k + 2], .58, black, 20) for k in range(10, 26, 3)])
+
+# ---- hoses and wires. Which way they run and what they join: the manual. Their places where the scan shows them: the scan
+join('radiator_hose_upper', hose([(5, 10.5, 4.65), (4.75, 10.65, 4.2), (4.25, 10.7, 3.55), (3.3, 10.7, 3.3), (2.6, 10.7, 3.5), (1.9, 10.75, 3.75), (.4, 10.8, 3.8), (-1.6, 10.8, 3.8), (-2.8, 10.65, 3.7), (-3.25, 10.2, 3.2), (-3.25, 9.6, 2.4), (-2.85, 9.05, 1.65), (-1.95, 8.8, 1.35)], .22, black, (0, -1)))
+join('radiator_hose_lower', hose([(-1.95, 7.42, 1.35), (-2.7, 7.3, 1.4), (-3.6, 7.05, 1.9), (-4.3, 6.4, 2.9), (-4.6, 5.8, 3.9), (-4.7, 5.6, 4.65)], .22, black, (0, -1)))
+join('surge_tank_inlet_hose', hose([(-5, 10.6, 4.65), (-5.2, 10.2, 4.1), (-5.25, 9.65, 3.1), (-5.25, 9.65, 2), (-5.2, 10.2, 1.2), (-5.25, 10.65, .8), (-5.6, 10.7, .7)], .1, black, (0, -1)))
+join('surge_tank_outlet_hose', hose([(-5.6, 9.75, .4), (-5.15, 9.45, .5), (-4.5, 8.7, .95), (-3.6, 8.05, 1.35), (-1.95, 7.86, 1.35)], .15, black, (0, -1)))
+join('heater_hoses', hose([(-1.95, 8.16, 1.35), (-3.3, 8.5, 1.5), (-4.5, 9.3, 1.1), (-4.65, 9.75, .1), (-4.2, 9.95, -1.1), (-3.6, 10.05, -2.4), (-3.4, 10, -4.3)], .11, black, (0,)) + hose([(-1.95, 8.42, 1.35), (-3.3, 8.85, 1.55), (-4.75, 9.6, 1.2), (-5, 9.95, .1), (-4.55, 10.15, -1.1), (-3.95, 10.25, -2.4), (-3.75, 10.2, -4.3)], .11, black, (0,)))
+join('engine_harness', hose([(4.95, 9.8, 1.7), (4.5, 9.35, 1.2), (3.6, 9.4, .55), (2.8, 9.6, .05), (2.1, 10, -.25), (1.5, 10.5, -.5), (.8, 10.95, -.75), (0, 11.05, -1), (CX, 11.1, -1.2)], .14, dark) + hose([(2.1, 10, -.25), (1.75, 10.25, .05), (1.35, 10.4, .3), (1.3, 10.45, .48)], .08, dark) +
+     [w for s in (1, -1) for w in hose([(CX, 11.1, -1.2), (CX + s * .9, 10.98, -1.3), (CX + s * 1.75, 10.1, -1.5), (CX + s * 2.3, 9.35, -1.65)], .08, dark) + hose([(CX + s * 2.3, 9.35, z) for z in (.1, -1, -2.2, -3.5)], .08, dark)])
+join('battery_cable', hose([(-6.4, 11.15, -.9), (-6.3, 11.55, -1.6), (-5.9, 12, -3), (-5, 12.2, -3.9), (-2.5, 12.35, -4.1), (0, 12.4, -4.12), (2.5, 12.35, -4.1), (5, 12.2, -3.9), (6, 11.9, -2.8), (6.2, 11.4, -1.7), (6.2, 10.7, -1.25)], .1, crimson))
+join('air_filter_box', [case((-7.6, -5.6), (9.5, 10.75), (1.5, 3.7), black), case((-7.65, -5.55), (10.75, 10.95), (1.45, 3.75), black)] + [box('i', (x, x + .1), (10.95, 11.03), (1.7, 3.5), black) for x in np.linspace(-7.4, -5.9, 9)])
+join('coolant_tank', [loft('t', [rounded(-7.6 + d, -5.5 - d, .05 + d, 1.25 - d, .32 - d * .5, y) for y, d in ((9.5, .12), (9.6, .05), (10.9, .02), (11.08, .1), (11.17, .26))], black), loft('t', [rounded(-7.66, -5.44, -.01, 1.31, .36, y) for y in (10.3, 10.37)], black)] +
+     [loft('t', [rounded(x, x + .34, .1, 1.2, .1, y) for y in (11.05, 11.24)], black) for x in (-7.35, -6.0)] +
+     [tube('t', [(-6.5, 11.1, .6), (-6.5, 11.3, .6)], .26, black, 24), tube('t', [(-6.5, y, .6) for y in (11.28, 11.3, 11.52, 11.56)], [.3, .35, .35, .28], black, 24), tube('t', [(-6.5, 11.55, .6), (-6.5, 11.575, .6)], .2, yellow, 24)])
+join('battery', [case((-7.6, -5.7), (9.5, 11), (-2.4, -.25), black), case((-7.4, -6.1), (11, 11.25), (-1.1, -.5), crimson)])
+join('fuse_box', [case((4.8, 7.6), (9.5, 10.9), (-1.3, 2.2), black), case((4.75, 7.65), (10.9, 11.15), (-1.35, 2.25), black)])
+join('brake_fluid_tank', [case((4, 4.65), (10.3, 11.1), (-1.5, .1), white), tube('r', [(4.32, 11.1, -1.15), (4.32, 11.45, -1.15)], .28, black, 20), tube('r', [(4.32, 9.8, -4.3), (4.32, 9.8, .1)], .3, alloy), box('r', (4.1, 4.55), (9.8, 10.35), (-1.2, -.2), alloy)])
+shade(m.add('radiator_cover', *panel(6.2, 3.9, 1.7, lambda x, z: min(11.45, height(x, z) - .45), lambda x, z: min(11.45, height(x, z) - .45) - .15), black))
+box('radiator', (-5.2, 5.2), (4.2, 11.2), (4.6, 5.2), dark)
 
 # ---- wheels: 275/55R20 as on the scanned truck
 for name, x, z in (('wheel_front', 10.0, 0), ('wheel_rear', 9.92, -36.45)):
@@ -209,7 +368,7 @@ for name, x, z in (('wheel_front', 10.0, 0), ('wheel_rear', 9.92, -36.45)):
         join(name + '_rim' + e, [disc] + spokes)
 
 m.export(f'{out}/base.glb')
-for name, eye, look in (('front', (30, 17, 34), (0, 7, -17)), ('rear', (-30, 24, -78), (0, 7, -20)), ('side', (75, 12, -19), (0, 8.5, -19)), ('nose', (6, 11, 38), (0, 8, 0))):
+for name, eye, look in (('front', (30, 17, 34), (0, 7, -17)), ('rear', (-30, 24, -78), (0, 7, -20)), ('side', (75, 12, -19), (0, 8.5, -19)), ('nose', (6, 11, 38), (0, 8, 0)), ('hood', (6, 34, 14), (0, 9, 1)), ('under', (-6, -9, 7), (-1, 5, -2))):
     m.picture(f'{out}/{name}.png', eye=eye, look=look, size=(960, 600))
     if scan:
         m.picture(f'{out}/{name}_scan.png', scan, eye=eye, look=look, size=(960, 600))
