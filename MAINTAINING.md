@@ -75,6 +75,8 @@ Read the change and try it out. Only real problems hold it up; tell the author's
 
 **Questions in Discussions** get an answer with its source. Say "check on your car" where it isn't confirmed, and never guess a torque. If the answer belongs in a job or a guide, add it there.
 
+**Someone gives a scan** (issue "Scan: ..."): thank them, look at the scan, and add the car to the README's list as waiting for a builder. If it shows a plate, a VIN, a person or a street, take the link out of the issue at once and ask the owner to delete the file and share a new one. Scans never go into the repo.
+
 **Cars we want next** in the README: add a car when someone opens an issue for it, and take it out when it is in the app.
 
 **A line in `CONTRIBUTORS.md`**: people add their own. A missing or odd line never holds a pull request up.
