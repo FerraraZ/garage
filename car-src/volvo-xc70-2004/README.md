@@ -44,16 +44,16 @@ Positions on the outside come from a photo scan and photos of the car. Nothing w
 |---|---|
 | Outer body | Shape and part borders from the base mesh. Edge rolls, panel gaps, glass depth, trim, fuel flap and roof rail feet are estimates. There is no interior: the bulkhead and dash top are plain sheets |
 | Front bumper | Outlines from photos. Depth of the fog lamp recesses and wiper pockets, everything behind the plate, slats and undersides are estimates |
-| Rear end | Sensors, wiper tip and tow ball from photos. The tow bar behind the bumper, the inside of the lamps, the handle, plate lamps and badges are estimates |
+| Rear end | Sensors, wiper tip and tow ball from photos. The tow bar behind the bumper, the inside of the lamps, the handle, plate lamps, badges, third brake light and rear exhaust are estimates |
 | Wheels and brakes | Spoke outline from photos. Back of the spokes, inside of the barrel, discs, calipers, carriers, pads and shields are estimates |
-| Engine bay and engine | **Every size and position is an estimate** from phone photos. The counts of cam cover and intake bolts are estimates. Turbo, exhaust manifold, high pressure pump, vacuum pump and upper torque mount are missing |
+| Engine bay and engine | **Every size and position is an estimate** from phone photos. The counts of cam cover and intake bolts are estimates. Turbo and exhaust manifold are missing |
 | Bonnet | **Every size and position is an estimate**, the opening angle too |
 | Haldex, rear differential, propshaft, drive shafts, subframe | **Every size is an estimate**, drafted from published photos and texts, not from this car. Bolt counts are not certain. The Haldex generation is not known. The front end of the propshaft is cut off |
 
 ## Never tried or not done
 
 - Nothing was tried on the car: no job, no fastener size, no torque.
-- Not modelled: angle gear, exhaust, front suspension, rear arms, springs, dampers, anti-roll bars, brake pipes, wheel hubs, battery, interior.
+- Not modelled: angle gear, exhaust forward of the rear silencer, front suspension, rear arms, springs, dampers, anti-roll bars, brake pipes, wheel hubs, battery, interior.
 - The bonnet is fixed open. The app has no open and close button for it yet.
 - Known faults: stray tabs on top of the tail lamps, a wavy top edge of the tailgate glass, the tailgate about 2 cm too far forward, the rear drive shafts pass through the wheel wells, 1 to 3 % of the body's faces point the wrong way, and some edges of the tyres and the subframe are open.
 - The front windscreen wipers are named `_left` and `_right`, not with `_r`.
