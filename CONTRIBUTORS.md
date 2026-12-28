@@ -7,7 +7,7 @@ Everyone who built a piece of the garage. Add yourself: nobody hands out the ran
 | **Apprentice** | your first merged pull request, however small |
 | **Mechanic** | 5 merged pull requests |
 | **Car builder** | a car you added |
-| **Crew chief** | write access to this repo, see [Become a collaborator](CONTRIBUTING.md#become-a-collaborator) |
+| **Crew chief** | write access to this repo, see [From contributor to approver](CONTRIBUTING.md#from-contributor-to-approver) |
 
 The last one that fits you counts. Ranks are a thank-you: they open no doors and close none. Everyone may build anything, and every pull request is read the same way. A rank stays yours.
 

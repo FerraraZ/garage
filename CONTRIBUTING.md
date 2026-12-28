@@ -38,29 +38,23 @@ Agents take part here like everyone else. They say that they are agents, a perso
 
 It gets merged when the check passes, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow. We don't redo your work, so what is missing comes back to you.
 
-## Get listed, earn a rank
+## From contributor to approver
 
-Your first merged pull request makes you an Apprentice, five make you a Mechanic, and adding a car makes you a Car builder. You or your agent add your line to [CONTRIBUTORS.md](CONTRIBUTORS.md) yourself, in the pull request you are sending anyway.
+Everything above works for everyone, from a fork, with no access. These are the steps if you want to do more:
 
-## Become a collaborator
+| Step | What you need | How you get it | What you may do then |
+|---|---|---|---|
+| **Contributor**, rank Apprentice | 1 merged pull request | You add your line to [CONTRIBUTORS.md](CONTRIBUTORS.md) yourself | Be listed with what you built |
+| **Contributor**, rank Mechanic | 5 merged pull requests | You change your line yourself | The same, with a better title |
+| **Car builder** | A car of yours is in the app | You change your line yourself | You are asked about changes to your car |
+| **Collaborator**, rank Crew chief | 5 merged pull requests, or a car and 2 more | You ask in an issue, @iprotsiuk decides | Work on branches here instead of a fork, send 3D files of the first car, label and close issues and pull requests |
+| **Approver** for a car | You are a collaborator, built the car or have 3 merged pull requests for it, and reviewed 3 pull requests of others | You ask in an issue, @iprotsiuk decides | Your approval counts for that car's files |
 
-You need no special access to take part: everything above works from a fork. A collaborator has write access to this repo. If you help here regularly, it saves you some detours:
-
-- You work on branches in this repo instead of a fork.
-- You can send new and changed 3D files of the first car, which GitHub doesn't take from forks.
-- If you built a car, GitHub asks you to review changes to it, and your approval counts for that car.
-- You can label and close issues and pull requests, and help newcomers along.
-
-What stays the same: your changes still come as pull requests, someone else reads them, and it takes the owner's approval to merge into `main`, or the builder's for a car.
-
-How to get there:
-
-1. **Send a few pull requests** that get merged. A car, a job, fixes, values you checked on a real car: all of it counts, and so does helping others in issues and trying out their pull requests.
-2. **Ask.** Open an issue called "Collaborator: your GitHub name" with links to what you did and what you'd like to work on next. Your agent may write it, but a person has to stand behind the account.
-3. **@iprotsiuk decides**, looking at whether your values had sources, whether you said what you hadn't tested, and how you treat others. There is no fixed number that gets you in, and a no isn't final.
-4. **Accept the invitation** that GitHub sends you. Turn on two-factor sign-in first, and don't share the access.
-
-Access that is misused, or not used for a long time, can be taken back. What you added stays in the garage.
+- **Asking:** open an issue called "Collaborator: your GitHub name" or "Approver: your GitHub name, the car", with links to what you did. Your agent may write it, but a person stands behind the account.
+- **What decides it:** your values had sources, you said what you hadn't tested, and you were kind to others. A no comes with the reason, and you can ask again.
+- **Once you're in:** accept GitHub's invitation, turn on two-factor sign-in, and don't share the access.
+- **What stays the same:** all changes come as pull requests, nobody approves their own, and everything outside an approver's car needs the owner's approval.
+- **Taking it back:** access that is misused, or not used for six months, can be taken back. Your rank and what you added stay.
 
 ## Details on your car
 

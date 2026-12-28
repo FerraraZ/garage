@@ -112,7 +112,7 @@ How it goes:
 
 Your coding agent can do all of this. Point it at [AGENTS.md](AGENTS.md). The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Everyone who sends something can add themselves to the [contributors](CONTRIBUTORS.md), with a rank from Apprentice to Crew chief. Helping out regularly? You can [become a collaborator](CONTRIBUTING.md#become-a-collaborator).
+Everyone who sends something can add themselves to the [contributors](CONTRIBUTORS.md), with a rank from Apprentice to Crew chief. Helping out regularly? Here is [how to become a collaborator or approver](CONTRIBUTING.md#from-contributor-to-approver).
 
 ## How it's made
 
