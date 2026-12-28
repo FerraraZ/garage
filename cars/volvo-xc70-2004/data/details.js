@@ -176,7 +176,7 @@ export default {
   brakeFluidReservoir: { does: 'Holds the brake fluid for the master cylinder.' },
   liftingEyeFront: { does: 'Hook point for lifting the engine out.' },
   torqueMountUpper: { does: 'Stops the engine rocking forward and back.' },
-  fuelPumpHp: { does: 'Raises diesel to common-rail pressure for the injectors.' },
+  fuelPumpHp: { does: 'Raises diesel to common-rail pressure for the injectors. Bosch CP3 (0 445 010 111).' },
   fuelPumpHpScrews: { does: 'Hold the pump cover and the pump to the engine.' },
   hpFuelFeedPipe: { does: 'Carries high-pressure diesel from the pump to the rail.' },
   injectorPlugs: { does: 'Electrical plugs that fire the injectors.' },

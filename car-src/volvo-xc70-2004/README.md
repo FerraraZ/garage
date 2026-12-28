@@ -34,6 +34,8 @@ The meshes are compressed with meshopt and not simplified.
 |---|---|
 | Capacity, power, torque, five speed Geartronic | Volvo, "Technical specifications Volvo XC70", 17 September 2004 |
 | Length, width without mirrors, height, wheelbase, track, ground clearance, brake disc sizes | Volvo Car UK price list, XC70 model year 2006. Two years newer than this car and not measured on it |
+| High pressure pump: Bosch CP3, 0 445 010 111 (Volvo 30756125, 8692521) | Part numbers in breakers' ads for parts taken from D5 2.4 cars (otomoto and OLX). Not read on this car |
+| Shapes of engine parts | Photos in eBay, OLX and otomoto ads (not in this repo), bolt sizes and public manuals. Sizes are estimates |
 | Tyre make and model | Read on the car. The size was not readable. The tyre radius in the model, about 33 cm, is an estimate from the scan |
 
 ## What the shapes rest on
