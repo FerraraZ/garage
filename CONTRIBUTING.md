@@ -51,6 +51,8 @@ Everything above works for everyone, from a fork, with no access. These are the 
 | **Collaborator**, rank Crew chief | 5 merged pull requests, or a car and 2 more | You ask in an issue, @iprotsiuk decides | Work on branches here instead of a fork, send 3D files of the first car, label and close issues and pull requests |
 | **Approver** for a car | You are a collaborator, built the car or have 3 merged pull requests for it, and reviewed 3 pull requests of others | You ask in an issue, @iprotsiuk decides | Your approval counts for that car's files |
 
+The next step is maintainer, for the whole repo: [GOVERNANCE.md](GOVERNANCE.md). It also says how decisions are made and what happens if the owner leaves.
+
 - **Asking:** open an issue called "Collaborator: your GitHub name" or "Approver: your GitHub name, the car", with links to what you did. Your agent may write it, but a person stands behind the account.
 - **What decides it:** your values had sources, you said what you hadn't tested, and you were kind to others. A no comes with the reason, and you can ask again.
 - **Once you're in:** accept GitHub's invitation, turn on two-factor sign-in, and don't share the access.
