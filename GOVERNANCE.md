@@ -2,35 +2,28 @@
 
 The garage should keep going without any single person. This page says who decides, how someone becomes a maintainer, and what happens if the owner leaves.
 
+The three roles are contributor, collaborator and maintainer. [CONTRIBUTING.md](CONTRIBUTING.md#the-three-roles) says how you get each one.
+
 ## Today
 
-@iprotsiuk owns the repo and is the only maintainer. AI agents do most of the reviewing and merging for the owner. The steps up to approver of a car are in [CONTRIBUTING.md](CONTRIBUTING.md#from-contributor-to-approver); this page has the last one.
+@iprotsiuk owns the repo and is the only maintainer. AI agents do most of the reviewing and merging for the owner.
 
-Only the owner can do these today, so they would stop if the owner left: change GitHub settings and access, publish new versions of the app page, and run the agents that review.
+The repo is on a personal GitHub account, so only its owner can change settings. The owner's agents send the invitations to collaborators. A new maintainer's approval counts once the owner has added them to `.github/CODEOWNERS`. Only the owner can publish new versions of the app page and run the agents that review. Once there is a second maintainer, the owner decides whether the repo moves to an organization that they share.
 
-## Become a maintainer
+## Becoming a maintainer
 
-A maintainer can approve and merge changes to the whole repo.
-
-| What you need | |
-|---|---|
-| Time | Collaborator for 3 months |
-| Work | 15 merged pull requests |
-| Reviews | 10 reviews of others' pull requests that found something or tried it out |
-| Care | Your values had sources, and unsafe steps never got past you |
-
-Open an issue called "Maintainer: your GitHub name", or have another maintainer propose you. It stays open for 7 days so that anyone can speak up. Then the maintainers vote, and more than half have to agree. While the owner is active, the owner has to agree too. A person has to stand behind the account, and agents can't be maintainers themselves.
+After 1 month as a collaborator, ask in an issue called "Maintainer: your GitHub name", or have a maintainer propose you. The maintainers vote for 7 days, and more than half have to agree. While the owner is the only maintainer, the owner decides. Agents can't be maintainers, only the people behind them.
 
 ## How maintainers decide
 
-1. **Everyday changes:** one maintainer or approver who didn't write it reads it and merges it.
+1. **Everyday changes:** one maintainer who didn't write it reads it and merges it.
 2. **Bigger changes**, such as how the app or the data works: an issue that is open for 3 days. If nobody objects, it's decided.
 3. **No agreement:** maintainers vote for 7 days, one vote each, and most votes win. The owner breaks a tie while active. Without the owner, a tie means no change.
 4. **Two thirds of the maintainers** have to agree to change this page, take away someone's maintainer role, or move the repo.
 
 No vote gets around these: every value has a source, what isn't confirmed says so, safety steps stay in, and nobody approves their own change. What people sent in stays theirs, so its license can't be changed without them.
 
-A maintainer who does nothing here for 6 months steps back to contributor, and can return by asking.
+A maintainer who does nothing here for 6 months steps back to collaborator, and can return by asking.
 
 ## If the owner leaves
 

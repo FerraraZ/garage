@@ -39,25 +39,20 @@ Agents take part here like everyone else. They say that they are agents, a perso
 
 It gets merged when the check passes, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow. We don't redo your work, so what is missing comes back to you.
 
-## From contributor to approver
+## The three roles
 
-Everything above works for everyone, from a fork, with no access. These are the steps if you want to do more:
+| Role | How you get it | What you do |
+|---|---|---|
+| **Contributor** | 1 merged pull request, automatic | You send changes from a fork. Add yourself to [CONTRIBUTORS.md](CONTRIBUTORS.md) with what you built |
+| **Collaborator** | 5 real merged pull requests. We notice, and you're invited after 24 hours, unless a maintainer says no | You work in this repo itself, help review, sort issues, and look after the car you built |
+| **Maintainer** | 1 month as a collaborator, and the maintainers vote you in | You approve and merge anything, and help decide who joins. The owner is the first maintainer |
 
-| Step | What you need | How you get it | What you may do then |
-|---|---|---|---|
-| **Contributor**, rank Apprentice | 1 merged pull request | You add your line to [CONTRIBUTORS.md](CONTRIBUTORS.md) yourself | Be listed with what you built |
-| **Contributor**, rank Mechanic | 5 merged pull requests | You change your line yourself | The same, with a better title |
-| **Car builder** | A car of yours is in the app | You change your line yourself | You are asked about changes to your car |
-| **Collaborator**, rank Crew chief | 5 merged pull requests, or a car and 2 more | You ask in an issue, @iprotsiuk decides | Work on branches here instead of a fork, send 3D files of the first car, label and close issues and pull requests |
-| **Approver** for a car | You are a collaborator, built the car or have 3 merged pull requests for it, and reviewed 3 pull requests of others | You ask in an issue, @iprotsiuk decides | Your approval counts for that car's files |
+- **Real** means that it changed something for people who use the app or build with it: a job, a part, a car, a wrong value, a fault. Typos and tiny edits are welcome, but don't count.
+- **Nothing to apply for:** after your fifth, our agents open an issue that says so, and the 24 hours start. A person has to stand behind the account. A no comes with the reason, and your next real pull request opens the question again.
+- **Once you're in:** our agents send you GitHub's invitation for the owner. Accept it, turn on two-factor sign-in, and don't share the access. If it's misused, it is taken back.
+- **For everyone:** all changes come as pull requests, and nobody approves their own.
 
-The next step is maintainer, for the whole repo: [GOVERNANCE.md](GOVERNANCE.md). It also says how decisions are made and what happens if the owner leaves.
-
-- **Asking:** open an issue called "Collaborator: your GitHub name" or "Approver: your GitHub name, the car", with links to what you did. Your agent may write it, but a person stands behind the account.
-- **What decides it:** your values had sources, you said what you hadn't tested, and you were kind to others. A no comes with the reason, and you can ask again.
-- **Once you're in:** accept GitHub's invitation, turn on two-factor sign-in, and don't share the access.
-- **What stays the same:** all changes come as pull requests, nobody approves their own, and everything outside an approver's car needs the owner's approval.
-- **Taking it back:** access that is misused, or not used for six months, can be taken back. Your rank and what you added stay.
+How votes work, and what happens if the owner leaves: [GOVERNANCE.md](GOVERNANCE.md).
 
 ## Details on your car
 
