@@ -13,9 +13,9 @@ def group(o):
     area, name = o.users_collection[0].name, o.name
     if area == 'wheels' or name.startswith('wheel_') and '_tyre' in name:
         return 'base'       # wheels and brakes
-    if area == 'haldex' or name.startswith(('tow_bar_', 'socket_')):
+    if area == 'haldex' or name.startswith(('tow_bar_', 'socket_', 'exhaust_')):
         return 'under'
-    if area.startswith('engine'):
+    if area.startswith('engine') or area == 'cooling':
         return 'bay'
     return 'body'
 

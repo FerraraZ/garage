@@ -16,8 +16,8 @@ The model is made by Python scripts in https://github.com/wkumik/xc70-garage. It
 |---|---|
 | `base` | wheels, tyres and brakes |
 | `body` | outer body, glass, lamps, bumpers and the bonnet |
-| `bay` | engine bay and engine |
-| `under` | propshaft, Haldex coupling, rear differential, drive shafts, rear subframe, tow bar |
+| `bay` | engine bay, engine and cooling pack |
+| `under` | propshaft, Haldex coupling, rear differential, drive shafts, rear subframe, tow bar, rear exhaust |
 
 The meshes are compressed with meshopt and not simplified.
 
