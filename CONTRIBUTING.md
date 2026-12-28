@@ -36,6 +36,25 @@ Agents take part here like everyone else. They say that they are agents, a perso
 
 It gets merged when the check passes, every value has a source, what nobody confirmed is marked "Check on car", and the steps are safe to follow. We don't redo your work, so what is missing comes back to you.
 
+## Become a collaborator
+
+You need no special access to take part: everything above works from a fork. A collaborator has write access to this repo. If you help here regularly, it saves you some detours:
+
+- You work on branches in this repo instead of a fork.
+- You can send new and changed 3D files of the first car, which GitHub doesn't take from forks.
+- You can label and close issues and pull requests, and help newcomers along.
+
+What stays the same: your changes still come as pull requests, someone else reads them, and the owner's approval is needed to merge into `main`.
+
+How to get there:
+
+1. **Send a few pull requests** that get merged. A car, a job, fixes, values you checked on a real car: all of it counts, and so does helping others in issues and trying out their pull requests.
+2. **Ask.** Open an issue called "Collaborator: your GitHub name" with links to what you did and what you'd like to work on next. Your agent may write it, but a person has to stand behind the account.
+3. **@iprotsiuk decides**, looking at whether your values had sources, whether you said what you hadn't tested, and how you treat others. There is no fixed number that gets you in, and a no isn't final.
+4. **Accept the invitation** that GitHub sends you. Turn on two-factor sign-in first, and don't share the access.
+
+Access that is misused, or not used for a long time, can be taken back. What you added stays in the garage.
+
 ## Details on your car
 
 Use https://lemon-manuals.la/ to look up specs, torques and procedures for your car. It is free and covers about 10,000 cars sold in the US and Canada from 1960 to 2025. More sources, also for cars sold elsewhere: `car-src/README.md`, step 7. Take the facts and write them in your own words. Text and drawings from a manual can't go into this repo.

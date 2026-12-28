@@ -98,6 +98,8 @@ How it goes:
 
 Your coding agent can do all of this. Point it at [AGENTS.md](AGENTS.md). The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
+Helping out regularly? You can [become a collaborator](CONTRIBUTING.md#become-a-collaborator).
+
 ## How it's made
 
 Plain JavaScript and [three.js](https://threejs.org), with no framework. Jobs, parts and wiring are data files, so a new job is mostly text.
