@@ -2,7 +2,7 @@
 
     python3 car-src/land-rover-defender-130-2023/build.py OUT_FOLDER
 
-It writes base.glb and pictures. There is no scan: the shape comes from published sizes, one photo from the side and two of the owner's car from the front.
+It writes base.glb and pictures. There is no scan: the shape comes from published sizes, two photos of the owner's car from the front and five of other cars like it.
 App units: 1 = 10 cm, x to the car's left, y up, z forward, 0 at the middle of the front axle on the ground."""
 import math, os, sys
 sys.path.insert(0, 'car-src/tools')
@@ -125,6 +125,12 @@ low = shell('body', lambda h: rounded(curve(h, HALF), curve(h, TAIL), curve(h, N
 BUMPER = [(3.75, 7.3), (4.1, 7.75), (4.7, 8.1), (5.4, 8.28), (6.4, 8.35), (7.4, FRONT), (8.3, 8.34), (8.65, 8.2), (8.9, 7.9)]
 bumper = shell('front_bumper', lambda h: rounded(curve(h, [(3.75, 5.5), (8.3, 5.4), (8.9, 5.2)]), 4.5, curve(h, BUMPER), .01, .3, .3, .5, 8), [h for h, _ in BUMPER], lambda z: 8.9, lambda z: 8.92, paint)
 
+ARCH = [(4.62 * math.cos(a), 4.05 + 4.55 * math.sin(a)) for a in np.linspace(math.radians(-12), math.radians(192), 41)]
+# the rear bumper goes round the corners to the wheels
+STEP = [(3.7, -40.9), (4, -41.3), (4.8, -41.6), (5.8, -41.65), (6.2, -41.6), (6.4, -41.4)]
+step = shell('rear_bumper', lambda h: rounded(curve(h, [(3.7, 9.45), (4.2, 9.72), (6.1, 9.78), (6.4, 9.7)]), curve(h, STEP), -BASE - 4.4, .12, .01, .8, .1, 24), [h for h, _ in STEP], lambda z: 6.4, lambda z: 6.42, paint)
+boolean(step, [prism([(a - BASE, b) for a, b in ARCH] + [(-BASE - 4.5, 2), (-BASE + 4.5, 2)], s * 6.6, s * 11) for s in (1, -1)])
+
 # ---- upper body: pillars and roof. The windshield is its sloping front
 SCREEN = [(12.4, -4.05), (12.9, -4.75), (17.7, -11.05), (18.3, -12)]                                 # in the middle of the car
 ROOF = [(-11.5, 18.05), (-13, 18.65), (-16, 19.05), (-22, 19.3), (-34, 19.3), (-39, 19.05), (-41, 18.75)]
@@ -132,7 +138,6 @@ upper = shell('cab', lambda h: rounded(curve(h, [(12.4, 9.36), (12.9, 9.3), (17.
               [12.4, 12.9, 13.6, 14.3, 15, 15.7, 16.4, 17.1, 17.7, 18.05, 18.3], lambda z: curve(z, ROOF) - curve(z, [(-12.1, 0), (-13.2, .25), (-15, .6), (-18, .75)]), lambda z: curve(z, ROOF), paint)
 
 # ---- openings and gaps
-ARCH = [(4.62 * math.cos(a), 4.05 + 4.55 * math.sin(a)) for a in np.linspace(math.radians(-12), math.radians(192), 41)]
 groove = lambda pts, s: [prism([(a[0] - dz, a[1] - dy), (b[0] - dz, b[1] - dy), (b[0] + dz, b[1] + dy), (a[0] + dz, a[1] + dy)], s * 9.12, s * 11)
                          for a, b in zip(pts, pts[1:]) for l in [math.hypot(b[0] - a[0], b[1] - a[1])] for dz, dy in [(-(b[1] - a[1]) / l * .045, (b[0] - a[0]) / l * .045)]]
 tools = []
@@ -142,8 +147,8 @@ for s in (1, -1):
     tools += groove([(-6.8, 5.4), (-6.8, 12.95)], s) + groove([(-18.1, 5.4), (-18.1, 12.95)], s)     # front door
     tools += groove([(-25.3, 5.4), (-25.3, 6.6), (-26, 8.6), (-29.05, 11.2), (-29.05, 12.95)], s)      # the rear door ends above the wheel
     tools += groove([(-25.3, 5.4), (-6.8, 5.4)], s)
-    tools.append(box('tool', (s * 8.05 - .04, s * 8.05 + .04), (5.6, 14), (-42, -40.95), dark))       # tailgate
-tools.append(box('tool', (-8.05, 8.05), (5.56, 5.64), (-42, -40.95), dark))
+    tools.append(box('tool', (s * 7.6 - .04, s * 7.6 + .04), (6.4, 14), (-42, -40.95), dark))       # tailgate
+tools.append(box('tool', (-7.6, 7.6), (6.4, 6.48), (-42, -40.95), dark))
 boolean(low, tools)
 # the hood is a part of its own
 hood_plan = [(8.45, -4.35), (8.45, 3), (8.35, 4), (8.05, 4.9), (7.5, 5.6), (6.6, 6.15), (5, 6.5), (3, 6.68), (0, 6.75)]
@@ -160,13 +165,14 @@ for s in (1, -1):
 for t in door_tools:                                                                             # the pillars lean in, so these reach deeper
     for v in t.data.vertices:
         v.co.x = math.copysign(8.35 + (17.75 - v.co.z) * .15, v.co.x) if abs(v.co.x) < 10 else v.co.x
+door_tools += [box('tool', (s * 7.6 - .04, s * 7.6 + .04), (12, 17.9), (-42, -40.72), dark) for s in (1, -1)] + [box('tool', (-7.6, 7.6), (17.86, 17.94), (-42, -40.72), dark)]
 boolean(upper, door_tools)
 
 
 # ---- thin parts that lie on the body: glass, lamps and trim
 def tree():
     v, f = [], []
-    for o in (low, upper, hood, bumper):
+    for o in (low, upper, hood, bumper, step):
         n = len(v)
         v += [p.co.copy() for p in o.data.vertices]
         f += [[n + i for i in p.vertices] for p in o.data.polygons]
@@ -216,11 +222,12 @@ lay('windshield', quad((-8, 13.05), (8, 13.05), (7.45, 17.55), (-7.45, 17.55), 8
 twins = [
     lay('front_door_glass', quad((-17.95, 13.1), (-9.1, 13.1), (-13, 17.5), (-17.95, 17.5)), side, clear),
     join('rear_door_glass', [lay('g', quad((-24.95, 13.1), (-18.3, 13.1), (-18.3, 17.5), (-24.95, 17.5)), side, glass), lay('g', quad((-28.85, 13.1), (-25.15, 13.1), (-25.15, 17.5), (-28.85, 17.5)), side, glass)]),
-    lay('rear_side_glass', quad((-40, 13.1), (-29.3, 13.1), (-29.3, 17.5), (-39.85, 17.5)), side, glass),
+    lay('rear_side_glass', quad((-40.1, 13.1), (-31.45, 13.1), (-31.45, 17.5), (-39.9, 17.5)), side, glass),
+    join('side_panel', [lay('a', quad((-31.3, 13.45), (-29.2, 13.45), (-29.2, 17.45), (-31.3, 17.45), 6, 8), side, paint, .1), lay('b', disc(-30.25, 14, .3, .18), side, satin, .14)]),
     join('side_vent', [lay('a', quad((-6.6, 8), (-5.35, 8.4), (-5.35, 11.15), (-6.6, 11.15), 5, 5), side, dark, .03)] + [lay('b', quad((-6.5, y), (-5.45, y), (-5.45, y + .1), (-6.5, y + .1), 4, 3), side, trim, .08) for y in np.arange(8.5, 11.1, .24)]
          + [lay('c', quad((z, 8.45), (z + .09, 8.45), (z + .09, 11.05), (z, 11.05), 3, 6), side, trim, .08) for z in (-6.5, -6.17, -5.84, -5.53)]),
 ]
-lay('rear_window', quad((-7.2, 13.2), (7.2, 13.2), (6.8, 17.2), (-6.8, 17.2)), back, glass)
+lay('rear_window', quad((-7.4, 13.1), (7.4, 13.1), (7.4, 17.7), (-7.4, 17.7), 30, 14), back, glass, .05)
 
 # ---- wheel arch trims: the square shoulders over the wheels
 def flare(z0, start, end):
@@ -249,6 +256,11 @@ for a in np.linspace(math.radians(17), math.radians(33), 9):                    
     i, at, wrap = edge(a, 0)
     rings.append([(x - wrap ** 2 * .22 * k, at(k)[1], at(k)[0]) for k, x in ((.16, 9.9), (.16, 10.02), (.44, 10.0), (.44, 9.9))])
 twins.append(loft('side_marker', rings, amber))
+rings = []
+for a in np.linspace(math.radians(148), math.radians(164), 9):                                    # and a red one behind the rear wheel
+    i, at, _ = edge(a, -BASE)
+    rings.append([(x, at(k)[1], at(k)[0]) for k, x in ((.16, 9.9), (.16, 10.02), (.44, 10.0), (.44, 9.9))])
+twins.append(loft('side_marker_rear', rings, red))
 twins += [box('mud_flap_front', (7.3, 9.75), (1.95, 4.4), (-4.78, -4.62), dark, .05), box('mud_flap_rear', (7.3, 9.75), (1.95, 4.4), (-BASE - 4.78, -BASE - 4.62), dark, .05)]
 
 # ---- sides
@@ -257,7 +269,7 @@ def rail():
     rings = []
     for z in np.linspace(-37, -16.5, 30):
         y = skin.ray_cast(m.at(7.2, 30, z), (0, 0, -1))[0].z
-        h = min(.28, .05 + min(z + 37, -16.5 - z) * .3)
+        h = min(.2, .04 + min(z + 37, -16.5 - z) * .3)
         rings.append([(7.05, y - .15, z), (7.35, y - .15, z), (7.3, y + h, z), (7.1, y + h, z)])
     return loft('roof_rail', rings, trim)
 
@@ -304,6 +316,10 @@ def lettering(name, text, height, width, base, mat):
     return m.add(name, out_, [tuple(f.vertices) for f in me.polygons], mat, False)
 
 
+twins += [join('hood_pad', [lay('a', quad((5.3, -3.9), (7.9, -3.9), (7.7, .6), (5.3, .6), 8, 14), lambda x, z: ((x, 20, z), (0, -1, 0)), trim, .04)]
+               + [lay('b', quad((x, z), (x + .52, z), (x + .52, z + .2), (x, z + .2), 3, 3), lambda x, z: ((x, 20, z), (0, -1, 0)), paint, .09) for x in (5.45, 6.2, 6.95) for z in np.arange(-3.75, .4, .42)]),
+          lay('lower_intake', quad((47, 3.95), (57, 4.05), (55, 4.6), (45, 4.6), 8, 4), round_nose, dark, .04)]
+join('air_intake', [lay('a', quad((-4, 4.05), (4, 4.05), (4.3, 4.75), (-4.3, 4.75), 24, 4), ahead, dark, .03)] + mesh(-4, 4, 4.1, 4.72, ahead, 29, 4, .07))
 lettering('hood_lettering', 'DEFENDER', .5, 7.2, (10.98, 6.55), satin)
 
 
@@ -319,14 +335,17 @@ def wiper(x0, x1):
 
 join('wipers', wiper(7, 1.2) + wiper(.2, -6.4))
 
-# ---- tail
-rear_lamp = []
-for y in (9.2, 10.75):
-    rear_lamp += [lay('a', quad((52.5, y), (64, y), (64, y + 1.2), (52.5, y + 1.2), 8, 5), round_tail, red, .1), lay('b', quad((56, y + .35), (60.5, y + .35), (60.5, y + .85), (56, y + .85), 4, 3), round_tail, lamp, .13)]
-twins.append(join('taillight', [lay('c', quad((51.5, 8.9), (65, 8.9), (65, 12.2), (51.5, 12.2), 10, 8), round_tail, dark, .04)] + rear_lamp))
-join('rear_bumper', [box('a', (-9.05, 9.05), (4.1, 5.3), (-41.6, -39.8), paint, .4), box('b', (-6.6, 6.6), (3.2, 4.3), (-41.4, -39.4), dark, .2)])
-box('tailgate_handle', (5.9, 7.7), (9.9, 10.4), (-41.4, -40.95), trim, .1)                          # the tailgate opens at its left edge
-box('tailgate_hinges', (-8.6, -7.5), (8.2, 8.8), (-41.45, -40.95), trim, .1)
+# ---- tail: tall black panels with two large lamps beside the tailgate and two small ones further out
+rounded_quad = lambda u, v, w, h, k=1: [[(u + w * r_ * math.copysign(abs(math.cos(a)) ** .45, math.cos(a)), v + h * r_ * math.copysign(abs(math.sin(a)) ** .45, math.sin(a))) for a in np.linspace(0, 2 * math.pi, 41)] for r_ in ((.02, .25, .5, .75, 1) if k == 1 else (k, 1))]
+rear_lamp = [lay('a', quad((7.75, 7.9), (9.3, 7.9), (9.3, 12), (7.75, 12), 8, 10), back, dark, .02)]
+for x, y, w, h in ((8.12, 11, .31, .6), (8.12, 9, .31, .6), (9.02, 9.3, .2, .28), (9.02, 8.55, .2, .28)):
+    rear_lamp += [lay('b', rounded_quad(x, y, w, h), back, red if w > .3 else lens, .05), lay('c', rounded_quad(x, y, w, h, .78), back, red, .1)]
+twins += [join('taillight', rear_lamp), lay('rear_reflector', quad((6.9, 4.75), (8.6, 4.75), (8.6, 5), (6.9, 5), 6, 3), back, red, .05)]
+join('plate_recess', [lay('a', quad((-3.2, 4.35), (3.2, 4.35), (3.2, 6), (-3.2, 6), 12, 5), back, dark, .03)])
+join('fuel_flap', [lay('a', rounded_quad(-31.1, 11.2, 1.08, .78), lambda z, y: ((-14, y, z), (1, 0, 0)), dark, .03), lay('b', rounded_quad(-31.1, 11.2, 1, .7), lambda z, y: ((-14, y, z), (1, 0, 0)), paint, .06)])
+box('tailgate_handle', (5.9, 7.4), (9.9, 10.4), (-41.4, -40.95), trim, .1)                          # the tailgate opens at its left edge
+box('tailgate_hinges', (-8.1, -7.2), (7.3, 7.7), (-41.4, -40.95), dark, .1)
+loft('exhaust_tip', [[(-5.9 + .42 * math.cos(a), 3.45 + .3 * math.sin(a), z) for a in np.linspace(0, 2 * math.pi, 25)[:-1]] for z in (-41.3, -38.8)], steel)
 loft('antenna', [[(x * w, y, z) for x, y, z in ((.32, 19.05, f), (.12, 19.05 + h, f - .1), (-.12, 19.05 + h, f - .1), (-.32, 19.05, f))] for f, w, h in ((-36.1, .4, .2), (-36.9, 1, .5), (-37.7, 1, .65), (-38, .8, .62))], paint)
 
 # ---- wheels

@@ -2,7 +2,7 @@
 
 L663, five doors, long body, left-hand drive, all black. So far only the outer body and the wheels. There are no jobs yet.
 
-**There is no scan of this car.** The model rests on published sizes and three photos: one of a black Defender 130 from the side, and two of the owner's car from the front left. Its shape is an estimate.
+**There is no scan of this car.** The model rests on published sizes and photos: two of the owner's car from the front left, and five of other black Defender 130s that the owner picked, for the sides and the rear. Its shape is an estimate.
 
 ## Build the 3D files
 
@@ -21,18 +21,20 @@ L663, five doors, long body, left-hand drive, all black. So far only the outer b
 | Track, front and rear | 170.7, 170.2 cm | fichacompleta.com.br, Defender 130 X. whichcar.com.au gives 170.6 cm for the front |
 | Tires | 255/60R20 | goodyear.com lists it among the sizes for the 2023 Defender 130 X-Dynamic SE, with 255/65R19 and 275/45R22. The rims in the owner's photos measure about 0.65 of the tire's height, which fits 20 in. Not read off the tire |
 | Shape of the nose, bumper, lamps, grilles, hood lettering, wheels with five pairs of spokes and five nuts, arch trims, side markers, mud flaps, fender vents and wipers | | The owner's photos, not in this repo |
+| Tail, taillights, rear bumper, reflectors, fuel flap, side panels, hood pads and lower bumper openings | | Photos of other Defender 130s, not in this repo. Their wheels and roof rack are not the owner's and are left out |
 | Split of the length in front of and behind the wheels; places of the doors, windows, hood, arches, lamps, handles and spare wheel | | A side photo of a black Defender 130, not in this repo, scaled by the wheelbase |
 
 These are other sites' figures, not Land Rover's own, and they are partly for other markets and engines.
 
 ## Estimates
 
-- Everything that the photos don't show: the tail, taillights, rear bumper and tailgate, the roof seen from above, the right side, and all exact depths and curves across the car.
-- The exact pattern and count of the bars in the grilles and fender vents. The holes around the fog lights, the parking sensors and the lower air intake are left out.
+- The rear, the right side and the hood pads come from other cars, so details may differ on this one. The spare wheel is shown without a cover. The tail behind it, a second exhaust tip and the tow eye weren't clear and are left out.
+- All exact depths and curves across the car, and the roof seen from above.
+- The exact pattern and count of the bars in the grilles and fender vents. The holes around the fog lights and the parking sensors are left out.
 - How far the bumper stands out from the nose.
 - The spare wheel is drawn like the other four. Its place across the car is a guess.
 - The side of the tailgate's hinge and handle, and the shape of both.
-- The profile of the roof rails, and the antenna.
+- The profile of the roof rails, and the antenna. The car has low rails and no roof rack.
 - The doors and the tailgate are grooves in the body, not parts that open. The hood is a part of its own, but there is nothing under it, so the app doesn't open it.
 - The underbody is only an outline. There is no interior.
 - The badge in the grille is a plain oval. The hood lettering is a plain font, not Land Rover's. Other badges are left out.
