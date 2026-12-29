@@ -38,6 +38,7 @@ export default {
   tailgateHandle: { does: 'Opens the tailgate, which swings to the side.' },
   tailgateHinges: { does: 'Carries the tailgate with the spare wheel.' },
   spareCarrier: { does: 'Holds the spare wheel on the tailgate.' },
+  spareCover: { does: 'Protects the spare wheel from dirt and sun.' },
   spareWheel: { does: 'Replaces a wheel with a flat tire.' },
   underbody: { does: 'Carries the engine and the axles. Only its outline is modeled so far.' },
   frontWheels: { does: 'Steer and drive the car.' },

@@ -28,7 +28,7 @@ These are other sites' figures, not Land Rover's own, and they are partly for ot
 
 ## Estimates
 
-- The rear, the right side and the hood pads come from other cars, so details may differ on this one. The spare wheel is shown without a cover. The tail behind it, a second exhaust tip and the tow eye weren't clear and are left out.
+- The rear, the right side and the hood pads come from other cars, so details may differ on this one. The spare wheel's hard cover follows a photo of another car; its depth and lettering are estimates. The tail behind it, a second exhaust tip and the tow eye weren't clear and are left out.
 - All exact depths and curves across the car, and the roof seen from above.
 - The exact pattern and count of the bars in the grilles and fender vents. The holes around the fog lights and the parking sensors are left out.
 - How far the bumper stands out from the nose.

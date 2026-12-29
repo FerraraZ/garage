@@ -37,6 +37,7 @@ export default {
   tailgateHandle: { on: ['body'] },
   tailgateHinges: { on: ['body'] },
   spareCarrier: { on: ['body'] },
+  spareCover: { on: ['spareWheel'] },
   spareWheel: { on: ['spareCarrier'] },
   underbody: { on: ['body'] },
   frontWheels: { on: ['underbody'] },

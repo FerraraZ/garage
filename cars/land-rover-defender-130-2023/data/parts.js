@@ -41,6 +41,7 @@ const parts = {
   tailgateHandle: { name: 'Tailgate handle', nodes: ['tailgate_handle'] },
   tailgateHinges: { name: 'Tailgate hinge', nodes: ['tailgate_hinges'] },
   spareCarrier: { name: 'Spare wheel carrier', nodes: ['spare_carrier'] },
+  spareCover: { name: 'Spare wheel cover', nodes: ['spare_cover'] },
   spareWheel: { name: 'Spare wheel', nodes: ['spare_wheel', 'spare_wheel_rim', 'spare_wheel_nuts'], specs: [['Tires', '255/60R20', 'check']] },
   underbody: { name: 'Underbody', nodes: ['underbody'] },
   frontWheels: { name: 'Front wheels', nodes: ['wheel_front', 'wheel_front_r', 'wheel_front_rim', 'wheel_front_rim_r'], specs: [['Tires', '255/60R20', 'check']] },

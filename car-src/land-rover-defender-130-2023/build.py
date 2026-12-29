@@ -298,8 +298,8 @@ twins += [
 ]
 
 
-def lettering(name, text, height, width, base, mat):
-    """Letters on the front edge of the hood, seen from ahead and above."""
+def lettering(name, text, height, width, aim, mat):
+    """Letters on the skin. aim(x, h): x to the reader's right, h up."""
     c = bpy.data.curves.new(name, 'FONT')
     c.body, c.size, c.extrude, c.space_character, c.resolution_u = text, 1, .5, 1.35, 3
     o = bpy.data.objects.new('t', c)
@@ -308,10 +308,11 @@ def lettering(name, text, height, width, base, mat):
     me = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get()))
     bpy.data.objects.remove(o)
     xs, ys = [v.co.x for v in me.vertices], [v.co.y for v in me.vertices]
-    out_, k = [], math.sqrt(.5)
+    out_ = []
     for v in me.vertices:
         x, h = ((v.co.x - min(xs)) / (max(xs) - min(xs)) - .5) * width, (v.co.y - min(ys)) / (max(ys) - min(ys)) * height
-        o_, d = m.at(x, base[0] + k * h + 8 * k, base[1] - k * h + 8 * k), m.at(0, -k, -k)
+        o_, d = aim(x, h)
+        o_, d = m.at(*o_), m.at(*d).normalized()
         out_.append(skin.ray_cast(o_, d)[0] - d * (.08 if v.co.z > 0 else -.05))
     return m.add(name, out_, [tuple(f.vertices) for f in me.polygons], mat, False)
 
@@ -320,7 +321,7 @@ twins += [join('hood_pad', [lay('a', quad((5.3, -3.9), (7.9, -3.9), (7.7, .6), (
                + [lay('b', quad((x, z), (x + .52, z), (x + .52, z + .2), (x, z + .2), 3, 3), lambda x, z: ((x, 20, z), (0, -1, 0)), paint, .09) for x in (5.45, 6.2, 6.95) for z in np.arange(-3.75, .4, .42)]),
           lay('lower_intake', quad((47, 3.95), (57, 4.05), (55, 4.6), (45, 4.6), 8, 4), round_nose, dark, .04)]
 join('air_intake', [lay('a', quad((-4, 4.05), (4, 4.05), (4.3, 4.75), (-4.3, 4.75), 24, 4), ahead, dark, .03)] + mesh(-4, 4, 4.1, 4.72, ahead, 29, 4, .07))
-lettering('hood_lettering', 'DEFENDER', .5, 7.2, (10.98, 6.55), satin)
+lettering('hood_lettering', 'DEFENDER', .5, 7.2, lambda x, h: ((x, 16.64 + .707 * h, 12.21 - .707 * h), (0, -1, -1)), satin)
 
 
 # ---- wipers, parked along the bottom of the windshield
@@ -388,13 +389,23 @@ for name, z, track in (('wheel_front', 0, 17.07), ('wheel_rear', -BASE, 17.02)):
     rubber, metal, nuts = wheel_parts()
     spot = (track / 2 + TIRE / 2, RADIUS, z)
     twins += [place(rubber, name, spot), place(metal, name + '_rim', spot), place(nuts, name + '_nuts', spot)]
-spare = wheel_parts()
-for o, name in zip(spare, ('spare_wheel', 'spare_wheel_rim', 'spare_wheel_nuts')):
-    for v in o.data.vertices:                                                                  # turned to face the rear
+def to_rear(o, name):
+    """Turns a part of a wheel to face the rear and puts it on the tailgate."""
+    for v in o.data.vertices:
         x, y, z = v.co.x, v.co.z, -v.co.y
         v.co = m.at(z, y, -x)
-    place(o, name, (0, 11.55, REAR))
-box('spare_carrier', (-1.3, 1.3), (10.2, 12.9), (REAR + 1.1, -40.95), dark, .1)
+    return place(o, name, (0, 11.55, REAR + .2))
+
+
+for o, name in zip(wheel_parts(), ('spare_wheel', 'spare_wheel_rim', 'spare_wheel_nuts')):
+    to_rear(o, name)
+# the hard cover: a shallow bowl over the face and the shoulder of the tire
+cover = to_rear(ring_solid([(.02, .2), (1.5, .19), (2.6, .16), (3.3, .08), (3.75, -.06), (4.05, -.32), (4.16, -.7), (4.16, -1), (4.1, -1), (4.1, -.7), (3.98, -.28), (3.6, .03), (2.6, .08), (.02, .1)], paint, 96), 'spare_cover')
+skin = BVHTree.FromPolygons([v.co.copy() for v in cover.data.vertices], [tuple(f.vertices) for f in cover.data.polygons])
+band = lay('b', quad((-2.3, 11.1), (2.3, 11.1), (2.3, 11.85), (-2.3, 11.85), 24, 5), back, dark, .015)
+letters = lettering('l', 'DEFENDER', .42, 3.9, lambda x, h: ((-x, 11.27 + h, -50), (0, 0, 1)), trim)
+join('spare_cover', [cover, band, letters])
+box('spare_carrier', (-1.3, 1.3), (10.2, 12.9), (REAR + 1.3, -40.95), dark, .1)
 
 # ---- underneath: an outline only
 under = [box('a', (-6.5, 6.5), (2.75, 4.2), (-39, 5.6), dark, .2)]
