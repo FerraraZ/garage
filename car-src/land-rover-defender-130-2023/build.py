@@ -2,7 +2,7 @@
 
     python3 car-src/land-rover-defender-130-2023/build.py OUT_FOLDER
 
-It writes base.glb and pictures. There is no scan: the shape comes from published sizes and one photo from the side.
+It writes base.glb and pictures. There is no scan: the shape comes from published sizes, one photo from the side and two of the owner's car from the front.
 App units: 1 = 10 cm, x to the car's left, y up, z forward, 0 at the middle of the front axle on the ground."""
 import math, os, sys
 sys.path.insert(0, 'car-src/tools')
@@ -16,16 +16,17 @@ out = sys.argv[1]
 os.makedirs(out, exist_ok=True)
 
 BASE, FRONT, REAR = 30.22, 8.37, -45.12            # wheelbase, and where the car ends: the nose and the spare wheel. 535.8 cm in all
-RADIUS, TIRE = 4.03, 2.75                          # 275/45R22
+RADIUS, TIRE = 4.07, 2.55                          # 255/60R20
 paint, dark = m.material('paint', (.024, .024, .027), .15, .25), m.material('dark', (.012, .012, .013), 0, .8)
-trim, glass = m.material('trim', (.055, .055, .058), 0, .55), m.material('glass', (.03, .038, .045), .2, .06)
-satin, rim = m.material('satin', (.2, .2, .21), .7, .4), m.material('rim', (.075, .075, .08), .7, .3)
+trim, glass = m.material('trim', (.05, .051, .053), 0, .65), m.material('glass', (.03, .038, .045), .2, .06)
+satin, rim = m.material('satin', (.2, .2, .21), .7, .4), m.material('rim', (.035, .035, .038), .5, .25)
 steel, tire = m.material('steel', (.16, .16, .165), .9, .35), m.material('tire', (.017, .017, .018), 0, .9)
 lamp, red = m.material('lamp', (.8, .83, .86), .3, .12), m.material('red_lens', (.42, .008, .012), 0, .18)
+amber, clear, lens = m.material('amber_lens', (.85, .24, .01), 0, .25), m.material('clear_glass', (.09, .11, .12), .2, .06), m.material('lens', (.22, .23, .24), .5, .12)
 curve = lambda v, table: float(np.interp(v, *zip(*sorted(table))))
 
 
-def smooth(o, angle=32):
+def smooth(o, angle=35):
     with bpy.context.temp_override(active_object=o, object=o, selected_objects=[o], selected_editable_objects=[o]):
         bpy.ops.object.shade_smooth_by_angle(angle=math.radians(angle))
     return o
@@ -113,18 +114,22 @@ def rounded(half, back, front, bow_back, bow_front, r_back, r_front, sides):
 
 # ---- lower body: from the sills up to the bottom of the windows, with the hood
 HALF = [(3.4, 9.2), (4, 9.5), (5, 9.6), (8, 9.66), (10.6, 9.7), (11.3, 9.68), (11.7, 9.55), (12.2, 9.5), (12.9, 9.44)]
-NOSE = [(3.4, 7.5), (4.2, 8), (5.2, 8.4), (7, FRONT), (9, 8.3), (10.4, 8.2), (11.6, 7.95), (12.4, 7.6), (12.9, 7.25)]
+NOSE = [(3.4, 7.1), (4.2, 7.55), (5.2, 7.8), (7, 7.88), (9, 7.88), (10.4, 7.75), (11.6, 7.5), (12.4, 7.2), (12.9, 6.9)]     # beside the bumper, which stands out from it
 TAIL = [(3.4, -40.6), (5, -41.1), (12.9, -41.15)]
-EDGE = [(-6, 12.9), (-4.6, 12.35), (-3, 12.12), (1, 11.95), (4, 11.6), (6, 11.05), (7.3, 10.55)]     # where the sides turn into the hood
-HOOD = [(-7, 12.91), (-5.4, 12.95), (-4.4, 12.95), (-2, 12.85), (2, 12.55), (4, 12.25), (5.6, 11.75), (6.6, 11.2), (7.3, 10.75)]
+EDGE = [(-6, 12.9), (-4.6, 12.35), (-3, 12.12), (1, 11.95), (4, 11.6), (5.6, 11.05), (6.6, 10.75), (6.9, 10.7)]     # where the sides turn into the hood
+HOOD = [(-7, 12.91), (-5.4, 12.95), (-4.4, 12.95), (-2, 12.85), (2, 12.55), (4, 12.2), (5.4, 11.7), (6.3, 11.2), (6.9, 10.72)]
 low = shell('body', lambda h: rounded(curve(h, HALF), curve(h, TAIL), curve(h, NOSE), .15, .55, .75, 2.1, 90),
             [3.4, 3.7, 4.2, 5, 6, 7, 8, 9, 10, 10.6, 11, 11.3, 11.5, 11.7, 11.95, 12.2, 12.55, 12.9], lambda z: curve(z, EDGE), lambda z: curve(z, HOOD), paint)
+
+# the middle of the front bumper stands out from the nose
+BUMPER = [(3.75, 7.3), (4.1, 7.75), (4.7, 8.1), (5.4, 8.28), (6.4, 8.35), (7.4, FRONT), (8.3, 8.34), (8.65, 8.2), (8.9, 7.9)]
+bumper = shell('front_bumper', lambda h: rounded(curve(h, [(3.75, 5.5), (8.3, 5.4), (8.9, 5.2)]), 4.5, curve(h, BUMPER), .01, .3, .3, .5, 8), [h for h, _ in BUMPER], lambda z: 8.9, lambda z: 8.92, paint)
 
 # ---- upper body: pillars and roof. The windshield is its sloping front
 SCREEN = [(12.4, -4.05), (12.9, -4.75), (17.7, -11.05), (18.3, -12)]                                 # in the middle of the car
 ROOF = [(-11.5, 18.05), (-13, 18.65), (-16, 19.05), (-22, 19.3), (-34, 19.3), (-39, 19.05), (-41, 18.75)]
 upper = shell('cab', lambda h: rounded(curve(h, [(12.4, 9.36), (12.9, 9.3), (17.5, 8.55), (18.3, 8.3)]), curve(h, [(12.4, -41), (18.3, -40.75)]), curve(h, SCREEN), .15, 1.1, .7, 1.1, 70),
-              [12.4, 12.9, 13.6, 14.3, 15, 15.7, 16.4, 17.1, 17.7, 18.05, 18.3], lambda z: curve(z, ROOF) - curve(z, [(-12, .06), (-13.2, .3), (-15, .6), (-18, .75)]), lambda z: curve(z, ROOF), paint)
+              [12.4, 12.9, 13.6, 14.3, 15, 15.7, 16.4, 17.1, 17.7, 18.05, 18.3], lambda z: curve(z, ROOF) - curve(z, [(-12.1, 0), (-13.2, .25), (-15, .6), (-18, .75)]), lambda z: curve(z, ROOF), paint)
 
 # ---- openings and gaps
 ARCH = [(4.62 * math.cos(a), 4.05 + 4.55 * math.sin(a)) for a in np.linspace(math.radians(-12), math.radians(192), 41)]
@@ -141,7 +146,7 @@ for s in (1, -1):
 tools.append(box('tool', (-8.05, 8.05), (5.56, 5.64), (-42, -40.95), dark))
 boolean(low, tools)
 # the hood is a part of its own
-hood_plan = [(8.45, -4.35), (8.45, 3.4), (8.35, 4.4), (8.05, 5.3), (7.5, 6), (6.6, 6.5), (5, 6.85), (3, 7.02), (0, 7.1)]
+hood_plan = [(8.45, -4.35), (8.45, 3), (8.35, 4), (8.05, 4.9), (7.5, 5.6), (6.6, 6.15), (5, 6.5), (3, 6.68), (0, 6.75)]
 hood_tool = lambda grow, y: loft('tool', [[(x + (grow if x > 0 else -grow), h, z + (grow if z > 0 else -grow)) for x, z in hood_plan + [(-a, b) for a, b in hood_plan[-2::-1]]] for h in (y, 14)], dark)
 hood = low.copy()
 hood.data = low.data.copy()
@@ -161,7 +166,7 @@ boolean(upper, door_tools)
 # ---- thin parts that lie on the body: glass, lamps and trim
 def tree():
     v, f = [], []
-    for o in (low, upper, hood):
+    for o in (low, upper, hood, bumper):
         n = len(v)
         v += [p.co.copy() for p in o.data.vertices]
         f += [[n + i for i in p.vertices] for p in o.data.polygons]
@@ -205,34 +210,46 @@ side = lambda z, y: ((14, y, z), (-1, 0, 0))                    # from the left
 back = lambda x, y: ((x, y, -50), (0, 0, 1))                    # from behind
 round_nose = lambda a, y: ((14 * math.sin(math.radians(a)), y, 2 + 14 * math.cos(math.radians(a))), (-math.sin(math.radians(a)), 0, -math.cos(math.radians(a))))
 round_tail = lambda a, y: ((14 * math.sin(math.radians(a)), y, -35 - 14 * math.cos(math.radians(a))), (-math.sin(math.radians(a)), 0, math.cos(math.radians(a))))
-screen = lambda x, y: ((x, y + 6, curve(y, SCREEN) + 6), (0, -1, -1))
+ahead = lambda x, y: ((x, y, 14), (0, 0, -1))                    # from the front
 
-lay('windshield', quad((-8, 13.05), (8, 13.05), (7.45, 17.55), (-7.45, 17.55), 30, 14), lambda x, y: ((x, y, 4), (0, 0, -1)), glass)
+lay('windshield', quad((-8, 13.05), (8, 13.05), (7.45, 17.55), (-7.45, 17.55), 80, 30), ahead, clear, .06)
 twins = [
-    lay('front_door_glass', quad((-17.95, 13.1), (-9.1, 13.1), (-13, 17.5), (-17.95, 17.5)), side, glass),
+    lay('front_door_glass', quad((-17.95, 13.1), (-9.1, 13.1), (-13, 17.5), (-17.95, 17.5)), side, clear),
     join('rear_door_glass', [lay('g', quad((-24.95, 13.1), (-18.3, 13.1), (-18.3, 17.5), (-24.95, 17.5)), side, glass), lay('g', quad((-28.85, 13.1), (-25.15, 13.1), (-25.15, 17.5), (-28.85, 17.5)), side, glass)]),
     lay('rear_side_glass', quad((-40, 13.1), (-29.3, 13.1), (-29.3, 17.5), (-39.85, 17.5)), side, glass),
-    lay('side_vent', quad((-6.55, 8), (-5.3, 8), (-5.3, 11.1), (-6.55, 11.1), 5, 5), side, trim, .06),
+    join('side_vent', [lay('a', quad((-6.6, 8), (-5.35, 8.4), (-5.35, 11.15), (-6.6, 11.15), 5, 5), side, dark, .03)] + [lay('b', quad((-6.5, y), (-5.45, y), (-5.45, y + .1), (-6.5, y + .1), 4, 3), side, trim, .08) for y in np.arange(8.5, 11.1, .24)]
+         + [lay('c', quad((z, 8.45), (z + .09, 8.45), (z + .09, 11.05), (z, 11.05), 3, 6), side, trim, .08) for z in (-6.5, -6.17, -5.84, -5.53)]),
 ]
 lay('rear_window', quad((-7.2, 13.2), (7.2, 13.2), (6.8, 17.2), (-6.8, 17.2)), back, glass)
 
 # ---- wheel arch trims: the square shoulders over the wheels
-def flare(z0):
+def flare(z0, start, end):
+    """From `start` to `end`, in degrees: 0 is ahead of the wheel, 180 behind it."""
     n, rings = 41, []
-    for k, a in enumerate(np.linspace(math.radians(-10), math.radians(190), n)):
-        c, s = math.cos(a), math.sin(a)
-        q = 1 / (abs(c / 5.75) ** 3.2 + abs(s / 6.35) ** 3.2) ** (1 / 3.2)                          # a square with very round corners
-        i, o = (4.55 * c, 4.05 + 4.48 * s), (q * c, 4.05 + q * s)
-        at = lambda t: (i[0] + (o[0] - i[0]) * t + z0, i[1] + (o[1] - i[1]) * t)
-        wrap = max(0, at(1)[0] - 4.6)                                                              # follows the corner of the nose
+    for k, a in enumerate(np.linspace(math.radians(start), math.radians(end), n)):
+        i, at, wrap = edge(a, z0)
         rings.append([(x - wrap ** 2 * .22 * t, at(t)[1], at(t)[0]) for t, x in ((0, 8.9), (0, 9.86), (.12, 9.98), (.6, 9.95), (.85, 9.84), (1, 9.62), (1, 8.9))])
-    return loft('arch', rings, paint)
+    return loft('arch', rings, trim)
 
 
-for name, z in (('arch_front', 0), ('arch_rear', -BASE)):
-    o = flare(z)
+def edge(a, z0):
+    c, s = math.cos(a), math.sin(a)
+    q = 1 / (abs(c / 5.6) ** 3 + abs(s / 6) ** 3) ** (1 / 3)                              # a square with very round corners
+    i, o = (4.55 * c, 4.05 + 4.48 * s), (q * c, 4.05 + q * s)
+    at = lambda t: (i[0] + (o[0] - i[0]) * t + z0, i[1] + (o[1] - i[1]) * t)
+    return i, at, max(0, at(1)[0] - 4.6)                                                           # the last one: how far it follows the corner of the nose
+
+
+for name, z, start, end in (('arch_front', 0, 8, 190), ('arch_rear', -BASE, -10, 172)):
+    o = flare(z, start, end)
     o.name = o.data.name = name
     twins.append(o)
+rings = []
+for a in np.linspace(math.radians(17), math.radians(33), 9):                                      # the amber marker lies on the trim ahead of the wheel
+    i, at, wrap = edge(a, 0)
+    rings.append([(x - wrap ** 2 * .22 * k, at(k)[1], at(k)[0]) for k, x in ((.16, 9.9), (.16, 10.02), (.44, 10.0), (.44, 9.9))])
+twins.append(loft('side_marker', rings, amber))
+twins += [box('mud_flap_front', (7.3, 9.75), (1.95, 4.4), (-4.78, -4.62), dark, .05), box('mud_flap_rear', (7.3, 9.75), (1.95, 4.4), (-BASE - 4.78, -BASE - 4.62), dark, .05)]
 
 # ---- sides
 def rail():
@@ -247,29 +264,67 @@ def rail():
 
 twins += [
     box('sill', (8.7, 9.72), (3.3, 5.05), (-25.35, -4.85), trim, .12),
-    box('side_molding', (9.6, 9.86), (4.55, 4.95), (-24.6, -6), satin, .05),
+    box('side_molding', (9.6, 9.86), (4.55, 4.95), (-24.6, -6), paint, .05),
     join('mirror', [box('a', (9.2, 10.1), (12.35, 12.75), (-10.6, -9.9), dark, .08), box('b', (9.55, 10.52), (12.5, 14.3), (-11.1, -9.85), paint, .35), box('c', (9.65, 10.42), (12.7, 14.1), (-11.16, -11), glass, .02)]),
     join('door_handles', [q for z in (-17.4, -27.6) for q in (box('a', (9.5, 9.86), (10.75, 11.05), (z, z + 2.4), paint, .1), lay('b', quad((z + .3, 10.35), (z + 2, 10.35), (z + 2, 10.8), (z + .3, 10.8), 4, 3), side, dark, .015))]),
     rail(),
 ]
 
-# ---- nose
-join('grille', [lay('a', quad((-43, 8.75), (43, 8.75), (43, 10.05), (-43, 10.05), 40, 5), round_nose, dark, .04)]
-     + [lay('a', quad((-26, y), (26, y), (26, y + .17), (-26, y + .17), 24, 3), round_nose, trim, .14) for y in (8.95, 9.32, 9.69)])
+# ---- nose. The hood's front edge, a slotted grille, the bumper that stands out, and lamps set back beside it
+mesh = lambda x0, x1, y0, y1, aim, nx, ny, w: [lay('m', quad((x0, y), (x1, y), (x1, y + .07), (x0, y + .07), 24, 3), aim, trim, .07) for y in np.linspace(y0, y1 - .07, ny)] \
+    + [lay('m', quad((x, y0), (x + w, y0), (x + w, y1), (x, y1), 3, 5), aim, trim, .07) for x in np.linspace(x0, x1 - w, nx)]
+join('grille', [lay('a', quad((-4.3, 9.1), (4.3, 9.1), (4.3, 10.1), (-4.3, 10.1), 24, 5), ahead, dark, .03), lay('b', quad((-4.1, 9.42), (4.1, 9.42), (4.1, 9.8), (-4.1, 9.8), 24, 4), ahead, paint, .12),
+                lay('c', disc(3.05, 9.6, .62, .36), ahead, satin, .2), lay('d', disc(3.05, 9.6, .54, .29), ahead, dark, .23)])
+join('lower_grille', [lay('a', quad((-4.5, 7.55), (4.5, 7.55), (4.5, 8), (-4.5, 8), 24, 3), ahead, dark, .03), lay('b', quad((-4.5, 5.35), (4.5, 5.35), (4.5, 6.75), (-4.5, 6.75), 24, 5), ahead, dark, .03)] + mesh(-4.5, 4.5, 5.35, 6.75, ahead, 33, 7, .07))
+ring_ = lambda u, v, ru, rv, k: [[(u + ru * r * math.cos(a), v + rv * r * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 33)] for r in (k, 1)]
 twins += [
-    join('headlight', [lay('a', quad((43.5, 8.5), (69, 8.5), (69, 10.15), (43.5, 10.15), 12, 5), round_nose, dark, .06), lay('b', disc(59.5, 9.3, 5.6, .78, flat=.58), round_nose, satin, .1), lay('c', disc(59.5, 9.3, 4.5, .63, flat=.45), round_nose, lamp, .16)]
-         + [lay('d', quad((48, y), (51.4, y), (51.4, y + .5), (48, y + .5), 3, 3), round_nose, lamp, .1) for y in (8.72, 9.42)]),
-    join('front_vent', [lay('a', quad((48, 5), (62, 5), (62, 7), (48, 7), 8, 6), round_nose, dark, .03)] + [lay('b', quad((49, y), (61, y), (61, y + .14), (49, y + .14), 8, 3), round_nose, satin if y == 5.3 else trim, .09) for y in (5.3, 5.85, 6.4)]),
+    join('headlight', [lay('a', quad((43.5, 8.4), (67.5, 8.4), (68, 10.2), (43.5, 10.2), 14, 6), round_nose, glass, .03), lay('b', disc(54.6, 9.33, 4.9, .8), round_nose, lens, .1), lay('c', ring_(54.6, 9.33, 4.95, .81, .84), round_nose, lamp, .17),
+                       lay('b', disc(54.6, 9.4, 2.4, .4), round_nose, glass, .15), lay('c', ring_(46.9, 9.5, 2, .52, .78), round_nose, lens, .13)]
+         + [lay('d', quad((60.4, y), (65.4, y), (65.4, y + .46), (60.4, y + .46), 4, 3), round_nose, lens, .09) for y in (9.02, 9.58)]),
+    join('front_vent', [lay('a', quad((44, 4.75), (60, 5.05), (62, 6.8), (44, 6.8), 10, 6), round_nose, trim, .05), lay('b', quad((46.5, 5.5), (59, 5.55), (59, 6.15), (46.5, 6.15), 8, 4), round_nose, dark, .08), lay('c', disc(56.3, 5.83, 1.5, .23), round_nose, lamp, .12),
+                        lay('d', quad((44, 6.88), (62, 6.88), (62, 7.12), (44, 7.12), 10, 3), round_nose, dark, .03)] + [lay('e', quad((a, 6.88), (a + .5, 6.88), (a + .5, 7.12), (a, 7.12), 3, 3), round_nose, trim, .07) for a in np.arange(44, 62, 1.5)]),
 ]
-join('front_bumper', [lay('a', quad((-40, 4.75), (40, 4.75), (40, 6.35), (-40, 6.35), 36, 5), round_nose, dark, .03)] + [lay('b', quad((-38, y), (38, y), (38, y + .15), (-38, y + .15), 32, 3), round_nose, trim, .1) for y in (5.15, 5.75)]
-     + [box('c', (-4.6, 4.6), (3.05, 4.55), (6.2, 8.0), satin, .25)])
+
+
+def lettering(name, text, height, width, base, mat):
+    """Letters on the front edge of the hood, seen from ahead and above."""
+    c = bpy.data.curves.new(name, 'FONT')
+    c.body, c.size, c.extrude, c.space_character, c.resolution_u = text, 1, .5, 1.35, 3
+    o = bpy.data.objects.new('t', c)
+    bpy.context.scene.collection.objects.link(o)
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    bpy.data.objects.remove(o)
+    xs, ys = [v.co.x for v in me.vertices], [v.co.y for v in me.vertices]
+    out_, k = [], math.sqrt(.5)
+    for v in me.vertices:
+        x, h = ((v.co.x - min(xs)) / (max(xs) - min(xs)) - .5) * width, (v.co.y - min(ys)) / (max(ys) - min(ys)) * height
+        o_, d = m.at(x, base[0] + k * h + 8 * k, base[1] - k * h + 8 * k), m.at(0, -k, -k)
+        out_.append(skin.ray_cast(o_, d)[0] - d * (.08 if v.co.z > 0 else -.05))
+    return m.add(name, out_, [tuple(f.vertices) for f in me.polygons], mat, False)
+
+
+lettering('hood_lettering', 'DEFENDER', .5, 7.2, (10.98, 6.55), satin)
+
+
+# ---- wipers, parked along the bottom of the windshield
+def wiper(x0, x1):
+    path = [(x, 13.2 + .3 * t * (1 - t) * 2 + .12 * t) for t in np.linspace(0, 1, 12) for x in [x0 + (x1 - x0) * t]]
+    blade = lay('w', [[(x, y + dy) for x, y in path] for dy in (0, .16)], ahead, dark, .22)
+    px, foot = x0 + (.5 if x0 > x1 else -.5), skin.ray_cast(m.at(x0, 30, -4.35), (0, 0, -1))[0].z
+    hit = lambda x, y: -skin.ray_cast(m.at(x, y, 14), m.at(0, 0, -1))[0].y
+    arm = [(px, foot + .1, -4.45), ((x0 + x1) / 2, 13.35, hit((x0 + x1) / 2, 13.35) + .28)]
+    return [blade, loft('w', [[(x, y - .1, z - .06), (x, y + .1, z - .06), (x, y + .1, z + .06), (x, y - .1, z + .06)] for x, y, z in arm], dark), box('w', (px - .22, px + .22), (foot - .1, foot + .22), (-4.65, -4.25), dark, .06)]
+
+
+join('wipers', wiper(7, 1.2) + wiper(.2, -6.4))
 
 # ---- tail
 rear_lamp = []
 for y in (9.2, 10.75):
     rear_lamp += [lay('a', quad((52.5, y), (64, y), (64, y + 1.2), (52.5, y + 1.2), 8, 5), round_tail, red, .1), lay('b', quad((56, y + .35), (60.5, y + .35), (60.5, y + .85), (56, y + .85), 4, 3), round_tail, lamp, .13)]
 twins.append(join('taillight', [lay('c', quad((51.5, 8.9), (65, 8.9), (65, 12.2), (51.5, 12.2), 10, 8), round_tail, dark, .04)] + rear_lamp))
-join('rear_bumper', [box('a', (-9.05, 9.05), (4.1, 5.3), (-41.6, -39.8), paint, .4), box('b', (-6.6, 6.6), (3.2, 4.3), (-41.4, -39.4), trim, .2)])
+join('rear_bumper', [box('a', (-9.05, 9.05), (4.1, 5.3), (-41.6, -39.8), paint, .4), box('b', (-6.6, 6.6), (3.2, 4.3), (-41.4, -39.4), dark, .2)])
 box('tailgate_handle', (5.9, 7.7), (9.9, 10.4), (-41.4, -40.95), trim, .1)                          # the tailgate opens at its left edge
 box('tailgate_hinges', (-8.6, -7.5), (8.2, 8.8), (-41.45, -40.95), trim, .1)
 loft('antenna', [[(x * w, y, z) for x, y, z in ((.32, 19.05, f), (.12, 19.05 + h, f - .1), (-.12, 19.05 + h, f - .1), (-.32, 19.05, f))] for f, w, h in ((-36.1, .4, .2), (-36.9, 1, .5), (-37.7, 1, .65), (-38, .8, .62))], paint)
@@ -284,18 +339,24 @@ def ring_solid(shape, mat, k=64):
 
 
 def wheel_parts():
-    """Tire, then rim, with the middle of the outside of the wheel at 0, 0, 0."""
+    """Tire, rim and nuts, with the middle of the outside of the wheel at 0, 0, 0."""
     R, W = RADIUS, TIRE
-    rubber = ring_solid([(2.82, -.12), (3.1, -.02), (3.6, 0), (3.88, -.1), (R, -.35), (R, -.7), (R - .07, -.72), (R - .07, -.8), (R, -.82), (R, -W + .82), (R - .07, -W + .8), (R - .07, -W + .72), (R, -W + .7), (R, -W + .35), (3.88, -W + .1), (3.6, -W), (2.82, -W + .12)], tire)
-    metal = [ring_solid([(2.62, -.3), (2.72, -.1), (2.86, -.08), (2.88, -.2), (2.84, -W + .1), (2.7, -W + .1), (2.66, -W + .3), (2.6, -.7)], rim),
-             ring_solid([(.02, -.22), (.32, -.2), (.4, -.3), (.78, -.34), (.85, -.5), (.85, -1.1), (.02, -1.1)], rim)]
-    for i in range(7):                                                                         # seven spokes, as in the photo
-        a, rings = 2 * math.pi * i / 7, []
-        for r, half, u in ((.6, .24, -.36), (1.2, .27, -.33), (2.1, .37, -.24), (2.74, .47, -.14)):
-            rings.append([(u + du, r * math.cos(a) - side_ * math.sin(a), r * math.sin(a) + side_ * math.cos(a)) for side_, du in ((-half, -.09), (-half + .07, 0), (half - .07, 0), (half, -.09), (half * .8, -.5), (-half * .8, -.5))])
-        metal.append(loft('w', rings, rim))
-    metal += [ring_solid([(.8, -1.05), (1.95, -1.05), (1.95, -1.4), (.8, -1.4)], steel)]                # brake disc
-    return rubber, join('w', metal)
+    rubber = ring_solid([(2.62, -.14), (2.9, -.02), (3.4, 0), (3.85, -.08), (R, -.32), (R, -.66), (R - .07, -.68), (R - .07, -.76), (R, -.78), (R, -W + .78), (R - .07, -W + .76), (R - .07, -W + .68), (R, -W + .66), (R, -W + .32), (3.85, -W + .08), (3.4, -W), (2.62, -W + .14)], tire)
+    metal = [ring_solid([(2.44, -.3), (2.53, -.12), (2.64, -.08), (2.68, -.2), (2.64, -W + .1), (2.5, -W + .1), (2.46, -W + .3), (2.42, -.7)], rim),
+             ring_solid([(.02, -.26), (.3, -.24), (.36, -.34), (.8, -.36), (.92, -.5), (.92, -1.1), (.02, -1.1)], rim), ring_solid([(.02, -.24), (.2, -.23), (.24, -.27), (.02, -.3)], satin)]
+    for i in range(5):                                                                         # five pairs of spokes, as on the owner's car
+        a = 2 * math.pi * i / 5
+        for s in (-1, 1):
+            rings = []
+            for r, mid, half, u in ((.7, .27, .15, -.36), (1.3, .33, .14, -.33), (2, .39, .14, -.26), (2.55, .44, .17, -.18)):
+                rings.append([(u + du, r * math.cos(a) - (s * mid + w) * math.sin(a), r * math.sin(a) + (s * mid + w) * math.cos(a)) for w, du in ((-half, -.08), (-half + .05, 0), (half - .05, 0), (half, -.08), (half * .8, -.45), (-half * .8, -.45))])
+            metal.append(loft('w', rings, rim))
+    metal += [ring_solid([(.8, -1.05), (1.9, -1.05), (1.9, -1.4), (.8, -1.4)], steel)]                 # brake disc
+    nuts = []
+    for i in range(5):
+        a = 2 * math.pi * (i + .5) / 5
+        nuts.append(loft('n', [[(u, .6 * math.cos(a) + r * math.cos(b), .6 * math.sin(a) + r * math.sin(b)) for b in np.linspace(0, 2 * math.pi, 7)[:-1]] for u, r in ((-.45, .11), (-.24, .11), (-.2, .08))], steel))
+    return rubber, join('w', metal), join('n', nuts)
 
 
 def place(o, name, spot):
@@ -305,11 +366,11 @@ def place(o, name, spot):
 
 
 for name, z, track in (('wheel_front', 0, 17.07), ('wheel_rear', -BASE, 17.02)):
-    rubber, metal = wheel_parts()
+    rubber, metal, nuts = wheel_parts()
     spot = (track / 2 + TIRE / 2, RADIUS, z)
-    twins += [place(rubber, name, spot), place(metal, name + '_rim', spot)]
+    twins += [place(rubber, name, spot), place(metal, name + '_rim', spot), place(nuts, name + '_nuts', spot)]
 spare = wheel_parts()
-for o, name in zip(spare, ('spare_wheel', 'spare_wheel_rim')):
+for o, name in zip(spare, ('spare_wheel', 'spare_wheel_rim', 'spare_wheel_nuts')):
     for v in o.data.vertices:                                                                  # turned to face the rear
         x, y, z = v.co.x, v.co.z, -v.co.y
         v.co = m.at(z, y, -x)
@@ -324,7 +385,7 @@ join('underbody', under)
 
 for o in twins:
     twin(o)
-views = {'side': ((90, 9, -18.3), (0, 9, -18.3)), 'front': ((26, 14, 34), (0, 8.5, -14)), 'rear': ((30, 17, -72), (0, 8.5, -20)), 'nose': ((7, 10, 34), (0, 8, 0))}
+views = {'side': ((90, 9, -18.3), (0, 9, -18.3)), 'front': ((26, 14, 34), (0, 8.5, -14)), 'rear': ((30, 17, -72), (0, 8.5, -20)), 'nose': ((15, 11, 24), (1.5, 7.5, 2))}
 if '--no-pictures' not in sys.argv:
     for name, (eye, look) in views.items():
         m.picture(f'{out}/{name}.png', eye=eye, look=look, size=(1400, 800))
