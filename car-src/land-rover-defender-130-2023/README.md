@@ -1,6 +1,6 @@
 # 2023 Land Rover Defender 130 X-Dynamic SE
 
-L663, five doors, long body, left-hand drive, all black. So far only the outer body and the wheels. There are no jobs yet.
+L663, P400 engine as told by the owner, five doors, long body, left-hand drive, all black. So far the outer body, the wheels and one job: checking the wheel nuts.
 
 **There is no scan of this car.** The model rests on published sizes and photos: two of the owner's car from the front left, and five of other black Defender 130s that the owner picked, for the sides and the rear. Its shape is an estimate.
 
@@ -25,6 +25,16 @@ L663, five doors, long body, left-hand drive, all black. So far only the outer b
 | Split of the length in front of and behind the wheels; places of the doors, windows, hood, arches, lamps, handles and spare wheel | | A side photo of a black Defender 130, not in this repo, scaled by the wheelbase |
 
 These are other sites' figures, not Land Rover's own, and they are partly for other markets and engines.
+
+## Service manual
+
+[2023 Defender 130 X-Dynamic SE](https://lemon-manuals.la/Land%20Rover/2023/Defender%20130%20X-Dynamic%20SE/) on lemon-manuals.la. It says it is the same manual as for the Defender 110, apart from the pages on labor times, fluids and tire fitment. It has wiring diagrams, fluids and wheel alignment, but no step-by-step repairs for this car.
+
+| Value | From |
+|---|---|
+| Wheel nut torque, 103 ft-lb | "Tire Fitment" page of the [2023 Defender 110](https://lemon-manuals.la/Land%20Rover/2023/Defender%20110/), the same for every wheel listed. The 130 has no such page, so it is marked `'check'` |
+
+Not found yet: the size of the wheel nuts, the jacking points, and how the wiper blades come off and how long they are. The owner's handbook should have them.
 
 ## Estimates
 
